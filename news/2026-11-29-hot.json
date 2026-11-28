@@ -1,0 +1,131 @@
+{
+ "date": "2026-11-29",
+ "kind": "hot",
+ "title": "Americans Shop Online on Black Friday",
+ "title_ko": "미국인, 블랙프라이데이 온라인 쇼핑 열기",
+ "paras": [
+  "Black Friday, one of the biggest shopping days of the year in the United States, took place on November 27. Many shoppers stayed home and bought online. According to Adobe, which tracks online sales, Americans spent 9.7 billion dollars online by 6:30 in the evening, US Eastern time. That was 12.8 percent more than last year.",
+  "Adobe expected the total for the day to reach more than 13 billion dollars. The final number was not yet confirmed when early reports came out. Black Friday is the day after Thanksgiving, and many stores offer big discounts.",
+  "The shopping season is not over. Cyber Monday, on November 30, is expected to be the biggest online shopping day of the year. Did your partners buy anything on Black Friday? It is an easy small talk question this weekend: \"Did you get any good deals?\""
+ ],
+ "paras_ko": [
+  "미국에서 1년 중 가장 큰 쇼핑일 중 하나인 블랙프라이데이가 11월 27일이었습니다. 많은 소비자가 집에서 온라인으로 물건을 샀습니다. 온라인 판매를 추적하는 어도비에 따르면, 미국 동부 시간 저녁 6시 30분까지 미국인들은 온라인에서 97억 달러를 썼습니다. 작년보다 12.8% 많은 금액입니다.",
+  "어도비는 이날 하루 총액이 130억 달러를 넘을 것으로 예상했습니다. 초기 보도가 나올 때까지 최종 숫자는 확정되지 않았습니다. 블랙프라이데이는 추수감사절 다음 날이며, 많은 상점이 크게 할인합니다.",
+  "쇼핑 시즌은 아직 끝나지 않았습니다. 11월 30일 사이버먼데이는 올해 가장 큰 온라인 쇼핑일이 될 전망입니다. 거래처도 블랙프라이데이에 뭘 샀을까요? 이번 주말 쉬운 스몰토크 질문입니다. \"좋은 물건 싸게 사셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "U.S. News (Reuters)",
+   "url": "https://money.usnews.com/investing/news/articles/2026-11-27/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+   "published": "2026-11-27"
+  },
+  {
+   "name": "N Globe News",
+   "url": "https://nglobenews.com/en/article/us-black-friday-online-sales-13-billion-adobe-2026-11-27",
+   "published": "2026-11-27"
+  },
+  {
+   "name": "Shattered",
+   "url": "https://shattered.io/black-friday-online-sales-9-7-billion-adobe-13-billion-projection-nov-28/",
+   "published": "2026-11-28"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Americans spent a lot online on Black Friday",
+    "Black Friday was cancelled",
+    "All stores closed on Black Friday"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 블랙프라이데이에 온라인 소비가 많았습니다."
+  },
+  {
+   "q": "How much did Americans spend online by 6:30 p.m.?",
+   "opts": [
+    "13 billion dollars",
+    "1.28 billion dollars",
+    "9.7 billion dollars"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 저녁 6시 30분까지 97억 달러입니다."
+  },
+  {
+   "q": "Which day is expected to be the biggest online shopping day?",
+   "opts": [
+    "Cyber Monday",
+    "Thanksgiving",
+    "Christmas Eve"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 사이버먼데이가 가장 클 전망입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "shoppers",
+   "ko": "쇼핑객",
+   "pos": "명",
+   "base": "shopper",
+   "easy": "people who buy",
+   "ex": "Shoppers were waiting outside the store early.",
+   "ex_ko": "쇼핑객들이 아침 일찍 매장 밖에서 기다렸어요.",
+   "cat": "p",
+   "ipa": "/ˈʃɑːpərz/",
+   "aud": "news/audio/2026-11-29-hot-w0.mp3",
+   "wa": "news/audio/2026-11-29-hot-k0.mp3"
+  },
+  {
+   "en": "discounts",
+   "ko": "할인",
+   "pos": "명",
+   "base": "discount",
+   "easy": "lower prices",
+   "ex": "Can you give us a discount for a large order?",
+   "ex_ko": "대량 주문이면 할인해 주실 수 있나요?",
+   "cat": "m",
+   "ipa": "/ˈdɪskaʊnts/",
+   "aud": "news/audio/2026-11-29-hot-w1.mp3",
+   "wa": "news/audio/2026-11-29-hot-k1.mp3"
+  },
+  {
+   "en": "confirmed",
+   "ko": "확정된, 확인된",
+   "pos": "동",
+   "base": "confirm",
+   "easy": "made sure",
+   "ex": "The meeting time is confirmed for 3 p.m.",
+   "ex_ko": "회의 시간은 오후 3시로 확정됐어요.",
+   "cat": "m",
+   "ipa": "/kənˈfɜːrmd/",
+   "aud": "news/audio/2026-11-29-hot-w2.mp3",
+   "wa": "news/audio/2026-11-29-hot-k2.mp3"
+  },
+  {
+   "en": "season",
+   "ko": "시즌, 철",
+   "pos": "명",
+   "easy": "time of year",
+   "ex": "The holiday season is our busiest time.",
+   "ex_ko": "연말 시즌이 저희가 가장 바쁜 때예요.",
+   "cat": "t",
+   "ipa": "/ˈsiːzən/",
+   "aud": "news/audio/2026-11-29-hot-w3.mp3",
+   "wa": "news/audio/2026-11-29-hot-k3.mp3"
+  },
+  {
+   "en": "deals",
+   "ko": "좋은 거래, 특가",
+   "pos": "명",
+   "base": "deal",
+   "easy": "good prices",
+   "ex": "Did you get any good deals this weekend?",
+   "ex_ko": "이번 주말에 좋은 물건 싸게 사셨어요?",
+   "cat": "p",
+   "ipa": "/diːlz/",
+   "aud": "news/audio/2026-11-29-hot-w4.mp3",
+   "wa": "news/audio/2026-11-29-hot-k4.mp3"
+  }
+ ]
+}

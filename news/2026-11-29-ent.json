@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-29",
+ "kind": "ent",
+ "title": "Brentford Win 4-0 at Old Trafford",
+ "title_ko": "브렌트퍼드, 올드 트래퍼드에서 4-0 대승",
+ "paras": [
+  "Brentford beat Manchester United 4-0 in the Premier League on Saturday, November 28. The game was played at Old Trafford, Manchester United's famous home stadium. It was a very bad day for United and their new manager, Mauricio Pochettino, in his first home game in charge.",
+  "Callum Wilson scored two goals in the first half. Later, Kristoffer Ajer and Kevin Schade added two more goals for Brentford. United had some chances, but they could not score.",
+  "The result was historic for Brentford. It was the club's first win at Old Trafford since 1937, almost 90 years ago. For Manchester United fans, it was another tough week, because the team also lost 4-0 to Liverpool last weekend. If your partners follow English football, you could ask, \"Can you believe that score?\""
+ ],
+ "paras_ko": [
+  "브렌트퍼드가 11월 28일 토요일 프리미어리그에서 맨체스터 유나이티드를 4-0으로 이겼습니다. 경기는 맨유의 유명한 홈구장 올드 트래퍼드에서 열렸습니다. 맨유와 새 감독 마우리시오 포체티노에게는 아주 나쁜 날이었습니다. 포체티노가 처음 치른 홈경기였습니다.",
+  "칼럼 윌슨이 전반에 두 골을 넣었습니다. 이후 크리스토페르 아예르와 케빈 샤데가 브렌트퍼드를 위해 두 골을 더했습니다. 맨유는 몇 번 기회가 있었지만 골을 넣지 못했습니다.",
+  "브렌트퍼드에게는 역사적인 결과였습니다. 1937년 이후, 거의 90년 만에 올드 트래퍼드에서 거둔 첫 승리였습니다. 맨유 팬들에게는 또 힘든 한 주였습니다. 지난 주말에도 리버풀에 0-4로 졌기 때문입니다. 거래처가 잉글랜드 축구를 즐겨 본다면 \"그 점수 믿어지세요?\"라고 물어볼 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/man-utd-vs-brentford/report/559561",
+   "published": "2026-11-28"
+  },
+  {
+   "name": "NBC Sports",
+   "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-brentford-live-updates-score-goals-highlights-stats-2026-november-28",
+   "published": "2026-11-28"
+  },
+  {
+   "name": "Brentford FC",
+   "url": "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade",
+   "published": "2026-11-28"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Brentford beat Manchester United 4-0",
+    "Manchester United beat Brentford 4-0",
+    "The game ended 0-0"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 브렌트퍼드가 맨유를 4-0으로 이겼습니다."
+  },
+  {
+   "q": "Who scored two goals?",
+   "opts": [
+    "Kevin Schade",
+    "Callum Wilson",
+    "Kristoffer Ajer"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 칼럼 윌슨이 두 골을 넣었습니다."
+  },
+  {
+   "q": "When did Brentford last win at Old Trafford before this game?",
+   "opts": [
+    "Last year",
+    "In 2000",
+    "In 1937"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 1937년 이후 첫 승리입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "in charge",
+   "ko": "책임을 맡은",
+   "pos": "구",
+   "easy": "leading",
+   "ex": "Who is in charge of the shipment schedule?",
+   "ex_ko": "선적 일정은 누가 맡고 있어요?",
+   "cat": "t",
+   "ipa": "/ɪn ˈtʃɑːrdʒ/",
+   "aud": "news/audio/2026-11-29-ent-w0.mp3",
+   "wa": "news/audio/2026-11-29-ent-k0.mp3"
+  },
+  {
+   "en": "chances",
+   "ko": "기회",
+   "pos": "명",
+   "base": "chance",
+   "easy": "opportunities",
+   "ex": "They had many chances but missed them all.",
+   "ex_ko": "기회가 많았는데 다 놓쳤어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃænsɪz/",
+   "aud": "news/audio/2026-11-29-ent-w1.mp3",
+   "wa": "news/audio/2026-11-29-ent-k1.mp3"
+  },
+  {
+   "en": "historic",
+   "ko": "역사적인",
+   "pos": "형",
+   "easy": "very important in history",
+   "ex": "That was a historic win for the team.",
+   "ex_ko": "그 팀에게 역사적인 승리였어요.",
+   "cat": "p",
+   "ipa": "/hɪˈstɔːrɪk/",
+   "aud": "news/audio/2026-11-29-ent-w2.mp3",
+   "wa": "news/audio/2026-11-29-ent-k2.mp3"
+  },
+  {
+   "en": "tough",
+   "ko": "힘든",
+   "pos": "형",
+   "easy": "hard",
+   "ex": "It's been a tough week, but we finished the order.",
+   "ex_ko": "힘든 한 주였지만 주문은 끝냈어요.",
+   "cat": "p",
+   "ipa": "/tʌf/",
+   "aud": "news/audio/2026-11-29-ent-w3.mp3",
+   "wa": "news/audio/2026-11-29-ent-k3.mp3"
+  },
+  {
+   "en": "believe",
+   "ko": "믿다",
+   "pos": "동",
+   "easy": "think is true",
+   "ex": "I can't believe it's already December!",
+   "ex_ko": "벌써 12월이라니 믿기지 않아요!",
+   "cat": "p",
+   "ipa": "/bɪˈliːv/",
+   "aud": "news/audio/2026-11-29-ent-w4.mp3",
+   "wa": "news/audio/2026-11-29-ent-k4.mp3"
+  }
+ ]
+}

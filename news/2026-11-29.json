@@ -1,0 +1,129 @@
+{
+ "date": "2026-11-29",
+ "kind": "biz",
+ "title": "Budget Airline Norse Atlantic Files for Bankruptcy",
+ "title_ko": "저비용 항공사 노스 애틀랜틱 파산 신청",
+ "paras": [
+  "Norse Atlantic, a Norwegian budget airline that flew between Europe and the United States, has filed for bankruptcy. Its main Norwegian company stopped all flights and ticket sales. The filing was reported on November 27.",
+  "The airline said it could not find enough money to keep flying. Fuel costs rose sharply this year because of the war involving Iran, and this put heavy pressure on the company. Airlines spend a lot of money on fuel, so higher prices can quickly cause serious problems.",
+  "Passengers with tickets were told not to go to the airport unless they had already booked another flight. This news shows how quickly high fuel prices can hurt airlines. Companies that send staff on business trips should check their bookings and think about travel insurance."
+ ],
+ "paras_ko": [
+  "유럽과 미국을 오가던 노르웨이 저비용 항공사 노스 애틀랜틱이 파산을 신청했습니다. 노르웨이 본사는 모든 운항과 항공권 판매를 멈췄습니다. 파산 신청 소식은 11월 27일 보도됐습니다.",
+  "항공사는 운항을 계속할 자금을 구하지 못했다고 밝혔습니다. 올해 이란 관련 전쟁으로 연료비가 크게 올라 회사가 큰 압박을 받았습니다. 항공사는 연료에 많은 돈을 쓰기 때문에, 가격이 오르면 금방 심각한 문제가 생길 수 있습니다.",
+  "항공권을 가진 승객들은 다른 항공편을 예약하지 않았다면 공항에 가지 말라는 안내를 받았습니다. 이 소식은 높은 연료비가 항공사에 얼마나 빨리 타격을 줄 수 있는지 보여 줍니다. 직원을 출장 보내는 회사는 예약을 확인하고 여행자 보험도 생각해 보는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/27/norse-atlantic-files-for-bankruptcy-halts-flights-and-ticket-sales",
+   "published": "2026-11-27"
+  },
+  {
+   "name": "ABC News (AP)",
+   "url": "https://abcnews.com/Business/wireStory/norwegian-budget-airline-norse-atlantic-files-bankruptcy-after-138484676",
+   "published": "2026-11-27"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+   "published": "2026-11-27"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Norse Atlantic filed for bankruptcy and stopped flights",
+    "Norse Atlantic bought a new airline",
+    "Norse Atlantic added new routes to Asia"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 파산을 신청하고 운항을 멈췄습니다."
+  },
+  {
+   "q": "What was a main reason for the airline's problems?",
+   "opts": [
+    "Too many passengers",
+    "Fuel costs rose sharply",
+    "New airports opened"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 연료비가 크게 올랐습니다."
+  },
+  {
+   "q": "What were passengers told?",
+   "opts": [
+    "Go to the airport early",
+    "Wait at the gate",
+    "Do not go to the airport unless they booked another flight"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 다른 항공편이 없으면 공항에 가지 말라고 했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "bankruptcy",
+   "ko": "파산",
+   "pos": "명",
+   "easy": "going broke",
+   "ex": "The supplier is close to bankruptcy, so we need a backup.",
+   "ex_ko": "공급사가 파산 직전이라 대안이 필요합니다.",
+   "cat": "t",
+   "ipa": "/ˈbæŋkrʌptsi/",
+   "aud": "news/audio/2026-11-29-w0.mp3",
+   "wa": "news/audio/2026-11-29-k0.mp3"
+  },
+  {
+   "en": "filed",
+   "ko": "신청했다, 제출했다",
+   "pos": "동",
+   "base": "file",
+   "easy": "officially asked",
+   "ex": "We filed the customs papers this morning.",
+   "ex_ko": "오늘 아침 통관 서류를 제출했습니다.",
+   "cat": "m",
+   "ipa": "/faɪld/",
+   "aud": "news/audio/2026-11-29-w1.mp3",
+   "wa": "news/audio/2026-11-29-k1.mp3"
+  },
+  {
+   "en": "pressure",
+   "ko": "압박",
+   "pos": "명",
+   "easy": "stress",
+   "ex": "Rising costs are putting pressure on our prices.",
+   "ex_ko": "비용 상승이 저희 가격에 압박을 주고 있습니다.",
+   "cat": "t",
+   "ipa": "/ˈprɛʃər/",
+   "aud": "news/audio/2026-11-29-w2.mp3",
+   "wa": "news/audio/2026-11-29-k2.mp3"
+  },
+  {
+   "en": "passengers",
+   "ko": "승객",
+   "pos": "명",
+   "base": "passenger",
+   "easy": "travelers",
+   "ex": "All passengers must check in two hours early.",
+   "ex_ko": "모든 승객은 두 시간 일찍 체크인해야 합니다.",
+   "cat": "m",
+   "ipa": "/ˈpæsɪndʒərz/",
+   "aud": "news/audio/2026-11-29-w3.mp3",
+   "wa": "news/audio/2026-11-29-k3.mp3"
+  },
+  {
+   "en": "insurance",
+   "ko": "보험",
+   "pos": "명",
+   "easy": "protection you pay for",
+   "ex": "Does the price include cargo insurance?",
+   "ex_ko": "가격에 화물 보험이 포함되나요?",
+   "cat": "m",
+   "ipa": "/ɪnˈʃʊrrəns/",
+   "aud": "news/audio/2026-11-29-w4.mp3",
+   "wa": "news/audio/2026-11-29-k4.mp3"
+  }
+ ]
+}

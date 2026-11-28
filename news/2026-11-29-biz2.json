@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-29",
+ "kind": "biz",
+ "title": "Spain's Hernandez de Cos Chosen to Lead the ECB",
+ "title_ko": "스페인 에르난데스 데 코스, 차기 ECB 총재로 선정",
+ "paras": [
+  "Europe has chosen a new person to lead its central bank. Pablo Hernandez de Cos from Spain has been picked to become the next president of the European Central Bank, or ECB. He will take over from Christine Lagarde, who plans to step down in February 2027.",
+  "Hernandez de Cos was the head of the Bank of Spain from 2018 to 2024. Before the final choice, several European countries discussed who should get the job. A formal decision is expected in December.",
+  "The ECB sets interest rates for the countries that use the euro. Its decisions affect the value of the euro and the cost of borrowing in Europe. For Korean companies that trade with Europe, a change in leadership is worth watching, because it can change prices and payments in euros."
+ ],
+ "paras_ko": [
+  "유럽이 중앙은행을 이끌 새 인물을 골랐습니다. 스페인의 파블로 에르난데스 데 코스가 차기 유럽중앙은행(ECB) 총재로 뽑혔습니다. 그는 2027년 2월 물러날 예정인 크리스틴 라가르드의 뒤를 잇게 됩니다.",
+  "에르난데스 데 코스는 2018년부터 2024년까지 스페인 중앙은행 총재를 지냈습니다. 최종 선택 전에 여러 유럽 나라가 누가 이 자리를 맡아야 할지 논의했습니다. 공식 결정은 12월에 나올 예정입니다.",
+  "ECB는 유로를 쓰는 나라들의 금리를 정합니다. 그 결정은 유로 가치와 유럽의 대출 비용에 영향을 줍니다. 유럽과 거래하는 한국 기업에게는 지도부 교체가 지켜볼 만한 일입니다. 유로로 하는 가격과 결제가 달라질 수 있기 때문입니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+   "published": "2026-11-26"
+  },
+  {
+   "name": "News-Gazette (AP)",
+   "url": "https://www.news-gazette.com/news/nation-world/leaders-choose-spains-former-central-bank-head-as-next-european-central-bank-president/article_fcb94052-2286-5456-813c-295fa811272f.html",
+   "published": "2026-11-27"
+  },
+  {
+   "name": "Nordisk Post",
+   "url": "https://www.nordiskpost.com/2026/11/26/pablo-hernandez-de-cos-ecb-president/",
+   "published": "2026-11-26"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Hernandez de Cos was chosen to lead the ECB",
+    "The ECB closed its offices",
+    "Christine Lagarde became Spain's leader"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 에르난데스 데 코스가 차기 ECB 총재로 뽑혔습니다."
+  },
+  {
+   "q": "What job did he have from 2018 to 2024?",
+   "opts": [
+    "Head of the ECB",
+    "Head of the Bank of Spain",
+    "Prime minister of Spain"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 스페인 중앙은행 총재였습니다."
+  },
+  {
+   "q": "What does the ECB do?",
+   "opts": [
+    "It builds roads",
+    "It sells airline tickets",
+    "It sets interest rates for euro countries"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 유로 사용국의 금리를 정합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "president",
+   "ko": "총재, 대통령",
+   "pos": "명",
+   "easy": "leader",
+   "ex": "The president of the company will visit our office.",
+   "ex_ko": "그 회사 사장님이 저희 사무실을 방문합니다.",
+   "cat": "m",
+   "ipa": "/ˈprɛzɪdənt/",
+   "aud": "news/audio/2026-11-29-biz2-w0.mp3",
+   "wa": "news/audio/2026-11-29-biz2-k0.mp3"
+  },
+  {
+   "en": "take over",
+   "ko": "인계받다, 이어받다",
+   "pos": "구",
+   "easy": "start doing a job after someone",
+   "ex": "Ms. Kim will take over this account next month.",
+   "ex_ko": "다음 달부터 김 대리가 이 거래처를 맡습니다.",
+   "cat": "m",
+   "ipa": "/ˈteɪkˈ oʊvər/",
+   "aud": "news/audio/2026-11-29-biz2-w1.mp3",
+   "wa": "news/audio/2026-11-29-biz2-k1.mp3"
+  },
+  {
+   "en": "formal",
+   "ko": "공식적인",
+   "pos": "형",
+   "easy": "official",
+   "ex": "We will send a formal quote by email.",
+   "ex_ko": "공식 견적을 이메일로 보내 드리겠습니다.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrməl/",
+   "aud": "news/audio/2026-11-29-biz2-w2.mp3",
+   "wa": "news/audio/2026-11-29-biz2-k2.mp3"
+  },
+  {
+   "en": "discussed",
+   "ko": "논의했다",
+   "pos": "동",
+   "base": "discuss",
+   "easy": "talked about",
+   "ex": "We discussed the new price at the meeting.",
+   "ex_ko": "회의에서 새 가격을 논의했습니다.",
+   "cat": "t",
+   "ipa": "/dɪˈskʌst/",
+   "aud": "news/audio/2026-11-29-biz2-w3.mp3",
+   "wa": "news/audio/2026-11-29-biz2-k3.mp3"
+  },
+  {
+   "en": "borrowing",
+   "ko": "차입, 대출",
+   "pos": "명",
+   "easy": "getting a loan",
+   "ex": "The cost of borrowing is higher this year.",
+   "ex_ko": "올해는 대출 비용이 더 높습니다.",
+   "cat": "t",
+   "ipa": "/ˈbɑːroʊɪŋ/",
+   "aud": "news/audio/2026-11-29-biz2-w4.mp3",
+   "wa": "news/audio/2026-11-29-biz2-k4.mp3"
+  }
+ ]
+}
