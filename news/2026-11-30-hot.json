@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-30",
+ "kind": "hot",
+ "title": "Samsung Plans to Show Its First Humanoid Robot",
+ "title_ko": "삼성, 첫 휴머노이드 로봇 공개 계획",
+ "paras": [
+  "Samsung Electronics reportedly plans to show its first humanoid robot at CES 2027, the big technology show in Las Vegas. A humanoid robot is a robot shaped like a person, with a head, arms and legs. The news was reported on November 29.",
+  "According to the reports, Samsung recently showed a prototype of the robot to its board. Samsung has not confirmed the plan, and the robot's name and details are not known yet.",
+  "If Samsung shows the robot, it will join a busy field. Companies such as Tesla, with its Optimus robot, and Boston Dynamics are also building humanoid robots. CES will take place from January 6 to 9. It is a fun tech topic to share with partners: \"Would you work next to a robot in a factory?\""
+ ],
+ "paras_ko": [
+  "삼성전자가 라스베이거스에서 열리는 대형 기술 전시회 CES 2027에서 첫 휴머노이드 로봇을 공개할 계획이라고 전해졌습니다. 휴머노이드 로봇은 머리, 팔, 다리가 있는 사람 모양의 로봇입니다. 이 소식은 11월 29일 보도됐습니다.",
+  "보도에 따르면 삼성은 최근 이사회에 로봇 시제품을 보여 줬습니다. 삼성은 계획을 확인하지 않았고, 로봇의 이름과 세부 사항도 아직 알려지지 않았습니다.",
+  "삼성이 로봇을 공개하면 경쟁이 치열한 분야에 뛰어들게 됩니다. 옵티머스 로봇을 만드는 테슬라, 보스턴 다이내믹스 같은 회사들도 휴머노이드 로봇을 개발하고 있습니다. CES는 1월 6일부터 9일까지 열립니다. 거래처와 나누기 좋은 기술 이야기입니다. \"공장에서 로봇 옆에서 일하실 수 있겠어요?\""
+ ],
+ "sources": [
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "MSN",
+   "url": "https://www.msn.com/en-us/technology/tech-companies/samsung-electronics-to-unveil-humanoid-robot-at-ces-2027-challenging-tesla-s-optimus-report/ar-AA2it7Zl",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "Dawan Africa",
+   "url": "https://www.dawan.africa/news/samsung-reportedly-preparing-first-humanoid-robot-for-ces-debut",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Samsung reportedly plans to show its first humanoid robot at CES 2027",
+    "Samsung stopped making phones",
+    "Samsung bought Tesla"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: CES 2027에서 첫 휴머노이드 로봇을 공개할 계획입니다."
+  },
+  {
+   "q": "What is a humanoid robot?",
+   "opts": [
+    "A robot that flies",
+    "A robot shaped like a person",
+    "A robot that only cleans floors"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 사람 모양의 로봇입니다."
+  },
+  {
+   "q": "Has Samsung confirmed the plan?",
+   "opts": [
+    "Yes, with a big event",
+    "Yes, on its website",
+    "No, not yet"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 삼성은 확인하지 않았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "reportedly",
+   "ko": "전해진 바에 따르면",
+   "pos": "부",
+   "easy": "people say that",
+   "ex": "The new model will reportedly launch in spring.",
+   "ex_ko": "새 모델은 봄에 출시된다고 해요.",
+   "cat": "p",
+   "ipa": "/rɪˈpɔːrtɪdli/",
+   "aud": "news/audio/2026-11-30-hot-w0.mp3",
+   "wa": "news/audio/2026-11-30-hot-k0.mp3"
+  },
+  {
+   "en": "prototype",
+   "ko": "시제품",
+   "pos": "명",
+   "easy": "first test model",
+   "ex": "Can we see the prototype before mass production?",
+   "ex_ko": "양산 전에 시제품을 볼 수 있을까요?",
+   "cat": "t",
+   "ipa": "/ˈproʊtoʊˌtaɪp/",
+   "aud": "news/audio/2026-11-30-hot-w1.mp3",
+   "wa": "news/audio/2026-11-30-hot-k1.mp3"
+  },
+  {
+   "en": "technology",
+   "ko": "기술",
+   "pos": "명",
+   "easy": "machines and science",
+   "ex": "This trade show is full of new technology.",
+   "ex_ko": "이 전시회는 새 기술로 가득해요.",
+   "cat": "p",
+   "ipa": "/tɛkˈnɑːlədʒi/",
+   "aud": "news/audio/2026-11-30-hot-w2.mp3",
+   "wa": "news/audio/2026-11-30-hot-k2.mp3"
+  },
+  {
+   "en": "confirmed",
+   "ko": "확인했다",
+   "pos": "동",
+   "base": "confirm",
+   "easy": "said it is true",
+   "ex": "Has the customer confirmed the order yet?",
+   "ex_ko": "고객이 아직 주문을 확정했나요?",
+   "cat": "m",
+   "ipa": "/kənˈfɜːrmd/",
+   "aud": "news/audio/2026-11-30-hot-w3.mp3",
+   "wa": "news/audio/2026-11-30-hot-k3.mp3"
+  },
+  {
+   "en": "field",
+   "ko": "분야",
+   "pos": "명",
+   "easy": "area of work",
+   "ex": "AI is a fast-growing field.",
+   "ex_ko": "AI는 빠르게 성장하는 분야예요.",
+   "cat": "t",
+   "ipa": "/fiːld/",
+   "aud": "news/audio/2026-11-30-hot-w4.mp3",
+   "wa": "news/audio/2026-11-30-hot-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "date": "2026-11-30",
+ "kind": "ent",
+ "title": "Arsenal and Manchester City Draw 2-2",
+ "title_ko": "아스널과 맨시티, 2-2 무승부",
+ "paras": [
+  "Arsenal and Manchester City drew 2-2 in a big Premier League match on Sunday, November 29. The game was played at the Emirates Stadium, Arsenal's home ground in London.",
+  "Manchester City scored first through Erling Haaland, but Kai Havertz equalized for Arsenal before halftime. Early in the second half, Enzo Fernandez put City ahead again. Arsenal kept pushing, and Jurrien Timber scored late in the game to make it 2-2.",
+  "There was more drama in stoppage time. City wanted a penalty for a possible handball, but the video assistant referee, or VAR, checked the play and did not give it. After the game, Arsenal were still at the top of the league table. It was a game that many football fans will talk about this week, so you could ask your partners, \"Did you watch the big game on Sunday?\""
+ ],
+ "paras_ko": [
+  "아스널과 맨체스터 시티가 11월 29일 일요일 프리미어리그 빅매치에서 2-2로 비겼습니다. 경기는 런던에 있는 아스널의 홈구장 에미레이츠 스타디움에서 열렸습니다.",
+  "맨시티가 엘링 홀란의 골로 먼저 앞섰지만, 아스널은 전반이 끝나기 전 카이 하베르츠의 골로 동점을 만들었습니다. 후반 초반 엔소 페르난데스가 맨시티에 다시 리드를 안겼습니다. 아스널은 계속 몰아붙였고, 경기 막판 위리엔 팀버가 골을 넣어 2-2를 만들었습니다.",
+  "추가 시간에도 극적인 장면이 있었습니다. 맨시티는 핸드볼 가능성이 있는 장면에서 페널티킥을 원했지만, 비디오 판독(VAR) 결과 페널티는 주어지지 않았습니다. 경기 뒤에도 아스널은 리그 1위를 지켰습니다. 이번 주 많은 축구 팬이 이야기할 경기이니, 거래처에 \"일요일 빅매치 보셨어요?\"라고 물어볼 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50633479/arsenal-man-city-premier-league-result-score-recap",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "Manchester City",
+   "url": "https://www.mancity.com/news/mens/arsenal-v-city-november-29-premier-league-match-report-63931564",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Arsenal and Manchester City drew 2-2",
+    "Arsenal beat Manchester City 4-0",
+    "The game was cancelled"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 두 팀이 2-2로 비겼습니다."
+  },
+  {
+   "q": "Who scored Arsenal's late goal?",
+   "opts": [
+    "Kai Havertz",
+    "Erling Haaland",
+    "Jurrien Timber"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 팀버가 막판에 골을 넣었습니다."
+  },
+  {
+   "q": "What did VAR decide about the possible handball?",
+   "opts": [
+    "It gave City a penalty",
+    "It did not give a penalty",
+    "It stopped the game"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: VAR 확인 결과 페널티는 주어지지 않았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "drew",
+   "ko": "비겼다",
+   "pos": "동",
+   "base": "draw",
+   "easy": "ended equal",
+   "ex": "The two teams drew 1-1 last night.",
+   "ex_ko": "두 팀이 어젯밤 1-1로 비겼어요.",
+   "cat": "p",
+   "ipa": "/druː/",
+   "aud": "news/audio/2026-11-30-ent-w0.mp3",
+   "wa": "news/audio/2026-11-30-ent-k0.mp3"
+  },
+  {
+   "en": "equalized",
+   "ko": "동점을 만들었다",
+   "pos": "동",
+   "base": "equalize",
+   "easy": "made the score even",
+   "ex": "They equalized in the last minute!",
+   "ex_ko": "마지막 1분에 동점을 만들었어요!",
+   "cat": "p",
+   "ipa": "/ˈiːkwəˌlaɪzd/",
+   "aud": "news/audio/2026-11-30-ent-w1.mp3",
+   "wa": "news/audio/2026-11-30-ent-k1.mp3"
+  },
+  {
+   "en": "ahead",
+   "ko": "앞서",
+   "pos": "부",
+   "easy": "in front",
+   "ex": "We are ahead of schedule this week.",
+   "ex_ko": "이번 주는 일정보다 앞서 있어요.",
+   "cat": "t",
+   "ipa": "/əˈhɛd/",
+   "aud": "news/audio/2026-11-30-ent-w2.mp3",
+   "wa": "news/audio/2026-11-30-ent-k2.mp3"
+  },
+  {
+   "en": "referee",
+   "ko": "심판",
+   "pos": "명",
+   "easy": "game judge",
+   "ex": "Do you think the referee made the right call?",
+   "ex_ko": "심판 판정이 맞았다고 보세요?",
+   "cat": "p",
+   "ipa": "/ˌrɛfəˈriː/",
+   "aud": "news/audio/2026-11-30-ent-w3.mp3",
+   "wa": "news/audio/2026-11-30-ent-k3.mp3"
+  },
+  {
+   "en": "table",
+   "ko": "순위표",
+   "pos": "명",
+   "easy": "ranking list",
+   "ex": "Which team is at the top of the table now?",
+   "ex_ko": "지금 순위표 1위가 어느 팀이에요?",
+   "cat": "p",
+   "ipa": "/ˈteɪbəl/",
+   "aud": "news/audio/2026-11-30-ent-w4.mp3",
+   "wa": "news/audio/2026-11-30-ent-k4.mp3"
+  }
+ ]
+}

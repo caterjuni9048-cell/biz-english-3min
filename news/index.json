@@ -313,5 +313,33 @@
 "kind": "ent",
 "title": "Brentford Win 4-0 at Old Trafford",
 "title_ko": "브렌트퍼드, 올드 트래퍼드에서 4-0 대승"
+},
+{
+"id": "2026-11-30",
+"date": "2026-11-30",
+"kind": "biz",
+"title": "OPEC+ Puts Off Its 2027 Oil Output Decision",
+"title_ko": "OPEC+, 2027년 산유량 결정 미뤄"
+},
+{
+"id": "2026-11-30-biz2",
+"date": "2026-11-30",
+"kind": "biz",
+"title": "Korea's November Exports Expected to Almost Double",
+"title_ko": "한국 11월 수출, 거의 두 배 증가 전망"
+},
+{
+"id": "2026-11-30-hot",
+"date": "2026-11-30",
+"kind": "hot",
+"title": "Samsung Plans to Show Its First Humanoid Robot",
+"title_ko": "삼성, 첫 휴머노이드 로봇 공개 계획"
+},
+{
+"id": "2026-11-30-ent",
+"date": "2026-11-30",
+"kind": "ent",
+"title": "Arsenal and Manchester City Draw 2-2",
+"title_ko": "아스널과 맨시티, 2-2 무승부"
 }
 ]

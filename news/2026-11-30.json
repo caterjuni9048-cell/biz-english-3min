@@ -1,0 +1,129 @@
+{
+ "date": "2026-11-30",
+ "kind": "biz",
+ "title": "OPEC+ Puts Off Its 2027 Oil Output Decision",
+ "title_ko": "OPEC+, 2027년 산유량 결정 미뤄",
+ "paras": [
+  "OPEC+, the group of major oil-producing countries, did not set its oil production targets for 2027 at its meeting on Sunday, November 29. Instead, it said it will decide at a meeting on June 6, 2027, or earlier if market conditions allow.",
+  "The main reason was a disagreement inside the group. Some members, including Iraq and Kazakhstan, said the group's review of how much oil they can produce was too low. They asked for more technical talks before any new targets are set.",
+  "Reports say the group agreed in principle to keep its current output levels during the first quarter of 2027, but the official statement did not clearly say so. Oil prices affect fuel surcharges, shipping costs and factory costs around the world. Companies that import or ship goods should keep an eye on oil news in the coming months."
+ ],
+ "paras_ko": [
+  "주요 산유국 모임인 OPEC+가 11월 29일 일요일 회의에서 2027년 산유량 목표를 정하지 않았습니다. 대신 2027년 6월 6일 회의에서, 또는 시장 상황이 허락하면 그보다 일찍 결정하겠다고 밝혔습니다.",
+  "가장 큰 이유는 회원국 사이의 의견 차이였습니다. 이라크와 카자흐스탄 등 일부 회원국은 자국의 생산 능력 평가가 너무 낮다고 주장했습니다. 이들은 새 목표를 정하기 전에 기술 협의를 더 하자고 요청했습니다.",
+  "보도에 따르면 OPEC+는 2027년 1분기 동안 현재 생산 수준을 유지하기로 원칙적으로 합의했지만, 공식 성명은 이를 분명히 밝히지 않았습니다. 유가는 전 세계의 유류할증료, 운송비, 공장 비용에 영향을 줍니다. 물건을 수입하거나 운송하는 기업은 앞으로 몇 달 동안 유가 소식을 지켜보는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "Daily Sabah",
+   "url": "https://www.dailysabah.com/business/energy/opec-skips-to-mention-any-2027-quotas-after-meeting",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "FINCHANNEL",
+   "url": "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "OPEC+ put off its decision on 2027 oil targets",
+    "OPEC+ doubled its oil production",
+    "OPEC+ closed down"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 2027년 산유량 목표 결정을 미뤘습니다."
+  },
+  {
+   "q": "When will OPEC+ decide, according to its statement?",
+   "opts": [
+    "Next week",
+    "On June 6, 2027, or earlier",
+    "At the end of 2030"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 2027년 6월 6일 또는 그보다 일찍 결정합니다."
+  },
+  {
+   "q": "Why was there a disagreement?",
+   "opts": [
+    "Some members wanted to leave",
+    "Oil prices were zero",
+    "Some members said their capacity review was too low"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 일부 회원국이 생산 능력 평가가 낮다고 했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "targets",
+   "ko": "목표",
+   "pos": "명",
+   "base": "target",
+   "easy": "goals",
+   "ex": "We reached our sales targets for this year.",
+   "ex_ko": "올해 판매 목표를 달성했습니다.",
+   "cat": "t",
+   "ipa": "/ˈtɑːrɡɪts/",
+   "aud": "news/audio/2026-11-30-w0.mp3",
+   "wa": "news/audio/2026-11-30-k0.mp3"
+  },
+  {
+   "en": "disagreement",
+   "ko": "의견 차이",
+   "pos": "명",
+   "easy": "not agreeing",
+   "ex": "There is a small disagreement about the price.",
+   "ex_ko": "가격에 대해 약간의 의견 차이가 있습니다.",
+   "cat": "t",
+   "ipa": "/ˌdɪsəɡˈriːmənt/",
+   "aud": "news/audio/2026-11-30-w1.mp3",
+   "wa": "news/audio/2026-11-30-k1.mp3"
+  },
+  {
+   "en": "review",
+   "ko": "검토, 평가",
+   "pos": "명",
+   "easy": "careful check",
+   "ex": "Please send the contract for a final review.",
+   "ex_ko": "최종 검토를 위해 계약서를 보내 주세요.",
+   "cat": "m",
+   "ipa": "/rɪˈvjuː/",
+   "aud": "news/audio/2026-11-30-w2.mp3",
+   "wa": "news/audio/2026-11-30-k2.mp3"
+  },
+  {
+   "en": "in principle",
+   "ko": "원칙적으로",
+   "pos": "구",
+   "easy": "generally",
+   "ex": "We agree in principle, but we need to check the details.",
+   "ex_ko": "원칙적으로 동의하지만 세부 사항은 확인해야 합니다.",
+   "cat": "m",
+   "ipa": "/ɪn ˈprɪnsɪpəl/",
+   "aud": "news/audio/2026-11-30-w3.mp3",
+   "wa": "news/audio/2026-11-30-k3.mp3"
+  },
+  {
+   "en": "surcharges",
+   "ko": "할증료",
+   "pos": "명",
+   "base": "surcharge",
+   "easy": "extra fees",
+   "ex": "Fuel surcharges may go up next month.",
+   "ex_ko": "다음 달 유류할증료가 오를 수 있습니다.",
+   "cat": "p",
+   "ipa": "/ˈsɜːrtʃɑːrdʒɪz/",
+   "aud": "news/audio/2026-11-30-w4.mp3",
+   "wa": "news/audio/2026-11-30-k4.mp3"
+  }
+ ]
+}
