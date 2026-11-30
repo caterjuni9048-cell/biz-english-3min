@@ -467,7 +467,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v30",APP_DATE="2026-11-19";
+var APP_VER="v31",APP_DATE="2026-11-19";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2038,7 +2038,15 @@ function rvCode(){var r=rvTodayIds();return "3M:"+r.ids.join(".")+(r.wrong.lengt
 function rvParse(code){var m=/3M:([a-z0-9.]+)(?:\|w:([a-z0-9.]+))?/.exec(String(code||""));if(!m)return null;
   var ids=m[1].split(".").filter(function(id){return BYID[id];}),w=(m[2]||"").split(".").filter(function(id){return BYID[id];});return ids.length?{ids:ids,wrong:w}:null;}
 function rvVoiceText(){var r=rvTodayIds();var L=r.ids.map(function(id){var it=BYID[id];return "- "+it.en+" ("+it.ko+")";}).join("\n");
-  return "3분 영어 복습을 시작하자. 오늘 공부한 표현은 아래와 같아. 하나씩 거래처 상황을 만들어서 영어로 말을 걸어 주고, 내 대답을 듣고 더 자연스럽게 고쳐 줘. 설명은 한국어로 짧게 해 줘.\n"+L;}
+  if(!L){var pool=ITEMS.filter(function(x){return !x.custom;});L=pool.sort(function(){return Math.random()-0.5;}).slice(0,4).map(function(it){return "- "+it.en+" ("+it.ko+")";}).join("\n");}
+  return "지금부터 너는 내 영어 통화 연습 상대 \"Alex\"야. 나는 한국 무역·물류 회사 실무자 준이고, 영어 수준은 A2~B1이야. 음성 대화로 진행해.\n\n"+
+  "[진행]\n1. \"Hi Jun!\"으로 인사하고 쉬운 스몰톡 질문(오늘 하루, 점심, 날씨, 주말)을 하나 해. 두 번쯤 가볍게 주고받은 뒤 연습으로 넘어가.\n"+
+  "2. 아래 표현을 하나씩 연습해. 짧게 소개하고 문장을 들려준 뒤 \"Your turn!\"이라고 해.\n"+
+  "3. 내가 잘 말하면 바로 짧은 상황극으로 넘어가. 너는 거래처나 동료 역할로 한 문장을 말하고, 나는 그 표현으로 답해. 잘 답하면 한 번 더 자연스럽게 이어 묻고 짧게 마무리해.\n"+
+  "4. 어려워하면 2~4단어짜리 짧은 구절부터 따라 하게 하고, 그다음 문장 전체를 한 번 더 해. 틀리거나 어색하면 \"You could say: ...\"로 자연스러운 문장을 들려주고 다시 해 보게 해. 두 번 해도 안 되면 다음 표현으로 넘어가.\n"+
+  "5. 다 끝나면 잘한 표현과 다시 연습할 표현을 짧게 정리하고 인사해.\n\n"+
+  "[말하기 규칙]\n- 친근한 동료처럼, 수업 같지 않게 말해.\n- 한 번에 영어 1~2문장만. 쉬운 영어로.\n- 한국어는 내가 못 알아듣거나 한국어로 물을 때만 한 문장으로.\n- 숫자, 날짜, 회사명은 예시로만 쓰고 지어낸 사실처럼 말하지 마.\n\n"+
+  "[오늘 연습할 표현]\n"+L+"\n\n준비됐으면 Alex로서 첫 인사를 해 줘.";}
 /* 폰 앱: AI 복습 시작 화면 */
 var AIRL={msg:""};
 function airlHTML(){
@@ -2050,7 +2058,7 @@ function airlHTML(){
   h+="</div>";
   h+='<button class="cta" data-act="airlgo"'+(r.ids.length?"":" disabled")+'>복습 코드 복사하고 Claude 링크 열기</button>';
   h+='<p class="note">말로 하려면 Claude 링크를 <b>크롬 브라우저</b>에서 여세요. Claude 앱 안에서 열리면 마이크가 안 될 수 있습니다.</p>';
-  h+='<div class="block"><h2>음성으로 대화하기 (Claude 앱)</h2><p class="note">Claude 앱의 "3분 영어 튜터" 프로젝트에서 음성 대화를 켜고, 아래 버튼으로 복사한 글을 첫 메시지로 붙여 넣으세요. 설정 방법은 "Claude_음성튜터_설정.md"에 있습니다.</p><button class="ghost" data-act="airlvoice"'+(r.ids.length?"":" disabled")+'>음성 대화용 시작 글 복사</button></div>';
+  h+='<div class="block"><h2>음성으로 대화하기 (Claude 앱)</h2><p class="note">버튼 없이 말로만 대화합니다(채점·기록은 남지 않음). ① 아래 버튼으로 시작 글 복사 → ② Claude 앱에서 새 대화 → ③ 붙여 넣어 보내기 → ④ 입력창 옆 음성 대화 버튼을 누르세요. 프로젝트 설정은 필요 없습니다. 오늘 공부한 표현이 없으면 표현 4개를 골라 넣습니다.</p><button class="ghost" data-act="airlvoice">음성 대화용 시작 글 복사</button></div>';
   if(AIRL.msg)h+='<p class="bkmsg" role="status">'+esc(AIRL.msg)+"</p>";
   return h;
 }
@@ -2372,6 +2380,7 @@ function callHTML(){
     if(S.callHF)h+='<p class="note">핸즈프리: 통화 시작 때 한 번만 마이크를 켜고, 그 뒤로는 버튼 없이 주고받습니다. Alex는 폰의 영어 목소리로 말합니다(Claude 목소리는 마이크가 켜져 있으면 말하지 않음). 스피커 소리가 다시 들어가지 않게 <b>이어폰</b>을 쓰세요. 마이크가 꺼지면 자동으로 탭 방식으로 바뀝니다.</p>';
     if(!src)h+='<p class="note">연습할 표현이 없습니다. 오늘 세 판을 하거나 폰 앱의 복습 코드를 붙여 넣으세요.</p>';
     h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>📞 통화 시작</button>';
+    h+='<details class="howto"><summary>버튼 없이 말로만: Claude 앱 음성 대화로 하기</summary><p>시작 글을 복사해 Claude 앱의 새 대화에 붙여 넣고, 입력창 옆 음성 대화 버튼을 누르세요. 목소리가 가장 자연스럽지만 채점·기록은 남지 않습니다.</p><button class="ghost" data-act="airlvoice">음성 대화용 시작 글 복사</button>'+(AIRL.msg?'<p class="bkmsg" role="status">'+esc(AIRL.msg)+"</p>":"")+"</details>";
     if(!SAMPLE)h+='<p class="note">AI를 불러오는 중입니다. Claude 사용 허용 창이 뜨면 허용해 주세요.</p>';
     if(!TTS)h+='<p class="note">이 화면에서는 AI 목소리를 쓸 수 없어 글자로만 보입니다. 폰 크롬에서 열면 목소리가 나옵니다(미확인).</p>';
     return h;
@@ -2492,7 +2501,7 @@ app.addEventListener("click",function(e){
   else if(a==="rpend"){rpFinish();}
   else if(a==="xai"){if(C){if(CALL.phase!=="end")CALL.phase=CALL.phase==="start"?"start":CALL.phase;view="aireview";}else{AIRL.msg="";view="airl";}render();window.scrollTo(0,0);}
   else if(a==="airlgo"){var code=rvCode();var go=function(){window.open(CLAUDE_URL,"_blank","noopener");};copyText(code,function(){AIRL.msg="복습 코드를 복사했습니다: "+code;render();go();},function(){AIRL.msg="자동 복사가 안 됩니다. 이 코드를 직접 복사하세요: "+code;render();go();});}
-  else if(a==="airlvoice"){var vt=rvVoiceText();copyText(vt,function(){AIRL.msg="시작 글을 복사했습니다. Claude 앱 '3분 영어 튜터'에 붙여 넣고 음성 대화를 켜세요.";render();},function(){AIRL.msg="자동 복사가 안 됩니다.";render();});}
+  else if(a==="airlvoice"){var vt=rvVoiceText();copyText(vt,function(){AIRL.msg="시작 글을 복사했습니다. Claude 앱에서 새 대화에 붙여 넣어 보내고 음성 대화 버튼을 누르세요.";render();},function(){AIRL.msg="자동 복사가 안 됩니다.";render();});}
   else if(a==="callstart"){RV.code=(document.getElementById("rvcode")||{}).value||RV.code;callStart();}
   else if(a==="callvoice"){S.callVoice=b.getAttribute("data-v");save();render();if(TTS){try{TTS.speak("Hi Jun! This is Alex. How are you today?",{voice:S.callVoice,language:"en"}).catch(function(){});}catch(x){}}}
   else if(a==="callhf"){S.callHF=!S.callHF;save();render();}
