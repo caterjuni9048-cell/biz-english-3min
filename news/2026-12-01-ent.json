@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-01",
+ "kind": "ent",
+ "title": "France Win the First Rugby Nations Championship",
+ "title_ko": "프랑스, 첫 럭비 네이션스 챔피언십 우승",
+ "paras": [
+  "France won the first-ever Rugby Nations Championship on Sunday, November 29. They beat South Africa 40-34 in an exciting final at Twickenham Stadium in London.",
+  "France started very well and built a big lead in the first half. Theo Attissogbe and Emilien Gailleton scored tries, and Thomas Ramos kicked well. But South Africa, one of the strongest rugby teams in the world, fought back in the second half.",
+  "In the very last play of the match, Attissogbe scored his second try to win the title for France. It was a dramatic finish to a new international competition. Rugby is very popular in countries like France, England, South Africa and New Zealand. If your partners are rugby fans, you could ask, \"Did you see that last-minute try?\""
+ ],
+ "paras_ko": [
+  "프랑스가 11월 29일 일요일 첫 럭비 네이션스 챔피언십에서 우승했습니다. 런던 트위크넘 스타디움에서 열린 흥미진진한 결승에서 남아프리카공화국을 40-34로 이겼습니다.",
+  "프랑스는 출발이 아주 좋아 전반에 큰 리드를 잡았습니다. 테오 아티소그베와 에밀리앵 가유통이 트라이를 기록했고, 토마 라모스의 킥도 정확했습니다. 하지만 세계 최강 럭비팀 중 하나인 남아공이 후반에 반격했습니다.",
+  "경기의 마지막 플레이에서 아티소그베가 두 번째 트라이를 기록해 프랑스에 우승을 안겼습니다. 새로운 국제 대회의 극적인 마무리였습니다. 럭비는 프랑스, 잉글랜드, 남아공, 뉴질랜드 같은 나라에서 인기가 아주 많습니다. 거래처가 럭비 팬이라면 \"마지막 순간 트라이 보셨어요?\"라고 물어볼 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860",
+   "published": "2026-11-30"
+  },
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/rugby-union/france-vs-south-africa/111705",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "France won the first Rugby Nations Championship",
+    "South Africa won the final",
+    "The final was cancelled"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 프랑스가 첫 대회에서 우승했습니다."
+  },
+  {
+   "q": "What was the final score?",
+   "opts": [
+    "34-40 to South Africa",
+    "40-34 to France",
+    "20-3 to France"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 프랑스가 40-34로 이겼습니다."
+  },
+  {
+   "q": "When did Attissogbe score the winning try?",
+   "opts": [
+    "In the first minute",
+    "At halftime",
+    "In the very last play"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 마지막 플레이에서 트라이를 기록했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "first-ever",
+   "ko": "사상 첫",
+   "pos": "형",
+   "easy": "the very first",
+   "ex": "This is our first-ever order from Brazil.",
+   "ex_ko": "브라질에서 받은 첫 주문이에요.",
+   "cat": "t",
+   "ipa": "/ˈfɜːrˈstɛvər/",
+   "aud": "news/audio/2026-12-01-ent-w0.mp3",
+   "wa": "news/audio/2026-12-01-ent-k0.mp3"
+  },
+  {
+   "en": "lead",
+   "ko": "리드, 앞섬",
+   "pos": "명",
+   "easy": "being ahead",
+   "ex": "They had a big lead at halftime.",
+   "ex_ko": "하프타임에 크게 앞서 있었어요.",
+   "cat": "p",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2026-12-01-ent-w1.mp3",
+   "wa": "news/audio/2026-12-01-ent-k1.mp3"
+  },
+  {
+   "en": "fought back",
+   "ko": "반격했다",
+   "pos": "구",
+   "base": "fight back",
+   "easy": "tried hard to come back",
+   "ex": "The team fought back in the second half.",
+   "ex_ko": "그 팀이 후반에 반격했어요.",
+   "cat": "p",
+   "ipa": "/ˈfɔːt ˈbæk/",
+   "aud": "news/audio/2026-12-01-ent-w2.mp3",
+   "wa": "news/audio/2026-12-01-ent-k2.mp3"
+  },
+  {
+   "en": "dramatic",
+   "ko": "극적인",
+   "pos": "형",
+   "easy": "very exciting",
+   "ex": "That was a dramatic ending!",
+   "ex_ko": "정말 극적인 결말이었어요!",
+   "cat": "p",
+   "ipa": "/drəˈmætɪk/",
+   "aud": "news/audio/2026-12-01-ent-w3.mp3",
+   "wa": "news/audio/2026-12-01-ent-k3.mp3"
+  },
+  {
+   "en": "popular",
+   "ko": "인기 있는",
+   "pos": "형",
+   "easy": "liked by many",
+   "ex": "Rugby is very popular in France.",
+   "ex_ko": "프랑스에서는 럭비 인기가 아주 많아요.",
+   "cat": "p",
+   "ipa": "/ˈpɑːpjʊlər/",
+   "aud": "news/audio/2026-12-01-ent-w4.mp3",
+   "wa": "news/audio/2026-12-01-ent-k4.mp3"
+  }
+ ]
+}

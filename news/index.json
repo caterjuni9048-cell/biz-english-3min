@@ -341,5 +341,33 @@
 "kind": "ent",
 "title": "Arsenal and Manchester City Draw 2-2",
 "title_ko": "아스널과 맨시티, 2-2 무승부"
+},
+{
+"id": "2026-12-01",
+"date": "2026-12-01",
+"kind": "biz",
+"title": "CJ Logistics Opens a Sea Freight Hub in Incheon",
+"title_ko": "CJ대한통운, 인천에 해상 특송센터 열어"
+},
+{
+"id": "2026-12-01-biz2",
+"date": "2026-12-01",
+"kind": "biz",
+"title": "China's Factory Activity Stays Weak in November",
+"title_ko": "중국 11월 제조업 경기, 여전히 위축"
+},
+{
+"id": "2026-12-01-hot",
+"date": "2026-12-01",
+"kind": "hot",
+"title": "Google Adds a Way to Keep Searches Out of AI Training",
+"title_ko": "구글, 검색 기록을 AI 학습에서 뺄 수 있는 설정 추가"
+},
+{
+"id": "2026-12-01-ent",
+"date": "2026-12-01",
+"kind": "ent",
+"title": "France Win the First Rugby Nations Championship",
+"title_ko": "프랑스, 첫 럭비 네이션스 챔피언십 우승"
 }
 ]

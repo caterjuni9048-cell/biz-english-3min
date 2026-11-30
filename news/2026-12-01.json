@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-01",
+ "kind": "biz",
+ "title": "CJ Logistics Opens a Sea Freight Hub in Incheon",
+ "title_ko": "CJ대한통운, 인천에 해상 특송센터 열어",
+ "paras": [
+  "CJ Logistics has started full operations at a new sea freight center at Incheon Port. The center handles online shopping parcels that come from China by ship. It can process up to 180,000 parcels a day, and the company aims to deliver goods from China to Korean customers in about three days.",
+  "The company says sea transport costs much less than air freight. Incheon also has many regular sea routes to China, so ships can bring parcels quickly and often.",
+  "The process is simple: one day at sea, one day for port entry and customs, and one day for final delivery. For Korean importers and online sellers, faster and cheaper sea shipping from China could change how they plan their stock and delivery promises."
+ ],
+ "paras_ko": [
+  "CJ대한통운이 인천항의 새 해상 특송센터를 본격적으로 운영하기 시작했습니다. 이 센터는 중국에서 배로 들어오는 온라인 쇼핑 택배를 처리합니다. 하루 최대 18만 개의 택배를 처리할 수 있고, 회사는 중국 상품을 한국 고객에게 약 3일 만에 배송하는 것을 목표로 합니다.",
+  "회사는 해상 운송이 항공 운송보다 훨씬 싸다고 설명합니다. 인천에는 중국으로 가는 정기 항로도 많아 배로 택배를 빠르고 자주 들여올 수 있습니다.",
+  "과정은 간단합니다. 바다에서 하루, 입항과 통관에 하루, 최종 배송에 하루입니다. 한국 수입업체와 온라인 판매자에게 중국발 해상 운송이 더 빠르고 싸지면 재고 계획과 배송 약속 방식이 달라질 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261129/how-cj-logistics-delivers-parcels-from-china-in-just-3-days",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/taking-shipping-literally-cj-logistics-bets-ocean-transport-is-key-to-more-chinese-ecommerce-business/12989345",
+   "published": "2026-11-29"
+  },
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/11/29/cj-logistics-opens-sea-freight-hub-for-3-day-delivery-from",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "CJ Logistics opened a sea freight center for parcels from China",
+    "CJ Logistics closed its Incheon office",
+    "CJ Logistics started flights to China"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 인천항에 해상 특송센터를 열었습니다."
+  },
+  {
+   "q": "How many parcels can the center handle per day?",
+   "opts": [
+    "18,000",
+    "1.8 million",
+    "180,000"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 하루 최대 18만 개를 처리합니다."
+  },
+  {
+   "q": "Why does the company prefer sea transport?",
+   "opts": [
+    "It is much cheaper",
+    "It is faster than flying",
+    "It needs no customs"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 해상 운송이 훨씬 쌉니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "operations",
+   "ko": "운영, 업무",
+   "pos": "명",
+   "base": "operation",
+   "easy": "work",
+   "ex": "Our warehouse operations start at 7 a.m.",
+   "ex_ko": "저희 창고 업무는 오전 7시에 시작합니다.",
+   "cat": "m",
+   "ipa": "/ˌɑːpəˈreɪʃənz/",
+   "aud": "news/audio/2026-12-01-w0.mp3",
+   "wa": "news/audio/2026-12-01-k0.mp3"
+  },
+  {
+   "en": "parcels",
+   "ko": "소포, 택배",
+   "pos": "명",
+   "base": "parcel",
+   "easy": "packages",
+   "ex": "We sent three parcels to the customer today.",
+   "ex_ko": "오늘 고객에게 택배 세 개를 보냈습니다.",
+   "cat": "p",
+   "ipa": "/ˈpɑːrsəlz/",
+   "aud": "news/audio/2026-12-01-w1.mp3",
+   "wa": "news/audio/2026-12-01-k1.mp3"
+  },
+  {
+   "en": "process",
+   "ko": "처리하다",
+   "pos": "동",
+   "easy": "handle",
+   "ex": "We can process your order within two days.",
+   "ex_ko": "주문을 이틀 안에 처리할 수 있습니다.",
+   "cat": "m",
+   "ipa": "/ˈprɑːsɛs/",
+   "aud": "news/audio/2026-12-01-w2.mp3",
+   "wa": "news/audio/2026-12-01-k2.mp3"
+  },
+  {
+   "en": "customs",
+   "ko": "세관, 통관",
+   "pos": "명",
+   "easy": "border checks for goods",
+   "ex": "The shipment is still waiting at customs.",
+   "ex_ko": "화물이 아직 세관에서 대기 중입니다.",
+   "cat": "p",
+   "ipa": "/ˈkʌstəmz/",
+   "aud": "news/audio/2026-12-01-w3.mp3",
+   "wa": "news/audio/2026-12-01-k3.mp3"
+  },
+  {
+   "en": "routes",
+   "ko": "항로, 노선",
+   "pos": "명",
+   "base": "route",
+   "easy": "ways ships travel",
+   "ex": "There are many sea routes between Korea and China.",
+   "ex_ko": "한국과 중국 사이에는 해상 항로가 많습니다.",
+   "cat": "t",
+   "ipa": "/raʊts/",
+   "aud": "news/audio/2026-12-01-w4.mp3",
+   "wa": "news/audio/2026-12-01-k4.mp3"
+  }
+ ]
+}

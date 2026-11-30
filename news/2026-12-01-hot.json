@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-01",
+ "kind": "hot",
+ "title": "Google Adds a Way to Keep Searches Out of AI Training",
+ "title_ko": "구글, 검색 기록을 AI 학습에서 뺄 수 있는 설정 추가",
+ "paras": [
+  "Google is giving users more control over their data. On November 30, the company announced a new setting that lets people keep their Search history turned on but stop Google from using their future activity to train its generative AI models.",
+  "Before this change, the only way to stop this kind of AI training was to turn off Search history completely. Now users can keep their history, which helps with things like personalized results, and still say no to AI training.",
+  "There are some limits. The setting covers future activity, not past searches. It will roll out around the world over the coming months, so not everyone will see it right away. As AI becomes part of daily life, many people care about how their data is used. It is a good topic to talk about: \"Do you check your privacy settings?\""
+ ],
+ "paras_ko": [
+  "구글이 사용자에게 데이터를 더 많이 관리할 수 있게 합니다. 11월 30일 구글은 검색 기록은 켜 두면서 앞으로의 활동이 생성형 AI 모델 학습에 쓰이지 않도록 막을 수 있는 새 설정을 발표했습니다.",
+  "이번 변경 전에는 이런 AI 학습을 막으려면 검색 기록을 아예 꺼야 했습니다. 이제 사용자는 맞춤형 결과 등에 도움이 되는 기록은 유지하면서 AI 학습은 거부할 수 있습니다.",
+  "몇 가지 한계도 있습니다. 이 설정은 과거 검색이 아니라 앞으로의 활동에만 적용됩니다. 몇 달에 걸쳐 전 세계에 순차 적용되므로, 모든 사람이 바로 볼 수는 없습니다. AI가 일상이 되면서 많은 사람이 자기 데이터가 어떻게 쓰이는지 신경 씁니다. 이야기 나누기 좋은 주제입니다. \"개인정보 설정 확인하세요?\""
+ ],
+ "sources": [
+  {
+   "name": "Google Blog",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "published": "2026-11-30"
+  },
+  {
+   "name": "PPC Land",
+   "url": "https://ppc.land/google-lets-people-keep-search-history-but-opt-out-of-ai-training/",
+   "published": "2026-11-30"
+  },
+  {
+   "name": "MLQ",
+   "url": "https://mlq.ai/news/google-lets-users-keep-search-history-but-opt-out-of-ai-training/",
+   "published": "2026-11-30"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "opts": [
+    "Google added a setting to keep future searches out of AI training",
+    "Google deleted everyone's search history",
+    "Google stopped using AI"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: AI 학습에서 뺄 수 있는 새 설정을 발표했습니다."
+  },
+  {
+   "q": "How did users stop AI training before this change?",
+   "opts": [
+    "By paying a fee",
+    "By turning off Search history completely",
+    "By calling Google"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 검색 기록을 아예 꺼야 했습니다."
+  },
+  {
+   "q": "Which activity does the new setting cover?",
+   "opts": [
+    "All past searches",
+    "Only searches from last year",
+    "Future activity"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 앞으로의 활동에만 적용됩니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "control",
+   "ko": "통제, 관리",
+   "pos": "명",
+   "easy": "power to decide",
+   "ex": "We want more control over our delivery schedule.",
+   "ex_ko": "배송 일정을 더 잘 관리하고 싶어요.",
+   "cat": "t",
+   "ipa": "/kənˈtroʊl/",
+   "aud": "news/audio/2026-12-01-hot-w0.mp3",
+   "wa": "news/audio/2026-12-01-hot-k0.mp3"
+  },
+  {
+   "en": "setting",
+   "ko": "설정",
+   "pos": "명",
+   "easy": "option",
+   "ex": "Can you change the language setting to English?",
+   "ex_ko": "언어 설정을 영어로 바꿔 주실래요?",
+   "cat": "p",
+   "ipa": "/ˈsɛtɪŋ/",
+   "aud": "news/audio/2026-12-01-hot-w1.mp3",
+   "wa": "news/audio/2026-12-01-hot-k1.mp3"
+  },
+  {
+   "en": "completely",
+   "ko": "완전히",
+   "pos": "부",
+   "easy": "fully",
+   "ex": "I completely forgot about the meeting!",
+   "ex_ko": "회의를 완전히 잊어버렸어요!",
+   "cat": "p",
+   "ipa": "/kəmˈpliːtli/",
+   "aud": "news/audio/2026-12-01-hot-w2.mp3",
+   "wa": "news/audio/2026-12-01-hot-k2.mp3"
+  },
+  {
+   "en": "roll out",
+   "ko": "출시하다, 배포하다",
+   "pos": "구",
+   "easy": "start offering",
+   "ex": "They will roll out the new app next month.",
+   "ex_ko": "다음 달 새 앱을 내놓을 거예요.",
+   "cat": "t",
+   "ipa": "/ˈroʊlˈ aʊt/",
+   "aud": "news/audio/2026-12-01-hot-w3.mp3",
+   "wa": "news/audio/2026-12-01-hot-k3.mp3"
+  },
+  {
+   "en": "privacy",
+   "ko": "개인정보, 사생활",
+   "pos": "명",
+   "easy": "keeping personal things safe",
+   "ex": "Do you worry about your privacy online?",
+   "ex_ko": "온라인 개인정보 걱정되세요?",
+   "cat": "p",
+   "ipa": "/ˈpraɪvəsi/",
+   "aud": "news/audio/2026-12-01-hot-w4.mp3",
+   "wa": "news/audio/2026-12-01-hot-k4.mp3"
+  }
+ ]
+}
