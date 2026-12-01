@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-02",
+ "kind": "ent",
+ "title": "Sindarov Wins Again to Lead the World Chess Championship",
+ "title_ko": "신다로프, 또 이겨 세계 체스 선수권 선두",
+ "paras": [
+  "The World Chess Championship in Geneva is getting exciting. Challenger Javokhir Sindarov of Uzbekistan won Game 6 against the defending champion, Gukesh Dommaraju of India. Playing with the black pieces, Sindarov forced Gukesh to resign after only 25 moves.",
+  "The first four games of the match ended in draws. Then Sindarov won Game 5 and Game 6 back to back, so he now leads 4-2. In this opening, he used a sharp version of the Sicilian Defense called the Hyperaccelerated Dragon.",
+  "The match has 14 games, and the first player to reach 7.5 points wins the title. It runs until December 12, so Gukesh still has time to come back. Many fans around the world are following every move online. It is a fun topic for small talk: \"Do you play chess?\""
+ ],
+ "paras_ko": [
+  "제네바에서 열리는 세계 체스 선수권이 흥미로워지고 있습니다. 우즈베키스탄의 도전자 자보히르 신다로프가 6국에서 인도의 디펜딩 챔피언 구케시 돔마라주를 이겼습니다. 흑을 잡은 신다로프는 단 25수 만에 구케시의 기권을 받아냈습니다.",
+  "처음 네 판은 무승부로 끝났습니다. 이후 신다로프가 5국과 6국을 연달아 이겨 지금 4대 2로 앞서 있습니다. 이번 대국에서 그는 '하이퍼액셀러레이티드 드래곤'이라는 시실리안 디펜스의 공격적인 변형을 썼습니다.",
+  "이 경기는 14판으로 치러지며, 먼저 7.5점에 도달하는 선수가 타이틀을 차지합니다. 12월 12일까지 이어지므로 구케시에게도 반격할 시간이 있습니다. 전 세계 많은 팬이 온라인으로 한 수 한 수를 지켜보고 있습니다. 가벼운 대화 주제로 좋습니다. \"체스 두세요?\""
+ ],
+ "sources": [
+  {
+   "name": "ChessBase India",
+   "url": "https://chessbase.in/news/world-championship-2026-game-6-report"
+  },
+  {
+   "name": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/sports/world-chess-championship-game-6-gukesh-vs-sindarov-uzbek-challenger-win-sixth-game-enn26120101162",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "The Open Press",
+   "url": "https://theopenpress.in/article/world-chess-championship-game-6-gukesh-sindarov-4-2-lead"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the score after six games?",
+   "opts": [
+    "3-3",
+    "Sindarov leads 4-2",
+    "Gukesh leads 4-2"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 신다로프가 4대 2로 앞서 있습니다."
+  },
+  {
+   "q": "How did the first four games end?",
+   "opts": [
+    "In draws",
+    "Gukesh won all",
+    "Sindarov won all"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 처음 네 판은 무승부였습니다."
+  },
+  {
+   "q": "How many points does a player need to win the title?",
+   "opts": [
+    "14",
+    "6",
+    "7.5"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 먼저 7.5점에 도달해야 합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "challenger",
+   "ko": "도전자",
+   "pos": "명",
+   "easy": "a person who tries to beat the champion",
+   "ex": "The new challenger trained very hard.",
+   "ex_ko": "새 도전자는 아주 열심히 훈련했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃælɪndʒər/",
+   "aud": "news/audio/2026-12-02-ent-w0.mp3",
+   "wa": "news/audio/2026-12-02-ent-k0.mp3"
+  },
+  {
+   "en": "defending",
+   "ko": "방어하는, 타이틀을 지키는",
+   "pos": "형",
+   "easy": "trying to keep a title",
+   "ex": "The defending champion lost the first game.",
+   "ex_ko": "디펜딩 챔피언이 첫 경기를 졌어요.",
+   "cat": "p",
+   "ipa": "/dɪˈfɛndɪŋ/",
+   "aud": "news/audio/2026-12-02-ent-w1.mp3",
+   "wa": "news/audio/2026-12-02-ent-k1.mp3"
+  },
+  {
+   "en": "resign",
+   "ko": "기권하다, 사임하다",
+   "pos": "동",
+   "easy": "stop and accept you lost",
+   "ex": "He decided to resign from the game early.",
+   "ex_ko": "그는 경기에서 일찍 기권하기로 했어요.",
+   "cat": "p",
+   "ipa": "/rɪˈzaɪn/",
+   "aud": "news/audio/2026-12-02-ent-w2.mp3",
+   "wa": "news/audio/2026-12-02-ent-k2.mp3"
+  },
+  {
+   "en": "draws",
+   "ko": "무승부",
+   "pos": "명",
+   "base": "draw",
+   "easy": "games where nobody wins",
+   "ex": "The two teams had three draws this year.",
+   "ex_ko": "두 팀은 올해 세 번 비겼어요.",
+   "cat": "p",
+   "ipa": "/drɔːz/",
+   "aud": "news/audio/2026-12-02-ent-w3.mp3",
+   "wa": "news/audio/2026-12-02-ent-k3.mp3"
+  },
+  {
+   "en": "back to back",
+   "ko": "연달아",
+   "pos": "구",
+   "easy": "one right after another",
+   "ex": "We had meetings back to back all day.",
+   "ex_ko": "하루 종일 회의가 연달아 있었어요.",
+   "cat": "p",
+   "ipa": "/ˈbæk tə ˈbæk/",
+   "aud": "news/audio/2026-12-02-ent-w4.mp3",
+   "wa": "news/audio/2026-12-02-ent-k4.mp3"
+  }
+ ]
+}

@@ -369,5 +369,33 @@
 "kind": "ent",
 "title": "France Win the First Rugby Nations Championship",
 "title_ko": "프랑스, 첫 럭비 네이션스 챔피언십 우승"
+},
+{
+"id": "2026-12-02",
+"date": "2026-12-02",
+"kind": "biz",
+"title": "US Factory Activity Keeps Growing in November",
+"title_ko": "미국 제조업 경기, 11월에도 확장 이어가"
+},
+{
+"id": "2026-12-02-biz2",
+"date": "2026-12-02",
+"kind": "biz",
+"title": "Direct Flights Between Taiwan and India Return After Six Years",
+"title_ko": "대만–인도 직항, 6년 만에 재개"
+},
+{
+"id": "2026-12-02-hot",
+"date": "2026-12-02",
+"kind": "hot",
+"title": "Pakistan's First Astronaut Comes Home from China's Space Station",
+"title_ko": "파키스탄 첫 우주인, 중국 우주정거장에서 귀환"
+},
+{
+"id": "2026-12-02-ent",
+"date": "2026-12-02",
+"kind": "ent",
+"title": "Sindarov Wins Again to Lead the World Chess Championship",
+"title_ko": "신다로프, 또 이겨 세계 체스 선수권 선두"
 }
 ]

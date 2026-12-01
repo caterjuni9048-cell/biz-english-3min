@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-02",
+ "kind": "hot",
+ "title": "Pakistan's First Astronaut Comes Home from China's Space Station",
+ "title_ko": "파키스탄 첫 우주인, 중국 우주정거장에서 귀환",
+ "paras": [
+  "Pakistan has a new hero. Muhammad Zeeshan Ali, the country's first astronaut, returned to Earth early on November 30, Beijing time. His capsule landed at the Dongfeng site in Inner Mongolia, China, with two Chinese crewmates.",
+  "Ali made history in several ways. He was the first Pakistani to reach orbit and the first foreign astronaut to visit Tiangong, China's space station. On board, he worked as a payload specialist and carried out joint China-Pakistan science experiments.",
+  "After the landing, early medical checks showed that all three astronauts were in good condition. Space travel used to be possible for only a few countries, but more nations now send people into orbit through partnerships. It is a nice question for small talk: \"Would you go to space if you had the chance?\""
+ ],
+ "paras_ko": [
+  "파키스탄에 새 영웅이 생겼습니다. 파키스탄 첫 우주인 무함마드 지샨 알리가 베이징 시간 11월 30일 새벽 지구로 돌아왔습니다. 그의 캡슐은 중국 동료 2명과 함께 중국 내몽골의 둥펑 착륙장에 내렸습니다.",
+  "알리는 여러 기록을 세웠습니다. 궤도에 오른 첫 파키스탄인이자, 중국 우주정거장 톈궁을 방문한 첫 외국인 우주인입니다. 그는 탑재체 전문가로 일하며 중국–파키스탄 공동 과학 실험을 했습니다.",
+  "착륙 후 초기 건강 검진에서 세 우주인 모두 양호한 상태였습니다. 예전에는 우주여행이 몇몇 나라만 가능했지만, 이제는 협력을 통해 더 많은 나라가 사람을 궤도로 보냅니다. 가벼운 대화 주제로 좋습니다. \"기회가 있다면 우주에 가시겠어요?\""
+ ],
+ "sources": [
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/world-news/pakistan-s-first-astronaut-returns-to-earth-after-five-day-china-mission-126113000298_1.html",
+   "published": "2026-11-30"
+  },
+  {
+   "name": "Daily Times",
+   "url": "https://dailytimes.com.pk/1589068/pakistani-astronaut-muhammad-zeeshan-ali-returns-safely-after-historic-tiangong-space-mission/"
+  },
+  {
+   "name": "The China-Global South Project",
+   "url": "https://chinaglobalsouth.com/2026/11/29/pakistan-first-astronaut-zeeshan-ali-tiangong-return/",
+   "published": "2026-11-29"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where did the capsule land?",
+   "opts": [
+    "In Pakistan",
+    "At the Dongfeng site in Inner Mongolia",
+    "In the ocean"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 내몽골 둥펑 착륙장에 내렸습니다."
+  },
+  {
+   "q": "What was Ali's job on board?",
+   "opts": [
+    "Pilot",
+    "Cook",
+    "Payload specialist"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 탑재체 전문가로 일했습니다."
+  },
+  {
+   "q": "How were the astronauts after landing?",
+   "opts": [
+    "In good condition",
+    "Very sick",
+    "Still in space"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 세 명 모두 양호한 상태였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "returned",
+   "ko": "돌아왔다",
+   "pos": "동",
+   "base": "return",
+   "easy": "came back",
+   "ex": "He returned from his business trip.",
+   "ex_ko": "그는 출장에서 돌아왔어요.",
+   "cat": "p",
+   "ipa": "/rɪˈtɜːrnd/",
+   "aud": "news/audio/2026-12-02-hot-w0.mp3",
+   "wa": "news/audio/2026-12-02-hot-k0.mp3"
+  },
+  {
+   "en": "landed",
+   "ko": "착륙했다",
+   "pos": "동",
+   "base": "land",
+   "easy": "came down to the ground",
+   "ex": "Our plane landed on time.",
+   "ex_ko": "비행기가 제시간에 착륙했어요.",
+   "cat": "t",
+   "ipa": "/ˈlændɪd/",
+   "aud": "news/audio/2026-12-02-hot-w1.mp3",
+   "wa": "news/audio/2026-12-02-hot-k1.mp3"
+  },
+  {
+   "en": "history",
+   "ko": "역사",
+   "pos": "명",
+   "easy": "things that happened in the past",
+   "ex": "Our company has a long history.",
+   "ex_ko": "우리 회사는 역사가 길어요.",
+   "cat": "p",
+   "ipa": "/ˈhɪstəri/",
+   "aud": "news/audio/2026-12-02-hot-w2.mp3",
+   "wa": "news/audio/2026-12-02-hot-k2.mp3"
+  },
+  {
+   "en": "joint",
+   "ko": "공동의",
+   "pos": "형",
+   "easy": "done together",
+   "ex": "We started a joint project with our partner.",
+   "ex_ko": "파트너와 공동 프로젝트를 시작했어요.",
+   "cat": "m",
+   "ipa": "/dʒɔɪnt/",
+   "aud": "news/audio/2026-12-02-hot-w3.mp3",
+   "wa": "news/audio/2026-12-02-hot-k3.mp3"
+  },
+  {
+   "en": "partnerships",
+   "ko": "협력 관계",
+   "pos": "명",
+   "base": "partnership",
+   "easy": "working together with others",
+   "ex": "Good partnerships help small companies grow.",
+   "ex_ko": "좋은 협력 관계는 작은 회사의 성장을 도와요.",
+   "cat": "m",
+   "ipa": "/ˈpɑːrtnərˌʃɪps/",
+   "aud": "news/audio/2026-12-02-hot-w4.mp3",
+   "wa": "news/audio/2026-12-02-hot-k4.mp3"
+  }
+ ]
+}

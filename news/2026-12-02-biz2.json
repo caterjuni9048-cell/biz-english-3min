@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-02",
+ "kind": "biz",
+ "title": "Direct Flights Between Taiwan and India Return After Six Years",
+ "title_ko": "대만–인도 직항, 6년 만에 재개",
+ "paras": [
+  "Travelers between Taiwan and India have a faster option again. EVA Air, a Taiwanese airline, planned to start nonstop flights between Taipei and Delhi on December 1. The route had no direct service for about six years, since early 2020.",
+  "The airline will fly five times a week with Airbus A330-300 planes. EVA will be the only airline from Taiwan on this route, and Taiwan's office in India called it an important milestone for connectivity.",
+  "EVA also has a bigger plan. It wants Taipei to be a stopover between India and the United States. Passengers who arrive from India can connect to EVA's flights to North America. For business people, a direct route saves time and makes meetings with partners easier. Better air links often help trade and tourism grow."
+ ],
+ "paras_ko": [
+  "대만과 인도를 오가는 여행객에게 더 빠른 선택지가 다시 생겼습니다. 대만 항공사 에바항공은 12월 1일부터 타이베이–델리 직항편을 시작할 계획이었습니다. 이 노선은 2020년 초 이후 약 6년 동안 직항이 없었습니다.",
+  "에바항공은 에어버스 A330-300으로 주 5회 운항합니다. 이 노선을 운항하는 대만 항공사는 에바항공뿐이며, 주인도 대만 대표부는 이를 연결성 강화의 중요한 이정표라고 했습니다.",
+  "에바항공은 더 큰 계획도 있습니다. 타이베이를 인도와 미국 사이의 경유지로 만들고 싶어 합니다. 인도에서 온 승객은 에바항공의 북미행 항공편으로 갈아탈 수 있습니다. 출장자에게 직항은 시간을 아껴 주고 파트너와의 미팅을 쉽게 만듭니다. 항공 연결이 좋아지면 무역과 관광도 늘어나는 경우가 많습니다."
+ ],
+ "sources": [
+  {
+   "name": "Aviation Week",
+   "url": "https://aviationweek.com/air-transport/airports-networks/eva-air-restore-nonstop-taiwan-india-flights"
+  },
+  {
+   "name": "Business India",
+   "url": "https://businessindia.co/magazine/trade/india-taiwan-trade-and-travel-soar"
+  },
+  {
+   "name": "AeroCorner",
+   "url": "https://aerocorner.com/news/eva-air-taipei-delhi-nonstop-route/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which two cities does the new route connect?",
+   "opts": [
+    "Taipei and Mumbai",
+    "Taipei and Delhi",
+    "Seoul and Delhi"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 타이베이–델리 직항입니다."
+  },
+  {
+   "q": "How often will EVA Air fly the route?",
+   "opts": [
+    "Five times a week",
+    "Every day",
+    "Once a month"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 주 5회 운항합니다."
+  },
+  {
+   "q": "What does EVA want Taipei to become?",
+   "opts": [
+    "A factory city",
+    "A new airline",
+    "A stopover between India and the US"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 인도와 미국 사이의 경유지입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "nonstop",
+   "ko": "직항의",
+   "pos": "형",
+   "easy": "going without stopping",
+   "ex": "I booked a nonstop flight to Tokyo.",
+   "ex_ko": "도쿄행 직항편을 예약했어요.",
+   "cat": "t",
+   "ipa": "/ˌnɑːnˈstɑːp/",
+   "aud": "news/audio/2026-12-02-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-02-biz2-k0.mp3"
+  },
+  {
+   "en": "route",
+   "ko": "노선, 경로",
+   "pos": "명",
+   "easy": "the way from one place to another",
+   "ex": "This route is faster for our trucks.",
+   "ex_ko": "이 경로가 우리 트럭에 더 빨라요.",
+   "cat": "t",
+   "ipa": "/raʊt/",
+   "aud": "news/audio/2026-12-02-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-02-biz2-k1.mp3"
+  },
+  {
+   "en": "milestone",
+   "ko": "이정표, 중요한 단계",
+   "pos": "명",
+   "easy": "an important point in progress",
+   "ex": "Our 100th order was a big milestone.",
+   "ex_ko": "100번째 주문은 큰 이정표였어요.",
+   "cat": "p",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "aud": "news/audio/2026-12-02-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-02-biz2-k2.mp3"
+  },
+  {
+   "en": "stopover",
+   "ko": "경유지",
+   "pos": "명",
+   "easy": "a short stop on a long trip",
+   "ex": "We had a stopover in Hong Kong.",
+   "ex_ko": "홍콩을 경유했어요.",
+   "cat": "t",
+   "ipa": "/ˈstɑːpoʊvər/",
+   "aud": "news/audio/2026-12-02-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-02-biz2-k3.mp3"
+  },
+  {
+   "en": "passengers",
+   "ko": "승객들",
+   "pos": "명",
+   "base": "passenger",
+   "easy": "people who travel in a plane or car",
+   "ex": "The passengers waited at the gate.",
+   "ex_ko": "승객들이 탑승구에서 기다렸어요.",
+   "cat": "t",
+   "ipa": "/ˈpæsɪndʒərz/",
+   "aud": "news/audio/2026-12-02-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-02-biz2-k4.mp3"
+  }
+ ]
+}

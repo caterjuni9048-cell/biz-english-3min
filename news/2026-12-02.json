@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-02",
+ "kind": "biz",
+ "title": "US Factory Activity Keeps Growing in November",
+ "title_ko": "미국 제조업 경기, 11월에도 확장 이어가",
+ "paras": [
+  "American factories stayed busy last month. On December 1, the Institute for Supply Management (ISM) said its manufacturing index was 55.4 in November. That is a little lower than 55.5 in October, but any number above 50 means the sector is growing.",
+  "This was the 11th month in a row of growth. Before this run, factory activity had shrunk for 10 months. Economists had expected the index to fall to about 55.0, so the result was better than forecast.",
+  "Inside the report, new orders went up to 56.9, which shows that demand is getting stronger. Employment also rose. However, the production index and the prices index both went down. For companies that buy parts from the US, a strong order book can mean longer waiting times, so it is smart to plan purchases early."
+ ],
+ "paras_ko": [
+  "미국 공장들은 지난달에도 바빴습니다. 12월 1일 공급관리협회(ISM)는 11월 제조업 지수가 55.4였다고 발표했습니다. 10월의 55.5보다 조금 낮지만, 50을 넘으면 업종이 성장하고 있다는 뜻입니다.",
+  "11개월 연속 성장입니다. 그 전에는 공장 활동이 10개월 동안 줄었습니다. 경제학자들은 약 55.0으로 떨어질 것으로 예상했기 때문에 결과는 예상보다 좋았습니다.",
+  "보고서를 보면 신규 주문이 56.9로 올라 수요가 강해지고 있음을 보여줍니다. 고용도 늘었습니다. 하지만 생산 지수와 가격 지수는 모두 내려갔습니다. 미국에서 부품을 사는 회사라면 주문이 많을 때 대기 시간이 길어질 수 있으니 구매를 미리 계획하는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "ISM",
+   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+   "published": "2026-12-01"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the ISM manufacturing index in November?",
+   "opts": [
+    "50.0",
+    "55.4",
+    "56.9"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 11월 지수는 55.4였습니다."
+  },
+  {
+   "q": "How many months in a row has the sector grown?",
+   "opts": [
+    "11",
+    "10",
+    "5"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 11개월 연속 성장입니다."
+  },
+  {
+   "q": "Which part of the report went up?",
+   "opts": [
+    "The prices index",
+    "The production index",
+    "New orders"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 신규 주문이 56.9로 올랐습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "index",
+   "ko": "지수",
+   "pos": "명",
+   "easy": "a number that shows a level",
+   "ex": "The price index went up this month.",
+   "ex_ko": "이번 달 가격 지수가 올랐어요.",
+   "cat": "m",
+   "ipa": "/ˈɪndɛks/",
+   "aud": "news/audio/2026-12-02-w0.mp3",
+   "wa": "news/audio/2026-12-02-k0.mp3"
+  },
+  {
+   "en": "sector",
+   "ko": "업종, 부문",
+   "pos": "명",
+   "easy": "one part of the economy",
+   "ex": "The logistics sector is very busy now.",
+   "ex_ko": "물류 업종이 지금 매우 바빠요.",
+   "cat": "m",
+   "ipa": "/ˈsɛktər/",
+   "aud": "news/audio/2026-12-02-w1.mp3",
+   "wa": "news/audio/2026-12-02-k1.mp3"
+  },
+  {
+   "en": "expected",
+   "ko": "예상했다",
+   "pos": "동",
+   "base": "expect",
+   "easy": "thought something would happen",
+   "ex": "We expected the shipment on Monday.",
+   "ex_ko": "월요일에 화물이 올 거라고 예상했어요.",
+   "cat": "p",
+   "ipa": "/ɛkˈspɛktɪd/",
+   "aud": "news/audio/2026-12-02-w2.mp3",
+   "wa": "news/audio/2026-12-02-k2.mp3"
+  },
+  {
+   "en": "forecast",
+   "ko": "예상, 전망",
+   "pos": "명",
+   "easy": "a guess about the future",
+   "ex": "The sales forecast for next year is good.",
+   "ex_ko": "내년 매출 전망이 좋아요.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrkæst/",
+   "aud": "news/audio/2026-12-02-w3.mp3",
+   "wa": "news/audio/2026-12-02-k3.mp3"
+  },
+  {
+   "en": "demand",
+   "ko": "수요",
+   "pos": "명",
+   "easy": "how much people want to buy",
+   "ex": "Demand for our product is growing.",
+   "ex_ko": "우리 제품에 대한 수요가 늘고 있어요.",
+   "cat": "m",
+   "ipa": "/dɪˈmænd/",
+   "aud": "news/audio/2026-12-02-w4.mp3",
+   "wa": "news/audio/2026-12-02-k4.mp3"
+  }
+ ]
+}
