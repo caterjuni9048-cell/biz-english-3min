@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-03",
+ "kind": "ent",
+ "title": "Bad Bunny Tops Spotify Wrapped for the Fifth Time",
+ "title_ko": "배드 버니, 스포티파이 연말 결산 5번째 1위",
+ "paras": [
+  "Spotify Wrapped is back, and music fans are sharing their results again. Wrapped is Spotify's yearly summary that shows each user the songs and artists they played the most.",
+  "Spotify also revealed its global lists for 2026. Puerto Rican star Bad Bunny was the most-streamed artist in the world for the fifth time, which is a historic result. Drake came in second place, and Taylor Swift was third.",
+  "For many listeners, the fun part is the personal summary. People post their top songs on social media and compare them with friends. Some are surprised by how many minutes they listened in one year. It is an easy topic for small talk with coworkers: \"Who was your top artist this year?\""
+ ],
+ "paras_ko": [
+  "스포티파이 랩드가 돌아왔고, 음악 팬들이 다시 자기 결과를 공유하고 있습니다. 랩드는 각 사용자가 가장 많이 들은 노래와 아티스트를 보여 주는 스포티파이의 연간 요약입니다.",
+  "스포티파이는 2026년 세계 순위도 공개했습니다. 푸에르토리코 출신 스타 배드 버니가 다섯 번째로 세계에서 가장 많이 스트리밍된 아티스트가 되며 역사적인 기록을 세웠습니다. 드레이크가 2위, 테일러 스위프트가 3위였습니다.",
+  "많은 청취자에게 재미있는 부분은 개인 요약입니다. 사람들은 자기 최애 곡을 SNS에 올리고 친구들과 비교합니다. 1년 동안 들은 시간이 몇 분인지 보고 놀라는 사람도 있습니다. 동료와 가볍게 나누기 좋은 주제입니다. \"올해 당신의 1위 아티스트는 누구였어요?\""
+ ],
+ "sources": [
+  {
+   "name": "WPRI (AP)",
+   "url": "https://www.wpri.com/entertainment-news/spotify-wrapped-2026-is-here-bad-bunny-makes-history-as-its-most-streamed-artist-for-a-fifth-time/"
+  },
+  {
+   "name": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-drake-taylor-151902295.html"
+  },
+  {
+   "name": "The Tab",
+   "url": "https://thetab.com/2026/12/02/spotify-wrapped-has-revealed-the-most-streamed-artists-of-2026-and-taylor-swift-has-fallen-again",
+   "published": "2026-12-02"
+  },
+  {
+   "name": "Good Morning America",
+   "url": "https://www.goodmorningamerica.com/culture/story/spotify-wrapped-2026-top-artists-songs-138579516"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is Spotify Wrapped?",
+   "opts": [
+    "A yearly summary of what each user played",
+    "A new music app",
+    "A concert tour"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 사용자가 가장 많이 들은 곡과 아티스트를 보여 주는 연간 요약입니다."
+  },
+  {
+   "q": "Who was the most-streamed artist in the world in 2026?",
+   "opts": [
+    "Drake",
+    "Taylor Swift",
+    "Bad Bunny"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 배드 버니입니다."
+  },
+  {
+   "q": "Where did Taylor Swift rank globally?",
+   "opts": [
+    "First",
+    "Third",
+    "Second"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 테일러 스위프트는 3위였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "summary",
+   "ko": "요약",
+   "pos": "명",
+   "easy": "a short report of the main points",
+   "ex": "Please send me a summary of the meeting.",
+   "ex_ko": "회의 요약을 보내 주세요.",
+   "cat": "p",
+   "ipa": "/ˈsʌməri/",
+   "aud": "news/audio/2026-12-03-ent-w0.mp3",
+   "wa": "news/audio/2026-12-03-ent-k0.mp3"
+  },
+  {
+   "en": "revealed",
+   "ko": "공개했다",
+   "pos": "동",
+   "base": "reveal",
+   "easy": "showed something that was hidden",
+   "ex": "The company revealed its new logo.",
+   "ex_ko": "회사가 새 로고를 공개했어요.",
+   "cat": "m",
+   "ipa": "/rɪˈviːld/",
+   "aud": "news/audio/2026-12-03-ent-w1.mp3",
+   "wa": "news/audio/2026-12-03-ent-k1.mp3"
+  },
+  {
+   "en": "historic",
+   "ko": "역사적인",
+   "pos": "형",
+   "easy": "very important and remembered",
+   "ex": "It was a historic day for our team.",
+   "ex_ko": "우리 팀에게 역사적인 날이었어요.",
+   "cat": "p",
+   "ipa": "/hɪˈstɔːrɪk/",
+   "aud": "news/audio/2026-12-03-ent-w2.mp3",
+   "wa": "news/audio/2026-12-03-ent-k2.mp3"
+  },
+  {
+   "en": "personal",
+   "ko": "개인의",
+   "pos": "형",
+   "easy": "only about one person",
+   "ex": "This is my personal opinion.",
+   "ex_ko": "이건 제 개인 의견이에요.",
+   "cat": "p",
+   "ipa": "/ˈpɜːrsənəl/",
+   "aud": "news/audio/2026-12-03-ent-w3.mp3",
+   "wa": "news/audio/2026-12-03-ent-k3.mp3"
+  },
+  {
+   "en": "surprised",
+   "ko": "놀란",
+   "pos": "형",
+   "easy": "feeling something was not expected",
+   "ex": "I was surprised by the low price.",
+   "ex_ko": "낮은 가격에 놀랐어요.",
+   "cat": "p",
+   "ipa": "/sərˈpraɪzd/",
+   "aud": "news/audio/2026-12-03-ent-w4.mp3",
+   "wa": "news/audio/2026-12-03-ent-k4.mp3"
+  }
+ ]
+}

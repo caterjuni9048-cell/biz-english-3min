@@ -397,5 +397,33 @@
 "kind": "ent",
 "title": "Sindarov Wins Again to Lead the World Chess Championship",
 "title_ko": "신다로프, 또 이겨 세계 체스 선수권 선두"
+},
+{
+"id": "2026-12-03",
+"date": "2026-12-03",
+"kind": "biz",
+"title": "Cyber Monday Sets a New Online Shopping Record",
+"title_ko": "사이버 먼데이, 온라인 쇼핑 최고 기록 경신"
+},
+{
+"id": "2026-12-03-biz2",
+"date": "2026-12-03",
+"kind": "biz",
+"title": "Warren Buffett, Famous Investor, Dies at 96",
+"title_ko": "전설적 투자자 워런 버핏, 96세로 별세"
+},
+{
+"id": "2026-12-03-hot",
+"date": "2026-12-03",
+"kind": "hot",
+"title": "Pantone Picks Aqua Splash as Its 2027 Color",
+"title_ko": "팬톤, 2027년 올해의 색으로 '아쿠아 스플래시' 선정"
+},
+{
+"id": "2026-12-03-ent",
+"date": "2026-12-03",
+"kind": "ent",
+"title": "Bad Bunny Tops Spotify Wrapped for the Fifth Time",
+"title_ko": "배드 버니, 스포티파이 연말 결산 5번째 1위"
 }
 ]

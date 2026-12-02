@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-03",
+ "kind": "hot",
+ "title": "Pantone Picks Aqua Splash as Its 2027 Color",
+ "title_ko": "팬톤, 2027년 올해의 색으로 '아쿠아 스플래시' 선정",
+ "paras": [
+  "Every year, the color company Pantone chooses one shade to represent the coming year. On December 1, it named PANTONE 14-4812 Aqua Splash as its Color of the Year for 2027. It is a fresh blue-green color that reminds many people of the ocean.",
+  "Pantone says the color stands for the meeting point of technology, nature and emotional well-being. Its experts describe it as a balance to our busy digital lives, where many of us look at screens all day.",
+  "The choice follows the 2026 pick, a white shade. This is also not the first time a similar color has won: turquoise was the Color of the Year for 2010. Brands often use the color in new products, and designers use it for clothes, packaging and interiors. Why not ask a coworker: \"What is your favorite color?\""
+ ],
+ "paras_ko": [
+  "색채 회사 팬톤은 매년 다가오는 해를 대표할 색 하나를 고릅니다. 12월 1일 팬톤은 'PANTONE 14-4812 아쿠아 스플래시'를 2027년 올해의 색으로 발표했습니다. 많은 사람에게 바다를 떠올리게 하는 상쾌한 청록색입니다.",
+  "팬톤은 이 색이 기술, 자연, 정서적 안녕이 만나는 지점을 뜻한다고 말합니다. 전문가들은 하루 종일 화면을 보는 바쁜 디지털 생활에 균형을 잡아 주는 색이라고 설명합니다.",
+  "이번 선정은 흰색 계열이었던 2026년 색의 뒤를 잇습니다. 비슷한 색이 뽑힌 것도 처음은 아닙니다. 2010년 올해의 색은 터쿼이즈였습니다. 브랜드들은 이 색을 신제품에 자주 쓰고, 디자이너들은 옷, 포장, 인테리어에 활용합니다. 동료에게 물어보세요. \"좋아하는 색이 뭐예요?\""
+ ],
+ "sources": [
+  {
+   "name": "Pantone",
+   "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "ABC News",
+   "url": "https://abcnews.com/GMA/Living/pantone-selects-restorative-shade-2027-color-year/story?id=138560376"
+  },
+  {
+   "name": "CBC",
+   "url": "https://www.cbc.ca/news/world/colour-of-the-year-pantone-aqua-splash-9.7443117"
+  },
+  {
+   "name": "Smithsonian",
+   "url": "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is Pantone's Color of the Year for 2027?",
+   "opts": [
+    "Turquoise",
+    "Aqua Splash",
+    "White"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 아쿠아 스플래시입니다."
+  },
+  {
+   "q": "What does Pantone say the color stands for?",
+   "opts": [
+    "Technology, nature and emotional well-being",
+    "Money and power",
+    "Winter sports"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 기술, 자연, 정서적 안녕입니다."
+  },
+  {
+   "q": "Which year was turquoise the Color of the Year?",
+   "opts": [
+    "2026",
+    "2027",
+    "2010"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2010년입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "shade",
+   "ko": "색조, 색",
+   "pos": "명",
+   "easy": "a type of one color",
+   "ex": "This shade of blue looks calm.",
+   "ex_ko": "이 파란색 색조는 차분해 보여요.",
+   "cat": "p",
+   "ipa": "/ʃeɪd/",
+   "aud": "news/audio/2026-12-03-hot-w0.mp3",
+   "wa": "news/audio/2026-12-03-hot-k0.mp3"
+  },
+  {
+   "en": "represent",
+   "ko": "대표하다, 나타내다",
+   "pos": "동",
+   "easy": "be a sign of something",
+   "ex": "These numbers represent our sales.",
+   "ex_ko": "이 숫자들은 우리 매출을 나타내요.",
+   "cat": "m",
+   "ipa": "/ˌrɛprɪˈzɛnt/",
+   "aud": "news/audio/2026-12-03-hot-w1.mp3",
+   "wa": "news/audio/2026-12-03-hot-k1.mp3"
+  },
+  {
+   "en": "balance",
+   "ko": "균형",
+   "pos": "명",
+   "easy": "a good mix of two things",
+   "ex": "Work and rest need a good balance.",
+   "ex_ko": "일과 휴식은 균형이 필요해요.",
+   "cat": "p",
+   "ipa": "/ˈbæləns/",
+   "aud": "news/audio/2026-12-03-hot-w2.mp3",
+   "wa": "news/audio/2026-12-03-hot-k2.mp3"
+  },
+  {
+   "en": "packaging",
+   "ko": "포장",
+   "pos": "명",
+   "easy": "the box or paper around a product",
+   "ex": "The new packaging is easier to open.",
+   "ex_ko": "새 포장은 열기가 더 쉬워요.",
+   "cat": "t",
+   "ipa": "/ˈpækɪdʒɪŋ/",
+   "aud": "news/audio/2026-12-03-hot-w3.mp3",
+   "wa": "news/audio/2026-12-03-hot-k3.mp3"
+  },
+  {
+   "en": "coworker",
+   "ko": "동료",
+   "pos": "명",
+   "easy": "a person you work with",
+   "ex": "My coworker helped me with the report.",
+   "ex_ko": "동료가 보고서를 도와줬어요.",
+   "cat": "p",
+   "ipa": "/ˈkoʊwɜːrkər/",
+   "aud": "news/audio/2026-12-03-hot-w4.mp3",
+   "wa": "news/audio/2026-12-03-hot-k4.mp3"
+  }
+ ]
+}

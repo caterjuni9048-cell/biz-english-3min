@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-03",
+ "kind": "biz",
+ "title": "Cyber Monday Sets a New Online Shopping Record",
+ "title_ko": "사이버 먼데이, 온라인 쇼핑 최고 기록 경신",
+ "paras": [
+  "American shoppers spent more online than ever on one day. According to Adobe Analytics, US consumers spent $15.6 billion online on Cyber Monday, November 30. That was 9.5% more than last year and higher than Adobe's own forecast of $15.1 billion.",
+  "The whole Cyber Week, from Thanksgiving to Cyber Monday, brought in $48.6 billion, up 9.9%. Phones played a big role: mobile devices made up 59% of Cyber Monday sales. Buy now, pay later spending also reached a record $1.1 billion.",
+  "There was one more interesting number. Traffic to retail websites that came from AI tools jumped 91% from a year ago. More shoppers now ask chatbots to compare prices and find deals. For sellers, this means product pages need clear and correct information, because AI tools may read them before customers do."
+ ],
+ "paras_ko": [
+  "미국 소비자들이 하루 동안 온라인에서 역대 가장 많은 돈을 썼습니다. 어도비 애널리틱스에 따르면 미국 소비자는 11월 30일 사이버 먼데이에 온라인으로 156억 달러를 썼습니다. 작년보다 9.5% 늘었고, 어도비의 자체 전망치 151억 달러보다도 많았습니다.",
+  "추수감사절부터 사이버 먼데이까지 '사이버 위크' 전체 매출은 486억 달러로 9.9% 늘었습니다. 휴대폰의 역할이 컸습니다. 사이버 먼데이 매출의 59%가 모바일 기기에서 나왔습니다. '선구매 후결제' 지출도 11억 달러로 최고 기록을 세웠습니다.",
+  "흥미로운 숫자가 하나 더 있습니다. AI 도구를 통해 쇼핑몰 사이트로 들어온 방문이 1년 전보다 91% 늘었습니다. 이제 더 많은 소비자가 챗봇에게 가격 비교와 할인 찾기를 맡깁니다. 판매자에게는 상품 페이지에 명확하고 정확한 정보가 필요하다는 뜻입니다. 고객보다 AI 도구가 먼저 읽을 수 있기 때문입니다."
+ ],
+ "sources": [
+  {
+   "name": "Adobe",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "Chain Store Age",
+   "url": "https://chainstoreage.com/adobe-cyber-monday-online-sales-hit-156b-break-one-day-record"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/cyber-monday-online-sales-record-2026/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did US shoppers spend online on Cyber Monday?",
+   "opts": [
+    "$15.1 billion",
+    "$48.6 billion",
+    "$15.6 billion"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 156억 달러를 썼습니다."
+  },
+  {
+   "q": "What share of Cyber Monday sales came from mobile devices?",
+   "opts": [
+    "59%",
+    "91%",
+    "9.5%"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 매출의 59%가 모바일이었습니다."
+  },
+  {
+   "q": "What rose 91% from a year ago?",
+   "opts": [
+    "Store prices",
+    "Traffic from AI tools to retail sites",
+    "The number of stores"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: AI 도구를 통한 방문이 91% 늘었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "consumers",
+   "ko": "소비자",
+   "pos": "명",
+   "base": "consumer",
+   "easy": "people who buy things",
+   "ex": "Consumers want fast delivery.",
+   "ex_ko": "소비자는 빠른 배송을 원해요.",
+   "cat": "m",
+   "ipa": "/kənˈsuːmərz/",
+   "aud": "news/audio/2026-12-03-w0.mp3",
+   "wa": "news/audio/2026-12-03-k0.mp3"
+  },
+  {
+   "en": "forecast",
+   "ko": "전망, 예상",
+   "pos": "명",
+   "easy": "a guess about the future",
+   "ex": "Our sales forecast was too low.",
+   "ex_ko": "우리 매출 전망이 너무 낮았어요.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrkæst/",
+   "aud": "news/audio/2026-12-03-w1.mp3",
+   "wa": "news/audio/2026-12-03-k1.mp3"
+  },
+  {
+   "en": "record",
+   "ko": "최고 기록",
+   "pos": "명",
+   "easy": "the best or highest ever",
+   "ex": "We had a record month in November.",
+   "ex_ko": "11월에 최고 기록을 세웠어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛkərd/",
+   "aud": "news/audio/2026-12-03-w2.mp3",
+   "wa": "news/audio/2026-12-03-k2.mp3"
+  },
+  {
+   "en": "retail",
+   "ko": "소매의",
+   "pos": "형",
+   "easy": "selling to normal customers",
+   "ex": "We sell to retail shops in Seoul.",
+   "ex_ko": "서울의 소매점에 판매해요.",
+   "cat": "m",
+   "ipa": "/ˈriːteɪl/",
+   "aud": "news/audio/2026-12-03-w3.mp3",
+   "wa": "news/audio/2026-12-03-k3.mp3"
+  },
+  {
+   "en": "compare",
+   "ko": "비교하다",
+   "pos": "동",
+   "easy": "look at what is the same or different",
+   "ex": "Please compare the two price offers.",
+   "ex_ko": "두 가격 제안을 비교해 주세요.",
+   "cat": "p",
+   "ipa": "/kəmˈpɛr/",
+   "aud": "news/audio/2026-12-03-w4.mp3",
+   "wa": "news/audio/2026-12-03-k4.mp3"
+  }
+ ]
+}
