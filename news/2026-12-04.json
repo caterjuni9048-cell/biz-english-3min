@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-04",
+ "kind": "biz",
+ "title": "Korea's Inflation Slows for the Third Month in a Row",
+ "title_ko": "한국 물가 상승률, 3개월 연속 둔화",
+ "paras": [
+  "Prices in South Korea are rising more slowly. Data released on December 2 showed that consumer prices in November were 2.7% higher than a year earlier. The rate was 2.8% in October, so this was the third month in a row of slower inflation.",
+  "Lower farm prices helped. Prices of agricultural, livestock and fishery products fell 2.4%. But oil products were 11.1% more expensive than last year, and a government cap on fuel prices kept the overall number from going higher.",
+  "Not everything is getting cheaper. Processed food prices went up 3.2%, and eating out cost 3.0% more. Core inflation, which leaves out food and energy, rose to 2.9%. For businesses, higher fuel costs can mean more expensive delivery, so it is a good idea to check transport costs before setting prices."
+ ],
+ "paras_ko": [
+  "한국의 물가 상승 속도가 느려지고 있습니다. 12월 2일 발표된 자료에 따르면 11월 소비자물가는 1년 전보다 2.7% 올랐습니다. 10월에는 2.8%였으므로 3개월 연속 상승률이 둔화했습니다.",
+  "농산물 가격 하락이 도움이 됐습니다. 농축수산물 가격은 2.4% 내렸습니다. 하지만 석유류는 작년보다 11.1% 비쌌고, 정부의 유류 가격 상한제가 전체 물가가 더 오르는 것을 막았습니다.",
+  "모든 것이 싸지는 것은 아닙니다. 가공식품 가격은 3.2%, 외식비는 3.0% 올랐습니다. 식품과 에너지를 뺀 근원물가는 2.9%로 높아졌습니다. 기업 입장에서는 연료비가 오르면 배송비가 비싸질 수 있으니, 가격을 정하기 전에 운송비를 확인하는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/inflation-eases-to-27-in-november-as-agricultural-prices-fall/13001169",
+   "published": "2026-12-02"
+  },
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/economy/2026/12/02/november-inflation-eases-to-27-percent-as-produce-prices",
+   "published": "2026-12-02"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/02/inflation-consumer-prices/9691796258177/",
+   "published": "2026-12-02"
+  },
+  {
+   "name": "MLQ",
+   "url": "https://mlq.ai/news/south-koreas-inflation-eases-to-27-in-november-as-core-rises-to-29/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did consumer prices rise in November?",
+   "opts": [
+    "2.7%",
+    "2.8%",
+    "11.1%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 1년 전보다 2.7% 올랐습니다."
+  },
+  {
+   "q": "What helped slow inflation?",
+   "opts": [
+    "Higher oil prices",
+    "Lower farm prices",
+    "More eating out"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 농산물 가격 하락이 도움이 됐습니다."
+  },
+  {
+   "q": "What was the core inflation rate?",
+   "opts": [
+    "3.2%",
+    "2.4%",
+    "2.9%"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 근원물가는 2.9%였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "inflation",
+   "ko": "물가 상승(률)",
+   "pos": "명",
+   "easy": "prices going up",
+   "ex": "Inflation makes raw materials more expensive.",
+   "ex_ko": "물가 상승으로 원자재가 비싸져요.",
+   "cat": "m",
+   "ipa": "/ɪnˈfleɪʃən/",
+   "aud": "news/audio/2026-12-04-w0.mp3",
+   "wa": "news/audio/2026-12-04-k0.mp3"
+  },
+  {
+   "en": "released",
+   "ko": "발표했다, 공개했다",
+   "pos": "동",
+   "base": "release",
+   "easy": "made public",
+   "ex": "The report was released this morning.",
+   "ex_ko": "보고서가 오늘 아침 공개됐어요.",
+   "cat": "m",
+   "ipa": "/rɪˈliːst/",
+   "aud": "news/audio/2026-12-04-w1.mp3",
+   "wa": "news/audio/2026-12-04-k1.mp3"
+  },
+  {
+   "en": "cap",
+   "ko": "상한, 한도",
+   "pos": "명",
+   "easy": "a top limit",
+   "ex": "There is a cap on the number of orders.",
+   "ex_ko": "주문 수에 한도가 있어요.",
+   "cat": "m",
+   "ipa": "/kæp/",
+   "aud": "news/audio/2026-12-04-w2.mp3",
+   "wa": "news/audio/2026-12-04-k2.mp3"
+  },
+  {
+   "en": "overall",
+   "ko": "전체의",
+   "pos": "형",
+   "easy": "total, including everything",
+   "ex": "Our overall cost went down.",
+   "ex_ko": "전체 비용이 줄었어요.",
+   "cat": "m",
+   "ipa": "/ˌoʊvəˈrɔːl/",
+   "aud": "news/audio/2026-12-04-w3.mp3",
+   "wa": "news/audio/2026-12-04-k3.mp3"
+  },
+  {
+   "en": "transport",
+   "ko": "운송",
+   "pos": "명",
+   "easy": "moving goods from place to place",
+   "ex": "Transport costs went up this year.",
+   "ex_ko": "올해 운송비가 올랐어요.",
+   "cat": "t",
+   "ipa": "/ˈtrænspɔːrt/",
+   "aud": "news/audio/2026-12-04-w4.mp3",
+   "wa": "news/audio/2026-12-04-k4.mp3"
+  }
+ ]
+}

@@ -425,5 +425,33 @@
 "kind": "ent",
 "title": "Bad Bunny Tops Spotify Wrapped for the Fifth Time",
 "title_ko": "배드 버니, 스포티파이 연말 결산 5번째 1위"
+},
+{
+"id": "2026-12-04",
+"date": "2026-12-04",
+"kind": "biz",
+"title": "Korea's Inflation Slows for the Third Month in a Row",
+"title_ko": "한국 물가 상승률, 3개월 연속 둔화"
+},
+{
+"id": "2026-12-04-biz2",
+"date": "2026-12-04",
+"kind": "biz",
+"title": "Hershey Buys Protein Bar Maker BUILT for $2.8 Billion",
+"title_ko": "허시, 단백질바 업체 BUILT를 28억 달러에 인수"
+},
+{
+"id": "2026-12-04-hot",
+"date": "2026-12-04",
+"kind": "hot",
+"title": "NASA's Europa Clipper Swings Past Earth on Its Way to Jupiter",
+"title_ko": "NASA 유로파 클리퍼, 목성 가는 길에 지구 근접 비행"
+},
+{
+"id": "2026-12-04-ent",
+"date": "2026-12-04",
+"kind": "ent",
+"title": "'Swapped' Named Netflix's Most-Watched Movie of 2026",
+"title_ko": "'스왑드', 2026년 넷플릭스 최다 시청 영화로 꼽혀"
 }
 ]

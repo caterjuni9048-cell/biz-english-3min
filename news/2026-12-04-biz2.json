@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-04",
+ "kind": "biz",
+ "title": "Hershey Buys Protein Bar Maker BUILT for $2.8 Billion",
+ "title_ko": "허시, 단백질바 업체 BUILT를 28억 달러에 인수",
+ "paras": [
+  "The chocolate maker Hershey is betting on protein. On December 3, the company announced a deal to buy BUILT Brands, which makes protein bars and puffs, for $2.8 billion in cash. Hershey may also pay up to $400 million more, depending on future results.",
+  "BUILT started in 2018 and is based in Utah. Hershey says it is the number two protein bar brand in the US, and its sales are expected to reach about $500 million this year. BUILT will join Hershey's other protein brands, ONE and FULFIL.",
+  "The deal is expected to close in the first quarter of 2027. Hershey plans to pay with its own cash and short-term loans. Many shoppers now look for snacks with more protein, and big food companies are buying smaller brands to follow this trend."
+ ],
+ "paras_ko": [
+  "초콜릿 회사 허시가 단백질에 승부를 걸고 있습니다. 12월 3일 허시는 단백질바와 퍼프를 만드는 BUILT 브랜즈를 현금 28억 달러에 인수하는 계약을 발표했습니다. 향후 실적에 따라 최대 4억 달러를 추가로 낼 수도 있습니다.",
+  "BUILT는 2018년에 시작했고 유타주에 본사가 있습니다. 허시는 BUILT가 미국 단백질바 2위 브랜드이며, 올해 매출이 약 5억 달러에 이를 것으로 예상한다고 밝혔습니다. BUILT는 허시의 다른 단백질 브랜드인 ONE, FULFIL과 함께하게 됩니다.",
+  "거래는 2027년 1분기에 마무리될 예정입니다. 허시는 보유 현금과 단기 대출로 대금을 낼 계획입니다. 요즘 많은 소비자가 단백질이 더 많은 간식을 찾고 있어, 대형 식품 회사들이 이 흐름을 따라 작은 브랜드를 사들이고 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Hershey (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/hershey-agrees-to-buy-built-protein-bars-for-2-8-billion-wsj",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "WTAQ (Reuters)",
+   "url": "https://wtaq.com/2026/12/03/hershey-to-buy-protein-bar-maker-built-for-2-8-billion/",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "Nutrition Insight",
+   "url": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much cash will Hershey pay for BUILT?",
+   "opts": [
+    "$400 million",
+    "$2.8 billion",
+    "$500 million"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 현금 28억 달러입니다."
+  },
+  {
+   "q": "What does BUILT make?",
+   "opts": [
+    "Protein bars and puffs",
+    "Chocolate cakes",
+    "Soft drinks"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 단백질바와 퍼프를 만듭니다."
+  },
+  {
+   "q": "When is the deal expected to close?",
+   "opts": [
+    "This week",
+    "In 2030",
+    "In the first quarter of 2027"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2027년 1분기입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "deal",
+   "ko": "거래, 계약",
+   "pos": "명",
+   "easy": "a business agreement",
+   "ex": "We signed a deal with a new supplier.",
+   "ex_ko": "새 공급업체와 계약했어요.",
+   "cat": "m",
+   "ipa": "/diːl/",
+   "aud": "news/audio/2026-12-04-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-04-biz2-k0.mp3"
+  },
+  {
+   "en": "depending on",
+   "ko": "~에 따라",
+   "pos": "구",
+   "easy": "changing because of something",
+   "ex": "The price changes depending on the order size.",
+   "ex_ko": "가격은 주문량에 따라 달라요.",
+   "cat": "p",
+   "ipa": "/dɪˈpɛndɪŋˈ ɔn/",
+   "aud": "news/audio/2026-12-04-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-04-biz2-k1.mp3"
+  },
+  {
+   "en": "expected",
+   "ko": "예상되는",
+   "pos": "동",
+   "base": "expect",
+   "easy": "thought likely to happen",
+   "ex": "Sales are expected to grow next year.",
+   "ex_ko": "내년에 매출이 늘 것으로 예상돼요.",
+   "cat": "m",
+   "ipa": "/ɛkˈspɛktɪd/",
+   "aud": "news/audio/2026-12-04-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-04-biz2-k2.mp3"
+  },
+  {
+   "en": "close",
+   "ko": "(거래를) 마무리하다",
+   "pos": "동",
+   "easy": "finish a deal",
+   "ex": "We hope to close the deal this month.",
+   "ex_ko": "이번 달에 거래를 마무리하고 싶어요.",
+   "cat": "m",
+   "ipa": "/kloʊs/",
+   "aud": "news/audio/2026-12-04-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-04-biz2-k3.mp3"
+  },
+  {
+   "en": "trend",
+   "ko": "추세, 흐름",
+   "pos": "명",
+   "easy": "the way things are changing",
+   "ex": "Online ordering is a big trend.",
+   "ex_ko": "온라인 주문은 큰 흐름이에요.",
+   "cat": "m",
+   "ipa": "/trɛnd/",
+   "aud": "news/audio/2026-12-04-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-04-biz2-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-04",
+ "kind": "ent",
+ "title": "'Swapped' Named Netflix's Most-Watched Movie of 2026",
+ "title_ko": "'스왑드', 2026년 넷플릭스 최다 시청 영화로 꼽혀",
+ "paras": [
+  "Michael B. Jordan has a big hit on Netflix. According to FlixPatrol, a website that tracks streaming charts, the animated film Swapped was the most-watched movie on Netflix in 2026.",
+  "FlixPatrol looked at data from January 1 to November 30. Swapped spent 143 days in Netflix's Top 10 and finished well ahead of War Machine, a sci-fi action film with Alan Ritchson that came in second place.",
+  "The rankings come from FlixPatrol, not from Netflix itself, so they show only one way to measure success. Still, the result shows that animated movies can be popular with adults, not just children. Many families watch movies together at home during the holidays. It is a nice question for small talk: \"Have you seen any good films this year?\""
+ ],
+ "paras_ko": [
+  "마이클 B. 조던이 넷플릭스에서 큰 히트작을 냈습니다. 스트리밍 순위를 추적하는 웹사이트 플릭스패트롤에 따르면, 애니메이션 영화 '스왑드'가 2026년 넷플릭스에서 가장 많이 본 영화였습니다.",
+  "플릭스패트롤은 1월 1일부터 11월 30일까지의 자료를 봤습니다. '스왑드'는 143일 동안 넷플릭스 톱10에 머물렀고, 앨런 리치슨이 출연해 2위를 한 SF 액션 영화 '워 머신'을 크게 앞섰습니다.",
+  "이 순위는 넷플릭스가 아니라 플릭스패트롤이 낸 것이라, 성공을 재는 여러 방법 중 하나일 뿐입니다. 그래도 애니메이션 영화가 아이들뿐 아니라 어른에게도 인기가 있다는 것을 보여 줍니다. 연말에는 많은 가족이 집에서 함께 영화를 봅니다. 가벼운 대화 질문으로 좋습니다. \"올해 좋은 영화 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/michael-b-jordan-no-1-125500570.html"
+  },
+  {
+   "name": "FandomWire",
+   "url": "https://fandomwire.com/michael-b-jordan-swapped-beats-war-machine-netflix/"
+  },
+  {
+   "name": "IMDb News",
+   "url": "https://www.imdb.com/news/ni66138165/"
+  },
+  {
+   "name": "Yardbarker",
+   "url": "https://www.yardbarker.com/entertainment/articles/michael_b_jordans_animated_film_named_netflixs_biggest_movie_of_2026/s1_17785_44651151"
+  },
+  {
+   "name": "ComingSoon",
+   "url": "https://www.comingsoon.net/movies/news/2236837-michael-b-jordan-swapped-netflix-no-1-hit-2026-most-watched-movie"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What kind of film is Swapped?",
+   "opts": [
+    "A documentary",
+    "An animated film",
+    "A horror film"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 애니메이션 영화입니다."
+  },
+  {
+   "q": "How many days was Swapped in Netflix's Top 10?",
+   "opts": [
+    "143",
+    "30",
+    "11"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 143일입니다."
+  },
+  {
+   "q": "Who made these rankings?",
+   "opts": [
+    "Netflix",
+    "Michael B. Jordan",
+    "FlixPatrol"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 플릭스패트롤이 낸 순위입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "tracks",
+   "ko": "추적하다",
+   "pos": "동",
+   "base": "track",
+   "easy": "follows and records",
+   "ex": "Our system tracks every shipment.",
+   "ex_ko": "우리 시스템은 모든 화물을 추적해요.",
+   "cat": "t",
+   "ipa": "/træks/",
+   "aud": "news/audio/2026-12-04-ent-w0.mp3",
+   "wa": "news/audio/2026-12-04-ent-k0.mp3"
+  },
+  {
+   "en": "animated",
+   "ko": "애니메이션의",
+   "pos": "형",
+   "easy": "made with drawings or computer images",
+   "ex": "My kids love animated movies.",
+   "ex_ko": "우리 아이들은 애니메이션 영화를 좋아해요.",
+   "cat": "p",
+   "ipa": "/ˈænɪˌmeɪtɪd/",
+   "aud": "news/audio/2026-12-04-ent-w1.mp3",
+   "wa": "news/audio/2026-12-04-ent-k1.mp3"
+  },
+  {
+   "en": "rankings",
+   "ko": "순위",
+   "pos": "명",
+   "base": "ranking",
+   "easy": "a list from best to worst",
+   "ex": "Our product is high in the rankings.",
+   "ex_ko": "우리 제품이 순위에서 높아요.",
+   "cat": "m",
+   "ipa": "/ˈræŋkɪŋz/",
+   "aud": "news/audio/2026-12-04-ent-w2.mp3",
+   "wa": "news/audio/2026-12-04-ent-k2.mp3"
+  },
+  {
+   "en": "measure",
+   "ko": "측정하다, 재다",
+   "pos": "동",
+   "easy": "find the size or amount",
+   "ex": "We measure customer satisfaction every month.",
+   "ex_ko": "매달 고객 만족도를 측정해요.",
+   "cat": "m",
+   "ipa": "/ˈmɛʒər/",
+   "aud": "news/audio/2026-12-04-ent-w3.mp3",
+   "wa": "news/audio/2026-12-04-ent-k3.mp3"
+  },
+  {
+   "en": "popular",
+   "ko": "인기 있는",
+   "pos": "형",
+   "easy": "liked by many people",
+   "ex": "This color is very popular now.",
+   "ex_ko": "이 색이 지금 아주 인기 있어요.",
+   "cat": "p",
+   "ipa": "/ˈpɑːpjʊlər/",
+   "aud": "news/audio/2026-12-04-ent-w4.mp3",
+   "wa": "news/audio/2026-12-04-ent-k4.mp3"
+  }
+ ]
+}

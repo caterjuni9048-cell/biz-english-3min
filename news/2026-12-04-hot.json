@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-04",
+ "kind": "hot",
+ "title": "NASA's Europa Clipper Swings Past Earth on Its Way to Jupiter",
+ "title_ko": "NASA 유로파 클리퍼, 목성 가는 길에 지구 근접 비행",
+ "paras": [
+  "A NASA spacecraft came back to say hello. Europa Clipper, which is traveling to Jupiter, was scheduled to fly past Earth on December 3. The goal was to use Earth's gravity to change its path and speed, a move called a gravity assist.",
+  "This is the spacecraft's second and last gravity assist. The first one was a flyby of Mars in March 2025. After this push from Earth, Europa Clipper is expected to reach Jupiter and go into orbit there in April 2030.",
+  "During the flyby, the team planned to turn on all nine science instruments and test them by looking at Earth, a planet scientists know very well. The mission's main target is Europa, one of Jupiter's moons, which may have an ocean under its ice. It is a long trip, so patience is part of the plan!"
+ ],
+ "paras_ko": [
+  "NASA 우주선이 인사하러 돌아왔습니다. 목성으로 가는 유로파 클리퍼가 12월 3일 지구 옆을 지나갈 예정이었습니다. 지구 중력을 이용해 경로와 속도를 바꾸는 것이 목표였고, 이를 '중력 도움(스윙바이)'이라고 합니다.",
+  "이번이 이 우주선의 두 번째이자 마지막 중력 도움입니다. 첫 번째는 2025년 3월 화성 근접 비행이었습니다. 지구에서 힘을 얻은 뒤 유로파 클리퍼는 2030년 4월 목성에 도착해 궤도에 들어갈 예정입니다.",
+  "근접 비행 중 연구팀은 과학 장비 9개를 모두 켜고, 과학자들이 잘 아는 행성인 지구를 관측해 시험할 계획이었습니다. 이 임무의 주 목표는 목성의 위성 중 하나인 유로파로, 얼음 아래에 바다가 있을 수도 있습니다. 긴 여정이니 인내도 계획의 일부입니다!"
+ ],
+ "sources": [
+  {
+   "name": "BBC Sky at Night Magazine",
+   "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
+  },
+  {
+   "name": "Starlust",
+   "url": "https://starlust.org/nasas-europa-clipper-makes-a-daring-gravity-assist-flyby-of-earth-on-its-way-to-jupiter/"
+  },
+  {
+   "name": "Tech Times",
+   "url": "https://www.techtimes.com/articles/331939/20261201/nasa-europa-clipper-earth-flyby-thursday-radar-never-had-full-ground-test-so-mars-gave-40-minutes.htm",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "Telescope Advisor",
+   "url": "https://www.telescopeadvisor.com/europa-clipper-earth-flyby-december-2026/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Why did Europa Clipper fly past Earth?",
+   "opts": [
+    "To land on Earth",
+    "To use Earth's gravity to change its path and speed",
+    "To pick up astronauts"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 지구 중력으로 경로와 속도를 바꾸기 위해서입니다."
+  },
+  {
+   "q": "When is the spacecraft expected to reach Jupiter?",
+   "opts": [
+    "March 2025",
+    "December 2026",
+    "April 2030"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 2030년 4월입니다."
+  },
+  {
+   "q": "How many science instruments were planned to be tested?",
+   "opts": [
+    "Nine",
+    "Two",
+    "Three"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 과학 장비 9개입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "scheduled",
+   "ko": "예정된",
+   "pos": "형",
+   "base": "schedule",
+   "easy": "planned for a certain time",
+   "ex": "The delivery is scheduled for Friday.",
+   "ex_ko": "배송은 금요일로 예정돼 있어요.",
+   "cat": "t",
+   "ipa": "/ˈskɛdʒuːld/",
+   "aud": "news/audio/2026-12-04-hot-w0.mp3",
+   "wa": "news/audio/2026-12-04-hot-k0.mp3"
+  },
+  {
+   "en": "gravity",
+   "ko": "중력",
+   "pos": "명",
+   "easy": "the force that pulls things down",
+   "ex": "Gravity keeps us on the ground.",
+   "ex_ko": "중력 덕분에 우리는 땅에 붙어 있어요.",
+   "cat": "p",
+   "ipa": "/ɡˈrævɪti/",
+   "aud": "news/audio/2026-12-04-hot-w1.mp3",
+   "wa": "news/audio/2026-12-04-hot-k1.mp3"
+  },
+  {
+   "en": "instruments",
+   "ko": "장비, 기구",
+   "pos": "명",
+   "base": "instrument",
+   "easy": "tools for measuring or testing",
+   "ex": "The lab bought new instruments.",
+   "ex_ko": "연구실이 새 장비를 샀어요.",
+   "cat": "t",
+   "ipa": "/ˈɪnstrəmənts/",
+   "aud": "news/audio/2026-12-04-hot-w2.mp3",
+   "wa": "news/audio/2026-12-04-hot-k2.mp3"
+  },
+  {
+   "en": "target",
+   "ko": "목표, 대상",
+   "pos": "명",
+   "easy": "the thing you aim for",
+   "ex": "Our sales target is $1 million.",
+   "ex_ko": "우리 매출 목표는 100만 달러예요.",
+   "cat": "m",
+   "ipa": "/ˈtɑːrɡɪt/",
+   "aud": "news/audio/2026-12-04-hot-w3.mp3",
+   "wa": "news/audio/2026-12-04-hot-k3.mp3"
+  },
+  {
+   "en": "mission",
+   "ko": "임무",
+   "pos": "명",
+   "easy": "an important job or trip",
+   "ex": "Our mission is to deliver on time.",
+   "ex_ko": "우리의 임무는 제때 배송하는 거예요.",
+   "cat": "p",
+   "ipa": "/ˈmɪʃən/",
+   "aud": "news/audio/2026-12-04-hot-w4.mp3",
+   "wa": "news/audio/2026-12-04-hot-k4.mp3"
+  }
+ ]
+}
