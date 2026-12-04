@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-05",
+ "kind": "biz",
+ "title": "US Employers Cut 6,000 Jobs in November",
+ "title_ko": "미국 11월 일자리 6천 개 감소",
+ "paras": [
+  "The US job market is cooling. A government report released on December 4 showed that employers cut 6,000 jobs in November. Economists had expected the economy to add jobs, so the number was much weaker than forecast. Job numbers for September and October were also revised down by a combined 78,000.",
+  "Oddly, the unemployment rate fell from 4.1% to 4.0%. Analysts said this was mostly because fewer people were working or looking for work, not because hiring got stronger.",
+  "Some industries still hired. Health care added 17,000 jobs and manufacturing added 13,000. But transportation and warehousing lost 13,000 jobs, and retail lost 6,000. Logistics companies are watching these numbers closely, because fewer warehouse jobs can be a sign of slower shipping demand."
+ ],
+ "paras_ko": [
+  "미국 고용 시장이 식고 있습니다. 12월 4일 발표된 정부 보고서에 따르면 11월 고용주들은 일자리 6,000개를 줄였습니다. 경제학자들은 일자리가 늘 것으로 예상했기 때문에 예상보다 훨씬 약한 숫자였습니다. 9월과 10월 일자리 수치도 합계 78,000개 하향 수정됐습니다.",
+  "이상하게도 실업률은 4.1%에서 4.0%로 내려갔습니다. 분석가들은 고용이 강해져서가 아니라, 일하거나 일자리를 찾는 사람이 줄었기 때문이라고 설명했습니다.",
+  "일부 업종은 여전히 채용했습니다. 의료 분야는 17,000개, 제조업은 13,000개 일자리를 늘렸습니다. 하지만 운송·창고업은 13,000개, 소매업은 6,000개 일자리가 줄었습니다. 물류 회사들은 이 숫자를 주의 깊게 봅니다. 창고 일자리가 줄면 배송 수요가 느려지고 있다는 신호일 수 있기 때문입니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "published": "2026-12-04"
+  },
+  {
+   "name": "HousingWire",
+   "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+  },
+  {
+   "name": "Advisor Perspectives",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/jobs-report-employment-november-2026",
+   "published": "2026-12-04"
+  },
+  {
+   "name": "Morningstar",
+   "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many jobs did US employers cut in November?",
+   "opts": [
+    "6,000",
+    "17,000",
+    "78,000"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 일자리 6,000개를 줄였습니다."
+  },
+  {
+   "q": "Why did the unemployment rate fall, according to analysts?",
+   "opts": [
+    "Hiring got much stronger",
+    "Fewer people were working or looking for work",
+    "Factories opened"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 일하거나 일자리를 찾는 사람이 줄었기 때문입니다."
+  },
+  {
+   "q": "Which industry lost 13,000 jobs?",
+   "opts": [
+    "Health care",
+    "Manufacturing",
+    "Transportation and warehousing"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 운송·창고업입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "employers",
+   "ko": "고용주",
+   "pos": "명",
+   "base": "employer",
+   "easy": "companies or people that give jobs",
+   "ex": "Many employers are hiring fewer workers.",
+   "ex_ko": "많은 고용주가 직원을 덜 뽑고 있어요.",
+   "cat": "m",
+   "ipa": "/ɛmˈplɔɪərz/",
+   "aud": "news/audio/2026-12-05-w0.mp3",
+   "wa": "news/audio/2026-12-05-k0.mp3"
+  },
+  {
+   "en": "revised",
+   "ko": "수정했다",
+   "pos": "동",
+   "base": "revise",
+   "easy": "changed after checking again",
+   "ex": "We revised the delivery date.",
+   "ex_ko": "배송 날짜를 수정했어요.",
+   "cat": "m",
+   "ipa": "/rɪˈvaɪzd/",
+   "aud": "news/audio/2026-12-05-w1.mp3",
+   "wa": "news/audio/2026-12-05-k1.mp3"
+  },
+  {
+   "en": "unemployment",
+   "ko": "실업",
+   "pos": "명",
+   "easy": "not having a job",
+   "ex": "Unemployment rose in the city.",
+   "ex_ko": "그 도시의 실업이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ʌnɛmˈplɔɪmənt/",
+   "aud": "news/audio/2026-12-05-w2.mp3",
+   "wa": "news/audio/2026-12-05-k2.mp3"
+  },
+  {
+   "en": "hiring",
+   "ko": "채용",
+   "pos": "명",
+   "easy": "giving people new jobs",
+   "ex": "Hiring is slow at the end of the year.",
+   "ex_ko": "연말에는 채용이 느려요.",
+   "cat": "m",
+   "ipa": "/ˈhaɪərɪŋ/",
+   "aud": "news/audio/2026-12-05-w3.mp3",
+   "wa": "news/audio/2026-12-05-k3.mp3"
+  },
+  {
+   "en": "warehousing",
+   "ko": "창고업, 보관",
+   "pos": "명",
+   "easy": "keeping goods in a warehouse",
+   "ex": "Warehousing costs are high in Seoul.",
+   "ex_ko": "서울은 창고 보관비가 비싸요.",
+   "cat": "t",
+   "ipa": "/ˈwɛrhaʊsɪŋ/",
+   "aud": "news/audio/2026-12-05-w4.mp3",
+   "wa": "news/audio/2026-12-05-k4.mp3"
+  }
+ ]
+}

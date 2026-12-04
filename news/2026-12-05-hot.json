@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-05",
+ "kind": "hot",
+ "title": "Gaia Releases Its Biggest Map of Our Galaxy",
+ "title_ko": "가이아, 우리 은하의 가장 큰 지도 공개",
+ "paras": [
+  "Astronomers have a huge new gift. On December 2, the European Space Agency (ESA) published Data Release 4 from its Gaia space telescope. It is the largest Gaia release so far, with about 400 terabytes of data on roughly 2.8 billion objects in space.",
+  "That is about 40 times bigger than the previous release. The new data covers about five and a half years of observations and gives scientists the most detailed map of the Milky Way ever made.",
+  "One exciting result is the discovery of 23 previously unknown \"dormant\" black holes in our galaxy. These black holes are quiet, so they are very hard to find. Best of all, the data is free for anyone to use. Scientists around the world will be busy studying it for years."
+ ],
+ "paras_ko": [
+  "천문학자들에게 큰 선물이 생겼습니다. 12월 2일 유럽우주국(ESA)은 가이아 우주망원경의 '데이터 릴리스 4'를 공개했습니다. 지금까지 가이아 공개 자료 중 가장 큰 규모로, 우주의 천체 약 28억 개에 대한 약 400테라바이트의 데이터가 담겼습니다.",
+  "이전 공개 자료보다 약 40배 큽니다. 새 자료는 약 5년 반의 관측을 담고 있어, 과학자들에게 지금까지 만들어진 가장 자세한 우리 은하 지도를 제공합니다.",
+  "흥미로운 결과 하나는 우리 은하에서 이전에 알려지지 않았던 '휴면' 블랙홀 23개를 발견한 것입니다. 이 블랙홀들은 조용해서 찾기가 매우 어렵습니다. 무엇보다 이 자료는 누구나 무료로 쓸 수 있습니다. 전 세계 과학자들이 몇 년 동안 이 자료를 연구하느라 바쁠 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "published": "2026-12-02"
+  },
+  {
+   "name": "Starlust",
+   "url": "https://starlust.org/gaia-data-release-4-esa-to-present-the-most-comprehensive-map-of-the-milky-way-in-a-livestream-today/"
+  },
+  {
+   "name": "Latin Times",
+   "url": "https://www.latintimes.com/esa-gaia-dr4-archive-black-holes-stars-602118"
+  },
+  {
+   "name": "CASRAI",
+   "url": "https://casrai.org/news/esa-gaia-data-release-4-66-month-cosmic-catalogue-astronomy-2026"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much data is in Gaia Data Release 4?",
+   "opts": [
+    "About 10 terabytes",
+    "About 400 terabytes",
+    "About 23 terabytes"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 약 400테라바이트입니다."
+  },
+  {
+   "q": "How many unknown dormant black holes were found?",
+   "opts": [
+    "23",
+    "2.8 billion",
+    "40"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 휴면 블랙홀 23개입니다."
+  },
+  {
+   "q": "Who can use the data?",
+   "opts": [
+    "Only ESA staff",
+    "Only paying companies",
+    "Anyone, for free"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 누구나 무료로 쓸 수 있습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "published",
+   "ko": "공개했다, 발행했다",
+   "pos": "동",
+   "base": "publish",
+   "easy": "made available to the public",
+   "ex": "The company published its price list online.",
+   "ex_ko": "회사가 가격표를 온라인에 공개했어요.",
+   "cat": "m",
+   "ipa": "/ˈpʌblɪʃt/",
+   "aud": "news/audio/2026-12-05-hot-w0.mp3",
+   "wa": "news/audio/2026-12-05-hot-k0.mp3"
+  },
+  {
+   "en": "previous",
+   "ko": "이전의",
+   "pos": "형",
+   "easy": "coming before",
+   "ex": "The previous order arrived late.",
+   "ex_ko": "이전 주문은 늦게 도착했어요.",
+   "cat": "p",
+   "ipa": "/ˈpriːviəs/",
+   "aud": "news/audio/2026-12-05-hot-w1.mp3",
+   "wa": "news/audio/2026-12-05-hot-k1.mp3"
+  },
+  {
+   "en": "detailed",
+   "ko": "자세한",
+   "pos": "형",
+   "easy": "with many small facts",
+   "ex": "Please send a detailed invoice.",
+   "ex_ko": "자세한 송장을 보내 주세요.",
+   "cat": "m",
+   "ipa": "/diːˈteɪld/",
+   "aud": "news/audio/2026-12-05-hot-w2.mp3",
+   "wa": "news/audio/2026-12-05-hot-k2.mp3"
+  },
+  {
+   "en": "discovery",
+   "ko": "발견",
+   "pos": "명",
+   "easy": "finding something new",
+   "ex": "The discovery surprised the team.",
+   "ex_ko": "그 발견에 팀이 놀랐어요.",
+   "cat": "p",
+   "ipa": "/dɪˈskʌvəri/",
+   "aud": "news/audio/2026-12-05-hot-w3.mp3",
+   "wa": "news/audio/2026-12-05-hot-k3.mp3"
+  },
+  {
+   "en": "free",
+   "ko": "무료의",
+   "pos": "형",
+   "easy": "costing no money",
+   "ex": "Delivery is free for big orders.",
+   "ex_ko": "대량 주문은 배송이 무료예요.",
+   "cat": "m",
+   "ipa": "/friː/",
+   "aud": "news/audio/2026-12-05-hot-w4.mp3",
+   "wa": "news/audio/2026-12-05-hot-k4.mp3"
+  }
+ ]
+}

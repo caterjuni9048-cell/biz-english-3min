@@ -453,5 +453,33 @@
 "kind": "ent",
 "title": "'Swapped' Named Netflix's Most-Watched Movie of 2026",
 "title_ko": "'스왑드', 2026년 넷플릭스 최다 시청 영화로 꼽혀"
+},
+{
+"id": "2026-12-05",
+"date": "2026-12-05",
+"kind": "biz",
+"title": "US Employers Cut 6,000 Jobs in November",
+"title_ko": "미국 11월 일자리 6천 개 감소"
+},
+{
+"id": "2026-12-05-biz2",
+"date": "2026-12-05",
+"kind": "biz",
+"title": "Apollo and CPP Investments to Buy Capital Power",
+"title_ko": "아폴로·캐나다연금, 발전회사 캐피털 파워 인수"
+},
+{
+"id": "2026-12-05-hot",
+"date": "2026-12-05",
+"kind": "hot",
+"title": "Gaia Releases Its Biggest Map of Our Galaxy",
+"title_ko": "가이아, 우리 은하의 가장 큰 지도 공개"
+},
+{
+"id": "2026-12-05-ent",
+"date": "2026-12-05",
+"kind": "ent",
+"title": "The Rockefeller Center Christmas Tree Is Lit",
+"title_ko": "록펠러센터 크리스마스트리 점등"
 }
 ]

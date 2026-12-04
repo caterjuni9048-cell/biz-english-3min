@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-05",
+ "kind": "ent",
+ "title": "The Rockefeller Center Christmas Tree Is Lit",
+ "title_ko": "록펠러센터 크리스마스트리 점등",
+ "paras": [
+  "The holiday season has officially started in New York City. On Wednesday, December 2, the famous Christmas tree at Rockefeller Center was lit during a ceremony that was broadcast live on NBC and Peacock, with music performances.",
+  "This year's tree is a Norway spruce about 76 feet tall, and it came from West Edmeston, New York. It is covered with more than 50,000 lights and topped with a large Swarovski star.",
+  "The tree will stay lit every day until the middle of January. After that, it will be donated to Habitat for Humanity and turned into wood for building homes. Many visitors from around the world take photos in front of the tree each year. Do you have a favorite holiday tradition?"
+ ],
+ "paras_ko": [
+  "뉴욕시에서 연말 시즌이 공식적으로 시작됐습니다. 12월 2일 수요일, 록펠러센터의 유명한 크리스마스트리에 불이 켜졌습니다. 점등식은 NBC와 피콕에서 생중계됐고, 음악 공연도 열렸습니다.",
+  "올해 트리는 높이 약 76피트(약 23미터)의 노르웨이 가문비나무로, 뉴욕주 웨스트 에드미스턴에서 왔습니다. 5만 개가 넘는 전구로 덮여 있고, 꼭대기에는 큰 스와로브스키 별이 달려 있습니다.",
+  "트리는 1월 중순까지 매일 불을 밝힙니다. 그 뒤에는 해비타트(Habitat for Humanity)에 기증되어 집을 짓는 목재로 쓰입니다. 매년 전 세계에서 온 많은 방문객이 트리 앞에서 사진을 찍습니다. 좋아하는 연말 전통이 있나요?"
+ ],
+ "sources": [
+  {
+   "name": "Rockefeller Center",
+   "url": "https://www.rockefellercenter.com/events/2026-rockefeller-center-christmas-tree-lighting-ceremony/"
+  },
+  {
+   "name": "CBS New York",
+   "url": "https://www.cbsnews.com/newyork/news/rockefeller-center-christmas-tree-lighting-2026/"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Entertainment_News/2026/12/03/rockefeller-center-tree-lighting/9591796241758",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "NBC New York",
+   "url": "https://www.nbcnewyork.com/holidays/rock-center-tree-lighting-2026-how-to-watch-livestream-timing-tickets-performers/6577361/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "When was the tree lit?",
+   "opts": [
+    "December 2",
+    "December 25",
+    "January 15"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 12월 2일 수요일입니다."
+  },
+  {
+   "q": "How many lights are on the tree?",
+   "opts": [
+    "About 76",
+    "More than 50,000",
+    "Exactly 1,000"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 5만 개가 넘는 전구입니다."
+  },
+  {
+   "q": "What will happen to the tree after January?",
+   "opts": [
+    "It will be thrown away",
+    "It will go back to the forest",
+    "It will be donated and turned into wood for homes"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 기증되어 집 짓는 목재가 됩니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "ceremony",
+   "ko": "의식, 행사",
+   "pos": "명",
+   "easy": "a formal event",
+   "ex": "The opening ceremony starts at 10 a.m.",
+   "ex_ko": "개막 행사는 오전 10시에 시작해요.",
+   "cat": "p",
+   "ipa": "/ˈsɛrɪməni/",
+   "aud": "news/audio/2026-12-05-ent-w0.mp3",
+   "wa": "news/audio/2026-12-05-ent-k0.mp3"
+  },
+  {
+   "en": "broadcast",
+   "ko": "방송된",
+   "pos": "동",
+   "easy": "shown on TV or online",
+   "ex": "The game was broadcast live.",
+   "ex_ko": "경기가 생중계됐어요.",
+   "cat": "p",
+   "ipa": "/ˈbrɔːdkæst/",
+   "aud": "news/audio/2026-12-05-ent-w1.mp3",
+   "wa": "news/audio/2026-12-05-ent-k1.mp3"
+  },
+  {
+   "en": "covered",
+   "ko": "덮인",
+   "pos": "형",
+   "base": "cover",
+   "easy": "having something all over it",
+   "ex": "The boxes were covered with plastic.",
+   "ex_ko": "상자들이 비닐로 덮여 있었어요.",
+   "cat": "t",
+   "ipa": "/ˈkʌvərd/",
+   "aud": "news/audio/2026-12-05-ent-w2.mp3",
+   "wa": "news/audio/2026-12-05-ent-k2.mp3"
+  },
+  {
+   "en": "donated",
+   "ko": "기증된",
+   "pos": "동",
+   "base": "donate",
+   "easy": "given for free to help others",
+   "ex": "We donated old computers to a school.",
+   "ex_ko": "오래된 컴퓨터를 학교에 기증했어요.",
+   "cat": "p",
+   "ipa": "/doʊˈneɪtɪd/",
+   "aud": "news/audio/2026-12-05-ent-w3.mp3",
+   "wa": "news/audio/2026-12-05-ent-k3.mp3"
+  },
+  {
+   "en": "tradition",
+   "ko": "전통",
+   "pos": "명",
+   "easy": "something people do every year",
+   "ex": "Eating together is a family tradition.",
+   "ex_ko": "함께 식사하는 건 가족 전통이에요.",
+   "cat": "p",
+   "ipa": "/trəˈdɪʃən/",
+   "aud": "news/audio/2026-12-05-ent-w4.mp3",
+   "wa": "news/audio/2026-12-05-ent-k4.mp3"
+  }
+ ]
+}

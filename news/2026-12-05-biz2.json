@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-05",
+ "kind": "biz",
+ "title": "Apollo and CPP Investments to Buy Capital Power",
+ "title_ko": "아폴로·캐나다연금, 발전회사 캐피털 파워 인수",
+ "paras": [
+  "A big energy deal was announced in Canada. On December 3, Capital Power, a power producer based in Edmonton, agreed to be bought by Apollo Funds and CPP Investments. The all-cash deal values the company at about 14 billion Canadian dollars.",
+  "Shareholders will receive 85 Canadian dollars per share. That is 23% more than the stock's closing price on December 2. The deal still needs approval from regulators and a vote by shareholders, and it is expected to close in the second half of 2027.",
+  "Why do investors want a power company? Demand for electricity is growing fast because of artificial intelligence. Data centers that run AI need huge amounts of power, and the buyers hope Capital Power can grow by supplying them. For any business, a steady energy supply is becoming more valuable."
+ ],
+ "paras_ko": [
+  "캐나다에서 대형 에너지 거래가 발표됐습니다. 12월 3일 에드먼턴에 본사를 둔 발전회사 캐피털 파워가 아폴로 펀드와 캐나다연금투자(CPP Investments)에 인수되는 데 합의했습니다. 전액 현금 거래로 회사 가치는 약 140억 캐나다달러입니다.",
+  "주주들은 주당 85캐나다달러를 받습니다. 12월 2일 종가보다 23% 높은 가격입니다. 거래는 아직 규제 당국의 승인과 주주 투표가 필요하며, 2027년 하반기에 마무리될 예정입니다.",
+  "투자자들은 왜 발전회사를 원할까요? 인공지능 때문에 전력 수요가 빠르게 늘고 있습니다. AI를 돌리는 데이터센터는 엄청난 전력이 필요하고, 인수자들은 캐피털 파워가 이들에게 전기를 공급하며 성장하기를 기대합니다. 어떤 사업이든 안정적인 에너지 공급의 가치가 커지고 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Capital Power",
+   "url": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "CBC",
+   "url": "https://www.cbc.ca/news/canada/edmonton/capital-power-cpp-investments-apollo-9.7446265"
+  },
+  {
+   "name": "IPE Real Assets",
+   "url": "https://realassets.ipe.com/news/apollo-and-cpp-investments-to-acquire-capital-power-for-c14bn/10139661.article"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/apollo-cppib-take-alberta-power-producer-capital-power-private-for-c-14-billion",
+   "published": "2026-12-03"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much will shareholders receive per share?",
+   "opts": [
+    "14 Canadian dollars",
+    "85 Canadian dollars",
+    "23 Canadian dollars"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 주당 85캐나다달러입니다."
+  },
+  {
+   "q": "When is the deal expected to close?",
+   "opts": [
+    "In the second half of 2027",
+    "Next week",
+    "In 2030"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 2027년 하반기입니다."
+  },
+  {
+   "q": "Why is demand for electricity growing fast?",
+   "opts": [
+    "Because of cold weather",
+    "Because of electric cars only",
+    "Because of artificial intelligence"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 인공지능 때문입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "producer",
+   "ko": "생산자, 생산 회사",
+   "pos": "명",
+   "easy": "a company that makes something",
+   "ex": "We buy from a small producer in Busan.",
+   "ex_ko": "부산의 작은 생산 업체에서 사요.",
+   "cat": "m",
+   "ipa": "/prəˈduːsər/",
+   "aud": "news/audio/2026-12-05-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-05-biz2-k0.mp3"
+  },
+  {
+   "en": "values",
+   "ko": "가치를 매기다",
+   "pos": "동",
+   "base": "value",
+   "easy": "says how much something is worth",
+   "ex": "The bank values the building at $5 million.",
+   "ex_ko": "은행은 그 건물 가치를 500만 달러로 매겨요.",
+   "cat": "m",
+   "ipa": "/ˈvæljuːz/",
+   "aud": "news/audio/2026-12-05-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-05-biz2-k1.mp3"
+  },
+  {
+   "en": "approval",
+   "ko": "승인",
+   "pos": "명",
+   "easy": "official permission",
+   "ex": "We need approval from the manager.",
+   "ex_ko": "매니저의 승인이 필요해요.",
+   "cat": "m",
+   "ipa": "/əˈpruːvəl/",
+   "aud": "news/audio/2026-12-05-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-05-biz2-k2.mp3"
+  },
+  {
+   "en": "regulators",
+   "ko": "규제 당국",
+   "pos": "명",
+   "base": "regulator",
+   "easy": "government groups that control an industry",
+   "ex": "The regulators checked the new rules.",
+   "ex_ko": "규제 당국이 새 규칙을 점검했어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛɡjʊˌleɪtərz/",
+   "aud": "news/audio/2026-12-05-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-05-biz2-k3.mp3"
+  },
+  {
+   "en": "supply",
+   "ko": "공급",
+   "pos": "명",
+   "easy": "an amount of something available",
+   "ex": "We need a steady supply of boxes.",
+   "ex_ko": "박스를 안정적으로 공급받아야 해요.",
+   "cat": "t",
+   "ipa": "/səˈplaɪ/",
+   "aud": "news/audio/2026-12-05-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-05-biz2-k4.mp3"
+  }
+ ]
+}
