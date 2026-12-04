@@ -450,7 +450,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v31",APP_DATE="2026-11-19";
+var APP_VER="v32",APP_DATE="2026-11-19";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -479,6 +479,11 @@ function save(){
   pushRemote();
 }
 var C=window.claude&&typeof window.claude.use==="function"?window.claude:null;
+/* 설치형 안드로이드 앱(Capacitor) 안에서 도는지. 앱이면 폰 알림·폰 안 음성 인식·서버 뉴스를 쓴다 */
+var NATIVE=(function(){try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());}catch(x){return false;}})();
+function capP(n){try{return NATIVE&&window.Capacitor.Plugins&&window.Capacitor.Plugins[n]||null;}catch(x){return null;}}
+/* 바깥 주소 열기: 앱에서는 크롬(사용자 로그인 유지), 웹에서는 새 탭 */
+function openExt(u){var B=capP("Browser");if(B){B.open({url:u}).catch(function(){window.open(u,"_blank");});return;}window.open(u,"_blank","noopener");}
 if(C){
   Promise.all([C.use("db"),C.use("user")]).then(function(r){
     var db=r[0],user=r[1];
@@ -705,7 +710,8 @@ function homeHTML(){
   if(C)h+='<div class="notice"><b>말하기 연습은 폰 주소에서</b><p>폰 브라우저에서 아래 주소를 열면 3판에서 바로 말할 수 있습니다. 이 링크와 학습 기록은 따로 저장됩니다.</p><a href="'+PAGES+'" target="_blank" rel="noopener">'+PAGES+'</a></div>';
   h+='<p class="note">'+(syncState==="synced"?"학습 기록이 내 계정에 저장됩니다. 다른 기기에서 열어도 이어집니다.":"학습 기록은 이 폰의 브라우저에 저장됩니다. 브라우저 기록을 지우면 사라지니 가끔 백업해 두세요.")+"</p>";
   h+=backupHTML();
-  h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+'</p>';
+  h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
+  if(NATIVE)h+='<p class="note ver"><a href="#" data-act="appupd">앱 업데이트 확인 (새 버전 받기)</a></p>';
   return h;
 }
 function sessionHTML(){
@@ -1142,7 +1148,10 @@ function webSpeech(){
 if(C){
   C.use("dictation").then(function(d){if(d){CLA=d;wireDict(d);pickDict();if(curRecall())render();}}).catch(function(){});
 }else{
+  if(NATIVE){var LN0=capP("LocalNotifications");if(LN0){try{LN0.addListener("localNotificationActionPerformed",function(e){var g=e&&e.notification&&e.notification.extra&&e.notification.extra.go;if(g==="airl"){view="airl";render();window.scrollTo(0,0);}});}catch(x){}if(S.push&&S.push.on)nlApply();nlExact();}
+    var AP=capP("App");if(AP){try{AP.addListener("resume",function(){if(S.push&&S.push.on)nlApply();});AP.addListener("backButton",function(){if(view!=="home"){var hb=document.querySelector('[data-act="home"],[data-act="quit"]');if(hb)hb.click();else{view="home";render();}}else{AP.minimizeApp();}});}catch(x){}}}
   WEBA=webSpeech();if(WEBA)wireDict(WEBA);
+  if(NATIVE&&!WEBA&&S.engine!=="ai"){S.engine="ai";save();}
   wireDict(AIA);pickDict();
 }
 function feedback(ok,it){
@@ -1190,7 +1199,7 @@ function phoneKind(){var u=navigator.userAgent||"";
   if(/Android/.test(u))return /SamsungBrowser/.test(u)?"samsung":"android";
   return "pc";}
 function installHTML(){
-  if(C||isStandalone()||INS.done)return "";
+  if(C||NATIVE||isStandalone()||INS.done)return "";
   var k=phoneKind(),h='<div class="install"><div class="ihead"><img src="icon-192.png" alt="" width="44" height="44"><div><b>폰 홈 화면에 아이콘 만들기</b><span>다음부터 아이콘을 누르면 앱처럼 바로 열립니다.</span></div></div>';
   if(INS.evt)h+='<button class="cta" data-act="install">홈 화면에 추가</button>';
   else{
@@ -1211,7 +1220,7 @@ function installHTML(){
 if(!C){
   window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();INS.evt=e;if(view==="home")render();});
   window.addEventListener("appinstalled",function(){INS.done=true;INS.evt=null;if(view==="home")render();});
-  if("serviceWorker" in navigator&&/^https:|^http:\/\/localhost/.test(location.href)){try{var hadSW=!!navigator.serviceWorker.controller,swReloaded=false;navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(r){try{r.update();}catch(x){}}).catch(function(){});navigator.serviceWorker.addEventListener("controllerchange",function(){if(hadSW&&!swReloaded&&view==="home"){swReloaded=true;location.reload();}});}catch(x){}}
+  if(!NATIVE&&"serviceWorker" in navigator&&/^https:|^http:\/\/localhost/.test(location.href)){try{var hadSW=!!navigator.serviceWorker.controller,swReloaded=false;navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(r){try{r.update();}catch(x){}}).catch(function(){});navigator.serviceWorker.addEventListener("controllerchange",function(){if(hadSW&&!swReloaded&&view==="home"){swReloaded=true;location.reload();}});}catch(x){}}
 }
 function weekHTML(){
   var t=today(),cells="",sd=0,a=[0,0],b=[0,0];
@@ -1745,7 +1754,7 @@ function mailGo(){
 }
 
 /* ---- H. 오늘의 뉴스 (매일 아침 예약 작업이 news/ 폴더에 올림: 경제 1 + 해외 핫이슈 1, 실제 뉴스를 쉬운 영어로 새로 쓴 글 + 문제 3 + 단어 5 + 음성) ---- */
-var NBASE=(location.protocol==="https:"||location.protocol==="http:")&&!C?"":PAGES;
+var NBASE=(location.protocol==="https:"||location.protocol==="http:")&&!C&&!NATIVE?"":PAGES;
 var NW={idx:null,err:"",cur:null,id:"",loading:false,ans:{},ko:false,playing:false,added:{}};
 var NKIND={biz:"경제",hot:"핫이슈",ent:"스포츠·연예"},NRATES=[0.75,0.9,1,1.2];
 var nwPlayer=null;
@@ -1845,7 +1854,7 @@ function nwAdd(k){
 /* ---- 푸시 알림 (알림 서버: Cloudflare Workers, 1분마다 한국 시간으로 확인해 보냄) ---- */
 var NF_URL="https://bizeng-push.bizeng3min.workers.dev",NF={msg:"",busy:false,perm:(window.Notification&&Notification.permission)||"default"};
 var NF_DAYS=["일","월","화","수","목","금","토"];
-function nfOK(){return !C&&"serviceWorker" in navigator&&"PushManager" in window&&window.Notification&&/^https:|^http:\/\/localhost/.test(location.href);}
+function nfOK(){if(NATIVE)return !!capP("LocalNotifications");return !C&&"serviceWorker" in navigator&&"PushManager" in window&&window.Notification&&/^https:|^http:\/\/localhost/.test(location.href);}
 function nfIOSBrowser(){return /iPhone|iPad|iPod/.test(navigator.userAgent)&&!(window.navigator.standalone||matchMedia("(display-mode: standalone)").matches);}
 function nfState(){if(!S.push)S.push={id:"",on:false,cfg:{times:["08:30","12:30","21:00"],hourly:{on:false,from:9,to:18},days:[0,1,2,3,4,5,6],repeat:{on:true,every:10,max:2},stopWhenDone:true}};if(S.push.cfg.aiTime===undefined)S.push.cfg.aiTime="";return S.push;}
 function nfId(){var P=nfState();if(!P.id){var a=new Uint8Array(18);crypto.getRandomValues(a);P.id=Array.prototype.map.call(a,function(b){return "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_".charAt(b%64);}).join("");save();}return P.id;}
@@ -1857,12 +1866,47 @@ function nfSubscribe(){
       return fetch(NF_URL+"/vapid").then(function(r){return r.json();}).then(function(j){return reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(j.key)});});});
   });
 }
+/* ===== 설치형 앱 알림: 서버 없이 폰이 직접 예약 (앞으로 7일치, 앱을 열 때·공부할 때마다 다시 계산) =====
+ 규칙은 알림 서버(push/worker.js)와 같다: 요일, 알림 시각, 매시간, 다시 알림(알림 뒤에 공부했으면 생략), 세 판 끝낸 날 남은 알림 끄기, AI 복습 알림 */
+function nlPlan(){
+  var P=nfState(),c=P.cfg,now=new Date(),out=[],d0=day(),doneN=(d0.done||[]).filter(function(x){return x;}).length,last=P.lastActive||0;
+  var days=c.days&&c.days.length?c.days:[0,1,2,3,4,5,6];
+  var hm=function(t){var m=/^(\d{1,2}):(\d{2})$/.exec(t||"");return m?(+m[1])*60+(+m[2]):-1;};
+  var slots=[],seen={};(c.times||[]).forEach(function(t){var m=hm(t);if(m>=0&&!seen[m]){seen[m]=1;slots.push({m:m,kind:"time"});}});
+  if(c.hourly&&c.hourly.on)for(var h=+c.hourly.from;h<=+c.hourly.to;h++)if(!seen[h*60]){seen[h*60]=1;slots.push({m:h*60,kind:"hour"});}
+  var rp=c.repeat||{},every=Math.max(5,+rp.every||10),max=Math.min(3,Math.max(1,+rp.max||2));
+  for(var k=0;k<7;k++){
+    var base=new Date(now.getFullYear(),now.getMonth(),now.getDate()+k),today=k===0;
+    if(days.indexOf(base.getDay())<0)continue;
+    var at=function(min){return new Date(base.getFullYear(),base.getMonth(),base.getDate(),0,min);};
+    if(c.aiTime&&hm(c.aiTime)>=0){var a=at(hm(c.aiTime));if(a>now)out.push({id:k*1000+999,title:"3분 영어 · AI 복습",body:"오늘 배운 표현으로 AI와 3분 대화 복습해요",schedule:{at:a,allowWhileIdle:true},smallIcon:"ic_stat_notify",extra:{go:"airl"}});}
+    if(today&&doneN>=3&&c.stopWhenDone!==false)continue;
+    var left=today?3-doneN:3;
+    slots.forEach(function(sl,si){
+      var t0=at(sl.m);
+      if(t0>now)out.push({id:k*1000+si*10,title:"3분 영어",body:left>0?"지금 3분만! 오늘 남은 판 "+left+"개":"복습 한 번 더 해 볼까요? (3분)",schedule:{at:t0,allowWhileIdle:true},smallIcon:"ic_stat_notify",extra:{go:"home"}});
+      if(rp.on&&sl.kind==="time")for(var i=1;i<=max;i++){var ti=at(sl.m+i*every);if(ti<=now)continue;if(today&&last>=t0.getTime())continue;
+        out.push({id:k*1000+si*10+i,title:"3분 영어 · 다시 알림",body:"아직이에요. 지금 3분이면 끝! ("+i+"/"+max+")",schedule:{at:ti,allowWhileIdle:true},smallIcon:"ic_stat_notify",extra:{go:"home"}});}
+    });
+  }
+  return out;
+}
+var nlBusy=null;
+function nlApply(){var L=capP("LocalNotifications");if(!L)return Promise.resolve();
+  nlBusy=(nlBusy||Promise.resolve()).then(function(){return L.getPending();}).then(function(r){var ids=(r&&r.notifications||[]).map(function(n){return {id:n.id};});return ids.length?L.cancel({notifications:ids}):null;})
+    .then(function(){var P=nfState();if(!P.on)return;var list=nlPlan();return list.length?L.schedule({notifications:list}):null;}).catch(function(e){NF.msg="알림 예약 오류: "+((e&&e.message)||e);if(view==="notify")render();});
+  return nlBusy;}
+function nlExact(){var L=capP("LocalNotifications");if(!L||!L.checkExactNotificationSetting)return;L.checkExactNotificationSetting().then(function(r){NF.exact=r&&r.exact_alarm;if(view==="notify")render();}).catch(function(){});}
+
 function nfSave(){
+  if(NATIVE)return nlApply();
   var P=nfState();if(!P.on)return Promise.resolve();
   return nfSubscribe().then(function(sub){var cfg=JSON.parse(JSON.stringify(P.cfg));cfg.on=true;return nfPost("/sub",{id:nfId(),sub:sub.toJSON(),cfg:cfg});});
 }
 function nfOn(){
   if(!nfOK()||NF.busy)return;NF.busy=true;NF.msg="알림 권한을 묻는 중…";render();
+  if(NATIVE){var L=capP("LocalNotifications");L.requestPermissions().then(function(p){NF.busy=false;if(!p||p.display!=="granted"){NF.msg="알림이 허용되지 않았습니다. 폰 설정 → 앱 → 3분 영어 → 알림에서 허용해 주세요.";render();return;}
+      var P=nfState();P.on=true;save();return nlApply().then(function(){NF.msg="알림을 켰습니다. '시험 알림 보내기'로 확인해 보세요.";nlExact();render();});},function(){NF.busy=false;NF.msg="알림 권한을 확인하지 못했습니다.";render();});return;}
   Notification.requestPermission().then(function(p){NF.perm=p;
     if(p!=="granted")throw new Error("perm");
     var P=nfState();P.on=true;save();return nfSave();
@@ -1871,13 +1915,14 @@ function nfOn(){
 }
 function nfOff(){
   var P=nfState();P.on=false;save();NF.msg="알림을 껐습니다.";render();
+  if(NATIVE){nlApply();return;}
   if(P.id)nfPost("/unsub",{id:P.id}).catch(function(){});
   try{navigator.serviceWorker.ready.then(function(reg){return reg.pushManager.getSubscription();}).then(function(s){if(s)s.unsubscribe();});}catch(x){}
 }
 var nfT=0;
 function nfChanged(){save();render();clearTimeout(nfT);var P=nfState();if(!P.on)return;NF.msg="저장 중…";nfT=setTimeout(function(){nfSave().then(function(){NF.msg="저장했습니다.";render();},function(){NF.msg="저장하지 못했습니다. 인터넷 연결을 확인해 주세요.";render();});},600);}
 /* 한 판(또는 추가 연습)을 끝내면 서버에 알려 반복 알림을 멈춘다 */
-function nfPing(){var P=S.push;if(!P||!P.on||!P.id||!nfOK())return;var d=day(),n=(d.done||[]).filter(function(x){return x;}).length;
+function nfPing(){var P=S.push;if(NATIVE){if(P&&P.on){P.lastActive=Date.now();save();nlApply();}return;}if(!P||!P.on||!P.id||!nfOK())return;var d=day(),n=(d.done||[]).filter(function(x){return x;}).length;
   nfPost("/done",{id:P.id,count:n,all:n>=3}).catch(function(){});}
 function nfCardHTML(){
   if(!nfOK())return "";
@@ -1903,7 +1948,8 @@ function notifyHTML(){
   h+="</div>";
   h+='<div class="block"><h2>AI 복습 알림</h2><div class="two"><input id="nfai" type="time" value="'+(c.aiTime||"21:30")+'" step="300" class="code big" style="margin:0"><button class="cta alt" data-act="nfaiset">'+(c.aiTime?"시각 바꾸기":"켜기")+"</button></div>"+(c.aiTime?'<p class="note">매일 '+c.aiTime+'에 "AI 복습 대화" 알림이 옵니다. 누르면 오늘 복습할 표현과 시작 버튼이 나옵니다.</p><button class="ghost small" data-act="nfaioff">AI 복습 알림 끄기</button>':'<p class="note">꺼져 있습니다.</p>')+"</div>";
   h+='<div class="block"><h2>세 판을 다 끝낸 날</h2><div class="chips"><button class="chip" data-act="nfstop" aria-pressed="'+(c.stopWhenDone!==false)+'">남은 알림 끄기</button><button class="chip" data-act="nfstop2" aria-pressed="'+(c.stopWhenDone===false)+'">계속 알림</button></div></div>';
-  h+='<p class="note">알림은 홈 화면에 설치한 앱에서 옵니다. 폰 절전 설정에 따라 조금 늦게 올 수 있습니다. 구글 캘린더의 "3분 영어" 알림과 겹치면 캘린더 쪽을 꺼 주세요.</p>';
+  if(NATIVE&&P.on&&NF.exact&&NF.exact!=="granted")h+='<div class="notice"><b>정시 알림이 꺼져 있습니다</b><p>지금은 폰 절전 때문에 알림이 몇 분 늦게 올 수 있습니다. 정확한 시각에 받으려면 아래 버튼 → "알람 및 리마인더" 허용을 켜 주세요.</p><button class="ghost small" data-act="nfexact">정시 알림 허용하기</button></div>';
+  h+='<p class="note">'+(NATIVE?"알림은 인터넷 없이 폰이 직접 울립니다. 웹 버전(GitHub 주소)에서 알림을 켜 두었다면 두 번 오지 않게 웹 쪽 알림은 꺼 주세요. ":"")+'알림은 홈 화면에 설치한 앱에서 옵니다. 폰 절전 설정에 따라 조금 늦게 올 수 있습니다. 구글 캘린더의 "3분 영어" 알림과 겹치면 캘린더 쪽을 꺼 주세요.</p>';
   return h;
 }
 
@@ -2429,6 +2475,8 @@ function listHTML(){
 }
 
 app.addEventListener("change",function(e){var t=e.target;if(t&&(t.id==="nffrom"||t.id==="nfto")){var hh=nfState().cfg.hourly;hh[t.id==="nffrom"?"from":"to"]=+t.value;if(hh.from>hh.to){var x=hh.from;hh.from=hh.to;hh.to=x;}nfChanged();}});
+/* 설치형 앱: 바깥 링크(뉴스 출처 등)는 크롬으로 연다 */
+if(NATIVE)document.addEventListener("click",function(e){var t=e.target&&e.target.closest&&e.target.closest("a[href]");if(!t)return;var u=t.getAttribute("href")||"";if(/^https?:/i.test(u)){e.preventDefault();openExt(u);}},true);
 app.addEventListener("click",function(e){
   var b=e.target.closest("[data-act]");if(!b||b.disabled)return;
   var a=b.getAttribute("data-act"),st=ses&&ses.st,s=ses&&ses.steps[ses.i];
@@ -2483,7 +2531,7 @@ app.addEventListener("click",function(e){
   else if(a==="rpsend"){RP.input=(document.getElementById("rpin")||{}).value||RP.input;rpSend();}
   else if(a==="rpend"){rpFinish();}
   else if(a==="xai"){if(C){if(CALL.phase!=="end")CALL.phase=CALL.phase==="start"?"start":CALL.phase;view="aireview";}else{AIRL.msg="";view="airl";}render();window.scrollTo(0,0);}
-  else if(a==="airlgo"){var code=rvCode();var go=function(){window.open(CLAUDE_URL,"_blank","noopener");};copyText(code,function(){AIRL.msg="복습 코드를 복사했습니다: "+code;render();go();},function(){AIRL.msg="자동 복사가 안 됩니다. 이 코드를 직접 복사하세요: "+code;render();go();});}
+  else if(a==="airlgo"){var code=rvCode();var go=function(){openExt(CLAUDE_URL);};copyText(code,function(){AIRL.msg="복습 코드를 복사했습니다: "+code;render();go();},function(){AIRL.msg="자동 복사가 안 됩니다. 이 코드를 직접 복사하세요: "+code;render();go();});}
   else if(a==="airlvoice"){var vt=rvVoiceText();copyText(vt,function(){AIRL.msg="시작 글을 복사했습니다. Claude 앱에서 새 대화에 붙여 넣어 보내고 음성 대화 버튼을 누르세요.";render();},function(){AIRL.msg="자동 복사가 안 됩니다.";render();});}
   else if(a==="callstart"){RV.code=(document.getElementById("rvcode")||{}).value||RV.code;callStart();}
   else if(a==="callvoice"){S.callVoice=b.getAttribute("data-v");save();render();if(TTS){try{TTS.speak("Hi Jun! This is Alex. How are you today?",{voice:S.callVoice,language:"en"}).catch(function(){});}catch(x){}}}
@@ -2545,6 +2593,9 @@ app.addEventListener("click",function(e){
   else if(a==="nfopen"){NF.msg="";view="notify";render();window.scrollTo(0,0);}
   else if(a==="nfon"){nfOn();}
   else if(a==="nfoff"){nfOff();}
+  else if(a==="nftest"&&NATIVE){var P1=nfState();if(!P1.on)return;var L1=capP("LocalNotifications");L1.schedule({notifications:[{id:99999,title:"3분 영어 · 시험 알림",body:"알림이 잘 옵니다!",schedule:{at:new Date(Date.now()+5000),allowWhileIdle:true},smallIcon:"ic_stat_notify",extra:{go:"home"}}]}).then(function(){NF.msg="5초 뒤 시험 알림이 옵니다. 앱을 닫거나 화면을 꺼 두고 확인해 보세요.";render();},function(e){NF.msg="시험 알림 실패: "+((e&&e.message)||e);render();});}
+  else if(a==="appupd"){e&&e.preventDefault&&e.preventDefault();openExt("https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest");}
+  else if(a==="nfexact"){var L2=capP("LocalNotifications");if(L2&&L2.changeExactNotificationSetting)L2.changeExactNotificationSetting().then(nlExact,nlExact);}
   else if(a==="nftest"){var P0=nfState();if(!P0.on)return;NF.msg="시험 알림을 보내는 중…";render();nfSave().then(function(){return nfPost("/test",{id:P0.id});}).then(function(j){NF.msg=j.ok?"보냈습니다. 몇 초 안에 알림이 오는지 확인해 주세요.":"알림 서버가 보내기에 실패했습니다(코드 "+j.status+"). '알림 다시 연결'을 눌러 주세요.";render();},function(){NF.msg="알림 서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.";render();});}
   else if(a==="nfadd"){var tv=(document.getElementById("nftime")||{}).value||"";var c0=nfState().cfg;if(/^\d{2}:\d{2}$/.test(tv)&&c0.times.indexOf(tv)<0&&c0.times.length<12){c0.times.push(tv);c0.times.sort();nfChanged();}}
   else if(a==="nfdel"){nfState().cfg.times.splice(+b.getAttribute("data-i"),1);nfChanged();}

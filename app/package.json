@@ -1,0 +1,19 @@
+{
+  "name": "bizeng3min-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "3분 비즈니스 영어 안드로이드 앱 (Capacitor)",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/app": "^9.0.0",
+    "@capacitor/browser": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

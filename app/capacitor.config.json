@@ -1,0 +1,9 @@
+{
+  "appId": "com.bizeng3min.app",
+  "appName": "3분 영어",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_notify", "iconColor": "#4F7CFF" }
+  }
+}
