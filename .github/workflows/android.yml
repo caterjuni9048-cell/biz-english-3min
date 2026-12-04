@@ -35,10 +35,12 @@ jobs:
       - name: Android SDK platform
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" > /dev/null || true
       - name: Check signing password
+        id: key
         env:
           PW: ${{ secrets.APP_SIGN_PASSWORD }}
         run: |
-          if [ -z "$PW" ]; then echo "::error::APP_SIGN_PASSWORD 비밀값이 없습니다. 저장소 Settings → Secrets and variables → Actions 에서 추가하세요."; exit 1; fi
+          if [ -z "$PW" ]; then echo "::warning::APP_SIGN_PASSWORD 비밀값이 없어 시험 빌드만 합니다(설치 파일은 올리지 않음)."; echo "ok=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "ok=yes" >> "$GITHUB_OUTPUT"
           printf '%s' "$PW" > "$RUNNER_TEMP/pw"
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in app/release-key.enc -out "$RUNNER_TEMP/release.jks" -pass file:"$RUNNER_TEMP/pw"
       - name: Build web files for app
@@ -48,7 +50,17 @@ jobs:
         run: |
           npm ci
           npx cap sync android
+      - name: Test build (no signing key)
+        if: steps.key.outputs.ok != 'yes'
+        working-directory: app/android
+        env:
+          APP_VERSION_CODE: ${{ github.run_number }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug
+          ls -la app/build/outputs/apk/debug/
       - name: Build signed APK
+        if: steps.key.outputs.ok == 'yes'
         working-directory: app/android
         env:
           APP_VERSION_CODE: ${{ github.run_number }}
@@ -60,6 +72,7 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
       - name: Publish release
+        if: steps.key.outputs.ok == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
