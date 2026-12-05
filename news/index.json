@@ -481,5 +481,33 @@
 "kind": "ent",
 "title": "The Rockefeller Center Christmas Tree Is Lit",
 "title_ko": "록펠러센터 크리스마스트리 점등"
+},
+{
+"id": "2026-12-06",
+"date": "2026-12-06",
+"kind": "biz",
+"title": "Container Rates Rise 7% as Asia-Europe Prices Jump",
+"title_ko": "컨테이너 운임 7% 상승, 아시아–유럽 노선 급등"
+},
+{
+"id": "2026-12-06-biz2",
+"date": "2026-12-06",
+"kind": "biz",
+"title": "Tesla Shareholders Back the Board at Annual Meeting",
+"title_ko": "테슬라 주주총회, 이사회 안건 모두 통과"
+},
+{
+"id": "2026-12-06-hot",
+"date": "2026-12-06",
+"kind": "hot",
+"title": "Google's Pillowfort Lets You Build Games with AI",
+"title_ko": "구글 '필로우포트', AI로 게임 만들기"
+},
+{
+"id": "2026-12-06-ent",
+"date": "2026-12-06",
+"kind": "ent",
+"title": "YouTube Will Pay $415 Million for the Oscars",
+"title_ko": "유튜브, 오스카 중계에 4억 1,500만 달러"
 }
 ]

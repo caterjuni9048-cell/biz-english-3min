@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-06",
+ "kind": "hot",
+ "title": "Google's Pillowfort Lets You Build Games with AI",
+ "title_ko": "구글 '필로우포트', AI로 게임 만들기",
+ "paras": [
+  "Making a video game usually takes special skills, but Google wants to make it easier. On December 3, Google Labs launched Pillowfort, a free experimental tool that uses its Gemini 4 AI models to help people build 2D and 3D games.",
+  "Users can start by describing a game in words, uploading their own drawings, or remixing a game someone else made. To make changes, they can pause the game and draw or write notes right on the screen, and the AI updates the game.",
+  "Finished games can be shared with a link. Google made the tool together with partners such as the studio ustwo and says it will not use the data people upload to train its models. Because it is experimental, some games may not work perfectly. Would you try making your own game?"
+ ],
+ "paras_ko": [
+  "비디오 게임을 만들려면 보통 특별한 기술이 필요하지만, 구글은 이를 쉽게 만들고 싶어 합니다. 12월 3일 구글 랩스는 제미나이 4 AI 모델로 2D·3D 게임 제작을 돕는 무료 실험 도구 '필로우포트'를 출시했습니다.",
+  "사용자는 말로 게임을 설명하거나, 직접 그린 그림을 올리거나, 다른 사람이 만든 게임을 바꿔 만드는 것으로 시작할 수 있습니다. 수정하고 싶으면 게임을 멈추고 화면에 직접 그리거나 메모를 남기면 AI가 게임을 고쳐 줍니다.",
+  "완성한 게임은 링크로 공유할 수 있습니다. 구글은 스튜디오 유스투 같은 협력사와 함께 이 도구를 만들었고, 사람들이 올린 자료를 모델 학습에 쓰지 않겠다고 밝혔습니다. 실험 단계라 일부 게임은 완벽하게 작동하지 않을 수 있습니다. 직접 게임을 만들어 보시겠어요?"
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "Google Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+   "name": "Game Developer",
+   "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What does Pillowfort help people do?",
+   "opts": [
+    "Build games with AI",
+    "Book flights",
+    "Write emails"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: AI로 게임 제작을 돕습니다."
+  },
+  {
+   "q": "How can users make changes to a game?",
+   "opts": [
+    "By calling Google",
+    "By paying a fee",
+    "By pausing it and drawing or writing notes on the screen"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 게임을 멈추고 화면에 그리거나 메모합니다."
+  },
+  {
+   "q": "What does Google say about uploaded data?",
+   "opts": [
+    "It will sell it",
+    "It will not use it to train its models",
+    "It will delete games after one day"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 모델 학습에 쓰지 않겠다고 했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "experimental",
+   "ko": "실험적인",
+   "pos": "형",
+   "easy": "new and still being tested",
+   "ex": "This is an experimental service.",
+   "ex_ko": "이건 실험적인 서비스예요.",
+   "cat": "t",
+   "ipa": "/ɛkˌspɛrɪˈmɛntəl/",
+   "aud": "news/audio/2026-12-06-hot-w0.mp3",
+   "wa": "news/audio/2026-12-06-hot-k0.mp3"
+  },
+  {
+   "en": "describing",
+   "ko": "설명하는 것",
+   "pos": "동",
+   "base": "describe",
+   "easy": "telling what something is like",
+   "ex": "He is describing the problem to the supplier.",
+   "ex_ko": "그는 공급업체에 문제를 설명하고 있어요.",
+   "cat": "p",
+   "ipa": "/dɪsˈkraɪbɪŋ/",
+   "aud": "news/audio/2026-12-06-hot-w1.mp3",
+   "wa": "news/audio/2026-12-06-hot-k1.mp3"
+  },
+  {
+   "en": "uploading",
+   "ko": "올리는 것",
+   "pos": "동",
+   "base": "upload",
+   "easy": "sending files to the internet",
+   "ex": "I am uploading the photos now.",
+   "ex_ko": "지금 사진을 올리고 있어요.",
+   "cat": "t",
+   "ipa": "/ˈʌploʊdɪŋ/",
+   "aud": "news/audio/2026-12-06-hot-w2.mp3",
+   "wa": "news/audio/2026-12-06-hot-k2.mp3"
+  },
+  {
+   "en": "shared",
+   "ko": "공유된",
+   "pos": "동",
+   "base": "share",
+   "easy": "given to others to see or use",
+   "ex": "The file was shared with the team.",
+   "ex_ko": "파일이 팀에 공유됐어요.",
+   "cat": "t",
+   "ipa": "/ʃɛrd/",
+   "aud": "news/audio/2026-12-06-hot-w3.mp3",
+   "wa": "news/audio/2026-12-06-hot-k3.mp3"
+  },
+  {
+   "en": "perfectly",
+   "ko": "완벽하게",
+   "pos": "부",
+   "easy": "with no problems at all",
+   "ex": "The new system works perfectly.",
+   "ex_ko": "새 시스템이 완벽하게 작동해요.",
+   "cat": "p",
+   "ipa": "/ˈpɜːrfɛktli/",
+   "aud": "news/audio/2026-12-06-hot-w4.mp3",
+   "wa": "news/audio/2026-12-06-hot-k4.mp3"
+  }
+ ]
+}

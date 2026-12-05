@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-06",
+ "kind": "ent",
+ "title": "YouTube Will Pay $415 Million for the Oscars",
+ "title_ko": "유튜브, 오스카 중계에 4억 1,500만 달러",
+ "paras": [
+  "We now know how much YouTube is paying for Hollywood's biggest night. The film Academy's latest financial filings show that YouTube will pay $415 million for the rights to show the Oscars from 2029 to 2033.",
+  "That is about $83 million a year on average. It is much less than what ABC, the current broadcaster, pays. ABC is set to pay about $149 million for the 2028 ceremony.",
+  "The deal itself was announced last year, but the price was not public until now. The move shows how more big events are moving from traditional TV to online streaming. Many younger viewers already watch award shows and clips on their phones. It is a good topic for small talk: \"Do you watch the Oscars?\""
+ ],
+ "paras_ko": [
+  "할리우드 최대의 밤에 유튜브가 얼마를 내는지 이제 알게 됐습니다. 미국 영화아카데미의 최신 재무 자료에 따르면, 유튜브는 2029년부터 2033년까지 오스카 시상식을 중계하는 권리로 4억 1,500만 달러를 냅니다.",
+  "한 해 평균 약 8,300만 달러입니다. 현재 중계사인 ABC가 내는 금액보다 훨씬 적습니다. ABC는 2028년 시상식에 약 1억 4,900만 달러를 낼 예정입니다.",
+  "계약 자체는 작년에 발표됐지만, 가격은 이번에 처음 공개됐습니다. 이번 일은 큰 행사들이 기존 TV에서 온라인 스트리밍으로 옮겨 가고 있음을 보여 줍니다. 많은 젊은 시청자는 이미 휴대폰으로 시상식과 짧은 영상을 봅니다. 가벼운 대화 주제로 좋습니다. \"오스카 보세요?\""
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+   "published": "2026-12-03"
+  },
+  {
+   "name": "Variety",
+   "url": "https://variety.com/2026/tv/news/youtube-oscars-deal-pay-415-million-1236964761/"
+  },
+  {
+   "name": "Deadline",
+   "url": "https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much will YouTube pay for the Oscars rights?",
+   "opts": [
+    "$149 million",
+    "$83 million",
+    "$415 million"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 4억 1,500만 달러입니다."
+  },
+  {
+   "q": "Which years does the deal cover?",
+   "opts": [
+    "2029 to 2033",
+    "2026 to 2028",
+    "Only 2027"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 2029년부터 2033년까지입니다."
+  },
+  {
+   "q": "Who is the current broadcaster of the Oscars?",
+   "opts": [
+    "Netflix",
+    "ABC",
+    "YouTube"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 현재 중계사는 ABC입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "rights",
+   "ko": "권리",
+   "pos": "명",
+   "base": "right",
+   "easy": "official permission to do something",
+   "ex": "They bought the rights to sell the product in Korea.",
+   "ex_ko": "한국 판매 권리를 샀어요.",
+   "cat": "m",
+   "ipa": "/raɪts/",
+   "aud": "news/audio/2026-12-06-ent-w0.mp3",
+   "wa": "news/audio/2026-12-06-ent-k0.mp3"
+  },
+  {
+   "en": "average",
+   "ko": "평균",
+   "pos": "명",
+   "easy": "the usual or middle amount",
+   "ex": "We ship 200 boxes a day on average.",
+   "ex_ko": "하루 평균 200박스를 보내요.",
+   "cat": "m",
+   "ipa": "/ˈævrɪdʒ/",
+   "aud": "news/audio/2026-12-06-ent-w1.mp3",
+   "wa": "news/audio/2026-12-06-ent-k1.mp3"
+  },
+  {
+   "en": "ceremony",
+   "ko": "시상식, 행사",
+   "pos": "명",
+   "easy": "a formal event",
+   "ex": "The award ceremony starts at 7 p.m.",
+   "ex_ko": "시상식은 저녁 7시에 시작해요.",
+   "cat": "p",
+   "ipa": "/ˈsɛrɪməni/",
+   "aud": "news/audio/2026-12-06-ent-w2.mp3",
+   "wa": "news/audio/2026-12-06-ent-k2.mp3"
+  },
+  {
+   "en": "traditional",
+   "ko": "전통적인, 기존의",
+   "pos": "형",
+   "easy": "the old usual way",
+   "ex": "We still use traditional paper invoices.",
+   "ex_ko": "아직 기존 종이 송장을 써요.",
+   "cat": "p",
+   "ipa": "/trəˈdɪʃənəl/",
+   "aud": "news/audio/2026-12-06-ent-w3.mp3",
+   "wa": "news/audio/2026-12-06-ent-k3.mp3"
+  },
+  {
+   "en": "viewers",
+   "ko": "시청자",
+   "pos": "명",
+   "base": "viewer",
+   "easy": "people who watch TV or videos",
+   "ex": "The show had millions of viewers.",
+   "ex_ko": "그 프로그램은 시청자가 수백만 명이었어요.",
+   "cat": "p",
+   "ipa": "/ˈvjuːərz/",
+   "aud": "news/audio/2026-12-06-ent-w4.mp3",
+   "wa": "news/audio/2026-12-06-ent-k4.mp3"
+  }
+ ]
+}

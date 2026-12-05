@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-06",
+ "kind": "biz",
+ "title": "Container Rates Rise 7% as Asia-Europe Prices Jump",
+ "title_ko": "컨테이너 운임 7% 상승, 아시아–유럽 노선 급등",
+ "paras": [
+  "Shipping costs went up again this week. Drewry's World Container Index rose 7% to $4,308 per 40-foot container. This ended five weeks in a row of falling rates.",
+  "The biggest increases were on routes from Asia to Europe. The rate from Shanghai to Genoa in Italy climbed 16% to $5,577, and Shanghai to Rotterdam rose 15% to $3,994. Stronger demand on these routes pushed prices higher. Exporters shipping to Europe may see higher costs soon.",
+  "Routes to the United States were mixed. The rate from Shanghai to Los Angeles went up 4% to $6,696, but Shanghai to New York fell 3% to $7,405. Drewry expects transpacific rates to fall further next week. For importers, it is a good time to compare quotes from several forwarders before booking space."
+ ],
+ "paras_ko": [
+  "이번 주 해상 운임이 다시 올랐습니다. 드루리 세계 컨테이너 지수는 40피트 컨테이너당 4,308달러로 7% 올랐습니다. 5주 연속 하락이 멈췄습니다.",
+  "가장 크게 오른 곳은 아시아에서 유럽으로 가는 노선이었습니다. 상하이–이탈리아 제노바 운임은 16% 올라 5,577달러, 상하이–로테르담은 15% 올라 3,994달러였습니다. 이 노선들의 수요가 강해지며 가격이 올랐습니다. 유럽으로 수출하는 업체는 곧 비용이 오를 수 있습니다.",
+  "미국행 노선은 엇갈렸습니다. 상하이–로스앤젤레스는 4% 올라 6,696달러였지만, 상하이–뉴욕은 3% 내려 7,405달러였습니다. 드루리는 다음 주 태평양 노선 운임이 더 내려갈 것으로 예상합니다. 수입업체라면 선적 공간을 예약하기 전에 여러 포워더의 견적을 비교하기 좋은 때입니다."
+ ],
+ "sources": [
+  {
+   "name": "Breakbulk News",
+   "url": "https://breakbulk.news/global-container-rates-jump-7-as-european-trades-surge-and-us-east-coast-prices-retreat/"
+  },
+  {
+   "name": "Interior Daily",
+   "url": "https://www.interiordaily.com/article/9899499/global-container-freight-rates-surge-7-as-asia-europe-shipping-costs-climb/"
+  },
+  {
+   "name": "WiseVoter",
+   "url": "https://wisevoter.com/world/2026/12/04/container-freight-rates-rise-asia-europe-demand",
+   "published": "2026-12-04"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did the World Container Index rise?",
+   "opts": [
+    "16%",
+    "7%",
+    "3%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 7% 올랐습니다."
+  },
+  {
+   "q": "Which route had the biggest increase?",
+   "opts": [
+    "Shanghai to Genoa",
+    "Shanghai to New York",
+    "Shanghai to Los Angeles"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 상하이–제노바가 16% 올랐습니다."
+  },
+  {
+   "q": "What does Drewry expect for transpacific rates next week?",
+   "opts": [
+    "A big jump",
+    "No change",
+    "Further falls"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 더 내려갈 것으로 예상합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "container",
+   "ko": "컨테이너",
+   "pos": "명",
+   "easy": "a large metal box for shipping goods",
+   "ex": "We need one 40-foot container.",
+   "ex_ko": "40피트 컨테이너 하나가 필요해요.",
+   "cat": "t",
+   "ipa": "/kənˈteɪnər/",
+   "aud": "news/audio/2026-12-06-w0.mp3",
+   "wa": "news/audio/2026-12-06-k0.mp3"
+  },
+  {
+   "en": "increases",
+   "ko": "증가, 인상",
+   "pos": "명",
+   "base": "increase",
+   "easy": "times when something goes up",
+   "ex": "Price increases hurt small importers.",
+   "ex_ko": "가격 인상은 작은 수입업체에 타격이에요.",
+   "cat": "m",
+   "ipa": "/ˈɪŋkriːsɪz/",
+   "aud": "news/audio/2026-12-06-w1.mp3",
+   "wa": "news/audio/2026-12-06-k1.mp3"
+  },
+  {
+   "en": "mixed",
+   "ko": "엇갈린",
+   "pos": "형",
+   "easy": "partly good and partly bad",
+   "ex": "Sales results were mixed this month.",
+   "ex_ko": "이번 달 매출 결과는 엇갈렸어요.",
+   "cat": "m",
+   "ipa": "/mɪkst/",
+   "aud": "news/audio/2026-12-06-w2.mp3",
+   "wa": "news/audio/2026-12-06-k2.mp3"
+  },
+  {
+   "en": "quotes",
+   "ko": "견적",
+   "pos": "명",
+   "base": "quote",
+   "easy": "prices a company offers for a job",
+   "ex": "Please send me two quotes by Monday.",
+   "ex_ko": "월요일까지 견적 두 개 보내 주세요.",
+   "cat": "t",
+   "ipa": "/kwoʊts/",
+   "aud": "news/audio/2026-12-06-w3.mp3",
+   "wa": "news/audio/2026-12-06-k3.mp3"
+  },
+  {
+   "en": "booking",
+   "ko": "예약하는 것",
+   "pos": "동",
+   "base": "book",
+   "easy": "reserving something in advance",
+   "ex": "We are booking space on the next ship.",
+   "ex_ko": "다음 배의 선적 공간을 예약하고 있어요.",
+   "cat": "t",
+   "ipa": "/ˈbʊkɪŋ/",
+   "aud": "news/audio/2026-12-06-w4.mp3",
+   "wa": "news/audio/2026-12-06-k4.mp3"
+  }
+ ]
+}

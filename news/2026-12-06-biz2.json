@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-06",
+ "kind": "biz",
+ "title": "Tesla Shareholders Back the Board at Annual Meeting",
+ "title_ko": "테슬라 주주총회, 이사회 안건 모두 통과",
+ "paras": [
+  "Tesla held its annual shareholder meeting on December 3 at its Gigafactory in Austin, Texas. Shareholders voted on three items, and all of them passed.",
+  "They re-elected three board members: Elon Musk, Robyn Denholm and JB Straubel. In a vote that does not bind the company, they also supported the pay for top executives in 2025. They approved PwC as the company's outside auditor as well.",
+  "Many investors had hoped to hear about a possible merger between Tesla and SpaceX, another company led by Musk. However, the company did not discuss the topic at the meeting. Annual meetings are a chance for owners to vote and ask questions, so it is useful to know these words when you read company news."
+ ],
+ "paras_ko": [
+  "테슬라는 12월 3일 텍사스주 오스틴의 기가팩토리에서 연례 주주총회를 열었습니다. 주주들은 세 가지 안건에 투표했고, 모두 통과됐습니다.",
+  "주주들은 일론 머스크, 로빈 덴홈, JB 스트로벨 세 명의 이사를 재선임했습니다. 회사를 구속하지 않는 권고 투표에서 2025년 경영진 보수도 지지했습니다. 또 PwC를 외부 감사인으로 승인했습니다.",
+  "많은 투자자가 머스크가 이끄는 또 다른 회사 스페이스X와 테슬라의 합병 가능성에 대해 듣기를 바랐습니다. 하지만 회사는 주총에서 이 주제를 다루지 않았습니다. 주주총회는 주주가 투표하고 질문하는 자리이므로, 기업 뉴스를 읽을 때 이런 단어를 알아 두면 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "Investing.com",
+   "url": "https://in.investing.com/news/stock-market-news/tesla-shareholders-approve-directors-executive-pay-and-auditor-at-annual-meeting-93CH-5740166"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+  },
+  {
+   "name": "Longbridge",
+   "url": "https://longbridge.com/en/news/307686340"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where was the meeting held?",
+   "opts": [
+    "In New York",
+    "In Austin, Texas",
+    "In California"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 텍사스주 오스틴의 기가팩토리입니다."
+  },
+  {
+   "q": "Which company was approved as the outside auditor?",
+   "opts": [
+    "SpaceX",
+    "Robyn Denholm",
+    "PwC"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: PwC를 외부 감사인으로 승인했습니다."
+  },
+  {
+   "q": "What did many investors hope to hear about?",
+   "opts": [
+    "A possible merger with SpaceX",
+    "A new factory in Korea",
+    "A lower car price"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 스페이스X와의 합병 가능성입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "shareholder",
+   "ko": "주주",
+   "pos": "명",
+   "easy": "a person who owns part of a company",
+   "ex": "Every shareholder can vote.",
+   "ex_ko": "모든 주주가 투표할 수 있어요.",
+   "cat": "m",
+   "ipa": "/ˈʃɛrhoʊldər/",
+   "aud": "news/audio/2026-12-06-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-06-biz2-k0.mp3"
+  },
+  {
+   "en": "re-elected",
+   "ko": "재선임했다",
+   "pos": "동",
+   "base": "re-elect",
+   "easy": "chose again for the same job",
+   "ex": "The members re-elected the same leader.",
+   "ex_ko": "회원들이 같은 대표를 다시 뽑았어요.",
+   "cat": "m",
+   "ipa": "/ˌriːɪˈlɛktɪd/",
+   "aud": "news/audio/2026-12-06-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-06-biz2-k1.mp3"
+  },
+  {
+   "en": "executives",
+   "ko": "경영진, 임원",
+   "pos": "명",
+   "base": "executive",
+   "easy": "top managers of a company",
+   "ex": "The executives met our team yesterday.",
+   "ex_ko": "임원들이 어제 우리 팀을 만났어요.",
+   "cat": "m",
+   "ipa": "/ɛɡˈzɛkjuːˌtɪvz/",
+   "aud": "news/audio/2026-12-06-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-06-biz2-k2.mp3"
+  },
+  {
+   "en": "auditor",
+   "ko": "감사인",
+   "pos": "명",
+   "easy": "a person or firm that checks accounts",
+   "ex": "The auditor checked our invoices.",
+   "ex_ko": "감사인이 우리 송장을 확인했어요.",
+   "cat": "m",
+   "ipa": "/ˈɔːdɪtər/",
+   "aud": "news/audio/2026-12-06-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-06-biz2-k3.mp3"
+  },
+  {
+   "en": "merger",
+   "ko": "합병",
+   "pos": "명",
+   "easy": "two companies joining into one",
+   "ex": "The merger will finish next year.",
+   "ex_ko": "합병은 내년에 마무리돼요.",
+   "cat": "m",
+   "ipa": "/ˈmɜːrdʒər/",
+   "aud": "news/audio/2026-12-06-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-06-biz2-k4.mp3"
+  }
+ ]
+}
