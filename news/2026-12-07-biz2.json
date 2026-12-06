@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-07",
+ "kind": "biz",
+ "title": "Adani Ports Gets Approval to Buy a Terminal Near Mumbai",
+ "title_ko": "아다니 항만, 뭄바이 인근 터미널 인수 승인",
+ "paras": [
+  "India's largest private port operator is growing again. On December 6, Adani Ports said a national company law tribunal had approved its plan to take over Karanja Terminal & Logistics, a terminal near Mumbai.",
+  "The terminal is in Raigad district in Maharashtra, close to the busy Nhava Sheva port area. It can handle about 5 million tonnes of cargo a year. Its previous owner went bankrupt, so the deal was made through an insolvency process. The total price is about 6.8 billion rupees.",
+  "Adani plans to invest more than 20 billion rupees over ten years to double the terminal's capacity to about 10 million tonnes. For shippers who use western Indian ports, more capacity near Mumbai could mean more choices and shorter waiting times in the future."
+ ],
+ "paras_ko": [
+  "인도 최대 민간 항만 운영사가 또 몸집을 키우고 있습니다. 12월 6일 아다니 항만은 국가회사법재판소가 뭄바이 인근 '카란자 터미널 & 로지스틱스' 인수 계획을 승인했다고 밝혔습니다.",
+  "이 터미널은 마하라슈트라주 라이가드 지역에 있으며, 붐비는 나바셰바 항만 지역과 가깝습니다. 연간 약 500만 톤의 화물을 처리할 수 있습니다. 이전 소유주가 파산해 이번 거래는 회생 절차를 통해 이뤄졌습니다. 총 인수 가격은 약 68억 루피입니다.",
+  "아다니는 10년 동안 200억 루피 이상을 투자해 터미널 처리 능력을 약 1,000만 톤으로 두 배 늘릴 계획입니다. 인도 서부 항만을 이용하는 화주에게는 뭄바이 인근 처리 능력이 늘면 앞으로 선택지가 많아지고 대기 시간이 짧아질 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "gCaptain (Bloomberg)",
+   "url": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/"
+  },
+  {
+   "name": "Splash247",
+   "url": "https://splash247.com/adani-wins-approval-for-karanja-port-takeover"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/adani-ports-acquires-karanja-terminal-for-682-crore-after-nclt-approval-126120600528_1.html",
+   "published": "2026-12-06"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where is the Karanja terminal?",
+   "opts": [
+    "Near Mumbai, in Maharashtra",
+    "In southern China",
+    "Near Delhi"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 마하라슈트라주 라이가드, 뭄바이 인근입니다."
+  },
+  {
+   "q": "How much cargo can the terminal handle now each year?",
+   "opts": [
+    "About 10 million tonnes",
+    "About 5 million tonnes",
+    "About 68 million tonnes"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 연간 약 500만 톤입니다."
+  },
+  {
+   "q": "What does Adani plan to do with the terminal?",
+   "opts": [
+    "Close it",
+    "Sell it again",
+    "Double its capacity"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 처리 능력을 두 배로 늘릴 계획입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "operator",
+   "ko": "운영사",
+   "pos": "명",
+   "easy": "a company that runs a business or service",
+   "ex": "The port operator added new cranes.",
+   "ex_ko": "항만 운영사가 새 크레인을 들였어요.",
+   "cat": "t",
+   "ipa": "/ˈɑːpəˌreɪtər/",
+   "aud": "news/audio/2026-12-07-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-07-biz2-k0.mp3"
+  },
+  {
+   "en": "terminal",
+   "ko": "터미널, 부두",
+   "pos": "명",
+   "easy": "a place where ships load and unload",
+   "ex": "Our container arrived at the terminal.",
+   "ex_ko": "우리 컨테이너가 터미널에 도착했어요.",
+   "cat": "t",
+   "ipa": "/ˈtɜːrmɪnəl/",
+   "aud": "news/audio/2026-12-07-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-07-biz2-k1.mp3"
+  },
+  {
+   "en": "cargo",
+   "ko": "화물",
+   "pos": "명",
+   "easy": "goods carried by ship, plane or truck",
+   "ex": "The cargo will leave on Friday.",
+   "ex_ko": "화물은 금요일에 출발해요.",
+   "cat": "t",
+   "ipa": "/ˈkɑːrɡoʊ/",
+   "aud": "news/audio/2026-12-07-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-07-biz2-k2.mp3"
+  },
+  {
+   "en": "bankrupt",
+   "ko": "파산한",
+   "pos": "형",
+   "easy": "not able to pay debts",
+   "ex": "The supplier went bankrupt last year.",
+   "ex_ko": "그 공급업체는 작년에 파산했어요.",
+   "cat": "m",
+   "ipa": "/ˈbæŋkrʌpt/",
+   "aud": "news/audio/2026-12-07-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-07-biz2-k3.mp3"
+  },
+  {
+   "en": "capacity",
+   "ko": "처리 능력, 용량",
+   "pos": "명",
+   "easy": "the amount something can hold or do",
+   "ex": "The warehouse is at full capacity.",
+   "ex_ko": "창고가 꽉 찼어요.",
+   "cat": "t",
+   "ipa": "/kəˈpæsɪti/",
+   "aud": "news/audio/2026-12-07-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-07-biz2-k4.mp3"
+  }
+ ]
+}

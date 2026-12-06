@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-07",
+ "kind": "hot",
+ "title": "'Sunrise on the Reaping' Passes $500 Million Worldwide",
+ "title_ko": "'선라이즈 온 더 리핑', 전 세계 흥행 5억 달러 돌파",
+ "paras": [
+  "The new Hunger Games movie is still the top film in North America. The Hunger Games: Sunrise on the Reaping earned about $22 million in US and Canadian theaters from December 4 to 6, and stayed at number one.",
+  "It was a slow weekend after the Thanksgiving holiday. The film's earnings dropped about 61% from the week before, but its worldwide total has now passed $500 million. The comedy Focker In-Law came in second place.",
+  "Violent Night 2, a new holiday action movie, opened in third place with a weak start. Many people are busy with shopping and parties in December, but big films often come out later in the month for the holidays. Have you been to the cinema recently?"
+ ],
+ "paras_ko": [
+  "새 헝거게임 영화가 여전히 북미 1위입니다. '헝거게임: 선라이즈 온 더 리핑'은 12월 4~6일 미국과 캐나다 극장에서 약 2,200만 달러를 벌며 1위를 지켰습니다.",
+  "추수감사절 연휴 뒤라 조용한 주말이었습니다. 이 영화의 수입은 지난주보다 약 61% 줄었지만, 전 세계 누적 흥행은 이제 5억 달러를 넘었습니다. 코미디 '포커 인로'가 2위를 차지했습니다.",
+  "새 연말 액션 영화 '바이올런트 나이트 2'는 3위로 약하게 출발했습니다. 12월에는 많은 사람이 쇼핑과 모임으로 바쁘지만, 큰 영화들은 연휴에 맞춰 이달 후반에 개봉하는 경우가 많습니다. 최근에 영화관 가 보셨어요?"
+ ],
+ "sources": [
+  {
+   "name": "Awards Radar",
+   "url": "https://awardsradar.com/2026/12/06/box-office-report-december-6/",
+   "published": "2026-12-06"
+  },
+  {
+   "name": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-sunrise-on-the-reaping-sings-focker-in-law-1237241911/"
+  },
+  {
+   "name": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which film was number one at the North American box office?",
+   "opts": [
+    "Focker In-Law",
+    "Violent Night 2",
+    "The Hunger Games: Sunrise on the Reaping"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 헝거게임 신작이 1위였습니다."
+  },
+  {
+   "q": "How much has the film earned worldwide?",
+   "opts": [
+    "More than $500 million",
+    "About $22 million",
+    "About $61 million"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 전 세계 5억 달러를 넘었습니다."
+  },
+  {
+   "q": "How did Violent Night 2 start?",
+   "opts": [
+    "At number one",
+    "In third place with a weak start",
+    "It did not open"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 3위로 약하게 출발했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "earned",
+   "ko": "벌었다",
+   "pos": "동",
+   "base": "earn",
+   "easy": "got money from work or sales",
+   "ex": "Our shop earned more this month.",
+   "ex_ko": "우리 가게가 이번 달 더 벌었어요.",
+   "cat": "m",
+   "ipa": "/ɜːrnd/",
+   "aud": "news/audio/2026-12-07-hot-w0.mp3",
+   "wa": "news/audio/2026-12-07-hot-k0.mp3"
+  },
+  {
+   "en": "theaters",
+   "ko": "극장",
+   "pos": "명",
+   "base": "theater",
+   "easy": "places where people watch movies",
+   "ex": "The movie is in theaters now.",
+   "ex_ko": "그 영화는 지금 극장에서 상영 중이에요.",
+   "cat": "p",
+   "ipa": "/ˈθiətərz/",
+   "aud": "news/audio/2026-12-07-hot-w1.mp3",
+   "wa": "news/audio/2026-12-07-hot-k1.mp3"
+  },
+  {
+   "en": "dropped",
+   "ko": "떨어졌다",
+   "pos": "동",
+   "base": "drop",
+   "easy": "went down",
+   "ex": "Orders dropped after the holiday.",
+   "ex_ko": "연휴 뒤 주문이 줄었어요.",
+   "cat": "m",
+   "ipa": "/drɑːpt/",
+   "aud": "news/audio/2026-12-07-hot-w2.mp3",
+   "wa": "news/audio/2026-12-07-hot-k2.mp3"
+  },
+  {
+   "en": "worldwide",
+   "ko": "전 세계의",
+   "pos": "형",
+   "easy": "in all parts of the world",
+   "ex": "We ship our products worldwide.",
+   "ex_ko": "우리 제품을 전 세계로 보내요.",
+   "cat": "t",
+   "ipa": "/ˈwɜːrldwaɪd/",
+   "aud": "news/audio/2026-12-07-hot-w3.mp3",
+   "wa": "news/audio/2026-12-07-hot-k3.mp3"
+  },
+  {
+   "en": "weak",
+   "ko": "약한",
+   "pos": "형",
+   "easy": "not strong",
+   "ex": "Sales were weak in January.",
+   "ex_ko": "1월 매출이 약했어요.",
+   "cat": "m",
+   "ipa": "/wiːk/",
+   "aud": "news/audio/2026-12-07-hot-w4.mp3",
+   "wa": "news/audio/2026-12-07-hot-k4.mp3"
+  }
+ ]
+}

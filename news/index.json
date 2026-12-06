@@ -509,5 +509,33 @@
 "kind": "ent",
 "title": "YouTube Will Pay $415 Million for the Oscars",
 "title_ko": "유튜브, 오스카 중계에 4억 1,500만 달러"
+},
+{
+"id": "2026-12-07",
+"date": "2026-12-07",
+"kind": "biz",
+"title": "OECD Raises Its Global Growth Forecast to 3.2%",
+"title_ko": "OECD, 올해 세계 성장률 전망 3.2%로 상향"
+},
+{
+"id": "2026-12-07-biz2",
+"date": "2026-12-07",
+"kind": "biz",
+"title": "Adani Ports Gets Approval to Buy a Terminal Near Mumbai",
+"title_ko": "아다니 항만, 뭄바이 인근 터미널 인수 승인"
+},
+{
+"id": "2026-12-07-hot",
+"date": "2026-12-07",
+"kind": "hot",
+"title": "'Sunrise on the Reaping' Passes $500 Million Worldwide",
+"title_ko": "'선라이즈 온 더 리핑', 전 세계 흥행 5억 달러 돌파"
+},
+{
+"id": "2026-12-07-ent",
+"date": "2026-12-07",
+"kind": "ent",
+"title": "Chelsea Beat 10-Man Liverpool 3-0",
+"title_ko": "첼시, 10명 싸운 리버풀에 3-0 승리"
 }
 ]

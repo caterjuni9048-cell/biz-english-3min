@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-07",
+ "kind": "ent",
+ "title": "Chelsea Beat 10-Man Liverpool 3-0",
+ "title_ko": "첼시, 10명 싸운 리버풀에 3-0 승리",
+ "paras": [
+  "Chelsea earned a big win at Stamford Bridge on Saturday, December 5. They beat Liverpool 3-0 in the Premier League.",
+  "Moises Caicedo scored the first goal in the 17th minute. Liverpool's Bradley Barcola was then sent off after getting a second yellow card, so the visitors had to play with ten men. Late in the game, two substitutes, Emmanuel Emegha and Estevao, scored to make it 3-0.",
+  "Chelsea controlled much of the match and gave their fans a happy evening at home. It was a clear victory, and Liverpool had few real chances to come back. Football is a popular topic for small talk with partners in many countries, so it helps to know the weekend results before a Monday meeting. Did you watch any matches this weekend?"
+ ],
+ "paras_ko": [
+  "첼시가 12월 5일 토요일 스탬퍼드 브리지에서 큰 승리를 거뒀습니다. 프리미어리그에서 리버풀을 3-0으로 이겼습니다.",
+  "모이세스 카이세도가 전반 17분 첫 골을 넣었습니다. 이후 리버풀의 브래들리 바르콜라가 두 번째 경고를 받아 퇴장당해, 원정팀은 10명으로 싸워야 했습니다. 경기 막판 교체 선수 에마누엘 에메하와 에스테방이 골을 넣어 3-0을 만들었습니다.",
+  "첼시는 경기 대부분을 주도하며 홈 팬들에게 즐거운 저녁을 선물했습니다. 확실한 승리였고, 리버풀은 따라붙을 기회가 거의 없었습니다. 축구는 많은 나라에서 거래처와 가볍게 나누기 좋은 주제라, 월요일 회의 전에 주말 결과를 알아 두면 도움이 됩니다. 이번 주말에 경기 보셨어요?"
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea"
+  },
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577"
+  },
+  {
+   "name": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/chelsea/result/caicedo-masterclass-inspires-chelsea-to-dominant-win-over-languid-liverpool_610598.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who scored Chelsea's first goal?",
+   "opts": [
+    "Moises Caicedo",
+    "Estevao",
+    "Bradley Barcola"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 카이세도가 17분에 첫 골을 넣었습니다."
+  },
+  {
+   "q": "Why did Liverpool play with ten men?",
+   "opts": [
+    "A player was injured",
+    "A player was sent off after a second yellow card",
+    "A player left early to travel"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 두 번째 경고로 퇴장당했습니다."
+  },
+  {
+   "q": "Who scored the last two goals?",
+   "opts": [
+    "Two Liverpool players",
+    "The goalkeeper",
+    "Two substitutes"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 교체 선수 두 명이 넣었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "scored",
+   "ko": "득점했다",
+   "pos": "동",
+   "base": "score",
+   "easy": "made a goal or point",
+   "ex": "He scored in the last minute.",
+   "ex_ko": "그는 마지막 순간에 골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/skɔːrd/",
+   "aud": "news/audio/2026-12-07-ent-w0.mp3",
+   "wa": "news/audio/2026-12-07-ent-k0.mp3"
+  },
+  {
+   "en": "visitors",
+   "ko": "원정팀, 방문객",
+   "pos": "명",
+   "base": "visitor",
+   "easy": "the team playing away from home",
+   "ex": "The visitors won the game.",
+   "ex_ko": "원정팀이 경기에서 이겼어요.",
+   "cat": "p",
+   "ipa": "/ˈvɪzɪtərz/",
+   "aud": "news/audio/2026-12-07-ent-w1.mp3",
+   "wa": "news/audio/2026-12-07-ent-k1.mp3"
+  },
+  {
+   "en": "substitutes",
+   "ko": "교체 선수",
+   "pos": "명",
+   "base": "substitute",
+   "easy": "players who come on during a game",
+   "ex": "Both substitutes played well.",
+   "ex_ko": "교체 선수 둘 다 잘했어요.",
+   "cat": "p",
+   "ipa": "/ˈsʌbstɪˌtuːts/",
+   "aud": "news/audio/2026-12-07-ent-w2.mp3",
+   "wa": "news/audio/2026-12-07-ent-k2.mp3"
+  },
+  {
+   "en": "chances",
+   "ko": "기회",
+   "pos": "명",
+   "base": "chance",
+   "easy": "times when something good can happen",
+   "ex": "We had many chances to win the deal.",
+   "ex_ko": "계약을 따낼 기회가 많았어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃænsɪz/",
+   "aud": "news/audio/2026-12-07-ent-w3.mp3",
+   "wa": "news/audio/2026-12-07-ent-k3.mp3"
+  },
+  {
+   "en": "victory",
+   "ko": "승리",
+   "pos": "명",
+   "easy": "a win",
+   "ex": "It was a big victory for our team.",
+   "ex_ko": "우리 팀에게 큰 승리였어요.",
+   "cat": "p",
+   "ipa": "/ˈvɪktəri/",
+   "aud": "news/audio/2026-12-07-ent-w4.mp3",
+   "wa": "news/audio/2026-12-07-ent-k4.mp3"
+  }
+ ]
+}

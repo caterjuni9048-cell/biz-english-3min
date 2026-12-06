@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-07",
+ "kind": "biz",
+ "title": "OECD Raises Its Global Growth Forecast to 3.2%",
+ "title_ko": "OECD, 올해 세계 성장률 전망 3.2%로 상향",
+ "paras": [
+  "The world economy is doing better than expected. In its new Economic Outlook released on December 4, the OECD raised its forecast for global growth in 2026 to 3.2%, up from 2.9% in September. It expects growth of 3.3% in both 2027 and 2028.",
+  "Investment and trade linked to artificial intelligence are a big reason. The OECD also said that new energy supplies and government support helped the world deal with the energy shock caused by the conflict in the Middle East.",
+  "But there is a warning. OECD Secretary-General Mathias Cormann said the buffers that protect economies from the next shock are wearing thin. High energy prices and a fall in stock markets could cut global growth by about 0.7 points in 2027. For companies that trade overseas, it is wise to keep some extra cash for difficult times."
+ ],
+ "paras_ko": [
+  "세계 경제가 예상보다 잘 버티고 있습니다. 12월 4일 발표한 새 경제전망에서 OECD는 2026년 세계 성장률 전망을 9월의 2.9%에서 3.2%로 올렸습니다. 2027년과 2028년에는 모두 3.3% 성장을 예상합니다.",
+  "인공지능 관련 투자와 무역이 큰 이유입니다. OECD는 또 새로운 에너지 공급과 정부 지원이 중동 분쟁으로 생긴 에너지 충격을 견디는 데 도움이 됐다고 밝혔습니다.",
+  "하지만 경고도 있습니다. 마티아스 코먼 OECD 사무총장은 다음 충격으로부터 경제를 지켜 줄 완충 장치가 얇아지고 있다고 말했습니다. 높은 에너지 가격과 주식시장 하락이 겹치면 2027년 세계 성장률이 약 0.7%포인트 낮아질 수 있습니다. 해외와 거래하는 회사라면 어려운 때를 대비해 여유 자금을 남겨 두는 것이 현명합니다."
+ ],
+ "sources": [
+  {
+   "name": "OECD",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+   "published": "2026-12-04"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/oecd-raises-global-growth-forecast-december-2026/"
+  },
+  {
+   "name": "Finance in Time",
+   "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are",
+   "published": "2026-12-04"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the OECD's new forecast for global growth in 2026?",
+   "opts": [
+    "2.9%",
+    "3.2%",
+    "0.7%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 3.2%로 올렸습니다."
+  },
+  {
+   "q": "What is a big reason for the stronger growth?",
+   "opts": [
+    "Investment and trade linked to AI",
+    "Lower taxes in Europe",
+    "More tourists"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 인공지능 관련 투자와 무역입니다."
+  },
+  {
+   "q": "What did the OECD warn about?",
+   "opts": [
+    "Too much cash",
+    "Too many workers",
+    "Buffers against the next shock are wearing thin"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 완충 장치가 얇아지고 있다고 경고했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "forecast",
+   "ko": "전망, 예측",
+   "pos": "명",
+   "easy": "a guess about the future",
+   "ex": "The forecast for next year is better.",
+   "ex_ko": "내년 전망이 더 좋아요.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrkæst/",
+   "aud": "news/audio/2026-12-07-w0.mp3",
+   "wa": "news/audio/2026-12-07-k0.mp3"
+  },
+  {
+   "en": "investment",
+   "ko": "투자",
+   "pos": "명",
+   "easy": "money put into a business",
+   "ex": "The factory needs more investment.",
+   "ex_ko": "공장에 투자가 더 필요해요.",
+   "cat": "m",
+   "ipa": "/ɪnˈvɛstmənt/",
+   "aud": "news/audio/2026-12-07-w1.mp3",
+   "wa": "news/audio/2026-12-07-k1.mp3"
+  },
+  {
+   "en": "shock",
+   "ko": "충격",
+   "pos": "명",
+   "easy": "a sudden bad event",
+   "ex": "The price shock hit small companies.",
+   "ex_ko": "가격 충격이 작은 회사들을 덮쳤어요.",
+   "cat": "m",
+   "ipa": "/ʃɑːk/",
+   "aud": "news/audio/2026-12-07-w2.mp3",
+   "wa": "news/audio/2026-12-07-k2.mp3"
+  },
+  {
+   "en": "buffers",
+   "ko": "완충 장치, 여유분",
+   "pos": "명",
+   "base": "buffer",
+   "easy": "things that protect you from problems",
+   "ex": "Extra stock works as a buffer against delays.",
+   "ex_ko": "여유 재고는 지연에 대비한 완충 장치예요.",
+   "cat": "m",
+   "ipa": "/ˈbʌfərz/",
+   "aud": "news/audio/2026-12-07-w3.mp3",
+   "wa": "news/audio/2026-12-07-k3.mp3"
+  },
+  {
+   "en": "wise",
+   "ko": "현명한",
+   "pos": "형",
+   "easy": "showing good judgment",
+   "ex": "It is wise to check the contract twice.",
+   "ex_ko": "계약서를 두 번 확인하는 게 현명해요.",
+   "cat": "p",
+   "ipa": "/waɪz/",
+   "aud": "news/audio/2026-12-07-w4.mp3",
+   "wa": "news/audio/2026-12-07-k4.mp3"
+  }
+ ]
+}
