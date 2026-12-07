@@ -1,0 +1,11 @@
+{
+ "plain": {
+  "co": false,
+  "err": "media:4"
+ },
+ "cors": {
+  "co": true,
+  "err": "media:4"
+ },
+ "fetch": "TypeError: Failed to fetch"
+}
