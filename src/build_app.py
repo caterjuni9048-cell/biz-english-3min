@@ -14,7 +14,6 @@ for d in ["lib", "models"]:
     shutil.copytree(os.path.join(R, d), os.path.join(W, d))
 html = open(os.path.join(W, "index.html"), encoding="utf-8").read()
 # 앱에서는 화면을 상태바·하단 버튼줄 밑까지 그리지 않는다(글자·버튼이 가려지는 문제 방지)
-assert "viewport-fit=cover" in html
 html = html.replace(",viewport-fit=cover", "")
 open(os.path.join(W, "index.html"), "w", encoding="utf-8").write(html)
 assert "var NATIVE=" in html, "index.html에 앱 코드(NATIVE)가 없습니다. build_pages.py 먼저 실행"
