@@ -450,7 +450,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v35",APP_DATE="2026-12-07";
+var APP_VER="v36",APP_DATE="2026-12-07";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -514,6 +514,7 @@ var AUD=window.BIZ_AUDIO||null, player=null;
 function audSrc(id){return (AUD&&AUD[id])||(BYID[id]&&BYID[id].aud?NBASE+BYID[id].aud:null);}
 function hasAudio(id){return !!audSrc(id)||!!(BYID[id]&&BYID[id].custom&&window.speechSynthesis&&window.SpeechSynthesisUtterance);}
 function speak(id){
+  clearBoth();stopMine();
   if(!audSrc(id)){
     if(hasAudio(id)){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(BYID[id].en);u.lang="en-US";u.rate=S.slow?0.7:0.9;speechSynthesis.speak(u);}catch(x){}}
     return;
@@ -625,7 +626,7 @@ function answered(ok){
   if(ok===false&&!s.again)ses.steps.push({k:s.k,id:s.id,again:true});
 }
 function advance(){
-  clearAuto();stopDict();
+  clearAuto();stopDict();clearBoth();stopMine();clearTimeout(LVSEG);
   ses.i++;
   if(ses.i>=ses.steps.length){day().done[ses.n]=1;save();nfPing();view="result";}
   else enter();
@@ -1282,11 +1283,13 @@ function playMine(cb){
   var s=AI.ctx.createBufferSource();s.buffer=b;s.connect(AI.ctx.destination);s.onended=function(){REC.src=null;if(cb)cb();};s.start();REC.src=s;
 }
 /* 원어민 → 내 목소리 순서로 이어 듣기 */
+var BOTH={fn:null,t:0};
+function clearBoth(){if(!BOTH)return;if(BOTH.fn&&player)player.removeEventListener("ended",BOTH.fn);BOTH.fn=null;clearTimeout(BOTH.t);BOTH.t=0;}
 function playBoth(id){
   if(!audSrc(id)||!REC.last||REC.last.id!==id){playMine();return;}
   speak(id);
-  var done=function(){player.removeEventListener("ended",done);setTimeout(function(){playMine();},350);};
-  player.addEventListener("ended",done);
+  var done=function(){clearBoth();if(REC.last&&REC.last.id===id&&LV.id===id)BOTH.t=setTimeout(function(){BOTH.t=0;if(LV.id===id)playMine();},350);};
+  BOTH.fn=done;player.addEventListener("ended",done);
 }
 
 /* ---- 따라 말하기 그래프 (A안): ① 원어민 선이 소리에 맞춰 그려짐 → ② 흐린 길잡이 위에 내 목소리 선이 실시간으로 → ③ 겹쳐 비교 + 차이 큰 곳 ---- */
@@ -1480,12 +1483,13 @@ function lvResult(id){
     LV.res={A:A,B:B,ri:ri,rr:rr,sp:sp,nd:n.speech,md:ma.speech,mark:mark,na:n,ma:ma,mapT:mapT};LV.busy=false;if(LV.id===id)render();
   },function(){LV.busy=false;LV.res={none:true};render();});
 }
+var LVSEG=0;
 function lvPlaySeg(){
   var R=LV.res;if(!R||!R.mark||!player)return;
   var f0=R.mark[0]/120,f1=(R.mark[1]+1)/120,n=R.na,m=R.ma,rate=player.playbackRate||1,ms0=R.mapT(f0),ms1=Math.max(ms0+0.2,R.mapT(f1));
-  speak(LV.id);player.currentTime=n.t0+f0*n.dur;
-  setTimeout(function(){player.pause();setTimeout(function(){
-    if(!REC.last||!AI.ctx)return;stopMine();var a=REC.last.data,b=AI.ctx.createBuffer(1,a.length,AI.ctx.sampleRate);if(b.copyToChannel)b.copyToChannel(a,0);else b.getChannelData(0).set(a);
+  var sid=LV.id;speak(sid);player.currentTime=n.t0+f0*n.dur;clearTimeout(LVSEG);
+  LVSEG=setTimeout(function(){if(LV.id!==sid)return;player.pause();LVSEG=setTimeout(function(){
+    if(LV.id!==sid||!REC.last||!AI.ctx)return;stopMine();var a=REC.last.data,b=AI.ctx.createBuffer(1,a.length,AI.ctx.sampleRate);if(b.copyToChannel)b.copyToChannel(a,0);else b.getChannelData(0).set(a);
     var s2=AI.ctx.createBufferSource();s2.buffer=b;s2.connect(AI.ctx.destination);s2.start(0,m.t0+ms0,ms1-ms0+0.05);REC.src=s2;},350);},((f1-f0)*n.dur/rate)*1000+60);
 }
 function cmpHTML(id){
