@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-08",
+ "kind": "biz",
+ "title": "Korean Won Hits Its Strongest Level in 26 Months",
+ "title_ko": "원화, 26개월 만에 가장 강세",
+ "paras": [
+  "The Korean won keeps getting stronger. On December 7, the won closed at 1,314.4 per US dollar in Seoul, up 8.3 won from the previous trading day. It was the won's strongest level in 26 months, since September 2024.",
+  "Reports point to two main reasons. First, Korea's chip exports hit a record of about $63 billion in November, so a lot of dollars are coming into the country. Second, the Bank of Korea raised interest rates last month, which made the won more attractive.",
+  "Traders are now waiting for the US Federal Reserve's next policy decision, which could move the currency again. For importers, a stronger won makes goods from abroad cheaper. For exporters, it can reduce the value of sales made in dollars, so many companies watch the exchange rate every day."
+ ],
+ "paras_ko": [
+  "원화가 계속 강해지고 있습니다. 12월 7일 서울 외환시장에서 원화는 달러당 1,314.4원에 마감해 전 거래일보다 8.3원 올랐습니다. 2024년 9월 이후 26개월 만에 가장 강한 수준입니다.",
+  "보도들은 두 가지 이유를 꼽습니다. 첫째, 11월 한국 반도체 수출이 약 630억 달러로 사상 최대를 기록해 많은 달러가 국내로 들어오고 있습니다. 둘째, 한국은행이 지난달 금리를 올려 원화의 매력이 커졌습니다.",
+  "외환 거래자들은 이제 미국 연준의 다음 정책 결정을 기다리고 있으며, 이 결정에 따라 환율이 또 움직일 수 있습니다. 수입업체에는 원화 강세가 해외 상품을 싸게 만들어 줍니다. 수출업체에는 달러로 받은 매출의 가치가 줄 수 있어, 많은 회사가 매일 환율을 지켜봅니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times (Yonhap)",
+   "url": "https://www.koreatimes.co.kr/economy/20261207/korean-won-strengthens-against-us-dollar-ahead-of-fed-meeting",
+   "published": "2026-12-07"
+  },
+  {
+   "name": "FX Broker Trust",
+   "url": "https://www.fxbrokertrust.com/insights/won-hits-26month-high-as-korea-chip-exports-reach-record-63bn"
+  },
+  {
+   "name": "EBC",
+   "url": "https://www.ebc.com/forex/south-korean-won-hits-26-month-high-as-chip-exports-reach-record-63-billion"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where did the won close on December 7?",
+   "q_ko": "12월 7일 원화는 얼마에 마감했나요?",
+   "opts": [
+    "1,314.4 per dollar",
+    "1,400 per dollar",
+    "8.3 per dollar"
+   ],
+   "opts_ko": [
+    "달러당 1,314.4원",
+    "달러당 1,400원",
+    "달러당 8.3원"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 달러당 1,314.4원에 마감했습니다."
+  },
+  {
+   "q": "What is one reason the won got stronger?",
+   "q_ko": "원화가 강해진 이유 하나는 무엇인가요?",
+   "opts": [
+    "Fewer exports",
+    "Record chip exports",
+    "Lower interest rates in Korea"
+   ],
+   "opts_ko": [
+    "수출 감소",
+    "반도체 수출 사상 최대",
+    "한국 금리 인하"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 반도체 수출이 사상 최대였습니다."
+  },
+  {
+   "q": "How does a stronger won affect importers?",
+   "q_ko": "원화 강세는 수입업체에 어떤 영향을 주나요?",
+   "opts": [
+    "It makes foreign goods more expensive",
+    "It stops all imports",
+    "It makes goods from abroad cheaper"
+   ],
+   "opts_ko": [
+    "해외 상품을 비싸게 만든다",
+    "모든 수입을 막는다",
+    "해외 상품을 싸게 만든다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 해외 상품이 싸집니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "currency",
+   "ko": "통화, 화폐",
+   "pos": "명",
+   "easy": "the money used in a country",
+   "ex": "We pay our supplier in a foreign currency.",
+   "ex_ko": "공급업체에 외화로 결제해요.",
+   "cat": "m",
+   "ipa": "/ˈkɜːrənsi/",
+   "aud": "news/audio/2026-12-08-w0.mp3",
+   "wa": "news/audio/2026-12-08-k0.mp3"
+  },
+  {
+   "en": "record",
+   "ko": "사상 최대, 기록",
+   "pos": "명",
+   "easy": "the highest or best ever",
+   "ex": "Exports reached a record last month.",
+   "ex_ko": "지난달 수출이 사상 최대를 기록했어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛkərd/",
+   "aud": "news/audio/2026-12-08-w1.mp3",
+   "wa": "news/audio/2026-12-08-k1.mp3"
+  },
+  {
+   "en": "attractive",
+   "ko": "매력적인",
+   "pos": "형",
+   "easy": "nice and wanted by people",
+   "ex": "The new price is very attractive.",
+   "ex_ko": "새 가격이 아주 매력적이에요.",
+   "cat": "m",
+   "ipa": "/əˈtræktɪv/",
+   "aud": "news/audio/2026-12-08-w2.mp3",
+   "wa": "news/audio/2026-12-08-k2.mp3"
+  },
+  {
+   "en": "importers",
+   "ko": "수입업체",
+   "pos": "명",
+   "base": "importer",
+   "easy": "companies that buy goods from other countries",
+   "ex": "Importers like a strong won.",
+   "ex_ko": "수입업체는 원화 강세를 좋아해요.",
+   "cat": "t",
+   "ipa": "/ɪmˈpɔːrtərz/",
+   "aud": "news/audio/2026-12-08-w3.mp3",
+   "wa": "news/audio/2026-12-08-k3.mp3"
+  },
+  {
+   "en": "exchange rate",
+   "ko": "환율",
+   "pos": "구",
+   "easy": "the price of one money in another money",
+   "ex": "Please check today's exchange rate.",
+   "ex_ko": "오늘 환율 확인해 주세요.",
+   "cat": "m",
+   "ipa": "/ɛksˈtʃeɪndʒ ˈreɪt/",
+   "aud": "news/audio/2026-12-08-w4.mp3",
+   "wa": "news/audio/2026-12-08-k4.mp3"
+  }
+ ]
+}

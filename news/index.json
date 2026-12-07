@@ -537,5 +537,33 @@
 "kind": "ent",
 "title": "Chelsea Beat 10-Man Liverpool 3-0",
 "title_ko": "첼시, 10명 싸운 리버풀에 3-0 승리"
+},
+{
+"id": "2026-12-08",
+"date": "2026-12-08",
+"kind": "biz",
+"title": "Korean Won Hits Its Strongest Level in 26 Months",
+"title_ko": "원화, 26개월 만에 가장 강세"
+},
+{
+"id": "2026-12-08-biz2",
+"date": "2026-12-08",
+"kind": "biz",
+"title": "The New York Times Buys Letterboxd for $330 Million",
+"title_ko": "뉴욕타임스, 영화 앱 레터박스를 3억 3천만 달러에 인수"
+},
+{
+"id": "2026-12-08-hot",
+"date": "2026-12-08",
+"kind": "hot",
+"title": "Tech Giants Team Up So AI Agents Can Share Data",
+"title_ko": "빅테크, AI 에이전트끼리 데이터 공유하도록 손잡아"
+},
+{
+"id": "2026-12-08-ent",
+"date": "2026-12-08",
+"kind": "ent",
+"title": "Golden Globe Nominations: 'The Odyssey' Leads, Jeon Do-yeon Nominated",
+"title_ko": "골든글로브 후보 발표: '오디세이' 최다, 전도연 후보 지명"
 }
 ]

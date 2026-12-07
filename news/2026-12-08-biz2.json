@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-08",
+ "kind": "biz",
+ "title": "The New York Times Buys Letterboxd for $330 Million",
+ "title_ko": "뉴욕타임스, 영화 앱 레터박스를 3억 3천만 달러에 인수",
+ "paras": [
+  "The New York Times is moving into movies. On December 7, the company agreed to buy Letterboxd, a popular app where people log and review the films they watch, for $330 million in cash. The deal is expected to close in the first quarter of 2027.",
+  "Letterboxd will keep running as a separate platform from Auckland, New Zealand, with its current leaders, including its founders. The service will also stay free to use and supported by ads, as it is today.",
+  "This is the Times' biggest purchase since 2022, when it bought the sports site The Athletic for $550 million. Media companies are looking for new ways to keep readers coming back every day. For a business, buying a brand that people already love can be faster than building a new one."
+ ],
+ "paras_ko": [
+  "뉴욕타임스가 영화 분야로 진출합니다. 12월 7일 이 회사는 사람들이 본 영화를 기록하고 리뷰하는 인기 앱 '레터박스'를 현금 3억 3,000만 달러에 사기로 합의했습니다. 거래는 2027년 1분기에 마무리될 예정입니다.",
+  "레터박스는 창업자를 포함한 현재 경영진과 함께 뉴질랜드 오클랜드에서 별도 플랫폼으로 계속 운영됩니다. 서비스도 지금처럼 무료로, 광고 기반으로 유지됩니다.",
+  "이번 인수는 2022년 스포츠 사이트 '디 애슬레틱'을 5억 5,000만 달러에 산 이후 뉴욕타임스의 가장 큰 인수입니다. 미디어 회사들은 독자가 매일 다시 찾아오게 할 새로운 방법을 찾고 있습니다. 사업에서는 사람들이 이미 좋아하는 브랜드를 사는 것이 새로 만드는 것보다 빠를 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+   "published": "2026-12-07"
+  },
+  {
+   "name": "Variety",
+   "url": "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/07/new-york-times-acquiring-letterboxd-announcement/6441796657370/",
+   "published": "2026-12-07"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What does Letterboxd let people do?",
+   "q_ko": "레터박스는 사람들이 무엇을 하게 해 주나요?",
+   "opts": [
+    "Log and review films",
+    "Buy movie theaters",
+    "Read daily newspapers"
+   ],
+   "opts_ko": [
+    "영화를 기록하고 리뷰하기",
+    "영화관 사기",
+    "매일 신문 읽기"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 본 영화를 기록하고 리뷰하는 앱입니다."
+  },
+  {
+   "q": "Where will Letterboxd keep running from?",
+   "q_ko": "레터박스는 어디에서 계속 운영되나요?",
+   "opts": [
+    "New York",
+    "London",
+    "Auckland, New Zealand"
+   ],
+   "opts_ko": [
+    "뉴욕",
+    "런던",
+    "뉴질랜드 오클랜드"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 뉴질랜드 오클랜드입니다."
+  },
+  {
+   "q": "What was the Times' bigger purchase in 2022?",
+   "q_ko": "뉴욕타임스가 2022년에 한 더 큰 인수는 무엇인가요?",
+   "opts": [
+    "Letterboxd",
+    "The Athletic",
+    "A movie studio"
+   ],
+   "opts_ko": [
+    "레터박스",
+    "디 애슬레틱",
+    "영화 스튜디오"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 디 애슬레틱을 5억 5,000만 달러에 샀습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "agreed",
+   "ko": "합의했다",
+   "pos": "동",
+   "base": "agree",
+   "easy": "said yes to a plan",
+   "ex": "Both sides agreed on the price.",
+   "ex_ko": "양측이 가격에 합의했어요.",
+   "cat": "m",
+   "ipa": "/əɡˈriːd/",
+   "aud": "news/audio/2026-12-08-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-08-biz2-k0.mp3"
+  },
+  {
+   "en": "review",
+   "ko": "평가하다, 리뷰하다",
+   "pos": "동",
+   "easy": "say what you think about something",
+   "ex": "Customers can review our products online.",
+   "ex_ko": "고객이 온라인으로 제품을 평가할 수 있어요.",
+   "cat": "p",
+   "ipa": "/rɪˈvjuː/",
+   "aud": "news/audio/2026-12-08-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-08-biz2-k1.mp3"
+  },
+  {
+   "en": "separate",
+   "ko": "별도의",
+   "pos": "형",
+   "easy": "not joined with others",
+   "ex": "Please send a separate invoice.",
+   "ex_ko": "별도의 송장을 보내 주세요.",
+   "cat": "m",
+   "ipa": "/ˈsɛprət/",
+   "aud": "news/audio/2026-12-08-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-08-biz2-k2.mp3"
+  },
+  {
+   "en": "purchase",
+   "ko": "구매, 인수",
+   "pos": "명",
+   "easy": "something you buy",
+   "ex": "This is our biggest purchase this year.",
+   "ex_ko": "이게 올해 가장 큰 구매예요.",
+   "cat": "m",
+   "ipa": "/ˈpɜːrtʃəs/",
+   "aud": "news/audio/2026-12-08-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-08-biz2-k3.mp3"
+  },
+  {
+   "en": "brand",
+   "ko": "브랜드",
+   "pos": "명",
+   "easy": "a name that people know a product by",
+   "ex": "Our brand is popular in Japan.",
+   "ex_ko": "우리 브랜드는 일본에서 인기 있어요.",
+   "cat": "m",
+   "ipa": "/brænd/",
+   "aud": "news/audio/2026-12-08-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-08-biz2-k4.mp3"
+  }
+ ]
+}

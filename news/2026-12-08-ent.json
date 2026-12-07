@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-08",
+ "kind": "ent",
+ "title": "Golden Globe Nominations: 'The Odyssey' Leads, Jeon Do-yeon Nominated",
+ "title_ko": "골든글로브 후보 발표: '오디세이' 최다, 전도연 후보 지명",
+ "paras": [
+  "Awards season is here. On December 7, the nominations for the 84th Golden Globes were announced. Christopher Nolan's film The Odyssey leads with nine nominations, the most for any Nolan movie at the Globes.",
+  "There is good news for Korean fans, too. Actress Jeon Do-yeon was nominated for best actress in a drama film for Possible Love, directed by Lee Chang-dong. She will compete with stars such as Emily Blunt and Lea Seydoux.",
+  "Actors Mike Colter and Cara Delevingne read the list of nominees on live TV. The winners will be announced at the ceremony on January 10, 2027, with comedian Nikki Glaser as host. It is a fun topic for small talk with coworkers: \"Which movie do you think will win?\""
+ ],
+ "paras_ko": [
+  "시상식 시즌이 왔습니다. 12월 7일 제84회 골든글로브 후보가 발표됐습니다. 크리스토퍼 놀란 감독의 영화 '오디세이'가 9개 부문 후보로 가장 많았고, 골든글로브에서 놀란 영화로는 최다입니다.",
+  "한국 팬들에게도 반가운 소식이 있습니다. 배우 전도연이 이창동 감독의 '가능한 사랑'으로 드라마 영화 부문 여우주연상 후보에 올랐습니다. 에밀리 블런트, 레아 세이두 같은 스타들과 경쟁합니다.",
+  "배우 마이크 콜터와 카라 델레바인이 생방송으로 후보 명단을 읽었습니다. 수상자는 2027년 1월 10일 시상식에서 발표되며, 코미디언 니키 글레이저가 진행합니다. 동료와 가볍게 나누기 좋은 주제입니다. \"어떤 영화가 상을 받을 것 같아요?\""
+ ],
+ "sources": [
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6058163/2027-golden-globe-nominations-list",
+   "published": "2026-12-07"
+  },
+  {
+   "name": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominations-analysis-1236770584/"
+  },
+  {
+   "name": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/music/live/golden-globes-2027-nominations-live-updates-cara-delevingne-and-mike-colter-to-announce-the-nominees-this-morning-102309393.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which film leads the nominations?",
+   "q_ko": "후보가 가장 많은 영화는 무엇인가요?",
+   "opts": [
+    "Possible Love",
+    "Beef",
+    "The Odyssey"
+   ],
+   "opts_ko": [
+    "가능한 사랑",
+    "성난 사람들",
+    "오디세이"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: '오디세이'가 9개로 가장 많습니다."
+  },
+  {
+   "q": "What was Jeon Do-yeon nominated for?",
+   "q_ko": "전도연은 어느 부문 후보에 올랐나요?",
+   "opts": [
+    "Best actress in a drama film",
+    "Best director",
+    "Best TV host"
+   ],
+   "opts_ko": [
+    "드라마 영화 여우주연상",
+    "감독상",
+    "TV 진행자상"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 드라마 영화 여우주연상 후보입니다."
+  },
+  {
+   "q": "When is the ceremony?",
+   "q_ko": "시상식은 언제인가요?",
+   "opts": [
+    "December 7, 2026",
+    "January 10, 2027",
+    "March 2027"
+   ],
+   "opts_ko": [
+    "2026년 12월 7일",
+    "2027년 1월 10일",
+    "2027년 3월"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 2027년 1월 10일입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "nominations",
+   "ko": "후보 지명",
+   "pos": "명",
+   "base": "nomination",
+   "easy": "names chosen to compete for a prize",
+   "ex": "The film got nine nominations.",
+   "ex_ko": "그 영화는 9개 부문 후보에 올랐어요.",
+   "cat": "p",
+   "ipa": "/ˌnɑːmɪˈneɪʃənz/",
+   "aud": "news/audio/2026-12-08-ent-w0.mp3",
+   "wa": "news/audio/2026-12-08-ent-k0.mp3"
+  },
+  {
+   "en": "nominated",
+   "ko": "후보로 지명된",
+   "pos": "동",
+   "base": "nominate",
+   "easy": "chosen to compete for a prize",
+   "ex": "Our product was nominated for a design award.",
+   "ex_ko": "우리 제품이 디자인상 후보에 올랐어요.",
+   "cat": "p",
+   "ipa": "/ˈnɑːmɪˌneɪtɪd/",
+   "aud": "news/audio/2026-12-08-ent-w1.mp3",
+   "wa": "news/audio/2026-12-08-ent-k1.mp3"
+  },
+  {
+   "en": "compete",
+   "ko": "경쟁하다",
+   "pos": "동",
+   "easy": "try to win against others",
+   "ex": "We compete with three big suppliers.",
+   "ex_ko": "우리는 큰 공급업체 셋과 경쟁해요.",
+   "cat": "m",
+   "ipa": "/kəmˈpiːt/",
+   "aud": "news/audio/2026-12-08-ent-w2.mp3",
+   "wa": "news/audio/2026-12-08-ent-k2.mp3"
+  },
+  {
+   "en": "ceremony",
+   "ko": "시상식, 행사",
+   "pos": "명",
+   "easy": "a formal event",
+   "ex": "The ceremony starts at 7 p.m.",
+   "ex_ko": "행사는 저녁 7시에 시작해요.",
+   "cat": "p",
+   "ipa": "/ˈsɛrɪməni/",
+   "aud": "news/audio/2026-12-08-ent-w3.mp3",
+   "wa": "news/audio/2026-12-08-ent-k3.mp3"
+  },
+  {
+   "en": "host",
+   "ko": "진행자",
+   "pos": "명",
+   "easy": "a person who leads a show or event",
+   "ex": "She was a great host at the event.",
+   "ex_ko": "그녀는 행사에서 훌륭한 진행자였어요.",
+   "cat": "p",
+   "ipa": "/hoʊst/",
+   "aud": "news/audio/2026-12-08-ent-w4.mp3",
+   "wa": "news/audio/2026-12-08-ent-k4.mp3"
+  }
+ ]
+}
