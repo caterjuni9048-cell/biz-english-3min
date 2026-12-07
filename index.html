@@ -1919,23 +1919,39 @@ function bkOpen(d){
   bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){if(BK.day!==d)return;BK.cur=x;var dn=bkState().done[d];if(dn&&dn.ans)BK.ans=dn.ans;render();},
     function(e){if(BK.day!==d)return;BK.err=bkErrText(e);render();});
 }
-function bkUrl(){return "https://drive.usercontent.google.com/download?id="+encodeURIComponent(BK.cur.audio)+"&export=download&confirm=t";}
-function bkStop(){clearInterval(bkTimer);bkTimer=0;if(bkPlayer){bkPlayer.onended=null;bkPlayer.pause();}BK.playing=false;BK.sent=-1;}
+var bkTok=0;
+var bkAud={day:0,url:"",p:null};
+function bkAudio(){
+  var d=BK.cur.day;if(bkAud.day===d&&bkAud.p)return bkAud.p;
+  if(bkAud.url){try{URL.revokeObjectURL(bkAud.url);}catch(x){}}
+  bkAud={day:d,url:"",p:null};
+  var p=Promise.all([bkKey(),fetch(NBASE+"book/holes/a"+("00"+d).slice(-3)+".bin").then(function(r){if(!r.ok)throw new Error("net");return r.arrayBuffer();})]).then(function(a){
+    var u=new Uint8Array(a[1]);
+    return crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(0,12)},a[0],u.slice(12)).then(function(b){
+      var url=URL.createObjectURL(new Blob([b],{type:"audio/mpeg"}));if(bkAud.day===d)bkAud.url=url;return url;});
+  });
+  bkAud.p=p;p.catch(function(){if(bkAud.p===p)bkAud.p=null;});return p;
+}
+function bkStop(){bkTok++;clearInterval(bkTimer);bkTimer=0;if(bkPlayer){bkPlayer.onended=null;bkPlayer.pause();}BK.playing=false;BK.sent=-1;}
 function bkPlay(i){
   var c=BK.cur;if(!c)return;
   var same=BK.playing&&BK.sent===(i==null?-1:i);bkStop();if(same){render();return;}
   if(player)player.pause();nwStop();
   if(!bkPlayer)bkPlayer=new Audio();
-  var u=bkUrl();if(bkPlayer.getAttribute("src")!==u){bkPlayer.src=u;bkPlayer.preload="auto";}
-  try{bkPlayer.preservesPitch=true;bkPlayer.webkitPreservesPitch=true;}catch(x){}
-  bkPlayer.playbackRate=nwRate();
-  var s0=i==null?c.s:c.sents[i].s,s1=i==null?c.e:c.sents[i].e;
-  bkStopAt=s1+0.25;BK.playing=true;BK.sent=i==null?-1:i;BK.err="";render();
-  var go=function(){try{bkPlayer.currentTime=Math.max(0,s0-0.15);}catch(x){}var pr=bkPlayer.play();if(pr&&pr.catch)pr.catch(function(){BK.playing=false;BK.err="오디오북을 재생하지 못했습니다. 인터넷 연결을 확인해 주세요.";render();});};
-  if(bkPlayer.readyState>=1)go();else bkPlayer.addEventListener("loadedmetadata",function f(){bkPlayer.removeEventListener("loadedmetadata",f);go();});
-  bkPlayer.onended=function(){bkStop();if(view==="book")render();};
-  bkPlayer.onerror=function(){bkStop();BK.err="오디오북을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.";if(view==="book")render();};
-  bkTimer=setInterval(function(){if(!bkPlayer||bkPlayer.currentTime>=bkStopAt){bkStop();if(view==="book")render();}},120);
+  var a0=c.a0||0,s0=(i==null?c.s:c.sents[i].s)-a0,s1=(i==null?c.e:c.sents[i].e)-a0;
+  var tok=++bkTok;BK.playing=true;BK.sent=i==null?-1:i;BK.err="";render();
+  var fail=function(m){if(tok!==bkTok)return;bkStop();BK.err=m;if(view==="book")render();};
+  bkAudio().then(function(u){
+    if(tok!==bkTok||BK.cur!==c)return;
+    if(bkPlayer.getAttribute("src")!==u){bkPlayer.src=u;bkPlayer.preload="auto";}
+    try{bkPlayer.preservesPitch=true;bkPlayer.webkitPreservesPitch=true;}catch(x){}
+    bkPlayer.playbackRate=nwRate();bkStopAt=s1+0.25;
+    var go=function(){if(tok!==bkTok)return;try{bkPlayer.currentTime=Math.max(0,s0-0.15);}catch(x){}var pr=bkPlayer.play();if(pr&&pr.catch)pr.catch(function(){fail("오디오를 재생하지 못했습니다.");});
+      clearInterval(bkTimer);bkTimer=setInterval(function(){if(!bkPlayer||bkPlayer.currentTime>=bkStopAt){bkStop();if(view==="book")render();}},120);};
+    bkPlayer.onended=function(){bkStop();if(view==="book")render();};
+    bkPlayer.onerror=function(){fail("오디오를 불러오지 못했습니다.");};
+    if(bkPlayer.readyState>=1)go();else bkPlayer.addEventListener("loadedmetadata",function f(){bkPlayer.removeEventListener("loadedmetadata",f);go();});
+  },function(e){fail(e&&e.message==="net"?"오디오를 받지 못했습니다. 인터넷 연결을 확인해 주세요.":"오디오를 풀지 못했습니다.");});
 }
 function bookHTML(){
   var c=BK.cur,h=backBar("원서 읽기 · Holes",c?"Day "+c.day:"");
