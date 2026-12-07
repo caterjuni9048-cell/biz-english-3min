@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Korea's car trade deficit with China hit a record",
     "Korea stopped buying cars from China",
     "Korean car exports to China doubled"
+   ],
+   "opts_ko": [
+    "한국의 대중국 자동차 무역적자가 사상 최대를 기록했다",
+    "한국이 중국산 자동차 구매를 중단했다",
+    "한국의 대중국 자동차 수출이 두 배로 늘었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 대중국 자동차 무역적자가 사상 최대입니다."
   },
   {
    "q": "What was the main reason for the rise in imports?",
+   "q_ko": "수입 증가의 주된 이유는 무엇인가요?",
    "opts": [
     "Cheaper Korean cars",
     "Tesla electric cars made in Shanghai",
     "New trucks from Japan"
+   ],
+   "opts_ko": [
+    "더 저렴해진 한국 자동차",
+    "상하이에서 만든 테슬라 전기차",
+    "일본산 신형 트럭"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 상하이산 테슬라 전기차가 가장 큰 이유입니다."
   },
   {
    "q": "What happened to Korean car exports to China?",
+   "q_ko": "한국의 대중국 자동차 수출은 어떻게 되었나요?",
    "opts": [
     "They rose 79.2 percent",
     "They stayed the same",
     "They fell 34.9 percent"
+   ],
+   "opts_ko": [
+    "79.2% 늘었다",
+    "그대로였다",
+    "34.9% 줄었다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 대중국 자동차 수출은 34.9% 줄었습니다."

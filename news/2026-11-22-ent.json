@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Chelsea beat Leeds 4-1",
     "Leeds beat Chelsea 4-1 at Stamford Bridge",
     "The game was cancelled"
+   ],
+   "opts_ko": [
+    "첼시가 리즈를 4-1로 이겼다",
+    "리즈가 스탬퍼드 브리지에서 첼시를 4-1로 이겼다",
+    "경기가 취소되었다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 리즈가 스탬퍼드 브리지에서 첼시를 4-1로 이겼습니다."
   },
   {
    "q": "Who scored two goals for Leeds?",
+   "q_ko": "리즈에서 두 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Brenden Aaronson",
     "Dominic Calvert-Lewin",
     "Noah Okafor"
+   ],
+   "opts_ko": [
+    "브렌든 애런슨",
+    "도미닉 캘버트르윈",
+    "노아 오카포르"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 노아 오카포가 두 골을 넣었습니다."
   },
   {
    "q": "What place is Leeds in now?",
+   "q_ko": "리즈는 지금 몇 위인가요?",
    "opts": [
     "Sixth",
     "Eighth",
     "First"
+   ],
+   "opts_ko": [
+    "6위",
+    "8위",
+    "1위"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 리즈는 6위로 올라섰습니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "A spacecraft reached Mercury after eight years",
     "Scientists found water on Mercury",
     "A new planet was discovered"
+   ],
+   "opts_ko": [
+    "우주선이 8년 만에 수성에 도착했다",
+    "과학자들이 수성에서 물을 발견했다",
+    "새로운 행성이 발견되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 8년 만에 우주선이 수성에 도착했습니다."
   },
   {
    "q": "Why was the arrival delayed?",
+   "q_ko": "도착이 늦어진 이유는 무엇인가요?",
    "opts": [
     "The Sun was too hot",
     "There were problems with the thrusters",
     "The scientists changed the target"
+   ],
+   "opts_ko": [
+    "태양이 너무 뜨거웠다",
+    "추진기에 문제가 있었다",
+    "과학자들이 목표를 바꿨다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 추진기 문제로 약 1년 늦어졌습니다."
   },
   {
    "q": "What did the X-ray telescope take a picture of first?",
+   "q_ko": "X선 망원경이 처음 찍은 것은 무엇인가요?",
    "opts": [
     "The Moon",
     "Mercury",
     "The Crab Nebula"
+   ],
+   "opts_ko": [
+    "달",
+    "수성",
+    "게 성운"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 첫 시험 사진은 게 성운입니다."

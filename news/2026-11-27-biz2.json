@@ -38,30 +38,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "US online holiday spending is up strongly before Thanksgiving",
     "Americans stopped shopping online",
     "Black Friday was cancelled"
+   ],
+   "opts_ko": [
+    "추수감사절을 앞두고 미국의 온라인 연휴 지출이 크게 늘었다",
+    "미국인들이 온라인 쇼핑을 중단했다",
+    "블랙프라이데이가 취소되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 추수감사절 전 온라인 소비가 크게 늘었습니다."
   },
   {
    "q": "Which day is expected to be the biggest online shopping day?",
+   "q_ko": "온라인 쇼핑이 가장 많을 것으로 예상되는 날은 언제인가요?",
    "opts": [
     "Thanksgiving",
     "Cyber Monday",
     "Christmas Day"
+   ],
+   "opts_ko": [
+    "추수감사절",
+    "사이버 먼데이",
+    "크리스마스"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 사이버먼데이가 가장 큰 온라인 쇼핑일이 될 전망입니다."
   },
   {
    "q": "What does Adobe expect for the whole season?",
+   "q_ko": "어도비는 시즌 전체에 대해 무엇을 예상하나요?",
    "opts": [
     "A big drop",
     "No change",
     "A record for online sales"
+   ],
+   "opts_ko": [
+    "큰 폭의 하락",
+    "변화 없음",
+    "온라인 매출 기록 경신"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 시즌 전체 온라인 판매가 역대 최대가 될 전망입니다."

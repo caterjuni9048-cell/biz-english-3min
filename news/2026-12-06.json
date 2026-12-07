@@ -31,7 +31,13 @@
  "qs": [
   {
    "q": "How much did the World Container Index rise?",
+   "q_ko": "월드 컨테이너 지수는 얼마나 올랐나요?",
    "opts": [
+    "16%",
+    "7%",
+    "3%"
+   ],
+   "opts_ko": [
     "16%",
     "7%",
     "3%"
@@ -41,20 +47,32 @@
   },
   {
    "q": "Which route had the biggest increase?",
+   "q_ko": "가장 많이 오른 노선은 어디인가요?",
    "opts": [
     "Shanghai to Genoa",
     "Shanghai to New York",
     "Shanghai to Los Angeles"
+   ],
+   "opts_ko": [
+    "상하이~제노바",
+    "상하이-뉴욕",
+    "상하이-로스앤젤레스"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 상하이–제노바가 16% 올랐습니다."
   },
   {
    "q": "What does Drewry expect for transpacific rates next week?",
+   "q_ko": "드루리는 다음 주 태평양 횡단 운임을 어떻게 전망하나요?",
    "opts": [
     "A big jump",
     "No change",
     "Further falls"
+   ],
+   "opts_ko": [
+    "큰 폭의 상승",
+    "변화 없음",
+    "추가 하락"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 더 내려갈 것으로 예상합니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "A van Gogh painting was stolen",
     "A van Gogh painting sold for a record price",
     "A new van Gogh museum opened"
+   ],
+   "opts_ko": [
+    "반 고흐 그림이 도난당했다",
+    "반 고흐 그림이 사상 최고가에 팔렸다",
+    "새 반 고흐 미술관이 문을 열었다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 반 고흐 그림이 경매 최고가에 팔렸습니다."
   },
   {
    "q": "What was the old record?",
+   "q_ko": "이전 기록은 얼마였나요?",
    "opts": [
     "117.2 million dollars",
     "190.4 million dollars",
     "50 million dollars"
+   ],
+   "opts_ko": [
+    "1억 1,720만 달러",
+    "1억 9,040만 달러",
+    "5,000만 달러"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 이전 기록은 1억 1,720만 달러입니다."
   },
   {
    "q": "Why did the sale almost not happen?",
+   "q_ko": "판매가 거의 무산될 뻔한 이유는 무엇인가요?",
    "opts": [
     "The painting was damaged",
     "Nobody wanted to buy it",
     "A family said it was sold unfairly in the 1930s"
+   ],
+   "opts_ko": [
+    "그림이 훼손되었다",
+    "아무도 사려고 하지 않았다",
+    "한 가족이 1930년대에 부당하게 팔렸다고 주장했다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 한 가문이 1930년대에 부당하게 팔렸다고 주장했습니다."

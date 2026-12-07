@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "France won the first Rugby Nations Championship",
     "South Africa won the final",
     "The final was cancelled"
+   ],
+   "opts_ko": [
+    "프랑스가 첫 럭비 네이션스 챔피언십에서 우승했다",
+    "남아프리카공화국이 결승에서 이겼다",
+    "결승전이 취소되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 프랑스가 첫 대회에서 우승했습니다."
   },
   {
    "q": "What was the final score?",
+   "q_ko": "최종 점수는 얼마였나요?",
    "opts": [
     "34-40 to South Africa",
     "40-34 to France",
     "20-3 to France"
+   ],
+   "opts_ko": [
+    "남아공 승리, 34-40",
+    "프랑스 승리, 40-34",
+    "프랑스 승리, 20-3"
    ],
    "a": 1,
    "why_ko": "첫 문단: 프랑스가 40-34로 이겼습니다."
   },
   {
    "q": "When did Attissogbe score the winning try?",
+   "q_ko": "아티소제는 결승 트라이를 언제 기록했나요?",
    "opts": [
     "In the first minute",
     "At halftime",
     "In the very last play"
+   ],
+   "opts_ko": [
+    "경기 시작 1분 만에",
+    "하프타임에",
+    "마지막 플레이에서"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 마지막 플레이에서 트라이를 기록했습니다."

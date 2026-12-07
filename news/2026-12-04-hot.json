@@ -35,30 +35,48 @@
  "qs": [
   {
    "q": "Why did Europa Clipper fly past Earth?",
+   "q_ko": "유로파 클리퍼는 왜 지구 근처를 지나갔나요?",
    "opts": [
     "To land on Earth",
     "To use Earth's gravity to change its path and speed",
     "To pick up astronauts"
+   ],
+   "opts_ko": [
+    "지구에 착륙하려고",
+    "지구 중력을 이용해 경로와 속도를 바꾸려고",
+    "우주비행사를 태우려고"
    ],
    "a": 1,
    "why_ko": "첫 문단: 지구 중력으로 경로와 속도를 바꾸기 위해서입니다."
   },
   {
    "q": "When is the spacecraft expected to reach Jupiter?",
+   "q_ko": "이 우주선은 언제 목성에 도착할 예정인가요?",
    "opts": [
     "March 2025",
     "December 2026",
     "April 2030"
+   ],
+   "opts_ko": [
+    "2025년 3월",
+    "2026년 12월",
+    "2030년 4월"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 2030년 4월입니다."
   },
   {
    "q": "How many science instruments were planned to be tested?",
+   "q_ko": "몇 개의 과학 장비를 시험할 계획이었나요?",
    "opts": [
     "Nine",
     "Two",
     "Three"
+   ],
+   "opts_ko": [
+    "9개",
+    "2골",
+    "3골"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 과학 장비 9개입니다."

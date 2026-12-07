@@ -28,17 +28,29 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Three NFL Thanksgiving games had very close finishes",
     "All NFL games were cancelled on Thanksgiving",
     "The Lions won every game"
+   ],
+   "opts_ko": [
+    "NFL 추수감사절 경기 세 경기가 매우 접전으로 끝났다",
+    "추수감사절에 모든 NFL 경기가 취소되었다",
+    "라이온스가 모든 경기에서 이겼다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 세 경기가 마지막 순간에 승부가 났습니다."
   },
   {
    "q": "What was the score of the Bears and Lions game?",
+   "q_ko": "베어스와 라이온스 경기의 점수는 얼마였나요?",
    "opts": [
+    "13-10",
+    "39-38",
+    "39-35"
+   ],
+   "opts_ko": [
     "13-10",
     "39-38",
     "39-35"
@@ -48,10 +60,16 @@
   },
   {
    "q": "How did the Bills win?",
+   "q_ko": "빌스는 어떻게 이겼나요?",
    "opts": [
     "With a field goal as time ran out",
     "With a touchdown in the first minute",
     "The other team did not play"
+   ],
+   "opts_ko": [
+    "시간이 끝나갈 때 터진 필드골로",
+    "첫 1분에 터진 터치다운으로",
+    "상대 팀이 경기에 나오지 않았다"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 종료와 함께 필드골로 이겼습니다."

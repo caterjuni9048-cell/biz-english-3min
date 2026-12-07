@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "US growth in the third quarter was revised up to 4.3 percent",
     "The US economy shrank in the third quarter",
     "The US stopped measuring GDP"
+   ],
+   "opts_ko": [
+    "미국의 3분기 성장률이 4.3%로 상향 수정되었다",
+    "미국 경제가 3분기에 위축되었다",
+    "미국이 GDP 집계를 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 3분기 성장률이 4.3%로 상향 수정됐습니다."
   },
   {
    "q": "What was the first estimate?",
+   "q_ko": "최초 추정치는 얼마였나요?",
    "opts": [
     "4.3 percent",
     "2.2 percent",
     "3.4 percent"
+   ],
+   "opts_ko": [
+    "4.3%",
+    "2.2%",
+    "3.4%"
    ],
    "a": 2,
    "why_ko": "첫 문단: 처음 추정치는 3.4%였습니다."
   },
   {
    "q": "What kind of business spending was important in the change?",
+   "q_ko": "이번 수정에서 중요했던 기업 지출은 어떤 종류인가요?",
    "opts": [
     "Spending on software",
     "Spending on ships",
     "Spending on food"
+   ],
+   "opts_ko": [
+    "소프트웨어 지출",
+    "선박 지출",
+    "식품 지출"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 소프트웨어 투자가 중요했습니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Voyager 1 came back to Earth",
     "Voyager 1 is now one light-day away from Earth",
     "NASA launched a new spacecraft"
+   ],
+   "opts_ko": [
+    "보이저 1호가 지구로 돌아왔다",
+    "보이저 1호가 이제 지구에서 1광일 거리에 있다",
+    "NASA가 새 우주선을 발사했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 보이저 1호가 지구에서 1광일 거리에 도달했습니다."
   },
   {
    "q": "How long does a radio message from Earth take to reach Voyager 1?",
+   "q_ko": "지구에서 보낸 전파 신호가 보이저 1호에 닿는 데 얼마나 걸리나요?",
    "opts": [
     "About one hour",
     "About one week",
     "About one day"
+   ],
+   "opts_ko": [
+    "약 1시간",
+    "약 1주일",
+    "약 하루"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 메시지가 닿는 데 약 하루가 걸립니다."
   },
   {
    "q": "How did NASA celebrate?",
+   "q_ko": "NASA는 어떻게 기념했나요?",
    "opts": [
     "It asked people to shine lights and send Morse code",
     "It held a big concert",
     "It sent a new robot to Mars"
+   ],
+   "opts_ko": [
+    "사람들에게 불빛을 비추고 모스 부호를 보내 달라고 요청했다",
+    "대형 콘서트를 열었다",
+    "화성에 새 로봇을 보냈다"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 불빛으로 모스 부호를 보내자고 했습니다."

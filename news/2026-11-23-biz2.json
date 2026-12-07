@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Korean officials are preparing steps to calm the stock market",
     "The KOSPI reached a new record high",
     "The Bank of Korea closed for a week"
+   ],
+   "opts_ko": [
+    "한국 당국이 증시를 안정시킬 조치를 준비하고 있다",
+    "코스피가 사상 최고치를 새로 썼다",
+    "한국은행이 일주일간 문을 닫았다"
    ],
    "a": 0,
    "why_ko": "첫·둘째 문단: 당국이 증시 안정 대책을 준비하고 있습니다."
   },
   {
    "q": "How much did the KOSPI fall?",
+   "q_ko": "코스피는 얼마나 떨어졌나요?",
    "opts": [
     "0.5 percent",
     "52 percent",
     "5.2 percent"
+   ],
+   "opts_ko": [
+    "0.5%",
+    "52%",
+    "5.2%"
    ],
    "a": 2,
    "why_ko": "첫 문단: 코스피가 5.2% 떨어졌습니다."
   },
   {
    "q": "What did officials say about the special fund?",
+   "q_ko": "당국은 특별 기금에 대해 뭐라고 말했나요?",
    "opts": [
     "It was used right away",
     "It is ready but has not been used yet",
     "It was cancelled"
+   ],
+   "opts_ko": [
+    "바로 사용되었다",
+    "준비는 되어 있지만 아직 사용되지 않았다",
+    "취소되었다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 준비만 해 두었고 아직 쓰지 않았습니다."

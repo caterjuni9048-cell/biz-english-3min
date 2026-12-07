@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "OPEC+ put off its decision on 2027 oil targets",
     "OPEC+ doubled its oil production",
     "OPEC+ closed down"
+   ],
+   "opts_ko": [
+    "OPEC+가 2027년 원유 목표에 대한 결정을 미뤘다",
+    "OPEC+가 원유 생산량을 두 배로 늘렸다",
+    "OPEC+가 해체되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 2027년 산유량 목표 결정을 미뤘습니다."
   },
   {
    "q": "When will OPEC+ decide, according to its statement?",
+   "q_ko": "성명에 따르면 OPEC+는 언제 결정하나요?",
    "opts": [
     "Next week",
     "On June 6, 2027, or earlier",
     "At the end of 2030"
+   ],
+   "opts_ko": [
+    "다음 주",
+    "2027년 6월 6일 또는 그 이전",
+    "2030년 말"
    ],
    "a": 1,
    "why_ko": "첫 문단: 2027년 6월 6일 또는 그보다 일찍 결정합니다."
   },
   {
    "q": "Why was there a disagreement?",
+   "q_ko": "의견 충돌이 있었던 이유는 무엇인가요?",
    "opts": [
     "Some members wanted to leave",
     "Oil prices were zero",
     "Some members said their capacity review was too low"
+   ],
+   "opts_ko": [
+    "일부 회원국이 탈퇴를 원했다",
+    "유가가 0이었다",
+    "일부 회원국이 자국 생산능력 평가가 너무 낮다고 주장했다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 일부 회원국이 생산 능력 평가가 낮다고 했습니다."

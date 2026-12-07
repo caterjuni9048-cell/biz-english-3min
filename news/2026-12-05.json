@@ -36,7 +36,13 @@
  "qs": [
   {
    "q": "How many jobs did US employers cut in November?",
+   "q_ko": "11월에 미국 고용주들은 일자리를 몇 개 줄였나요?",
    "opts": [
+    "6,000",
+    "17,000",
+    "78,000"
+   ],
+   "opts_ko": [
     "6,000",
     "17,000",
     "78,000"
@@ -46,20 +52,32 @@
   },
   {
    "q": "Why did the unemployment rate fall, according to analysts?",
+   "q_ko": "분석가들에 따르면 실업률이 떨어진 이유는 무엇인가요?",
    "opts": [
     "Hiring got much stronger",
     "Fewer people were working or looking for work",
     "Factories opened"
+   ],
+   "opts_ko": [
+    "채용이 훨씬 활발해졌다",
+    "일하거나 구직하는 사람이 줄었다",
+    "공장이 문을 열었다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 일하거나 일자리를 찾는 사람이 줄었기 때문입니다."
   },
   {
    "q": "Which industry lost 13,000 jobs?",
+   "q_ko": "일자리 13,000개를 잃은 업종은 무엇인가요?",
    "opts": [
     "Health care",
     "Manufacturing",
     "Transportation and warehousing"
+   ],
+   "opts_ko": [
+    "의료",
+    "제조업",
+    "운송 및 창고업"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 운송·창고업입니다."

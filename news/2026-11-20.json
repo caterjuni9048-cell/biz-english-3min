@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Container shipping prices fell again this week",
     "Container shipping prices doubled this week",
     "Shipping lines added many new ships"
+   ],
+   "opts_ko": [
+    "이번 주에도 컨테이너 운임이 또 떨어졌다",
+    "이번 주 컨테이너 운임이 두 배가 되었다",
+    "선사들이 새 선박을 많이 추가했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 컨테이너 운임이 이번 주에도 내려갔습니다."
   },
   {
    "q": "Which route had the biggest drop?",
+   "q_ko": "하락 폭이 가장 큰 노선은 어디인가요?",
    "opts": [
     "Shanghai to Rotterdam",
     "Shanghai to Los Angeles",
     "Shanghai to New York"
+   ],
+   "opts_ko": [
+    "상하이-로테르담",
+    "상하이-로스앤젤레스",
+    "상하이-뉴욕"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 상하이–뉴욕이 9%로 가장 크게 내렸습니다."
   },
   {
    "q": "What are shipping lines doing to stop prices from falling?",
+   "q_ko": "선사들은 운임 하락을 막기 위해 무엇을 하고 있나요?",
    "opts": [
     "Building bigger ports",
     "Cancelling some sailings",
     "Lowering fuel costs"
+   ],
+   "opts_ko": [
+    "더 큰 항만을 짓는 것",
+    "일부 운항을 취소하는 것",
+    "연료비를 낮추는 것"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 운항 일부를 취소해 공간을 줄이고 있습니다."

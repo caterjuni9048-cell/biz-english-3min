@@ -38,17 +38,29 @@
  "qs": [
   {
    "q": "What kind of film is Swapped?",
+   "q_ko": "Swapped는 어떤 종류의 영화인가요?",
    "opts": [
     "A documentary",
     "An animated film",
     "A horror film"
+   ],
+   "opts_ko": [
+    "다큐멘터리",
+    "애니메이션 영화",
+    "공포 영화"
    ],
    "a": 1,
    "why_ko": "첫 문단: 애니메이션 영화입니다."
   },
   {
    "q": "How many days was Swapped in Netflix's Top 10?",
+   "q_ko": "Swapped는 넷플릭스 톱 10에 며칠 동안 올랐나요?",
    "opts": [
+    "143",
+    "30",
+    "11"
+   ],
+   "opts_ko": [
     "143",
     "30",
     "11"
@@ -58,9 +70,15 @@
   },
   {
    "q": "Who made these rankings?",
+   "q_ko": "이 순위는 누가 만들었나요?",
    "opts": [
     "Netflix",
     "Michael B. Jordan",
+    "FlixPatrol"
+   ],
+   "opts_ko": [
+    "넷플릭스",
+    "마이클 B. 조던",
     "FlixPatrol"
    ],
    "a": 2,

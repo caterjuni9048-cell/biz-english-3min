@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "easyJet's profit fell sharply",
     "easyJet's profit doubled",
     "easyJet stopped flying"
+   ],
+   "opts_ko": [
+    "easyJet의 이익이 급감했다",
+    "easyJet의 이익이 두 배로 늘었다",
+    "easyJet가 운항을 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 이지젯의 이익이 크게 줄었습니다."
   },
   {
    "q": "What was the main reason?",
+   "q_ko": "주된 이유는 무엇인가요?",
    "opts": [
     "Fewer airports",
     "Higher fuel costs",
     "A new tax on tickets"
+   ],
+   "opts_ko": [
+    "공항 수 감소",
+    "더 높은 연료비",
+    "항공권에 대한 새 세금"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 연료비가 크게 올랐습니다."
   },
   {
    "q": "Who is buying easyJet?",
+   "q_ko": "easyJet를 인수하는 곳은 어디인가요?",
    "opts": [
     "Another airline",
     "The government",
     "Investment firm Apollo"
+   ],
+   "opts_ko": [
+    "다른 항공사",
+    "정부",
+    "투자회사 아폴로"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 투자회사 아폴로가 인수합니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Google added a setting to keep future searches out of AI training",
     "Google deleted everyone's search history",
     "Google stopped using AI"
+   ],
+   "opts_ko": [
+    "구글이 앞으로의 검색을 AI 학습에서 제외하는 설정을 추가했다",
+    "구글이 모든 사람의 검색 기록을 삭제했다",
+    "구글이 AI 사용을 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: AI 학습에서 뺄 수 있는 새 설정을 발표했습니다."
   },
   {
    "q": "How did users stop AI training before this change?",
+   "q_ko": "이번 변경 전에 사용자는 어떻게 AI 학습을 막았나요?",
    "opts": [
     "By paying a fee",
     "By turning off Search history completely",
     "By calling Google"
+   ],
+   "opts_ko": [
+    "요금을 내서",
+    "검색 기록을 완전히 꺼서",
+    "구글에 전화해서"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 검색 기록을 아예 꺼야 했습니다."
   },
   {
    "q": "Which activity does the new setting cover?",
+   "q_ko": "새 설정은 어떤 활동에 적용되나요?",
    "opts": [
     "All past searches",
     "Only searches from last year",
     "Future activity"
+   ],
+   "opts_ko": [
+    "과거의 모든 검색",
+    "작년 검색만",
+    "앞으로의 활동"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 앞으로의 활동에만 적용됩니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Delta bought a new airport",
     "A Delta computer problem delayed many flights",
     "Delta stopped flying to Atlanta forever"
+   ],
+   "opts_ko": [
+    "델타가 새 공항을 인수했다",
+    "델타의 컴퓨터 문제로 많은 항공편이 지연되었다",
+    "델타가 애틀랜타 운항을 영원히 중단했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 델타의 컴퓨터 문제로 많은 항공편이 지연됐습니다."
   },
   {
    "q": "What does the weight and balance system do?",
+   "q_ko": "중량·균형 시스템은 어떤 역할을 하나요?",
    "opts": [
     "It helps planes carry the right weight in the right places",
     "It sells tickets online",
     "It cleans the planes"
+   ],
+   "opts_ko": [
+    "비행기가 알맞은 위치에 알맞은 무게를 싣도록 돕는다",
+    "온라인으로 티켓을 판매한다",
+    "비행기를 청소한다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 알맞은 무게를 알맞은 자리에 싣도록 돕습니다."
   },
   {
    "q": "Why was the timing bad?",
+   "q_ko": "시기가 나빴던 이유는 무엇인가요?",
    "opts": [
     "It was a holiday in Korea",
     "Planes were too full of cargo",
     "Thanksgiving travel is this week"
+   ],
+   "opts_ko": [
+    "한국이 공휴일이었다",
+    "비행기가 화물로 너무 가득 찼다",
+    "이번 주가 추수감사절 여행 기간이다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 이번 주가 바쁜 추수감사절입니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "US stocks rose sharply on Monday",
     "US stock markets closed for a week",
     "Nvidia stopped making chips"
+   ],
+   "opts_ko": [
+    "월요일에 미국 증시가 급등했다",
+    "미국 증시가 일주일간 휴장했다",
+    "엔비디아가 반도체 생산을 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 월요일 미국 증시가 크게 올랐습니다."
   },
   {
    "q": "Why did Nvidia's shares jump?",
+   "q_ko": "엔비디아 주가가 급등한 이유는 무엇인가요?",
    "opts": [
     "It opened a new factory in Korea",
     "Its board brought back Jensen Huang as CEO",
     "It lowered its prices"
+   ],
+   "opts_ko": [
+    "한국에 새 공장을 열었다",
+    "이사회가 젠슨 황을 CEO로 복귀시켰다",
+    "가격을 내렸다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 이사회가 젠슨 황을 CEO로 복귀시켰습니다."
   },
   {
    "q": "What is a correction?",
+   "q_ko": "조정(correction)이란 무엇인가요?",
    "opts": [
     "A rise of 10 percent in one day",
     "A new stock index",
     "A drop of 10 percent or more from a recent high"
+   ],
+   "opts_ko": [
+    "하루 만에 10% 상승하는 것",
+    "새로운 주가지수",
+    "최근 고점에서 10% 이상 하락하는 것"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 최근 고점에서 10% 이상 떨어진 상태입니다."

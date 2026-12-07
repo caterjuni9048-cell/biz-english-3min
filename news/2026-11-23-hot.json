@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "A new Hunger Games movie had a very big opening weekend",
     "The Hunger Games books were banned",
     "Movie theaters closed for the holidays"
+   ],
+   "opts_ko": [
+    "새 헝거 게임 영화가 개봉 첫 주말에 매우 큰 흥행을 거뒀다",
+    "헝거 게임 책이 금서가 되었다",
+    "영화관이 연휴 동안 문을 닫았다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 헝거게임 신작이 첫 주말에 큰 성적을 냈습니다."
   },
   {
    "q": "What is a prequel?",
+   "q_ko": "프리퀄이란 무엇인가요?",
    "opts": [
     "A movie made for TV",
     "A story that happens before the first story",
     "A movie with no actors"
+   ],
+   "opts_ko": [
+    "TV용으로 만든 영화",
+    "첫 이야기보다 앞선 시기를 다루는 이야기",
+    "배우가 없는 영화"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 프리퀄은 첫 이야기보다 앞선 시기의 이야기입니다."
   },
   {
    "q": "How did the series begin?",
+   "q_ko": "이 시리즈는 어떻게 시작되었나요?",
    "opts": [
     "As a TV show",
     "As a video game",
     "As popular books for young readers"
+   ],
+   "opts_ko": [
+    "TV 프로그램으로",
+    "비디오 게임으로",
+    "청소년 독자를 위한 인기 도서로"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 청소년 독자에게 인기 있는 책으로 시작했습니다."

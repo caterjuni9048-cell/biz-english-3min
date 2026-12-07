@@ -33,19 +33,31 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "CJ Logistics opened a sea freight center for parcels from China",
     "CJ Logistics closed its Incheon office",
     "CJ Logistics started flights to China"
+   ],
+   "opts_ko": [
+    "CJ대한통운이 중국발 소포를 위한 해상 화물 센터를 열었다",
+    "CJ대한통운이 인천 사무소를 닫았다",
+    "CJ대한통운이 중국행 항공편을 시작했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 인천항에 해상 특송센터를 열었습니다."
   },
   {
    "q": "How many parcels can the center handle per day?",
+   "q_ko": "이 센터는 하루에 소포를 몇 개까지 처리할 수 있나요?",
    "opts": [
     "18,000",
     "1.8 million",
+    "180,000"
+   ],
+   "opts_ko": [
+    "18,000",
+    "180만",
     "180,000"
    ],
    "a": 2,
@@ -53,10 +65,16 @@
   },
   {
    "q": "Why does the company prefer sea transport?",
+   "q_ko": "회사가 해상 운송을 선호하는 이유는 무엇인가요?",
    "opts": [
     "It is much cheaper",
     "It is faster than flying",
     "It needs no customs"
+   ],
+   "opts_ko": [
+    "훨씬 저렴하다",
+    "비행기보다 빠르다",
+    "통관이 필요 없다"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 해상 운송이 훨씬 쌉니다."

@@ -36,30 +36,48 @@
  "qs": [
   {
    "q": "How much will shareholders receive per share?",
+   "q_ko": "주주들은 주당 얼마를 받나요?",
    "opts": [
     "14 Canadian dollars",
     "85 Canadian dollars",
     "23 Canadian dollars"
+   ],
+   "opts_ko": [
+    "14캐나다달러",
+    "85캐나다달러",
+    "23캐나다달러"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 주당 85캐나다달러입니다."
   },
   {
    "q": "When is the deal expected to close?",
+   "q_ko": "거래는 언제 완료될 예정인가요?",
    "opts": [
     "In the second half of 2027",
     "Next week",
     "In 2030"
+   ],
+   "opts_ko": [
+    "2027년 하반기",
+    "다음 주",
+    "2030년"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 2027년 하반기입니다."
   },
   {
    "q": "Why is demand for electricity growing fast?",
+   "q_ko": "전력 수요가 빠르게 늘어나는 이유는 무엇인가요?",
    "opts": [
     "Because of cold weather",
     "Because of electric cars only",
     "Because of artificial intelligence"
+   ],
+   "opts_ko": [
+    "추운 날씨 때문에",
+    "전기차 때문에만",
+    "인공지능 때문에"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 인공지능 때문입니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Korea's exports fell below last year",
     "Korea's yearly exports will soon pass one trillion dollars",
     "Korea stopped selling computer chips"
+   ],
+   "opts_ko": [
+    "한국의 수출이 작년보다 줄었다",
+    "한국의 연간 수출이 곧 1조 달러를 넘는다",
+    "한국이 반도체 판매를 중단했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 처음으로 연간 수출 1조 달러를 넘을 전망입니다."
   },
   {
    "q": "Which countries reached this level before Korea?",
+   "q_ko": "한국보다 먼저 이 수준에 도달한 나라는 어디인가요?",
    "opts": [
     "The United States, China and Germany",
     "Japan, France and India",
     "Only the United States"
+   ],
+   "opts_ko": [
+    "미국, 중국, 독일",
+    "일본, 프랑스, 인도",
+    "미국뿐"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 미국, 중국, 독일 세 나라입니다."
   },
   {
    "q": "Why are Korea's exports growing so fast?",
+   "q_ko": "한국의 수출이 이렇게 빠르게 늘고 있는 이유는 무엇인가요?",
    "opts": [
     "Car sales doubled",
     "Oil prices went up",
     "Demand for computer chips is strong"
+   ],
+   "opts_ko": [
+    "자동차 판매가 두 배로 늘었다",
+    "유가가 올랐다",
+    "반도체 수요가 강하다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: AI 수요로 반도체 수출이 크게 늘었습니다."

@@ -33,17 +33,29 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Kim Do-young won his second KBO MVP award",
     "Kim Do-young moved to a Japanese team",
     "Kwak Bin won the MVP award"
+   ],
+   "opts_ko": [
+    "김도영이 두 번째 KBO MVP를 수상했다",
+    "김도영이 일본 팀으로 이적했다",
+    "곽빈이 MVP를 수상했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 김도영이 두 번째 MVP를 받았습니다."
   },
   {
    "q": "How many votes did Kim get?",
+   "q_ko": "김도영은 몇 표를 얻었나요?",
    "opts": [
+    "34",
+    "136",
+    "80"
+   ],
+   "opts_ko": [
     "34",
     "136",
     "80"
@@ -53,7 +65,13 @@
   },
   {
    "q": "How many home runs did Kim hit this season?",
+   "q_ko": "김도영은 이번 시즌 홈런을 몇 개 쳤나요?",
    "opts": [
+    "45",
+    "118",
+    "23"
+   ],
+   "opts_ko": [
     "45",
     "118",
     "23"

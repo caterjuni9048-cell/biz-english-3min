@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Korea's November exports are expected to almost double",
     "Korea stopped exporting chips",
     "Korea's exports fell in November"
+   ],
+   "opts_ko": [
+    "한국의 11월 수출이 거의 두 배로 늘 것으로 예상된다",
+    "한국이 반도체 수출을 중단했다",
+    "한국의 수출이 11월에 감소했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 11월 수출이 약 96.8% 늘 전망입니다."
   },
   {
    "q": "What is the main reason for the growth?",
+   "q_ko": "성장의 주된 이유는 무엇인가요?",
    "opts": [
     "Cheaper cars",
     "Strong demand for computer chips",
     "Lower oil prices"
+   ],
+   "opts_ko": [
+    "더 저렴한 자동차",
+    "컴퓨터 반도체에 대한 강한 수요",
+    "더 낮은 유가"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 반도체 수요가 강합니다."
   },
   {
    "q": "When will the official data come out?",
+   "q_ko": "공식 데이터는 언제 나오나요?",
    "opts": [
     "Next year",
     "Today",
     "Tuesday, December 1"
+   ],
+   "opts_ko": [
+    "내년",
+    "오늘",
+    "12월 1일 화요일"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 12월 1일 화요일에 발표됩니다."

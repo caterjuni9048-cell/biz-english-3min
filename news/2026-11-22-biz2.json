@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Prices in Japan fell in October",
     "Japan's core inflation rose to its fastest pace this year",
     "Japan stopped selling electricity"
+   ],
+   "opts_ko": [
+    "10월에 일본의 물가가 떨어졌다",
+    "일본의 근원 물가상승률이 올해 가장 빠른 속도로 올랐다",
+    "일본이 전기 판매를 중단했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 근원 물가가 2.2%로 올해 가장 빠르게 올랐습니다."
   },
   {
    "q": "What was the main reason for the rise?",
+   "q_ko": "상승의 주된 이유는 무엇인가요?",
    "opts": [
     "Higher energy bills after support ended",
     "Cheaper fresh food",
     "A new tax on cars"
+   ],
+   "opts_ko": [
+    "지원이 끝난 뒤 에너지 요금이 올랐다",
+    "신선식품 값이 내렸다",
+    "자동차 신규 세금"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 에너지 지원이 끝나 요금이 올랐습니다."
   },
   {
    "q": "What was the core inflation rate in September?",
+   "q_ko": "9월의 근원 물가상승률은 얼마였나요?",
    "opts": [
     "2.2 percent",
     "3.0 percent",
     "2.1 percent"
+   ],
+   "opts_ko": [
+    "2.2%",
+    "3.0%",
+    "2.1%"
    ],
    "a": 2,
    "why_ko": "첫 문단: 9월에는 2.1%였습니다."

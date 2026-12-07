@@ -1835,7 +1835,7 @@ function newsHTML(){
   n.qs.forEach(function(q,qi){
     h+='<p class="qq" lang="en">'+(qi+1)+". "+esc(q.q)+"</p>"+(NW.ko&&q.q_ko?'<p class="sko">'+esc(q.q_ko)+"</p>":"")+'<div class="opts">';
     q.opts.forEach(function(o,oi){var a=NW.ans[qi],c="";if(a!=null){if(oi===q.a)c=" ok";else if(oi===a)c=" no";}
-      var ok2=NW.ko&&q.opts_ko&&q.opts_ko[oi];
+      var ok2=NW.ko&&q.opts_ko&&q.opts_ko[oi]&&q.opts_ko[oi]!==o;
       h+='<button class="opt'+c+'" lang="en" data-act="nwans" data-q="'+qi+'" data-o="'+oi+'"'+(a!=null?" disabled":"")+">"+esc(o)+(ok2?'<span class="sko" lang="ko" style="display:block;margin-top:4px">'+esc(q.opts_ko[oi])+"</span>":"")+"</button>";});
     h+="</div>";
     if(NW.ans[qi]!=null)h+='<p class="sko">'+esc(q.why_ko||"")+"</p>";

@@ -31,30 +31,48 @@
  "qs": [
   {
    "q": "How much will YouTube pay for the Oscars rights?",
+   "q_ko": "유튜브는 오스카 중계권에 얼마를 지불하나요?",
    "opts": [
     "$149 million",
     "$83 million",
     "$415 million"
+   ],
+   "opts_ko": [
+    "1억 4,900만 달러",
+    "8,300만 달러",
+    "4억 1,500만 달러"
    ],
    "a": 2,
    "why_ko": "첫 문단: 4억 1,500만 달러입니다."
   },
   {
    "q": "Which years does the deal cover?",
+   "q_ko": "이 계약은 어느 연도를 포함하나요?",
    "opts": [
     "2029 to 2033",
     "2026 to 2028",
     "Only 2027"
+   ],
+   "opts_ko": [
+    "2029년부터 2033년까지",
+    "2026년부터 2028년까지",
+    "2027년만"
    ],
    "a": 0,
    "why_ko": "첫 문단: 2029년부터 2033년까지입니다."
   },
   {
    "q": "Who is the current broadcaster of the Oscars?",
+   "q_ko": "현재 오스카 시상식을 방송하는 곳은 어디인가요?",
    "opts": [
     "Netflix",
     "ABC",
     "YouTube"
+   ],
+   "opts_ko": [
+    "넷플릭스",
+    "ABC",
+    "유튜브"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 현재 중계사는 ABC입니다."

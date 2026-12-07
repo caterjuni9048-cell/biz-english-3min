@@ -33,7 +33,13 @@
  "qs": [
   {
    "q": "What was the ISM manufacturing index in November?",
+   "q_ko": "11월 ISM 제조업 지수는 얼마였나요?",
    "opts": [
+    "50.0",
+    "55.4",
+    "56.9"
+   ],
+   "opts_ko": [
     "50.0",
     "55.4",
     "56.9"
@@ -43,7 +49,13 @@
   },
   {
    "q": "How many months in a row has the sector grown?",
+   "q_ko": "이 부문은 몇 달 연속 성장했나요?",
    "opts": [
+    "11",
+    "10",
+    "5"
+   ],
+   "opts_ko": [
     "11",
     "10",
     "5"
@@ -53,10 +65,16 @@
   },
   {
    "q": "Which part of the report went up?",
+   "q_ko": "보고서에서 상승한 항목은 무엇인가요?",
    "opts": [
     "The prices index",
     "The production index",
     "New orders"
+   ],
+   "opts_ko": [
+    "가격 지수",
+    "생산 지수",
+    "신규 주문"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 신규 주문이 56.9로 올랐습니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "SpaceX got approval for up to one million data center satellites",
     "SpaceX stopped launching rockets",
     "Amazon bought SpaceX"
+   ],
+   "opts_ko": [
+    "SpaceX가 최대 100만 기의 데이터센터 위성에 대한 승인을 받았다",
+    "SpaceX가 로켓 발사를 중단했다",
+    "아마존이 SpaceX를 인수했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 위성 최대 100만 기 계획이 승인됐습니다."
   },
   {
    "q": "What would the satellites be used for?",
+   "q_ko": "이 위성은 어떤 용도로 쓰이나요?",
    "opts": [
     "Weather photos only",
     "Data centers that give computer power",
     "Taking people to the Moon"
+   ],
+   "opts_ko": [
+    "기상 사진 촬영만",
+    "컴퓨팅 성능을 제공하는 데이터센터",
+    "사람들을 달에 데려가기"
    ],
    "a": 1,
    "why_ko": "첫 문단: 우주 데이터센터 역할을 합니다."
   },
   {
    "q": "Will SpaceX surely launch one million satellites?",
+   "q_ko": "SpaceX는 반드시 100만 기의 위성을 발사하나요?",
    "opts": [
     "Yes, next year",
     "Yes, this month",
     "It is not clear"
+   ],
+   "opts_ko": [
+    "예, 내년에",
+    "예, 이번 달에",
+    "확실하지 않다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 정말 그만큼 쏘아 올릴지는 확실하지 않습니다."

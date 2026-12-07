@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "The US dollar is near its highest level in 19 months",
     "The US dollar fell to a record low",
     "The US stopped using the dollar"
+   ],
+   "opts_ko": [
+    "미국 달러가 19개월 만의 최고 수준 근처에 있다",
+    "미국 달러가 사상 최저로 떨어졌다",
+    "미국이 달러 사용을 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 달러 지수가 19개월 만의 최고 수준 근처입니다."
   },
   {
    "q": "Why do investors move money into the dollar?",
+   "q_ko": "투자자들이 달러로 돈을 옮기는 이유는 무엇인가요?",
    "opts": [
     "The dollar pays no interest",
     "It is seen as a safe place when markets feel risky",
     "AI stocks are getting cheaper"
+   ],
+   "opts_ko": [
+    "달러는 이자를 주지 않기 때문이다",
+    "시장이 불안할 때 안전한 곳으로 여겨지기 때문이다",
+    "AI 주식이 싸지고 있기 때문이다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 시장이 불안하면 안전한 달러로 돈을 옮깁니다."
   },
   {
    "q": "Who may be hurt by a strong dollar?",
+   "q_ko": "달러 강세로 피해를 볼 수 있는 쪽은 누구인가요?",
    "opts": [
     "Exporters paid in dollars",
     "Nobody",
     "Importers who buy goods in dollars"
+   ],
+   "opts_ko": [
+    "달러로 대금을 받는 수출업체",
+    "아무도 없다",
+    "달러로 물건을 사는 수입업체"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 달러로 사는 물건이 수입업체에게 더 비싸집니다."

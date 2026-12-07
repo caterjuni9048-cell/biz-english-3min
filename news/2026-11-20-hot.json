@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Thanksgiving was cancelled this year",
     "About 81.5 million Americans are expected to travel for Thanksgiving",
     "Most Americans will stay home for Thanksgiving"
+   ],
+   "opts_ko": [
+    "올해 추수감사절이 취소되었다",
+    "약 8,150만 명의 미국인이 추수감사절에 여행할 것으로 예상된다",
+    "대부분의 미국인은 추수감사절에 집에 머물 것이다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 약 8,150만 명이 이동할 것으로 예상됩니다."
   },
   {
    "q": "How will most people travel?",
+   "q_ko": "대부분의 사람들은 어떻게 이동하나요?",
    "opts": [
     "By car",
     "By plane",
     "By train"
+   ],
+   "opts_ko": [
+    "자동차로",
+    "비행기로",
+    "기차로"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 10명 중 약 9명이 차로 이동합니다."
   },
   {
    "q": "What will probably end this year?",
+   "q_ko": "올해 아마도 끝나게 될 것은 무엇인가요?",
    "opts": [
     "Cheap airplane tickets",
     "The Thanksgiving holiday",
     "A three-year streak of record travel"
+   ],
+   "opts_ko": [
+    "저렴한 항공권",
+    "추수감사절 연휴",
+    "3년 연속 이어진 여행객 기록 행진"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 3년 연속 최고 기록 행진이 끝날 것으로 보입니다."

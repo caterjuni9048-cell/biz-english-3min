@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Port watchmen in Los Angeles and Long Beach may go on strike",
     "The ports of Los Angeles and Long Beach will close forever",
     "Port workers got a new contract with big raises"
+   ],
+   "opts_ko": [
+    "로스앤젤레스와 롱비치 항만 경비원들이 파업에 나설 수 있다",
+    "로스앤젤레스와 롱비치 항만이 영구 폐쇄된다",
+    "항만 노동자들이 큰 폭의 임금 인상이 담긴 새 계약을 맺었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: LA·롱비치 항만 경비원들이 파업할 수 있습니다."
   },
   {
    "q": "When was the watchmen's contract set to end?",
+   "q_ko": "경비원들의 계약은 언제 끝나기로 되어 있었나요?",
    "opts": [
     "At the end of December",
     "On Saturday, November 21",
     "Next year"
+   ],
+   "opts_ko": [
+    "12월 말",
+    "11월 21일 토요일",
+    "내년"
    ],
    "a": 1,
    "why_ko": "첫 문단: 11월 21일 토요일 0시 1분에 끝날 예정이었습니다."
   },
   {
    "q": "Why could a small strike have a big effect?",
+   "q_ko": "작은 파업이 큰 영향을 줄 수 있는 이유는 무엇인가요?",
    "opts": [
     "The watchmen drive all the ships",
     "The ports have no other workers",
     "Other workers may refuse to cross the picket line"
+   ],
+   "opts_ko": [
+    "경비원들이 모든 선박을 운전하기 때문이다",
+    "항만에 다른 노동자가 없기 때문이다",
+    "다른 노동자들이 피켓 라인을 넘지 않으려 할 수 있기 때문이다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 다른 노동자들이 피켓 라인을 넘지 않을 수 있습니다."

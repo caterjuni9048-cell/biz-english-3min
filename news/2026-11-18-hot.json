@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "RAYE got the most nominations for the next Grammys",
     "The Grammy Awards were cancelled this year",
     "Rosalía won Album of the Year"
+   ],
+   "opts_ko": [
+    "RAYE가 다음 그래미상에서 가장 많은 후보에 올랐다",
+    "올해 그래미 시상식이 취소되었다",
+    "Rosalía가 올해의 앨범상을 받았다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 레이가 11개 부문으로 가장 많은 후보에 올랐습니다."
   },
   {
    "q": "How many nominations did Rosalía get?",
+   "q_ko": "Rosalía는 몇 개 부문에 후보로 올랐나요?",
    "opts": [
     "Seven",
     "Eleven",
     "Nine"
+   ],
+   "opts_ko": [
+    "7개",
+    "11개",
+    "9개"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 로살리아는 9개 부문 후보입니다."
   },
   {
    "q": "Who will choose the winners?",
+   "q_ko": "수상자는 누가 정하나요?",
    "opts": [
     "Only the fans online",
     "Music industry members who vote",
     "The singers themselves"
+   ],
+   "opts_ko": [
+    "온라인 팬들만",
+    "투표하는 음악 업계 관계자들",
+    "가수 본인들"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 음악 업계 관계자들이 투표합니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Walmart closed many stores",
     "Walmart had strong results and raised its forecast",
     "Walmart stopped selling online"
+   ],
+   "opts_ko": [
+    "월마트가 많은 매장을 닫았다",
+    "월마트가 호실적을 내고 전망을 상향했다",
+    "월마트가 온라인 판매를 중단했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 좋은 실적을 내고 연간 전망을 올렸습니다."
   },
   {
    "q": "What was a big reason for the growth?",
+   "q_ko": "성장의 큰 이유는 무엇인가요?",
    "opts": [
     "Online shopping",
     "Higher gas prices",
     "New factories"
+   ],
+   "opts_ko": [
+    "온라인 쇼핑",
+    "휘발유 가격 상승",
+    "새 공장"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 온라인 쇼핑이 성장의 큰 이유였습니다."
   },
   {
    "q": "How did analysts see the new forecast?",
+   "q_ko": "애널리스트들은 새 전망을 어떻게 보았나요?",
    "opts": [
     "Much higher than expected",
     "Exactly as expected",
     "A little more careful than expected"
+   ],
+   "opts_ko": [
+    "예상보다 훨씬 높다",
+    "예상과 똑같다",
+    "예상보다 약간 더 신중하다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 예상보다 조금 더 신중했습니다."

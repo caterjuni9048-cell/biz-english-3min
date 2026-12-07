@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Liverpool beat Manchester United 4-0",
     "Manchester United beat Liverpool 4-0",
     "The game ended 0-0"
+   ],
+   "opts_ko": [
+    "리버풀이 맨체스터 유나이티드를 4-0으로 이겼다",
+    "맨체스터 유나이티드가 리버풀을 4-0으로 이겼다",
+    "경기가 0-0으로 끝났다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 리버풀이 맨유를 4-0으로 이겼습니다."
   },
   {
    "q": "Why did Manchester United play with ten men?",
+   "q_ko": "맨체스터 유나이티드가 10명으로 뛴 이유는 무엇인가요?",
    "opts": [
     "A player was sick",
     "A player got a red card",
     "They came late"
+   ],
+   "opts_ko": [
+    "선수 한 명이 아팠다",
+    "선수 한 명이 레드카드를 받았다",
+    "팀이 늦게 도착했다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 선수 한 명이 레드카드를 받았습니다."
   },
   {
    "q": "Who scored Liverpool's first goal?",
+   "q_ko": "리버풀의 첫 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Florian Wirtz",
     "Rio Ngumoha",
     "Dominik Szoboszlai"
+   ],
+   "opts_ko": [
+    "플로리안 비르츠",
+    "리오 은구모하",
+    "도미닉 소보슬라이"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 소보슬러이가 프리킥으로 첫 골을 넣었습니다."

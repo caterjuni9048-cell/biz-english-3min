@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Max Verstappen won the Las Vegas Grand Prix",
     "Lando Norris won the Las Vegas Grand Prix",
     "The Las Vegas race was cancelled"
+   ],
+   "opts_ko": [
+    "맥스 페르스타펜이 라스베이거스 그랑프리에서 우승했다",
+    "랜도 노리스가 라스베이거스 그랑프리에서 우승했다",
+    "라스베이거스 레이스가 취소되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 페르스타펀이 라스베이거스 그랑프리에서 우승했습니다."
   },
   {
    "q": "Who finished third?",
+   "q_ko": "3위를 차지한 사람은 누구인가요?",
    "opts": [
     "Lando Norris",
     "Max Verstappen",
     "Oscar Piastri"
+   ],
+   "opts_ko": [
+    "랜도 노리스",
+    "맥스 페르스타펜",
+    "오스카 피아스트리"
    ],
    "a": 2,
    "why_ko": "첫 문단: 오스카 피아스트리가 3위입니다."
   },
   {
    "q": "How many times has Verstappen won in Las Vegas?",
+   "q_ko": "페르스타펜은 라스베이거스에서 몇 번 우승했나요?",
    "opts": [
     "Once",
     "Three times",
     "Five times"
+   ],
+   "opts_ko": [
+    "한 번",
+    "세 번",
+    "다섯 번"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 라스베이거스에서 세 번째 우승입니다."

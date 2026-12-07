@@ -31,17 +31,29 @@
  "qs": [
   {
    "q": "How much did US shoppers spend online on Cyber Monday?",
+   "q_ko": "사이버 먼데이에 미국 소비자들은 온라인에서 얼마를 썼나요?",
    "opts": [
     "$15.1 billion",
     "$48.6 billion",
     "$15.6 billion"
+   ],
+   "opts_ko": [
+    "151억 달러",
+    "486억 달러",
+    "156억 달러"
    ],
    "a": 2,
    "why_ko": "첫 문단: 156억 달러를 썼습니다."
   },
   {
    "q": "What share of Cyber Monday sales came from mobile devices?",
+   "q_ko": "사이버 먼데이 매출 중 모바일 기기가 차지한 비중은 얼마인가요?",
    "opts": [
+    "59%",
+    "91%",
+    "9.5%"
+   ],
+   "opts_ko": [
     "59%",
     "91%",
     "9.5%"
@@ -51,10 +63,16 @@
   },
   {
    "q": "What rose 91% from a year ago?",
+   "q_ko": "1년 전보다 91% 늘어난 것은 무엇인가요?",
    "opts": [
     "Store prices",
     "Traffic from AI tools to retail sites",
     "The number of stores"
+   ],
+   "opts_ko": [
+    "매장 가격",
+    "AI 도구에서 소매 사이트로 유입된 트래픽",
+    "매장 수"
    ],
    "a": 1,
    "why_ko": "셋째 문단: AI 도구를 통한 방문이 91% 늘었습니다."

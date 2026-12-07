@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Global sea trade is expected to show zero growth in 2026",
     "Global sea trade will double in 2026",
     "All ships stopped using the Red Sea forever"
+   ],
+   "opts_ko": [
+    "2026년 세계 해상 무역은 성장이 없을 것으로 예상된다",
+    "2026년 세계 해상 무역이 두 배로 늘어난다",
+    "모든 선박이 홍해 이용을 영구 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 2026년 해상 교역 성장률 0% 전망입니다."
   },
   {
    "q": "What problem do longer routes cause?",
+   "q_ko": "더 긴 항로는 어떤 문제를 일으키나요?",
    "opts": [
     "Ships become faster",
     "Shipping becomes more expensive and slower",
     "Ports close at night"
+   ],
+   "opts_ko": [
+    "선박이 더 빨라진다",
+    "운송이 더 비싸지고 느려진다",
+    "항구가 밤에 문을 닫는다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 운송비가 비싸지고 시간이 더 걸립니다."
   },
   {
    "q": "What does UNCTAD expect for 2027?",
+   "q_ko": "UNCTAD는 2027년에 대해 무엇을 예상하나요?",
    "opts": [
     "Another year of zero growth",
     "A big fall in trade",
     "A recovery of about 3.2 percent"
+   ],
+   "opts_ko": [
+    "또 한 해 성장 없음",
+    "무역의 큰 감소",
+    "약 3.2%의 회복"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 2027년 약 3.2% 성장을 예상합니다."

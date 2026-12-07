@@ -35,19 +35,31 @@
  "qs": [
   {
    "q": "How much data is in Gaia Data Release 4?",
+   "q_ko": "가이아 데이터 릴리스 4에는 데이터가 얼마나 들어 있나요?",
    "opts": [
     "About 10 terabytes",
     "About 400 terabytes",
     "About 23 terabytes"
+   ],
+   "opts_ko": [
+    "약 10테라바이트",
+    "약 400테라바이트",
+    "약 23테라바이트"
    ],
    "a": 1,
    "why_ko": "첫 문단: 약 400테라바이트입니다."
   },
   {
    "q": "How many unknown dormant black holes were found?",
+   "q_ko": "알려지지 않은 휴면 블랙홀은 몇 개 발견되었나요?",
    "opts": [
     "23",
     "2.8 billion",
+    "40"
+   ],
+   "opts_ko": [
+    "23",
+    "28억",
     "40"
    ],
    "a": 0,
@@ -55,10 +67,16 @@
   },
   {
    "q": "Who can use the data?",
+   "q_ko": "누가 이 데이터를 사용할 수 있나요?",
    "opts": [
     "Only ESA staff",
     "Only paying companies",
     "Anyone, for free"
+   ],
+   "opts_ko": [
+    "ESA 직원만",
+    "비용을 내는 기업만",
+    "누구나 무료로"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 누구나 무료로 쓸 수 있습니다."

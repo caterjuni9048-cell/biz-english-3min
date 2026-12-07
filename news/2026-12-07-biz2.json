@@ -31,30 +31,48 @@
  "qs": [
   {
    "q": "Where is the Karanja terminal?",
+   "q_ko": "카란자 터미널은 어디에 있나요?",
    "opts": [
     "Near Mumbai, in Maharashtra",
     "In southern China",
     "Near Delhi"
+   ],
+   "opts_ko": [
+    "마하라슈트라주 뭄바이 인근",
+    "중국 남부",
+    "델리 인근"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 마하라슈트라주 라이가드, 뭄바이 인근입니다."
   },
   {
    "q": "How much cargo can the terminal handle now each year?",
+   "q_ko": "이 터미널은 현재 연간 화물을 얼마나 처리할 수 있나요?",
    "opts": [
     "About 10 million tonnes",
     "About 5 million tonnes",
     "About 68 million tonnes"
+   ],
+   "opts_ko": [
+    "약 1,000만 톤",
+    "약 500만 톤",
+    "약 6,800만 톤"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 연간 약 500만 톤입니다."
   },
   {
    "q": "What does Adani plan to do with the terminal?",
+   "q_ko": "아다니는 이 터미널을 어떻게 할 계획인가요?",
    "opts": [
     "Close it",
     "Sell it again",
     "Double its capacity"
+   ],
+   "opts_ko": [
+    "폐쇄한다",
+    "다시 매각한다",
+    "처리 능력을 두 배로 늘린다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 처리 능력을 두 배로 늘릴 계획입니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Brentford beat Manchester United 4-0",
     "Manchester United beat Brentford 4-0",
     "The game ended 0-0"
+   ],
+   "opts_ko": [
+    "브렌트퍼드가 맨체스터 유나이티드를 4-0으로 이겼다",
+    "맨체스터 유나이티드가 브렌트퍼드를 4-0으로 이겼다",
+    "경기가 0-0으로 끝났다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 브렌트퍼드가 맨유를 4-0으로 이겼습니다."
   },
   {
    "q": "Who scored two goals?",
+   "q_ko": "두 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Kevin Schade",
     "Callum Wilson",
     "Kristoffer Ajer"
+   ],
+   "opts_ko": [
+    "케빈 샤데",
+    "캘럼 윌슨",
+    "크리스토페르 아예르"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 칼럼 윌슨이 두 골을 넣었습니다."
   },
   {
    "q": "When did Brentford last win at Old Trafford before this game?",
+   "q_ko": "이 경기 전에 브렌트퍼드가 올드 트래퍼드에서 마지막으로 이긴 때는 언제인가요?",
    "opts": [
     "Last year",
     "In 2000",
     "In 1937"
+   ],
+   "opts_ko": [
+    "작년",
+    "2000년",
+    "1937년"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 1937년 이후 첫 승리입니다."

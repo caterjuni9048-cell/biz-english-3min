@@ -35,30 +35,48 @@
  "qs": [
   {
    "q": "When was the tree lit?",
+   "q_ko": "트리는 언제 점등되었나요?",
    "opts": [
     "December 2",
     "December 25",
     "January 15"
+   ],
+   "opts_ko": [
+    "12월 2일",
+    "12월 25일",
+    "1월 15일"
    ],
    "a": 0,
    "why_ko": "첫 문단: 12월 2일 수요일입니다."
   },
   {
    "q": "How many lights are on the tree?",
+   "q_ko": "트리에는 전구가 몇 개 달려 있나요?",
    "opts": [
     "About 76",
     "More than 50,000",
     "Exactly 1,000"
+   ],
+   "opts_ko": [
+    "약 76개",
+    "5만 개 이상",
+    "정확히 1,000개"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 5만 개가 넘는 전구입니다."
   },
   {
    "q": "What will happen to the tree after January?",
+   "q_ko": "1월이 지나면 트리는 어떻게 되나요?",
    "opts": [
     "It will be thrown away",
     "It will go back to the forest",
     "It will be donated and turned into wood for homes"
+   ],
+   "opts_ko": [
+    "버려진다",
+    "숲으로 돌아간다",
+    "기증되어 주택용 목재로 쓰인다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 기증되어 집 짓는 목재가 됩니다."

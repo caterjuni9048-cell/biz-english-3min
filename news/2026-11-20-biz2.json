@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Oil prices doubled in one day",
     "Brent oil stayed at about 92 dollars a barrel",
     "The Strait of Hormuz closed"
+   ],
+   "opts_ko": [
+    "유가가 하루 만에 두 배가 되었다",
+    "브렌트유가 배럴당 약 92달러를 유지했다",
+    "호르무즈 해협이 폐쇄되었다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 브렌트유가 배럴당 약 92달러에 머물렀습니다."
   },
   {
    "q": "What pushes the oil price down?",
+   "q_ko": "유가를 끌어내리는 것은 무엇인가요?",
    "opts": [
     "Worries about too much oil",
     "Threats to tankers",
     "Cold weather"
+   ],
+   "opts_ko": [
+    "석유 공급 과잉 우려",
+    "유조선에 대한 위협",
+    "추운 날씨"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 석유가 너무 많아질 걱정과 미국 재고 증가가 가격을 낮춥니다."
   },
   {
    "q": "Why do importers and exporters care about oil prices?",
+   "q_ko": "수입업체와 수출업체는 왜 유가에 관심을 가지나요?",
    "opts": [
     "They sell oil",
     "They pay for oil stations",
     "Oil prices affect fuel surcharges on shipping"
+   ],
+   "opts_ko": [
+    "석유를 판매하기 때문이다",
+    "주유소 비용을 내기 때문이다",
+    "유가가 운송 유류할증료에 영향을 주기 때문이다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 유가가 운송 유류할증료에 영향을 줍니다."

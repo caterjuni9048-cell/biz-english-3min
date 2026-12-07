@@ -37,30 +37,48 @@
  "qs": [
   {
    "q": "How much cash will Hershey pay for BUILT?",
+   "q_ko": "허쉬는 BUILT 인수에 현금을 얼마나 지불하나요?",
    "opts": [
     "$400 million",
     "$2.8 billion",
     "$500 million"
+   ],
+   "opts_ko": [
+    "4억 달러",
+    "28억 달러",
+    "5억 달러"
    ],
    "a": 1,
    "why_ko": "첫 문단: 현금 28억 달러입니다."
   },
   {
    "q": "What does BUILT make?",
+   "q_ko": "BUILT는 무엇을 만드나요?",
    "opts": [
     "Protein bars and puffs",
     "Chocolate cakes",
     "Soft drinks"
+   ],
+   "opts_ko": [
+    "프로틴 바와 퍼프",
+    "초콜릿 케이크",
+    "청량음료"
    ],
    "a": 0,
    "why_ko": "첫 문단: 단백질바와 퍼프를 만듭니다."
   },
   {
    "q": "When is the deal expected to close?",
+   "q_ko": "거래는 언제 완료될 예정인가요?",
    "opts": [
     "This week",
     "In 2030",
     "In the first quarter of 2027"
+   ],
+   "opts_ko": [
+    "이번 주",
+    "2030년",
+    "2027년 1분기"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 2027년 1분기입니다."

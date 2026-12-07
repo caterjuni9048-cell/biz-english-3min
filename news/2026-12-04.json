@@ -37,7 +37,13 @@
  "qs": [
   {
    "q": "How much did consumer prices rise in November?",
+   "q_ko": "11월 소비자물가는 얼마나 올랐나요?",
    "opts": [
+    "2.7%",
+    "2.8%",
+    "11.1%"
+   ],
+   "opts_ko": [
     "2.7%",
     "2.8%",
     "11.1%"
@@ -47,17 +53,29 @@
   },
   {
    "q": "What helped slow inflation?",
+   "q_ko": "물가 상승세 둔화에 도움이 된 것은 무엇인가요?",
    "opts": [
     "Higher oil prices",
     "Lower farm prices",
     "More eating out"
+   ],
+   "opts_ko": [
+    "유가 상승",
+    "농산물 가격 하락",
+    "외식 증가"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 농산물 가격 하락이 도움이 됐습니다."
   },
   {
    "q": "What was the core inflation rate?",
+   "q_ko": "근원 물가상승률은 얼마였나요?",
    "opts": [
+    "3.2%",
+    "2.4%",
+    "2.9%"
+   ],
+   "opts_ko": [
     "3.2%",
     "2.4%",
     "2.9%"

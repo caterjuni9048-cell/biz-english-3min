@@ -31,30 +31,48 @@
  "qs": [
   {
    "q": "Which film was number one at the North American box office?",
+   "q_ko": "북미 박스오피스 1위 영화는 무엇인가요?",
    "opts": [
     "Focker In-Law",
     "Violent Night 2",
     "The Hunger Games: Sunrise on the Reaping"
+   ],
+   "opts_ko": [
+    "Focker In-Law",
+    "Violent Night 2",
+    "헝거 게임: 선라이즈 온 더 리핑"
    ],
    "a": 2,
    "why_ko": "첫 문단: 헝거게임 신작이 1위였습니다."
   },
   {
    "q": "How much has the film earned worldwide?",
+   "q_ko": "이 영화는 전 세계에서 얼마를 벌었나요?",
    "opts": [
     "More than $500 million",
     "About $22 million",
     "About $61 million"
+   ],
+   "opts_ko": [
+    "5억 달러 이상",
+    "약 2,200만 달러",
+    "약 6,100만 달러"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 전 세계 5억 달러를 넘었습니다."
   },
   {
    "q": "How did Violent Night 2 start?",
+   "q_ko": "Violent Night 2의 개봉 성적은 어땠나요?",
    "opts": [
     "At number one",
     "In third place with a weak start",
     "It did not open"
+   ],
+   "opts_ko": [
+    "1위",
+    "부진한 출발로 3위",
+    "개봉하지 않았다"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 3위로 약하게 출발했습니다."

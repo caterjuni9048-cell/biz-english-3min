@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Koo Ja-wook retired from baseball",
     "Koo Ja-wook joined a Japanese team",
     "MLB formally asked about Koo Ja-wook's status"
+   ],
+   "opts_ko": [
+    "구자욱이 야구에서 은퇴했다",
+    "구자욱이 일본 팀에 입단했다",
+    "MLB가 구자욱의 신분을 공식 문의했다"
    ],
    "a": 2,
    "why_ko": "첫 문단: MLB가 구자욱의 신분을 공식 조회했습니다."
   },
   {
    "q": "Why doesn't a new team need to pay a transfer fee?",
+   "q_ko": "새 팀이 이적료를 내지 않아도 되는 이유는 무엇인가요?",
    "opts": [
     "Koo is a free agent",
     "Koo has no agent",
     "The KBO pays the fee"
+   ],
+   "opts_ko": [
+    "구자욱이 자유계약선수(FA)이기 때문이다",
+    "구자욱에게 에이전트가 없기 때문이다",
+    "KBO가 비용을 내기 때문이다"
    ],
    "a": 0,
    "why_ko": "둘째 문단: FA라서 포스팅 제도를 거치지 않습니다."
   },
   {
    "q": "Which team has Koo played for?",
+   "q_ko": "구자욱은 어느 팀에서 뛰었나요?",
    "opts": [
     "The Doosan Bears",
     "The Samsung Lions",
     "The LG Twins"
+   ],
+   "opts_ko": [
+    "두산 베어스",
+    "삼성 라이온즈",
+    "LG 트윈스"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 선수 생활 내내 삼성 라이온즈에서 뛰었습니다."

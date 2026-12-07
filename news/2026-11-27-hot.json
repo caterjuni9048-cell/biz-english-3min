@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "The Macy's parade was moved because of bad weather",
     "The Macy's parade was cancelled forever",
     "The parade moved to another city"
+   ],
+   "opts_ko": [
+    "메이시스 퍼레이드가 악천후 때문에 연기되었다",
+    "메이시스 퍼레이드가 영구 취소되었다",
+    "퍼레이드가 다른 도시로 옮겨졌다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 악천후로 퍼레이드가 연기됐습니다."
   },
   {
    "q": "When will the parade take place now?",
+   "q_ko": "퍼레이드는 이제 언제 열리나요?",
    "opts": [
     "Friday, November 27",
     "Sunday, November 29",
     "Saturday, November 28"
+   ],
+   "opts_ko": [
+    "11월 27일 금요일",
+    "11월 29일 일요일",
+    "11월 28일 토요일"
    ],
    "a": 2,
    "why_ko": "첫 문단: 11월 28일 토요일에 열립니다."
   },
   {
    "q": "Why is strong wind a problem?",
+   "q_ko": "강풍이 왜 문제인가요?",
    "opts": [
     "It is dangerous for the giant balloons",
     "It makes the music too loud",
     "It closes the subway"
+   ],
+   "opts_ko": [
+    "거대한 풍선에 위험하다",
+    "음악 소리가 너무 커진다",
+    "지하철이 운행을 중단한다"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 강풍은 대형 풍선에 위험합니다."

@@ -31,27 +31,45 @@
  "qs": [
   {
    "q": "What is the score after six games?",
+   "q_ko": "6경기 후 점수는 얼마인가요?",
    "opts": [
     "3-3",
     "Sindarov leads 4-2",
     "Gukesh leads 4-2"
+   ],
+   "opts_ko": [
+    "3-3",
+    "신다로프가 4-2로 앞선다",
+    "구케시가 4-2로 앞선다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 신다로프가 4대 2로 앞서 있습니다."
   },
   {
    "q": "How did the first four games end?",
+   "q_ko": "첫 네 경기는 어떻게 끝났나요?",
    "opts": [
     "In draws",
     "Gukesh won all",
     "Sindarov won all"
+   ],
+   "opts_ko": [
+    "무승부로 끝났다",
+    "구케시가 모두 이겼다",
+    "신다로프가 모두 이겼다"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 처음 네 판은 무승부였습니다."
   },
   {
    "q": "How many points does a player need to win the title?",
+   "q_ko": "타이틀을 따려면 몇 점이 필요한가요?",
    "opts": [
+    "14",
+    "6",
+    "7.5"
+   ],
+   "opts_ko": [
     "14",
     "6",
     "7.5"

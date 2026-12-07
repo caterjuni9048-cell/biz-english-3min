@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Profits at big Chinese factories rose 20.1 percent in October",
     "Chinese factories closed in October",
     "China stopped selling electronics"
+   ],
+   "opts_ko": [
+    "중국 대형 공장들의 10월 이익이 20.1% 증가했다",
+    "중국 공장들이 10월에 문을 닫았다",
+    "중국이 전자제품 판매를 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 대형 산업 기업 이익이 20.1% 늘었습니다."
   },
   {
    "q": "Where did much of the growth come from?",
+   "q_ko": "성장의 상당 부분은 어디에서 나왔나요?",
    "opts": [
     "Furniture makers",
     "Farms",
     "AI-related companies like electronics makers"
+   ],
+   "opts_ko": [
+    "가구 제조업체",
+    "농장",
+    "전자제품 제조업체 같은 AI 관련 기업"
    ],
    "a": 2,
    "why_ko": "둘째 문단: AI 관련 전자·부품 기업에서 나왔습니다."
   },
   {
    "q": "What was the increase in September?",
+   "q_ko": "9월의 증가율은 얼마였나요?",
    "opts": [
     "14.4 percent",
     "20.1 percent",
     "16.0 percent"
+   ],
+   "opts_ko": [
+    "14.4%",
+    "20.1%",
+    "16.0%"
    ],
    "a": 0,
    "why_ko": "첫 문단: 9월에는 14.4% 늘었습니다."

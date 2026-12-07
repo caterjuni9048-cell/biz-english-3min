@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Hernandez de Cos was chosen to lead the ECB",
     "The ECB closed its offices",
     "Christine Lagarde became Spain's leader"
+   ],
+   "opts_ko": [
+    "에르난데스 데 코스가 ECB 총재로 선출되었다",
+    "ECB가 사무소를 폐쇄했다",
+    "크리스틴 라가르드가 스페인의 지도자가 되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 에르난데스 데 코스가 차기 ECB 총재로 뽑혔습니다."
   },
   {
    "q": "What job did he have from 2018 to 2024?",
+   "q_ko": "그는 2018년부터 2024년까지 어떤 직책을 맡았나요?",
    "opts": [
     "Head of the ECB",
     "Head of the Bank of Spain",
     "Prime minister of Spain"
+   ],
+   "opts_ko": [
+    "ECB 총재",
+    "스페인 중앙은행 총재",
+    "스페인 총리"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 스페인 중앙은행 총재였습니다."
   },
   {
    "q": "What does the ECB do?",
+   "q_ko": "ECB는 어떤 일을 하나요?",
    "opts": [
     "It builds roads",
     "It sells airline tickets",
     "It sets interest rates for euro countries"
+   ],
+   "opts_ko": [
+    "도로를 건설한다",
+    "항공권을 판매한다",
+    "유로 사용 국가의 금리를 정한다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 유로 사용국의 금리를 정합니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Samsung reportedly plans to show its first humanoid robot at CES 2027",
     "Samsung stopped making phones",
     "Samsung bought Tesla"
+   ],
+   "opts_ko": [
+    "삼성이 CES 2027에서 첫 휴머노이드 로봇을 공개할 계획이라고 전해졌다",
+    "삼성이 휴대폰 생산을 중단했다",
+    "삼성이 테슬라를 인수했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: CES 2027에서 첫 휴머노이드 로봇을 공개할 계획입니다."
   },
   {
    "q": "What is a humanoid robot?",
+   "q_ko": "휴머노이드 로봇이란 무엇인가요?",
    "opts": [
     "A robot that flies",
     "A robot shaped like a person",
     "A robot that only cleans floors"
+   ],
+   "opts_ko": [
+    "하늘을 나는 로봇",
+    "사람 모양의 로봇",
+    "바닥 청소만 하는 로봇"
    ],
    "a": 1,
    "why_ko": "첫 문단: 사람 모양의 로봇입니다."
   },
   {
    "q": "Has Samsung confirmed the plan?",
+   "q_ko": "삼성은 이 계획을 확인했나요?",
    "opts": [
     "Yes, with a big event",
     "Yes, on its website",
     "No, not yet"
+   ],
+   "opts_ko": [
+    "예, 큰 행사를 통해",
+    "예, 웹사이트에서",
+    "아니요, 아직입니다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 삼성은 확인하지 않았습니다."

@@ -30,30 +30,48 @@
  "qs": [
   {
    "q": "Who scored Chelsea's first goal?",
+   "q_ko": "첼시의 첫 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Moises Caicedo",
     "Estevao",
     "Bradley Barcola"
+   ],
+   "opts_ko": [
+    "모이세스 카이세도",
+    "에스테방",
+    "브래들리 바르콜라"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 카이세도가 17분에 첫 골을 넣었습니다."
   },
   {
    "q": "Why did Liverpool play with ten men?",
+   "q_ko": "리버풀이 10명으로 뛴 이유는 무엇인가요?",
    "opts": [
     "A player was injured",
     "A player was sent off after a second yellow card",
     "A player left early to travel"
+   ],
+   "opts_ko": [
+    "선수 한 명이 부상당했다",
+    "선수 한 명이 두 번째 경고를 받고 퇴장당했다",
+    "선수 한 명이 이동하려고 일찍 떠났다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 두 번째 경고로 퇴장당했습니다."
   },
   {
    "q": "Who scored the last two goals?",
+   "q_ko": "마지막 두 골은 누가 넣었나요?",
    "opts": [
     "Two Liverpool players",
     "The goalkeeper",
     "Two substitutes"
+   ],
+   "opts_ko": [
+    "리버풀 선수 두 명",
+    "골키퍼",
+    "교체 선수 두 명"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 교체 선수 두 명이 넣었습니다."

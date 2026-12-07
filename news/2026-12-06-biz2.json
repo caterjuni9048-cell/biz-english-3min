@@ -30,19 +30,31 @@
  "qs": [
   {
    "q": "Where was the meeting held?",
+   "q_ko": "주주총회는 어디에서 열렸나요?",
    "opts": [
     "In New York",
     "In Austin, Texas",
     "In California"
+   ],
+   "opts_ko": [
+    "뉴욕",
+    "텍사스주 오스틴",
+    "캘리포니아"
    ],
    "a": 1,
    "why_ko": "첫 문단: 텍사스주 오스틴의 기가팩토리입니다."
   },
   {
    "q": "Which company was approved as the outside auditor?",
+   "q_ko": "외부 감사인으로 승인된 회사는 어디인가요?",
    "opts": [
     "SpaceX",
     "Robyn Denholm",
+    "PwC"
+   ],
+   "opts_ko": [
+    "스페이스X",
+    "로빈 덴홀름",
     "PwC"
    ],
    "a": 2,
@@ -50,10 +62,16 @@
   },
   {
    "q": "What did many investors hope to hear about?",
+   "q_ko": "많은 투자자들이 듣고 싶어 했던 소식은 무엇인가요?",
    "opts": [
     "A possible merger with SpaceX",
     "A new factory in Korea",
     "A lower car price"
+   ],
+   "opts_ko": [
+    "스페이스X와의 합병 가능성",
+    "한국의 새 공장",
+    "더 낮은 자동차 가격"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 스페이스X와의 합병 가능성입니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "China's factory activity stayed weak in November",
     "China's factories doubled their output",
     "China stopped publishing data"
+   ],
+   "opts_ko": [
+    "중국의 11월 공장 활동이 계속 부진했다",
+    "중국 공장들이 생산량을 두 배로 늘렸다",
+    "중국이 데이터 발표를 중단했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 11월 제조업 경기가 여전히 약했습니다."
   },
   {
    "q": "What does a PMI below 50 mean?",
+   "q_ko": "PMI가 50 미만이면 무엇을 의미하나요?",
    "opts": [
     "The sector is growing",
     "Prices are falling",
     "The sector is getting smaller"
+   ],
+   "opts_ko": [
+    "해당 부문이 성장하고 있다",
+    "가격이 떨어지고 있다",
+    "해당 부문이 위축되고 있다"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 50보다 낮으면 위축입니다."
   },
   {
    "q": "What was the biggest problem?",
+   "q_ko": "가장 큰 문제는 무엇이었나요?",
    "opts": [
     "Weak demand",
     "Too many workers",
     "Cheap energy"
+   ],
+   "opts_ko": [
+    "약한 수요",
+    "너무 많은 근로자",
+    "저렴한 에너지"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 가장 큰 문제는 약한 수요였습니다."

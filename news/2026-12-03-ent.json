@@ -35,30 +35,48 @@
  "qs": [
   {
    "q": "What is Spotify Wrapped?",
+   "q_ko": "스포티파이 랩트(Wrapped)란 무엇인가요?",
    "opts": [
     "A yearly summary of what each user played",
     "A new music app",
     "A concert tour"
+   ],
+   "opts_ko": [
+    "사용자별 연간 재생 내역 요약",
+    "새로운 음악 앱",
+    "콘서트 투어"
    ],
    "a": 0,
    "why_ko": "첫 문단: 사용자가 가장 많이 들은 곡과 아티스트를 보여 주는 연간 요약입니다."
   },
   {
    "q": "Who was the most-streamed artist in the world in 2026?",
+   "q_ko": "2026년 전 세계에서 가장 많이 스트리밍된 아티스트는 누구인가요?",
    "opts": [
     "Drake",
     "Taylor Swift",
     "Bad Bunny"
+   ],
+   "opts_ko": [
+    "드레이크",
+    "테일러 스위프트",
+    "배드 버니"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 배드 버니입니다."
   },
   {
    "q": "Where did Taylor Swift rank globally?",
+   "q_ko": "테일러 스위프트는 전 세계 몇 위였나요?",
    "opts": [
     "First",
     "Third",
     "Second"
+   ],
+   "opts_ko": [
+    "1위",
+    "3위",
+    "2위"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 테일러 스위프트는 3위였습니다."

@@ -30,30 +30,48 @@
  "qs": [
   {
    "q": "Which two cities does the new route connect?",
+   "q_ko": "새 노선은 어느 두 도시를 연결하나요?",
    "opts": [
     "Taipei and Mumbai",
     "Taipei and Delhi",
     "Seoul and Delhi"
+   ],
+   "opts_ko": [
+    "타이베이와 뭄바이",
+    "타이베이와 델리",
+    "서울과 델리"
    ],
    "a": 1,
    "why_ko": "첫 문단: 타이베이–델리 직항입니다."
   },
   {
    "q": "How often will EVA Air fly the route?",
+   "q_ko": "에바항공은 이 노선을 얼마나 자주 운항하나요?",
    "opts": [
     "Five times a week",
     "Every day",
     "Once a month"
+   ],
+   "opts_ko": [
+    "주 5회",
+    "매일",
+    "한 달에 한 번"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 주 5회 운항합니다."
   },
   {
    "q": "What does EVA want Taipei to become?",
+   "q_ko": "에바항공은 타이베이가 무엇이 되기를 바라나요?",
    "opts": [
     "A factory city",
     "A new airline",
     "A stopover between India and the US"
+   ],
+   "opts_ko": [
+    "공장 도시",
+    "새로운 항공사",
+    "인도와 미국 사이의 경유지"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 인도와 미국 사이의 경유지입니다."

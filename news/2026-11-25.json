@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "The US is preparing new tariffs on China, the EU and others",
     "The US removed all tariffs",
     "Korea raised tariffs on US goods"
+   ],
+   "opts_ko": [
+    "미국이 중국, EU 등에 새 관세를 준비하고 있다",
+    "미국이 모든 관세를 없앴다",
+    "한국이 미국 제품에 대한 관세를 올렸다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 미국이 새 관세를 준비하고 있습니다."
   },
   {
    "q": "What rate is expected for Korea?",
+   "q_ko": "한국에는 어떤 관세율이 예상되나요?",
    "opts": [
     "More than 50 percent",
     "15 percent or lower",
     "Exactly 30 percent"
+   ],
+   "opts_ko": [
+    "50% 초과",
+    "15% 이하",
+    "정확히 30%"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 한국은 15% 이하가 예상됩니다."
   },
   {
    "q": "What is the investigation about?",
+   "q_ko": "이번 조사는 무엇에 관한 것인가요?",
    "opts": [
     "Cheap oil prices",
     "Shipping delays",
     "Excess manufacturing capacity"
+   ],
+   "opts_ko": [
+    "저렴한 유가",
+    "배송 지연",
+    "과잉 생산 능력"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 과잉 생산 능력 조사입니다."

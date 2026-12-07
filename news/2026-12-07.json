@@ -32,7 +32,13 @@
  "qs": [
   {
    "q": "What is the OECD's new forecast for global growth in 2026?",
+   "q_ko": "OECD의 2026년 세계 성장률 새 전망치는 얼마인가요?",
    "opts": [
+    "2.9%",
+    "3.2%",
+    "0.7%"
+   ],
+   "opts_ko": [
     "2.9%",
     "3.2%",
     "0.7%"
@@ -42,20 +48,32 @@
   },
   {
    "q": "What is a big reason for the stronger growth?",
+   "q_ko": "성장이 더 강해진 큰 이유는 무엇인가요?",
    "opts": [
     "Investment and trade linked to AI",
     "Lower taxes in Europe",
     "More tourists"
+   ],
+   "opts_ko": [
+    "AI 관련 투자와 무역",
+    "유럽의 세금 인하",
+    "관광객 증가"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 인공지능 관련 투자와 무역입니다."
   },
   {
    "q": "What did the OECD warn about?",
+   "q_ko": "OECD는 무엇을 경고했나요?",
    "opts": [
     "Too much cash",
     "Too many workers",
     "Buffers against the next shock are wearing thin"
+   ],
+   "opts_ko": [
+    "과도한 현금",
+    "너무 많은 근로자",
+    "다음 충격에 대한 완충 여력이 줄어들고 있다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 완충 장치가 얇아지고 있다고 경고했습니다."

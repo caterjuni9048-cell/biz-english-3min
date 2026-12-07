@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Real Madrid came back to beat PSV 5-1",
     "PSV beat Real Madrid 5-1",
     "The game ended 1-1"
+   ],
+   "opts_ko": [
+    "레알 마드리드가 역전해 PSV를 5-1로 이겼다",
+    "PSV가 레알 마드리드를 5-1로 이겼다",
+    "경기는 1-1로 끝났다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 레알 마드리드가 PSV를 5-1로 이겼습니다."
   },
   {
    "q": "Who scored first in the game?",
+   "q_ko": "이 경기에서 먼저 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Kylian Mbappe",
     "Ivan Perisic",
     "Jude Bellingham"
+   ],
+   "opts_ko": [
+    "킬리안 음바페",
+    "이반 페리시치",
+    "주드 벨링엄"
    ],
    "a": 1,
    "why_ko": "둘째 문단: PSV의 페리시치가 먼저 골을 넣었습니다."
   },
   {
    "q": "How many goals did Mbappe score?",
+   "q_ko": "음바페는 몇 골을 넣었나요?",
    "opts": [
     "One",
     "Three",
     "Two"
+   ],
+   "opts_ko": [
+    "1골",
+    "3골",
+    "2골"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 음바페가 두 골을 넣었습니다."

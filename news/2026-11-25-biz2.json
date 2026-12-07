@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Most economists expect the Bank of Korea to raise rates",
     "The Bank of Korea will cut rates to zero",
     "The Bank of Korea will close next week"
+   ],
+   "opts_ko": [
+    "대부분의 이코노미스트는 한국은행이 금리를 올릴 것으로 예상한다",
+    "한국은행이 금리를 0%로 내릴 것이다",
+    "한국은행이 다음 주에 문을 닫는다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 대부분 금리 인상을 예상합니다."
   },
   {
    "q": "What rate do most economists expect?",
+   "q_ko": "대부분의 이코노미스트는 어느 금리를 예상하나요?",
    "opts": [
     "2.75 percent",
     "3.50 percent",
     "3.25 percent"
+   ],
+   "opts_ko": [
+    "2.75%",
+    "3.50%",
+    "3.25%"
    ],
    "a": 2,
    "why_ko": "첫 문단: 3.00%에서 3.25%로 인상을 예상합니다."
   },
   {
    "q": "What happens when interest rates go up?",
+   "q_ko": "금리가 오르면 어떻게 되나요?",
    "opts": [
     "Bank loans become cheaper",
     "Bank loans become more expensive",
     "Nothing changes"
+   ],
+   "opts_ko": [
+    "은행 대출이 더 저렴해진다",
+    "은행 대출이 더 비싸진다",
+    "아무것도 바뀌지 않는다"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 금리가 오르면 대출이 비싸집니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Pakistan won its first title",
     "India won a record 10th SAFF title",
     "The final was cancelled"
+   ],
+   "opts_ko": [
+    "파키스탄이 첫 우승을 차지했다",
+    "인도가 사상 최다인 10번째 SAFF 우승을 차지했다",
+    "결승전이 취소되었다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 인도가 역대 최다 10번째 우승을 했습니다."
   },
   {
    "q": "How did India score the winning goal?",
+   "q_ko": "인도는 결승골을 어떻게 넣었나요?",
    "opts": [
     "With a header in the 88th minute",
     "With a penalty",
     "In extra time"
+   ],
+   "opts_ko": [
+    "후반 88분 헤딩으로",
+    "페널티킥으로",
+    "연장전에서"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 88분 헤딩 결승골입니다."
   },
   {
    "q": "Why were Pakistan fans proud?",
+   "q_ko": "파키스탄 팬들이 자랑스러워한 이유는 무엇인가요?",
    "opts": [
     "Pakistan won the match",
     "Pakistan scored three goals",
     "It was Pakistan's first final"
+   ],
+   "opts_ko": [
+    "파키스탄이 경기에서 이겼다",
+    "파키스탄이 3골을 넣었다",
+    "파키스탄의 첫 결승전이었다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 파키스탄의 첫 결승 진출이었습니다."

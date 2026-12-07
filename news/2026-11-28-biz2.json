@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Asia to US West Coast shipping rates fell below 8,000 dollars",
     "Shipping rates doubled this week",
     "All ports in the US closed"
+   ],
+   "opts_ko": [
+    "아시아발 미국 서부 해안행 운임이 8,000달러 아래로 떨어졌다",
+    "이번 주 운임이 두 배로 올랐다",
+    "미국의 모든 항구가 문을 닫았다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 운임이 8,000달러 아래로 내려갔습니다."
   },
   {
    "q": "Why did shippers feel less pressure?",
+   "q_ko": "화주들의 부담이 줄어든 이유는 무엇인가요?",
    "opts": [
     "Fuel became free",
     "A port strike was avoided",
     "Ships became bigger"
+   ],
+   "opts_ko": [
+    "연료가 무료가 되었다",
+    "항만 파업이 피해졌다",
+    "선박이 더 커졌다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 잠정 합의로 파업을 피했습니다."
   },
   {
    "q": "What could push rates up again?",
+   "q_ko": "운임을 다시 끌어올릴 수 있는 것은 무엇인가요?",
    "opts": [
     "Lower demand in Asia",
     "Cheaper fuel",
     "Cancelled sailings and new tariffs"
+   ],
+   "opts_ko": [
+    "아시아의 수요 감소",
+    "더 저렴한 연료",
+    "운항 취소와 새 관세"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 운항 취소와 새 관세 등이 운임을 다시 올릴 수 있습니다."

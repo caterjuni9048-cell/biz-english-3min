@@ -37,30 +37,48 @@
  "qs": [
   {
    "q": "Which company announced Buffett's death?",
+   "q_ko": "버핏의 사망을 발표한 회사는 어디인가요?",
    "opts": [
     "Berkshire Hathaway",
     "Adobe",
     "Pantone"
+   ],
+   "opts_ko": [
+    "버크셔 해서웨이",
+    "어도비",
+    "팬톤"
    ],
    "a": 0,
    "why_ko": "첫 문단: 버크셔 해서웨이가 발표했습니다."
   },
   {
    "q": "What was one of Buffett's simple ideas?",
+   "q_ko": "버핏의 단순한 생각 중 하나는 무엇이었나요?",
    "opts": [
     "Sell everything quickly",
     "Buy good businesses and hold them for a long time",
     "Never read reports"
+   ],
+   "opts_ko": [
+    "모든 것을 빨리 판다",
+    "좋은 기업을 사서 오랫동안 보유한다",
+    "보고서를 절대 읽지 않는다"
    ],
    "a": 1,
    "why_ko": "둘째 문단: 좋은 회사를 사서 오래 보유하는 것입니다."
   },
   {
    "q": "Who took over as chief executive?",
+   "q_ko": "최고경영자 자리를 이어받은 사람은 누구인가요?",
    "opts": [
     "Warren Buffett",
     "An Omaha mayor",
     "Greg Abel"
+   ],
+   "opts_ko": [
+    "워런 버핏",
+    "오마하 시장",
+    "그렉 아벨"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 그레그 에이블이 이어받았습니다."

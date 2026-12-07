@@ -35,27 +35,45 @@
  "qs": [
   {
    "q": "What is Pantone's Color of the Year for 2027?",
+   "q_ko": "팬톤의 2027년 올해의 색은 무엇인가요?",
    "opts": [
     "Turquoise",
     "Aqua Splash",
     "White"
+   ],
+   "opts_ko": [
+    "터콰이즈",
+    "아쿠아 스플래시",
+    "화이트"
    ],
    "a": 1,
    "why_ko": "첫 문단: 아쿠아 스플래시입니다."
   },
   {
    "q": "What does Pantone say the color stands for?",
+   "q_ko": "팬톤은 이 색이 무엇을 상징한다고 하나요?",
    "opts": [
     "Technology, nature and emotional well-being",
     "Money and power",
     "Winter sports"
+   ],
+   "opts_ko": [
+    "기술, 자연, 정서적 웰빙",
+    "돈과 권력",
+    "겨울 스포츠"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 기술, 자연, 정서적 안녕입니다."
   },
   {
    "q": "Which year was turquoise the Color of the Year?",
+   "q_ko": "터콰이즈가 올해의 색이었던 해는 언제인가요?",
    "opts": [
+    "2026",
+    "2027",
+    "2010"
+   ],
+   "opts_ko": [
     "2026",
     "2027",
     "2010"

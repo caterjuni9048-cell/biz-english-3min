@@ -33,29 +33,47 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Christmas songs came back to the Billboard top 10",
     "Billboard stopped making charts",
     "Mariah Carey released a new album"
+   ],
+   "opts_ko": [
+    "크리스마스 노래들이 빌보드 톱 10에 다시 올랐다",
+    "빌보드가 차트 발표를 중단했다",
+    "머라이어 캐리가 새 앨범을 발표했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 크리스마스 노래들이 톱10에 돌아왔습니다."
   },
   {
    "q": "Where did Mariah Carey's song move on the chart?",
+   "q_ko": "머라이어 캐리의 노래는 차트에서 어떻게 움직였나요?",
    "opts": [
     "From 4 to 18",
     "From 18 to 4",
     "From 1 to 2"
+   ],
+   "opts_ko": [
+    "4위에서 18위로",
+    "18위에서 4위로",
+    "1위에서 2위로"
    ],
    "a": 1,
    "why_ko": "첫 문단: 18위에서 4위로 올랐습니다."
   },
   {
    "q": "Which song is still number one?",
+   "q_ko": "여전히 1위인 노래는 무엇인가요?",
    "opts": [
     "All I Want for Christmas Is You",
     "A new K-pop song",
+    "Choosin' Texas"
+   ],
+   "opts_ko": [
+    "All I Want for Christmas Is You",
+    "새 K-팝 노래",
     "Choosin' Texas"
    ],
    "a": 2,

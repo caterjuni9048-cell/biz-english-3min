@@ -31,30 +31,48 @@
  "qs": [
   {
    "q": "What does Pillowfort help people do?",
+   "q_ko": "Pillowfort는 사람들이 무엇을 하도록 돕나요?",
    "opts": [
     "Build games with AI",
     "Book flights",
     "Write emails"
+   ],
+   "opts_ko": [
+    "AI로 게임 만들기",
+    "항공권 예약",
+    "이메일 작성"
    ],
    "a": 0,
    "why_ko": "첫 문단: AI로 게임 제작을 돕습니다."
   },
   {
    "q": "How can users make changes to a game?",
+   "q_ko": "사용자는 게임을 어떻게 수정할 수 있나요?",
    "opts": [
     "By calling Google",
     "By paying a fee",
     "By pausing it and drawing or writing notes on the screen"
+   ],
+   "opts_ko": [
+    "구글에 전화해서",
+    "요금을 내서",
+    "게임을 멈추고 화면에 그림을 그리거나 메모를 써서"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 게임을 멈추고 화면에 그리거나 메모합니다."
   },
   {
    "q": "What does Google say about uploaded data?",
+   "q_ko": "구글은 업로드된 데이터에 대해 뭐라고 하나요?",
    "opts": [
     "It will sell it",
     "It will not use it to train its models",
     "It will delete games after one day"
+   ],
+   "opts_ko": [
+    "판매할 것이다",
+    "모델 학습에 사용하지 않을 것이다",
+    "하루 뒤에 게임을 삭제할 것이다"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 모델 학습에 쓰지 않겠다고 했습니다."

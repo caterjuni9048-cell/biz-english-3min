@@ -32,30 +32,48 @@
  "qs": [
   {
    "q": "Where did the capsule land?",
+   "q_ko": "캡슐은 어디에 착륙했나요?",
    "opts": [
     "In Pakistan",
     "At the Dongfeng site in Inner Mongolia",
     "In the ocean"
+   ],
+   "opts_ko": [
+    "파키스탄",
+    "내몽골의 둥펑 착륙장",
+    "바다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 내몽골 둥펑 착륙장에 내렸습니다."
   },
   {
    "q": "What was Ali's job on board?",
+   "q_ko": "알리의 탑승 임무는 무엇이었나요?",
    "opts": [
     "Pilot",
     "Cook",
     "Payload specialist"
+   ],
+   "opts_ko": [
+    "조종사",
+    "요리사",
+    "탑재체 전문가"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 탑재체 전문가로 일했습니다."
   },
   {
    "q": "How were the astronauts after landing?",
+   "q_ko": "착륙 후 우주비행사들의 상태는 어땠나요?",
    "opts": [
     "In good condition",
     "Very sick",
     "Still in space"
+   ],
+   "opts_ko": [
+    "양호했다",
+    "매우 아팠다",
+    "아직 우주에 있다"
    ],
    "a": 0,
    "why_ko": "셋째 문단: 세 명 모두 양호한 상태였습니다."

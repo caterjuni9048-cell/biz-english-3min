@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Arsenal and Manchester City drew 2-2",
     "Arsenal beat Manchester City 4-0",
     "The game was cancelled"
+   ],
+   "opts_ko": [
+    "아스널과 맨체스터 시티가 2-2로 비겼다",
+    "아스널이 맨체스터 시티를 4-0으로 이겼다",
+    "경기가 취소되었다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 두 팀이 2-2로 비겼습니다."
   },
   {
    "q": "Who scored Arsenal's late goal?",
+   "q_ko": "아스널의 막판 골을 넣은 선수는 누구인가요?",
    "opts": [
     "Kai Havertz",
     "Erling Haaland",
     "Jurrien Timber"
+   ],
+   "opts_ko": [
+    "카이 하베르츠",
+    "엘링 홀란",
+    "유리엔 팀버"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 팀버가 막판에 골을 넣었습니다."
   },
   {
    "q": "What did VAR decide about the possible handball?",
+   "q_ko": "핸드볼 가능성에 대해 VAR은 어떻게 판정했나요?",
    "opts": [
     "It gave City a penalty",
     "It did not give a penalty",
     "It stopped the game"
+   ],
+   "opts_ko": [
+    "시티에 페널티킥을 줬다",
+    "페널티킥을 주지 않았다",
+    "경기를 중단시켰다"
    ],
    "a": 1,
    "why_ko": "셋째 문단: VAR 확인 결과 페널티는 주어지지 않았습니다."

@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "A foreign astronaut flew to China's space station for the first time",
     "China closed its space station",
     "Pakistan built its own space station"
+   ],
+   "opts_ko": [
+    "외국인 우주비행사가 처음으로 중국 우주정거장에 갔다",
+    "중국이 우주정거장을 폐쇄했다",
+    "파키스탄이 자체 우주정거장을 건설했다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 외국인 우주비행사가 처음으로 중국 우주정거장에 갔습니다."
   },
   {
    "q": "Where is the foreign astronaut from?",
+   "q_ko": "이 외국인 우주비행사는 어느 나라 출신인가요?",
    "opts": [
     "Japan",
     "Pakistan",
     "Korea"
+   ],
+   "opts_ko": [
+    "일본",
+    "파키스탄",
+    "한국"
    ],
    "a": 1,
    "why_ko": "첫·둘째 문단: 파키스탄 출신입니다."
   },
   {
    "q": "What will Ali do on the station?",
+   "q_ko": "알리는 정거장에서 무엇을 하게 되나요?",
    "opts": [
     "Build a new rocket",
     "Take tourists on tours",
     "Do science experiments"
+   ],
+   "opts_ko": [
+    "새 로켓 만들기",
+    "관광객 안내하기",
+    "과학 실험하기"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 짧은 임무 동안 과학 실험을 합니다."

@@ -32,30 +32,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "Korea's imports fell a lot in November",
     "Korea's exports were the highest ever for early November",
     "Korea stopped selling computer chips"
+   ],
+   "opts_ko": [
+    "11월에 한국의 수입이 크게 줄었다",
+    "한국의 수출이 11월 초 기준 역대 최고였다",
+    "한국이 반도체 판매를 중단했다"
    ],
    "a": 1,
    "why_ko": "첫 문단: 11월 첫 열흘 수출이 이 기간 최고 기록입니다."
   },
   {
    "q": "About how much of Korea's exports were computer chips?",
+   "q_ko": "한국 수출에서 반도체는 대략 얼마를 차지했나요?",
    "opts": [
     "About half",
     "About 10 percent",
     "Almost all"
+   ],
+   "opts_ko": [
+    "약 절반",
+    "약 10%",
+    "거의 전부"
    ],
    "a": 0,
    "why_ko": "둘째 문단: 반도체가 49.7%, 약 절반입니다."
   },
   {
    "q": "What may happen to Korea's yearly exports?",
+   "q_ko": "한국의 연간 수출은 어떻게 될 수 있나요?",
    "opts": [
     "They may fall below last year",
     "They may stay the same",
     "They may pass one trillion dollars for the first time"
+   ],
+   "opts_ko": [
+    "작년보다 줄어들 수 있다",
+    "그대로일 수 있다",
+    "사상 처음으로 1조 달러를 넘을 수 있다"
    ],
    "a": 2,
    "why_ko": "셋째 문단: 처음으로 1조 달러를 넘을 것으로 예상됩니다."

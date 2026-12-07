@@ -33,30 +33,48 @@
  "qs": [
   {
    "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심 내용은 무엇인가요?",
    "opts": [
     "US airports expect about 17.6 million travelers this Thanksgiving week",
     "US airports will close for Thanksgiving",
     "Thanksgiving was moved to December"
+   ],
+   "opts_ko": [
+    "미국 공항은 이번 추수감사절 주간에 약 1,760만 명의 여행객을 예상한다",
+    "미국 공항이 추수감사절 동안 문을 닫는다",
+    "추수감사절이 12월로 옮겨졌다"
    ],
    "a": 0,
    "why_ko": "첫 문단: 약 1,760만 명을 검색할 것으로 예상합니다."
   },
   {
    "q": "Which day is expected to be the busiest?",
+   "q_ko": "가장 붐빌 것으로 예상되는 날은 언제인가요?",
    "opts": [
     "Tuesday, November 24",
     "Thursday, November 26",
     "Sunday, November 29"
+   ],
+   "opts_ko": [
+    "11월 24일 화요일",
+    "11월 26일 목요일",
+    "11월 29일 일요일"
    ],
    "a": 2,
    "why_ko": "둘째 문단: 11월 29일 일요일이 가장 붐빌 전망입니다."
   },
   {
    "q": "What did the TSA ask travelers to do?",
+   "q_ko": "TSA는 여행객에게 무엇을 요청했나요?",
    "opts": [
     "Stay home",
     "Plan ahead and arrive early",
     "Bring more bags"
+   ],
+   "opts_ko": [
+    "집에 머무르기",
+    "미리 계획하고 일찍 도착하기",
+    "가방을 더 많이 가져오기"
    ],
    "a": 1,
    "why_ko": "셋째 문단: 미리 계획하고 일찍 도착하라고 했습니다."
