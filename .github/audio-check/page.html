@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><body><script>
+var U="https://drive.usercontent.google.com/download?id=1pPvf7SXySaZ1WEdT4evelZrAqzpV19kg&export=download&confirm=t";
+function tryAudio(co){return new Promise(function(res){var a=new Audio();if(co)a.crossOrigin="anonymous";var t0=Date.now(),out={co:co};
+a.addEventListener("loadedmetadata",function(){out.dur=a.duration;a.currentTime=13.2;a.play().then(function(){setTimeout(function(){out.t=a.currentTime;a.pause();res(out);},2500);},function(e){out.err="play:"+e;res(out);});});
+a.addEventListener("error",function(){out.err="media:"+(a.error&&a.error.code);res(out);});a.src=U;setTimeout(function(){out.timeout=1;res(out);},30000);});}
+async function run(){var r={};r.plain=await tryAudio(false);r.cors=await tryAudio(true);
+try{var f=await fetch(U,{headers:{Range:"bytes=0-99"}});r.fetch=[f.status,(await f.arrayBuffer()).byteLength];}catch(e){r.fetch=String(e);}
+window.RESULT=r;}run();
+</script>
