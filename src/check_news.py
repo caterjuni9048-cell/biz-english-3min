@@ -27,6 +27,8 @@ need(isinstance(qs, list) and len(qs) == 3, '문제는 정확히 3개')
 for q in qs if isinstance(qs, list) else []:
     need(q.get('q') and isinstance(q.get('opts'), list) and len(q['opts']) == 3 and isinstance(q.get('a'), int) and 0 <= q['a'] < 3 and q.get('why_ko'), '문제 형식 오류: %r' % q)
 if isinstance(qs, list) and len(qs) == 3: need(len({q.get('a') for q in qs}) > 1, '정답 위치가 모두 같음')
+for q in qs if isinstance(qs, list) else []:
+    need(q.get('q_ko') and isinstance(q.get('opts_ko'), list) and len(q['opts_ko']) == 3 and all(q['opts_ko']), '문제 한국어 뜻(q_ko, opts_ko 3개) 없음: %r' % q.get('q'))
 ws = n.get('words', [])
 need(isinstance(ws, list) and len(ws) == 5, '단어는 정확히 5개')
 body = ' '.join(paras).lower() if isinstance(paras, list) else ''
