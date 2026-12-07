@@ -1,0 +1,8 @@
+15
+pid=2752
+ERR browserType.connectOverCDP: Protocol error (Browser.setDownloadBehavior): Browser context management is not supported.
+Call log:
+  - <ws preparing> retrieving websocket url from http://localhost:9222
+  - <ws connecting> ws://localhost:9222/devtools/browser
+  - <ws connected> ws://localhost:9222/devtools/browser
+
