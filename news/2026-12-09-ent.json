@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-09",
+ "kind": "ent",
+ "title": "Stephen Curry Scores 47 as Warriors Edge Pelicans",
+ "title_ko": "스테픈 커리 47점, 워리어스 펠리컨스에 1점 차 승리",
+ "paras": [
+  "Stephen Curry made a big return. On Monday, December 7, he scored 47 points in his first game back after missing nine games, and the Golden State Warriors beat the New Orleans Pelicans 120-119 in New Orleans.",
+  "It was a close game until the end. Golden State was behind by seven points in the last few minutes, but Curry hit a long three-pointer to help his team come back. With about 30 seconds left, he passed to Charles Bassey, who scored the basket that gave the Warriors the win.",
+  "It was Curry's highest score of the season. Even late in his career, he is still one of the best shooters in the world. Basketball is easy small talk with partners from the US: \"Did you see Curry's game last night?\""
+ ],
+ "paras_ko": [
+  "스테픈 커리가 화려하게 돌아왔습니다. 12월 7일 월요일, 그는 9경기를 쉬고 돌아온 첫 경기에서 47점을 넣었고, 골든스테이트 워리어스는 뉴올리언스 원정에서 펠리컨스를 120-119로 이겼습니다.",
+  "끝까지 접전이었습니다. 골든스테이트는 경기 막판 몇 분을 남기고 7점 뒤져 있었지만, 커리가 긴 3점슛을 넣어 추격을 도왔습니다. 약 30초를 남기고 커리가 찰스 배시에게 패스했고, 배시가 넣은 골이 결승점이 됐습니다.",
+  "커리의 이번 시즌 최다 득점입니다. 선수 생활 후반에도 그는 여전히 세계 최고의 슈터 중 한 명입니다. 농구는 미국 거래처와 가볍게 나누기 좋은 주제입니다. \"어젯밤 커리 경기 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401937106"
+  },
+  {
+   "name": "NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/nba/golden-state-warriors/steph-curry-return-47-points-pelicans/4187562/"
+  },
+  {
+   "name": "The Sports Leader",
+   "url": "https://www.thesportsleader.com/2026/12/07/stephen-curry-back-from-injury-pumps-in-47-as-warriors-edge-pelicans/",
+   "published": "2026-12-07"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Curry score?",
+   "q_ko": "커리는 몇 점을 넣었나요?",
+   "opts": [
+    "30",
+    "47",
+    "120"
+   ],
+   "opts_ko": [
+    "30점",
+    "47점",
+    "120점"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 47점을 넣었습니다."
+  },
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Warriors 120, Pelicans 119",
+    "Pelicans 120, Warriors 119",
+    "Warriors 47, Pelicans 30"
+   ],
+   "opts_ko": [
+    "워리어스 120, 펠리컨스 119",
+    "펠리컨스 120, 워리어스 119",
+    "워리어스 47, 펠리컨스 30"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 120-119로 이겼습니다."
+  },
+  {
+   "q": "Who scored the winning basket?",
+   "q_ko": "결승 골은 누가 넣었나요?",
+   "opts": [
+    "Stephen Curry",
+    "A Pelicans player",
+    "Charles Bassey"
+   ],
+   "opts_ko": [
+    "스테픈 커리",
+    "펠리컨스 선수",
+    "찰스 배시"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 커리의 패스를 받은 찰스 배시입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "return",
+   "ko": "복귀",
+   "pos": "명",
+   "easy": "coming back",
+   "ex": "Everyone was happy about his return to the office.",
+   "ex_ko": "그의 사무실 복귀를 모두 반겼어요.",
+   "cat": "p",
+   "ipa": "/rɪˈtɜːrn/",
+   "aud": "news/audio/2026-12-09-ent-w0.mp3",
+   "wa": "news/audio/2026-12-09-ent-k0.mp3"
+  },
+  {
+   "en": "close",
+   "ko": "접전의, 아슬아슬한",
+   "pos": "형",
+   "easy": "with a very small difference",
+   "ex": "It was a close race for the contract.",
+   "ex_ko": "계약을 두고 아슬아슬한 경쟁이었어요.",
+   "cat": "p",
+   "ipa": "/kloʊs/",
+   "aud": "news/audio/2026-12-09-ent-w1.mp3",
+   "wa": "news/audio/2026-12-09-ent-k1.mp3"
+  },
+  {
+   "en": "behind",
+   "ko": "뒤처진",
+   "pos": "부",
+   "easy": "losing or later than others",
+   "ex": "We are behind schedule this week.",
+   "ex_ko": "이번 주 일정이 밀렸어요.",
+   "cat": "p",
+   "ipa": "/bɪˈhaɪnd/",
+   "aud": "news/audio/2026-12-09-ent-w2.mp3",
+   "wa": "news/audio/2026-12-09-ent-k2.mp3"
+  },
+  {
+   "en": "passed",
+   "ko": "패스했다, 건넸다",
+   "pos": "동",
+   "base": "pass",
+   "easy": "gave something to another person",
+   "ex": "She passed the file to her manager.",
+   "ex_ko": "그녀가 파일을 매니저에게 건넸어요.",
+   "cat": "p",
+   "ipa": "/pæst/",
+   "aud": "news/audio/2026-12-09-ent-w3.mp3",
+   "wa": "news/audio/2026-12-09-ent-k3.mp3"
+  },
+  {
+   "en": "season",
+   "ko": "시즌",
+   "pos": "명",
+   "easy": "a period of the year for a sport or business",
+   "ex": "December is our busy season.",
+   "ex_ko": "12월은 우리 성수기예요.",
+   "cat": "m",
+   "ipa": "/ˈsiːzən/",
+   "aud": "news/audio/2026-12-09-ent-w4.mp3",
+   "wa": "news/audio/2026-12-09-ent-k4.mp3"
+  }
+ ]
+}

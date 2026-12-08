@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-09",
+ "kind": "hot",
+ "title": "Google Launches Nano Banana 3 for Easier Image Editing",
+ "title_ko": "구글, 이미지 편집이 쉬워진 '나노 바나나 3' 출시",
+ "paras": [
+  "Google has a new AI tool for pictures. On December 8, it announced Nano Banana 3, the latest version of its image model. Google also brought the model to Flow, its creative app, with a new image editor.",
+  "With the editor, users can select one object in a picture and change it, instead of making the whole image again. It also supports layers, transparent backgrounds and upscaling images to 8K. Google says the model is also coming to the Gemini app and Google Search.",
+  "Some advanced features are for people who pay for Google's AI Pro and Ultra plans. Tools like this can help small businesses make product photos and ads without hiring a designer. Have you ever used AI to edit a photo?"
+ ],
+ "paras_ko": [
+  "구글이 사진용 새 AI 도구를 내놨습니다. 12월 8일 구글은 이미지 모델의 최신 버전인 '나노 바나나 3'를 발표했습니다. 구글은 또 창작 앱 '플로우'에 이 모델과 새 이미지 편집기를 넣었습니다.",
+  "편집기를 쓰면 이미지 전체를 다시 만들지 않고 사진 속 물체 하나만 골라 바꿀 수 있습니다. 레이어, 투명 배경, 8K 해상도 확대도 지원합니다. 구글은 이 모델이 제미나이 앱과 구글 검색에도 들어간다고 밝혔습니다.",
+  "일부 고급 기능은 구글 AI 프로·울트라 유료 요금제 사용자용입니다. 이런 도구는 작은 회사가 디자이너를 고용하지 않고도 상품 사진과 광고를 만드는 데 도움이 될 수 있습니다. AI로 사진을 편집해 본 적 있나요?"
+ ],
+ "sources": [
+  {
+   "name": "Google Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+  },
+  {
+   "name": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is Nano Banana 3?",
+   "q_ko": "나노 바나나 3는 무엇인가요?",
+   "opts": [
+    "A new phone",
+    "Google's latest image model",
+    "A fruit company"
+   ],
+   "opts_ko": [
+    "새 휴대폰",
+    "구글의 최신 이미지 모델",
+    "과일 회사"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 구글 이미지 모델의 최신 버전입니다."
+  },
+  {
+   "q": "What can users do with the new editor?",
+   "q_ko": "새 편집기로 무엇을 할 수 있나요?",
+   "opts": [
+    "Change one object without making the whole image again",
+    "Print photos at home",
+    "Send emails"
+   ],
+   "opts_ko": [
+    "이미지 전체를 다시 만들지 않고 물체 하나 바꾸기",
+    "집에서 사진 인쇄하기",
+    "이메일 보내기"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 물체 하나만 골라 바꿀 수 있습니다."
+  },
+  {
+   "q": "Who can use some advanced features?",
+   "q_ko": "일부 고급 기능은 누가 쓸 수 있나요?",
+   "opts": [
+    "Everyone for free",
+    "Only Google workers",
+    "People who pay for AI Pro and Ultra plans"
+   ],
+   "opts_ko": [
+    "누구나 무료로",
+    "구글 직원만",
+    "AI 프로·울트라 유료 사용자"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 유료 요금제 사용자용입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "version",
+   "ko": "버전, 판",
+   "pos": "명",
+   "easy": "one form of a product",
+   "ex": "Please send me the latest version of the file.",
+   "ex_ko": "파일 최신 버전을 보내 주세요.",
+   "cat": "t",
+   "ipa": "/ˈvɜːrʒən/",
+   "aud": "news/audio/2026-12-09-hot-w0.mp3",
+   "wa": "news/audio/2026-12-09-hot-k0.mp3"
+  },
+  {
+   "en": "select",
+   "ko": "선택하다",
+   "pos": "동",
+   "easy": "choose",
+   "ex": "Select the items you want to order.",
+   "ex_ko": "주문할 품목을 선택하세요.",
+   "cat": "t",
+   "ipa": "/sɪˈlɛkt/",
+   "aud": "news/audio/2026-12-09-hot-w1.mp3",
+   "wa": "news/audio/2026-12-09-hot-k1.mp3"
+  },
+  {
+   "en": "transparent",
+   "ko": "투명한",
+   "pos": "형",
+   "easy": "clear, you can see through it",
+   "ex": "We use transparent bags for small parts.",
+   "ex_ko": "작은 부품엔 투명 봉투를 써요.",
+   "cat": "t",
+   "ipa": "/trænˈspærənt/",
+   "aud": "news/audio/2026-12-09-hot-w2.mp3",
+   "wa": "news/audio/2026-12-09-hot-k2.mp3"
+  },
+  {
+   "en": "advanced",
+   "ko": "고급의",
+   "pos": "형",
+   "easy": "more developed, not basic",
+   "ex": "This is an advanced training course.",
+   "ex_ko": "이건 고급 교육 과정이에요.",
+   "cat": "p",
+   "ipa": "/ədˈvænst/",
+   "aud": "news/audio/2026-12-09-hot-w3.mp3",
+   "wa": "news/audio/2026-12-09-hot-k3.mp3"
+  },
+  {
+   "en": "hiring",
+   "ko": "고용하는 것",
+   "pos": "동",
+   "base": "hire",
+   "easy": "giving someone a job",
+   "ex": "We are hiring a new designer.",
+   "ex_ko": "새 디자이너를 채용하고 있어요.",
+   "cat": "m",
+   "ipa": "/ˈhaɪərɪŋ/",
+   "aud": "news/audio/2026-12-09-hot-w4.mp3",
+   "wa": "news/audio/2026-12-09-hot-k4.mp3"
+  }
+ ]
+}

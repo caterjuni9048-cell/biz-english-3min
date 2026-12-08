@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-09",
+ "kind": "biz",
+ "title": "Verizon to Buy Fiber Company Fidium for $6.5 Billion",
+ "title_ko": "버라이즌, 광섬유 업체 피디움 65억 달러에 인수",
+ "paras": [
+  "Verizon is making its fiber internet network bigger. On December 7, the US telecom company agreed to buy Fidium, a fiber broadband operator, for about $6.5 billion.",
+  "The deal will add about 2 million homes and businesses that can connect to fiber, in 13 states. After that, Verizon's fiber service will be available in 39 states. In a separate deal, Verizon also agreed to buy mid-band spectrum from Array Digital Infrastructure for $1.5 billion. Both deals still need approval from regulators.",
+  "Fiber lines carry data using light, so they are much faster than old copper lines. Demand for fast internet keeps growing as people stream video and use AI tools at home and at work. For many offices, a fast and stable connection is now as important as electricity."
+ ],
+ "paras_ko": [
+  "버라이즌이 광섬유 인터넷망을 넓히고 있습니다. 12월 7일 이 미국 통신회사는 광섬유 인터넷 사업자 피디움을 약 65억 달러에 사기로 합의했습니다.",
+  "이번 거래로 13개 주에서 광섬유에 연결할 수 있는 가정과 사업장이 약 200만 곳 늘어납니다. 그러면 버라이즌의 광섬유 서비스는 39개 주에서 이용할 수 있게 됩니다. 별도 거래로 버라이즌은 어레이 디지털 인프라스트럭처로부터 중대역 주파수를 15억 달러에 사기로 했습니다. 두 거래 모두 아직 규제 당국의 승인이 필요합니다.",
+  "광섬유는 빛으로 데이터를 보내기 때문에 오래된 구리선보다 훨씬 빠릅니다. 사람들이 집과 회사에서 영상을 보고 AI 도구를 쓰면서 빠른 인터넷 수요는 계속 늘고 있습니다. 많은 사무실에 빠르고 안정적인 인터넷은 이제 전기만큼 중요합니다."
+ ],
+ "sources": [
+  {
+   "name": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/stock-market-news/verizon-to-acquire-fiberoptic-broadband-operator-fidium-in-65-billion-deal-5071177"
+  },
+  {
+   "name": "Quartz",
+   "url": "https://qz.com/verizon-fidium-fiber-broadband-acquisition-6-5-billion-120726"
+  },
+  {
+   "name": "DCD",
+   "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much will Verizon pay for Fidium?",
+   "q_ko": "버라이즌은 피디움에 얼마를 내나요?",
+   "opts": [
+    "About $6.5 billion",
+    "About $1.5 billion",
+    "About $39 billion"
+   ],
+   "opts_ko": [
+    "약 65억 달러",
+    "약 15억 달러",
+    "약 390억 달러"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 약 65억 달러입니다."
+  },
+  {
+   "q": "In how many states will Verizon's fiber be available after the deal?",
+   "q_ko": "거래 후 버라이즌 광섬유는 몇 개 주에서 이용할 수 있나요?",
+   "opts": [
+    "13",
+    "2",
+    "39"
+   ],
+   "opts_ko": [
+    "13개",
+    "2개",
+    "39개"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 39개 주입니다."
+  },
+  {
+   "q": "Why are fiber lines faster than copper lines?",
+   "q_ko": "광섬유가 구리선보다 빠른 이유는 무엇인가요?",
+   "opts": [
+    "They are shorter",
+    "They carry data using light",
+    "They use more electricity"
+   ],
+   "opts_ko": [
+    "더 짧아서",
+    "빛으로 데이터를 보내서",
+    "전기를 더 많이 써서"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 빛으로 데이터를 보냅니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "network",
+   "ko": "망, 네트워크",
+   "pos": "명",
+   "easy": "a system of connected lines or people",
+   "ex": "We have a large sales network in Asia.",
+   "ex_ko": "아시아에 큰 판매망이 있어요.",
+   "cat": "m",
+   "ipa": "/ˈnɛtwɜːrk/",
+   "aud": "news/audio/2026-12-09-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-09-biz2-k0.mp3"
+  },
+  {
+   "en": "operator",
+   "ko": "운영 회사",
+   "pos": "명",
+   "easy": "a company that runs a service",
+   "ex": "The operator fixed the problem quickly.",
+   "ex_ko": "운영 회사가 문제를 빨리 고쳤어요.",
+   "cat": "t",
+   "ipa": "/ˈɑːpəˌreɪtər/",
+   "aud": "news/audio/2026-12-09-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-09-biz2-k1.mp3"
+  },
+  {
+   "en": "available",
+   "ko": "이용할 수 있는",
+   "pos": "형",
+   "easy": "ready to use or buy",
+   "ex": "The new model is available next month.",
+   "ex_ko": "새 모델은 다음 달에 살 수 있어요.",
+   "cat": "m",
+   "ipa": "/əˈveɪləbəl/",
+   "aud": "news/audio/2026-12-09-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-09-biz2-k2.mp3"
+  },
+  {
+   "en": "separate",
+   "ko": "별도의",
+   "pos": "형",
+   "easy": "not part of the same thing",
+   "ex": "We will send it in a separate box.",
+   "ex_ko": "별도 상자로 보낼게요.",
+   "cat": "t",
+   "ipa": "/ˈsɛprət/",
+   "aud": "news/audio/2026-12-09-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-09-biz2-k3.mp3"
+  },
+  {
+   "en": "stable",
+   "ko": "안정적인",
+   "pos": "형",
+   "easy": "steady and not changing",
+   "ex": "We need a stable supply of parts.",
+   "ex_ko": "부품을 안정적으로 공급받아야 해요.",
+   "cat": "m",
+   "ipa": "/ˈsteɪbəl/",
+   "aud": "news/audio/2026-12-09-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-09-biz2-k4.mp3"
+  }
+ ]
+}

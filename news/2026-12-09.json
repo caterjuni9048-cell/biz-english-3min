@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-09",
+ "kind": "biz",
+ "title": "China's Exports Jump 30% in November",
+ "title_ko": "중국 11월 수출 30% 급증",
+ "paras": [
+  "China's factories are still shipping a lot of goods. Customs data released on December 8 showed that China's exports in November were 30.2% higher than a year earlier. That was just below the 30.5% that economists had expected, and slower than October's growth of 35.2%.",
+  "Imports grew even faster, rising 41.8%. Analysts say demand linked to artificial intelligence is a big reason. Chinese factories that make chips, electric vehicles and servers for AI data centers need many parts and raw materials from abroad.",
+  "China's trade surplus in November was about $117.5 billion, up from about $105.3 billion in October. From January to November, the surplus reached about $1.16 trillion, so China is on track to beat last year's record. For companies that buy from China, strong factory demand can mean longer lead times, so it is smart to order early."
+ ],
+ "paras_ko": [
+  "중국 공장들은 여전히 많은 물건을 내보내고 있습니다. 12월 8일 발표된 세관 자료에 따르면 11월 중국 수출은 1년 전보다 30.2% 늘었습니다. 경제학자들이 예상한 30.5%보다 조금 낮았고, 10월의 35.2%보다는 둔화했습니다.",
+  "수입은 41.8% 늘어 더 빠르게 증가했습니다. 분석가들은 인공지능 관련 수요를 큰 이유로 꼽습니다. 반도체, 전기차, AI 데이터센터용 서버를 만드는 중국 공장들은 해외에서 많은 부품과 원자재가 필요합니다.",
+  "11월 중국의 무역흑자는 약 1,175억 달러로 10월의 약 1,053억 달러보다 늘었습니다. 1~11월 흑자는 약 1조 1,600억 달러로, 작년 기록을 넘어설 흐름입니다. 중국에서 물건을 사는 회사라면 공장 수요가 강할 때 납기가 길어질 수 있으니 일찍 주문하는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "U.S. News (AP)",
+   "url": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar"
+  },
+  {
+   "name": "MLQ",
+   "url": "https://mlq.ai/news/chinas-november-exports-rise-302-as-imports-jump-418/"
+  },
+  {
+   "name": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/china-november-exports-rise-30-2-on-year-trade-surplus-hits-1-16-trillion"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did China's exports grow in November?",
+   "q_ko": "11월 중국 수출은 얼마나 늘었나요?",
+   "opts": [
+    "41.8%",
+    "35.2%",
+    "30.2%"
+   ],
+   "opts_ko": [
+    "41.8%",
+    "35.2%",
+    "30.2%"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 30.2% 늘었습니다."
+  },
+  {
+   "q": "What is a big reason for the strong imports?",
+   "q_ko": "수입이 크게 는 주요 이유는 무엇인가요?",
+   "opts": [
+    "Demand linked to AI",
+    "Lower oil prices",
+    "A holiday in China"
+   ],
+   "opts_ko": [
+    "AI 관련 수요",
+    "유가 하락",
+    "중국의 휴일"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 인공지능 관련 수요입니다."
+  },
+  {
+   "q": "What was China's trade surplus in November?",
+   "q_ko": "11월 중국의 무역흑자는 얼마였나요?",
+   "opts": [
+    "About $1.16 trillion",
+    "About $117.5 billion",
+    "About $30 billion"
+   ],
+   "opts_ko": [
+    "약 1조 1,600억 달러",
+    "약 1,175억 달러",
+    "약 300억 달러"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 약 1,175억 달러입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "customs",
+   "ko": "세관",
+   "pos": "명",
+   "easy": "the government office that checks goods crossing borders",
+   "ex": "Our shipment is waiting at customs.",
+   "ex_ko": "화물이 세관에서 대기 중이에요.",
+   "cat": "t",
+   "ipa": "/ˈkʌstəmz/",
+   "aud": "news/audio/2026-12-09-w0.mp3",
+   "wa": "news/audio/2026-12-09-k0.mp3"
+  },
+  {
+   "en": "raw materials",
+   "ko": "원자재",
+   "pos": "구",
+   "easy": "basic things used to make products",
+   "ex": "The price of raw materials went up.",
+   "ex_ko": "원자재 가격이 올랐어요.",
+   "cat": "m",
+   "ipa": "/ˈrɔː məˈtɪriəlz/",
+   "aud": "news/audio/2026-12-09-w1.mp3",
+   "wa": "news/audio/2026-12-09-k1.mp3"
+  },
+  {
+   "en": "surplus",
+   "ko": "흑자, 남는 것",
+   "pos": "명",
+   "easy": "more coming in than going out",
+   "ex": "The company had a trade surplus this year.",
+   "ex_ko": "회사는 올해 무역 흑자를 냈어요.",
+   "cat": "m",
+   "ipa": "/ˈsɜːrplʌs/",
+   "aud": "news/audio/2026-12-09-w2.mp3",
+   "wa": "news/audio/2026-12-09-k2.mp3"
+  },
+  {
+   "en": "on track",
+   "ko": "순조롭게 진행 중인",
+   "pos": "구",
+   "easy": "likely to reach a goal",
+   "ex": "We are on track to ship by Friday.",
+   "ex_ko": "금요일까지 출고할 수 있게 진행 중이에요.",
+   "cat": "p",
+   "ipa": "/ˌɔn ˈtræk/",
+   "aud": "news/audio/2026-12-09-w3.mp3",
+   "wa": "news/audio/2026-12-09-k3.mp3"
+  },
+  {
+   "en": "lead times",
+   "ko": "납기, 리드타임",
+   "pos": "구",
+   "base": "lead time",
+   "easy": "time between ordering and receiving goods",
+   "ex": "Lead times are longer in December.",
+   "ex_ko": "12월에는 납기가 더 길어요.",
+   "cat": "t",
+   "ipa": "/ˈliːd ˈtaɪmz/",
+   "aud": "news/audio/2026-12-09-w4.mp3",
+   "wa": "news/audio/2026-12-09-k4.mp3"
+  }
+ ]
+}

@@ -565,5 +565,33 @@
 "kind": "ent",
 "title": "Golden Globe Nominations: 'The Odyssey' Leads, Jeon Do-yeon Nominated",
 "title_ko": "골든글로브 후보 발표: '오디세이' 최다, 전도연 후보 지명"
+},
+{
+"id": "2026-12-09",
+"date": "2026-12-09",
+"kind": "biz",
+"title": "China's Exports Jump 30% in November",
+"title_ko": "중국 11월 수출 30% 급증"
+},
+{
+"id": "2026-12-09-biz2",
+"date": "2026-12-09",
+"kind": "biz",
+"title": "Verizon to Buy Fiber Company Fidium for $6.5 Billion",
+"title_ko": "버라이즌, 광섬유 업체 피디움 65억 달러에 인수"
+},
+{
+"id": "2026-12-09-hot",
+"date": "2026-12-09",
+"kind": "hot",
+"title": "Google Launches Nano Banana 3 for Easier Image Editing",
+"title_ko": "구글, 이미지 편집이 쉬워진 '나노 바나나 3' 출시"
+},
+{
+"id": "2026-12-09-ent",
+"date": "2026-12-09",
+"kind": "ent",
+"title": "Stephen Curry Scores 47 as Warriors Edge Pelicans",
+"title_ko": "스테픈 커리 47점, 워리어스 펠리컨스에 1점 차 승리"
 }
 ]
