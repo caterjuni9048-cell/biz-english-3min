@@ -296,6 +296,65 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .li span{font-size:13px;color:var(--muted)}
 .li .listen{padding:8px;border-radius:50%;align-self:center}
 .li.new b{color:var(--muted);font-weight:500}
+
+/* ── 원서 읽기: 미니 책장 · 종이 책 ── */
+.bk{--paper:#FBF6EA;--pink:#33281C;--pmuted:#86765E;--pline:#E6D9BF;--mark:#FFE07A;--wall:#EFE3CF;--wood:#B98352;--wood2:#7E5330;--ribbon:#C8402F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .bk{--paper:#241F18;--pink:#EDE2CC;--pmuted:#A7967A;--pline:#3B3327;--mark:#6E5717;--wall:#1C1712;--wood:#6E4B2B;--wood2:#3F2A17;--ribbon:#D95A45}}
+:root[data-theme="dark"] .bk{--paper:#241F18;--pink:#EDE2CC;--pmuted:#A7967A;--pline:#3B3327;--mark:#6E5717;--wall:#1C1712;--wood:#6E4B2B;--wood2:#3F2A17;--ribbon:#D95A45}
+.bk .serif,.bk.serif{font-family:Georgia,"Noto Serif","Noto Serif KR","Times New Roman",serif}
+.shelf{background:var(--wall);border-radius:18px;padding:16px 14px 0;overflow:hidden;border:1px solid var(--line)}
+.shelf-row{display:flex;align-items:flex-end;gap:14px;padding:0 6px;min-height:150px}
+.plank{height:14px;margin:0 -14px;background:linear-gradient(var(--wood),var(--wood2));box-shadow:0 6px 10px -4px rgba(0,0,0,.35)}
+.cover{position:relative;flex:0 0 auto;width:96px;height:138px;border-radius:3px 7px 7px 3px;border:0;padding:0;cursor:pointer;
+  background:linear-gradient(160deg,#F2B04A 0%,#E0842C 55%,#B85A1C 100%);color:#fff;text-align:center;overflow:hidden;
+  box-shadow:inset 6px 0 6px -3px rgba(0,0,0,.35),3px 4px 10px rgba(0,0,0,.3);font-family:Georgia,"Noto Serif",serif}
+.cover .t{position:absolute;left:0;right:0;top:20px;font-size:24px;font-weight:700;letter-spacing:2px;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.cover .a{position:absolute;left:0;right:0;top:52px;font-size:9px;letter-spacing:2px;opacity:.9}
+.cover .h{position:absolute;left:22px;right:22px;bottom:18px;height:16px;border-radius:50%;background:#3A1E0C;box-shadow:inset 0 3px 4px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.25)}
+.cover .rb{position:absolute;right:12px;top:-2px;width:14px;height:34px;background:var(--ribbon);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.spine{flex:0 0 auto;width:20px;border-radius:2px;opacity:.55;box-shadow:inset -3px 0 4px rgba(0,0,0,.25)}
+.shelf-info{flex:1;min-width:0;padding-bottom:10px;color:var(--ink)}
+.shelf-info b{display:block;font-size:17px}
+.shelf-info .sum{display:block;color:var(--muted);font-size:14px;margin:4px 0 8px;line-height:1.45}
+.prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:var(--ribbon)}
+.prog-t{font-size:12px;color:var(--muted);margin-top:5px}
+.page{position:relative;background:var(--paper);color:var(--pink);border-radius:4px 16px 16px 4px;padding:26px 20px 18px 26px;
+  box-shadow:inset 16px 0 16px -14px rgba(0,0,0,.28),0 2px 10px rgba(0,0,0,.12);border:1px solid var(--pline)}
+.page .bkname{text-align:center;font-size:11px;letter-spacing:4px;color:var(--pmuted)}
+.page .chap{text-align:center;font-size:26px;margin:6px 0 2px}
+.page .orn{text-align:center;color:var(--pmuted);letter-spacing:6px;font-size:13px;margin-bottom:14px}
+.page .txt{font-size:18px;line-height:1.75;text-align:left;hyphens:auto}
+.page .st{cursor:pointer;border-radius:3px;transition:background .2s;-webkit-tap-highlight-color:transparent}
+.page .st:hover{background:color-mix(in srgb,var(--mark) 40%,transparent)}
+.page .st.on{background:linear-gradient(transparent 12%,var(--mark) 12%,var(--mark) 92%,transparent 92%)}
+.page .txt.flow::first-letter{float:left;font-size:52px;line-height:.9;padding:6px 6px 0 0;color:var(--ribbon)}
+.page .row{display:block;margin:0 0 12px}
+.page .ko{display:block;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--pmuted);margin-top:2px}
+.page .foot{text-align:center;color:var(--pmuted);font-size:13px;margin-top:16px}
+.abar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 6px}
+.abar .pl{width:42px;height:42px;border-radius:50%;border:0;background:var(--ribbon);color:#fff;font-size:16px;cursor:pointer;flex:0 0 auto}
+.abar .lb{flex:1;min-width:0;font-size:14px;line-height:1.3}.abar .lb span{display:block;font-size:12px;color:var(--muted)}
+.abar .sp{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.tabs{display:flex;gap:8px;justify-content:flex-end}
+.tabs button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.note-paper{background:var(--paper);color:var(--pink);border:1px solid var(--pline);border-radius:12px;padding:18px 16px 16px 34px;position:relative;
+  background-image:repeating-linear-gradient(transparent 0 31px,var(--pline) 31px 32px);background-position:0 50px}
+.note-paper::before{content:"";position:absolute;left:22px;top:0;bottom:0;width:1px;background:color-mix(in srgb,var(--ribbon) 55%,transparent)}
+.note-paper h3,.wcards h3{margin:0 0 10px;font-size:18px}
+.note-paper .qq{font-family:Georgia,"Noto Serif",serif;font-size:17px}
+.note-paper .opt{background:var(--paper);color:var(--pink);border-color:var(--pline)}
+.wcards{display:flex;flex-direction:column;gap:16px}
+.wcard{position:relative;background:var(--paper);color:var(--pink);border:1px solid var(--pline);border-radius:6px;padding:20px 16px 14px;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+.wcard:nth-child(odd){transform:rotate(-.5deg)}.wcard:nth-child(even){transform:rotate(.5deg)}
+.wcard::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;margin-left:-32px;background:color-mix(in srgb,var(--mark) 75%,transparent);transform:rotate(-2deg)}
+.wcard .w{font-family:Georgia,"Noto Serif",serif;font-size:21px;font-weight:700}
+.wcard .m{color:var(--pmuted);font-size:14px}
+.wcard .ex{font-family:Georgia,"Noto Serif",serif;font-size:16px;margin:8px 0 2px;font-style:italic}
+.wcard .add{margin-top:10px}
+.turn{display:flex;justify-content:space-between;gap:10px}
+.turn button{flex:1;border:1px solid var(--pline);background:var(--paper);color:var(--pink);border-radius:4px 14px 14px 4px;padding:14px;font:inherit;font-family:Georgia,"Noto Serif",serif;font-size:16px;cursor:pointer}
+.turn button.prev{border-radius:14px 4px 4px 14px}
 </style>
 
 </head>
@@ -1910,8 +1969,12 @@ function bookCardHTML(){
   if(!BK.meta)return h+'<p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
   var st=bkState(),n=Math.min(st.next,BK.meta.days.length),m=BK.meta.days[n-1],nd=Object.keys(st.done).length;
   if(!m)return h+'<p class="note">아직 준비된 분량이 없습니다.</p></div>';
-  h+='<button class="li btnli" data-act="bkopen" data-d="'+m.day+'"><div><b>Day '+m.day+" · Chapter "+m.ch+(m.parts>1?" ("+m.part+"/"+m.parts+")":"")+"</b><span>"+esc(m.sum_ko||"")+"</span></div>"+(st.done[m.day]?'<span class="badge">완료</span>':'<span class="badge">오늘</span>')+"</button>";
-  h+='<p class="note">진도: '+nd+"일 읽음 · 준비된 분량 "+BK.meta.days.length+"일 / 전체 약 "+BK.meta.total+"일</p>";
+  var pc=Math.round(nd*100/BK.meta.total);
+  h+='<div class="bk"><div class="shelf"><div class="shelf-row">'
+    +'<button class="cover" data-act="bkopen" data-d="'+m.day+'" aria-label="Holes 오늘 쪽 열기"><span class="rb"></span><span class="t">HOLES</span><span class="a">LOUIS SACHAR</span><span class="h"></span></button>'
+    +'<div class="shelf-info"><b class="serif">Day '+m.day+' · Chapter '+m.ch+(m.parts>1?' ('+m.part+'/'+m.parts+')':'')+'</b><span class="sum">'+esc(m.sum_ko||"")+'</span>'
+    +'<div class="prog" aria-hidden="true"><i style="width:'+Math.max(pc,1)+'%"></i></div><div class="prog-t">'+nd+'일 읽음 · '+pc+'% · 전체 약 '+BK.meta.total+'일'+(st.done[m.day]?' · 오늘 완료':'')+'</div></div>'
+    +'</div><div class="plank"></div></div></div>';
   return h+"</div>";
 }
 function bkOpen(d){
@@ -1956,33 +2019,39 @@ function bkPlay(i){
 function bookHTML(){
   var c=BK.cur,h=backBar("원서 읽기 · Holes",c?"Day "+c.day:"");
   if(!c)return h+'<div class="card"><p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
-  h+='<div class="card"><p class="cat" style="color:var(--meet)">HOLES · Louis Sachar · Day '+c.day+" · Chapter "+c.ch+(c.parts>1?" ("+c.part+"/"+c.parts+")":"")+'</p><p class="sko">'+esc(c.sum_ko)+"</p>";
-  h+='<button class="listen big" data-act="bkplay">'+ICON+"<span>"+(BK.playing&&BK.sent<0?"멈추기":"오늘 분량 듣기 (오디오북)")+"</span></button>";
-  h+='<div class="chips" role="group" aria-label="듣기 속도">'+NRATES.map(function(r){return '<button class="chip" data-act="nwrate" data-v="'+r+'" aria-pressed="'+(nwRate()===r)+'">'+r+"배</button>";}).join("")+"</div>";
+  h+='<div class="bk block">';
+  var all=BK.playing&&BK.sent<0;
+  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":"오늘 쪽 듣기")+'">'+(all?"■":"▶")+'</button><div class="lb"><b>'+(all?"듣는 중…":"오늘 쪽 듣기")+'</b><span>오디오북 · 문장을 누르면 그 문장만</span></div>'
+    +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
+  h+='<div class="tabs"><button data-act="bkko" aria-pressed="'+!!BK.ko+'">한국어 해석</button></div>';
+  h+='<article class="page serif"><div class="bkname">HOLES · LOUIS SACHAR</div><div class="chap">Chapter '+c.ch+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
+  h+='<div class="txt'+(BK.ko?"":" flow")+'" lang="en">';
   c.sents.forEach(function(x,i){var on=BK.playing&&BK.sent===i;
-    h+='<button data-act="bksent" data-i="'+i+'" lang="en" aria-label="이 문장 듣기" style="display:block;width:100%;text-align:left;background:'+(on?"var(--soft)":"none")+';border:0;border-radius:8px;padding:6px 4px;margin:2px 0;color:inherit;font:inherit;font-size:17px;line-height:1.5;cursor:pointer"><span style="color:var(--accent);font-size:12px;margin-right:6px">'+(on?"■":"▶")+"</span>"+esc(x.en)+(BK.ko?'<span class="sko" lang="ko" style="display:block;font-size:14px">'+esc(x.ko)+"</span>":"")+"</button>";});
-  h+='<p class="note">문장을 누르면 그 문장만 들립니다.</p>';
-  h+='<button class="ghost small" data-act="bkko">'+(BK.ko?"한국어 해석 숨기기":"한국어 해석 보기")+"</button>";
-  h+='<p class="note">본문은 오디오북을 자동으로 받아쓴 뒤 고친 것이라 책과 조금 다를 수 있습니다. 책을 함께 보세요.</p></div>';
-  var all=Object.keys(BK.ans).length>=c.qs.length;
-  h+='<div class="block"><h2>문제</h2><button class="ghost small" data-act="bkko">'+(BK.ko?"한국어 뜻 숨기기":"문제·보기 한국어 뜻 보기")+"</button>";
+    var sp='<span class="st'+(on?" on":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+esc(x.en)+'</span>';
+    h+=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+" ";});
+  h+='</div><div class="foot">— '+c.day+' —</div></article>';
+  h+='<p class="note">오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다.</p>';
+  var done=Object.keys(BK.ans).length>=c.qs.length;
+  h+='<div class="note-paper"><h3>독해 노트</h3>';
   c.qs.forEach(function(q,qi){
     h+='<p class="qq" lang="en">'+(qi+1)+". "+esc(q.q)+"</p>"+(BK.ko?'<p class="sko">'+esc(q.q_ko)+"</p>":"")+'<div class="opts">';
     q.opts.forEach(function(o,oi){var a=BK.ans[qi],cl="";if(a!=null){if(oi===q.a)cl=" ok";else if(oi===a)cl=" no";}
       var k2=BK.ko&&q.opts_ko&&q.opts_ko[oi]&&q.opts_ko[oi]!==o;
       h+='<button class="opt'+cl+'" lang="en" data-act="bkans" data-q="'+qi+'" data-o="'+oi+'"'+(a!=null?" disabled":"")+">"+esc(o)+(k2?'<span class="sko" lang="ko" style="display:block;margin-top:4px">'+esc(q.opts_ko[oi])+"</span>":"")+"</button>";});
     h+="</div>";if(BK.ans[qi]!=null)h+='<p class="sko">'+esc(q.why_ko||"")+"</p>";});
-  if(all){var sc=c.qs.filter(function(q,qi){return BK.ans[qi]===q.a;}).length;h+='<div class="fb '+(sc===c.qs.length?"ok":"mid")+'">'+c.qs.length+"문제 중 "+sc+"개 맞혔습니다. 오늘 원서 읽기 완료!</div>";}
+  if(done){var sc=c.qs.filter(function(q,qi){return BK.ans[qi]===q.a;}).length;h+='<div class="fb '+(sc===c.qs.length?"ok":"mid")+'">'+c.qs.length+"문제 중 "+sc+"개 맞혔습니다. 오늘 원서 읽기 완료!</div>";}
   h+="</div>";
-  h+='<div class="block"><h2>핵심 표현 5개</h2>';
+  h+='<div class="wcards"><h3>오늘의 단어 카드</h3>';
   c.words.forEach(function(w,k){var on=BK.added[k]||(S.custom||[]).some(function(x){return x.en===w.ex;});
-    h+='<div class="li"><div><b lang="en">'+esc(w.en)+" "+posTag(w.pos)+"</b><span>"+esc(w.ko)+'</span><p lang="en" style="margin-top:4px">'+esc(w.ex)+"</p><span>"+esc(w.ex_ko)+(w.tip_ko?" · "+esc(w.tip_ko):"")+"</span></div>"+(on?'<span class="badge">추가됨</span>':'<button class="ghost small" data-act="bkadd" data-k="'+k+'">복습에 추가</button>')+"</div>";});
-  h+='<p class="note">추가하면 예문이 다음 날부터 매일 세 판에 나옵니다.</p></div>';
+    h+='<div class="wcard"><div class="w" lang="en">'+esc(w.en)+" "+posTag(w.pos)+'</div><div class="m">'+esc(w.ko)+'</div><p class="ex" lang="en">'+esc(w.ex)+'</p><div class="m">'+esc(w.ex_ko)+(w.tip_ko?" · "+esc(w.tip_ko):"")+"</div>"
+      +(on?'<span class="badge add">복습에 추가됨</span>':'<button class="ghost small add" data-act="bkadd" data-k="'+k+'">＋ 복습에 추가</button>')+"</div>";});
+  h+='</div><p class="note">추가한 예문은 다음 날부터 매일 세 판에 나옵니다.</p>';
   var tot=BK.meta?BK.meta.days.length:0;
-  h+='<div class="two">'+(c.day>1?'<button class="cta alt" data-act="bkopen" data-d="'+(c.day-1)+'">← Day '+(c.day-1)+"</button>":"")+(c.day<tot?'<button class="cta alt" data-act="bkopen" data-d="'+(c.day+1)+'">Day '+(c.day+1)+" →</button>":"")+"</div>";
-  return h;
+  h+='<div class="turn">'+(c.day>1?'<button class="prev" data-act="bkopen" data-d="'+(c.day-1)+'">‹ Day '+(c.day-1)+"</button>":"<span></span>")+(c.day<tot?'<button data-act="bkopen" data-d="'+(c.day+1)+'">Day '+(c.day+1)+" ›</button>":"")+"</div>";
+  return h+"</div>";
 }
+function bkNextRate(){var r=nwRate(),k=NRATES.indexOf(r);return NRATES[(k+1)%NRATES.length];}
 function bkAnswer(qi,oi){
   var c=BK.cur;if(!c||BK.ans[qi]!=null)return;BK.ans[qi]=oi;
   var st=bkState();
