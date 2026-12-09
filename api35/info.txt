@@ -1,0 +1,32 @@
+15
+pid=2123
+ver 3분 영어 v40 · 2026-12-09 · 설치형 앱
+info {"code":1,"name":"1.0.1"}
+click true
+msg 0 v39 받는 중… 40%
+msg 1 v39 받는 중… 100%
+msg 2 처음 한 번만: '이 출처 허용'을 켜고 뒤로 돌아오면 설치 화면이 바로 나옵니다.
+focus1   mCurrentFocus=Window{fcc5b9d u0 com.android.settings/com.android.settings.spa.SpaActivity}
+
+focus2   mCurrentFocus=Window{ee3544b u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}
+
+  mCurrentFocus=Window{ee3544b u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}
+    mNavigationBar=Window{42f7ac9 u0 Taskbar}
+    mNavigationBarCanMove=false
+    mNavigationBarPosition=4
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mRemoteInsetsControllerControlsSystemBars=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,48], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,48], nonDecorFrame=[0,0][320,640], overrideNonDecorFrame=[0,0][320,592], configFrame=[0,0][320,640], overrideConfigFrame=[0,24][320,592]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,48], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,48], nonDecorFrame=[0,0][640,320], overrideNonDecorFrame=[0,0][640,272], configFrame=[0,0][640,320], overrideConfigFrame=[0,24][640,272]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,48], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,48], nonDecorFrame=[0,0][320,640], overrideNonDecorFrame=[0,0][320,592], configFrame=[0,0][320,640], overrideConfigFrame=[0,24][320,592]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,48], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,48], nonDecorFrame=[0,0][640,320], overrideNonDecorFrame=[0,0][640,272], configFrame=[0,0][640,320], overrideConfigFrame=[0,24][640,272]}
+  WindowInsetsStateController
+    InsetsState
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+        InsetsSource id=e6b90000 type=statusBars frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=e6b90005 type=mandatorySystemGestures frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=e6b90006 type=tappableElement frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        InsetsSource id=dbb0001 type=navigationBars frame=[0,592][320,640] visible=true flags=INSETS_ROUNDED_CORNER sideHint=BOTTOM boundingRects=null
