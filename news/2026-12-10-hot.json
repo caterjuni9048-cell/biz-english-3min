@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-10",
+ "kind": "hot",
+ "title": "Canva Launches Cora, One AI Agent for All Your Designs",
+ "title_ko": "캔바, 디자인을 한 번에 돕는 AI 에이전트 '코라' 출시",
+ "paras": [
+  "The design app Canva has a new AI helper. On December 8, Canva launched Cora, a single AI agent that can create and edit many kinds of content, such as presentations, documents, websites, videos and social media posts.",
+  "Before this, Canva used more than a dozen separate AI agents for different jobs. Now one agent does it all. Canva says the new system cut the cost of running its AI by more than 90%. Cora can also keep working in the background after users close their laptops.",
+  "Cora is rolling out to both free and paid users around the world, while some advanced modes are only for paid plans. For busy office workers, a tool like this could turn a short request into a full slide deck in minutes. Would you let an AI make your next presentation?"
+ ],
+ "paras_ko": [
+  "디자인 앱 캔바에 새 AI 도우미가 생겼습니다. 12월 8일 캔바는 발표 자료, 문서, 웹사이트, 영상, SNS 게시물 등 여러 콘텐츠를 만들고 고칠 수 있는 하나의 AI 에이전트 '코라'를 출시했습니다.",
+  "이전에는 캔바가 일마다 다른 AI 에이전트를 10개 넘게 썼습니다. 이제는 하나의 에이전트가 모든 일을 합니다. 캔바는 새 시스템으로 AI 운영 비용을 90% 넘게 줄였다고 밝혔습니다. 코라는 사용자가 노트북을 닫은 뒤에도 뒤에서 계속 일할 수 있습니다.",
+  "코라는 전 세계 무료·유료 사용자에게 순차 제공되며, 일부 고급 모드는 유료 요금제 전용입니다. 바쁜 회사원에게 이런 도구는 짧은 요청 하나를 몇 분 만에 완성된 발표 자료로 바꿔 줄 수 있습니다. 다음 발표 자료를 AI에게 맡기시겠어요?"
+ ],
+ "sources": [
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "published": "2026-12-08"
+  },
+  {
+   "name": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is Cora?",
+   "q_ko": "코라는 무엇인가요?",
+   "opts": [
+    "A new laptop",
+    "A design school",
+    "A single AI agent in Canva"
+   ],
+   "opts_ko": [
+    "새 노트북",
+    "디자인 학교",
+    "캔바의 단일 AI 에이전트"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 하나의 AI 에이전트입니다."
+  },
+  {
+   "q": "How much did Canva cut the cost of running its AI?",
+   "q_ko": "캔바는 AI 운영 비용을 얼마나 줄였나요?",
+   "opts": [
+    "More than 90%",
+    "About 10%",
+    "It did not change"
+   ],
+   "opts_ko": [
+    "90% 넘게",
+    "약 10%",
+    "변화 없음"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 90% 넘게 줄였습니다."
+  },
+  {
+   "q": "Who can use Cora?",
+   "q_ko": "누가 코라를 쓸 수 있나요?",
+   "opts": [
+    "Only Canva employees",
+    "Free and paid users around the world",
+    "Only users in Australia"
+   ],
+   "opts_ko": [
+    "캔바 직원만",
+    "전 세계 무료·유료 사용자",
+    "호주 사용자만"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 전 세계 무료·유료 사용자에게 제공됩니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "presentations",
+   "ko": "발표 자료, 발표",
+   "pos": "명",
+   "base": "presentation",
+   "easy": "talks with slides to share information",
+   "ex": "I made three presentations this week.",
+   "ex_ko": "이번 주에 발표 자료를 세 개 만들었어요.",
+   "cat": "p",
+   "ipa": "/ˌprɛzənˈteɪʃənz/",
+   "aud": "news/audio/2026-12-10-hot-w0.mp3",
+   "wa": "news/audio/2026-12-10-hot-k0.mp3"
+  },
+  {
+   "en": "dozen",
+   "ko": "12개, 십여 개",
+   "pos": "명",
+   "easy": "a group of twelve",
+   "ex": "We ordered a dozen samples.",
+   "ex_ko": "샘플 12개를 주문했어요.",
+   "cat": "t",
+   "ipa": "/ˈdʌzən/",
+   "aud": "news/audio/2026-12-10-hot-w1.mp3",
+   "wa": "news/audio/2026-12-10-hot-k1.mp3"
+  },
+  {
+   "en": "background",
+   "ko": "배경, 뒤에서",
+   "pos": "명",
+   "easy": "the part that is not the main focus",
+   "ex": "The program updates in the background.",
+   "ex_ko": "프로그램이 뒤에서 업데이트돼요.",
+   "cat": "t",
+   "ipa": "/ˈbækɡraʊnd/",
+   "aud": "news/audio/2026-12-10-hot-w2.mp3",
+   "wa": "news/audio/2026-12-10-hot-k2.mp3"
+  },
+  {
+   "en": "rolling out",
+   "ko": "순차 출시하는",
+   "pos": "구",
+   "base": "roll out",
+   "easy": "starting to offer to more people step by step",
+   "ex": "We are rolling out the new price list next week.",
+   "ex_ko": "다음 주부터 새 가격표를 순차 적용해요.",
+   "cat": "m",
+   "ipa": "/ˈroʊlɪŋˈ aʊt/",
+   "aud": "news/audio/2026-12-10-hot-w3.mp3",
+   "wa": "news/audio/2026-12-10-hot-k3.mp3"
+  },
+  {
+   "en": "request",
+   "ko": "요청",
+   "pos": "명",
+   "easy": "asking for something",
+   "ex": "I sent a request for a new quote.",
+   "ex_ko": "새 견적을 요청했어요.",
+   "cat": "m",
+   "ipa": "/rɪˈkwɛst/",
+   "aud": "news/audio/2026-12-10-hot-w4.mp3",
+   "wa": "news/audio/2026-12-10-hot-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-10",
+ "kind": "ent",
+ "title": "Wembanyama Leads Spurs Back to the NBA Cup Final",
+ "title_ko": "웸반야마 활약, 스퍼스 NBA컵 결승 진출",
+ "paras": [
+  "The San Antonio Spurs are going back to the NBA Cup championship game. On Tuesday, December 8, they beat the Memphis Grizzlies 109-91 in the semifinals. The Spurs led from start to finish.",
+  "Victor Wembanyama was the star of the night. The tall French player scored 35 points and grabbed 14 rebounds. He was especially strong in the first quarter, and the Spurs quickly built a big lead.",
+  "In the other semifinal, the Boston Celtics beat the Atlanta Hawks, with a strong game from Jayson Tatum. So the Spurs will face the Celtics in the championship game. This is the second year in a row that San Antonio has reached the final. Who do you think will win the cup?"
+ ],
+ "paras_ko": [
+  "샌안토니오 스퍼스가 다시 NBA컵 결승에 오릅니다. 12월 8일 화요일, 스퍼스는 준결승에서 멤피스 그리즐리스를 109-91로 이겼습니다. 스퍼스는 처음부터 끝까지 앞섰습니다.",
+  "빅터 웸반야마가 이날의 주인공이었습니다. 키 큰 프랑스 선수인 그는 35점, 리바운드 14개를 기록했습니다. 특히 1쿼터에 강했고, 스퍼스는 빠르게 큰 점수 차를 만들었습니다.",
+  "다른 준결승에서는 보스턴 셀틱스가 제이슨 테이텀의 활약으로 애틀랜타 호크스를 이겼습니다. 그래서 스퍼스는 결승전에서 셀틱스와 맞붙습니다. 샌안토니오는 2년 연속 결승에 올랐습니다. 어느 팀이 우승할 것 같아요?"
+ ],
+ "sources": [
+  {
+   "name": "NBA.com",
+   "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
+   "published": "2026-12-08"
+  },
+  {
+   "name": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/4-takeaways-grizzlies-109-91-065815983.html"
+  },
+  {
+   "name": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/spurs_beat_grizzlies_as_victor_wembanyama_posts_35_and_14/s1_17908_44687306"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the score of the Spurs game?",
+   "q_ko": "스퍼스 경기의 점수는 어땠나요?",
+   "opts": [
+    "Spurs 109, Grizzlies 91",
+    "Grizzlies 109, Spurs 91",
+    "Spurs 35, Grizzlies 14"
+   ],
+   "opts_ko": [
+    "스퍼스 109, 그리즐리스 91",
+    "그리즐리스 109, 스퍼스 91",
+    "스퍼스 35, 그리즐리스 14"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 109-91로 이겼습니다."
+  },
+  {
+   "q": "How many points did Wembanyama score?",
+   "q_ko": "웸반야마는 몇 점을 넣었나요?",
+   "opts": [
+    "14",
+    "91",
+    "35"
+   ],
+   "opts_ko": [
+    "14점",
+    "91점",
+    "35점"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 35점입니다."
+  },
+  {
+   "q": "Which team will the Spurs face in the final?",
+   "q_ko": "스퍼스는 결승에서 어느 팀과 맞붙나요?",
+   "opts": [
+    "The Atlanta Hawks",
+    "The Boston Celtics",
+    "The Memphis Grizzlies"
+   ],
+   "opts_ko": [
+    "애틀랜타 호크스",
+    "보스턴 셀틱스",
+    "멤피스 그리즐리스"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 보스턴 셀틱스입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "championship",
+   "ko": "선수권, 우승 결정전",
+   "pos": "명",
+   "easy": "the final contest to find the winner",
+   "ex": "They won the championship last year.",
+   "ex_ko": "그들은 작년에 우승했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃæmpiənˌʃɪp/",
+   "aud": "news/audio/2026-12-10-ent-w0.mp3",
+   "wa": "news/audio/2026-12-10-ent-k0.mp3"
+  },
+  {
+   "en": "semifinals",
+   "ko": "준결승",
+   "pos": "명",
+   "base": "semifinal",
+   "easy": "games played just before the final",
+   "ex": "Our team lost in the semifinals.",
+   "ex_ko": "우리 팀은 준결승에서 졌어요.",
+   "cat": "p",
+   "ipa": "/ˌsɛmɪˈfaɪnəlz/",
+   "aud": "news/audio/2026-12-10-ent-w1.mp3",
+   "wa": "news/audio/2026-12-10-ent-k1.mp3"
+  },
+  {
+   "en": "especially",
+   "ko": "특히",
+   "pos": "부",
+   "easy": "more than usual",
+   "ex": "Prices are especially high in December.",
+   "ex_ko": "12월에는 가격이 특히 높아요.",
+   "cat": "p",
+   "ipa": "/ɪˈspɛʃəli/",
+   "aud": "news/audio/2026-12-10-ent-w2.mp3",
+   "wa": "news/audio/2026-12-10-ent-k2.mp3"
+  },
+  {
+   "en": "lead",
+   "ko": "앞섬, 우위",
+   "pos": "명",
+   "easy": "the amount you are ahead by",
+   "ex": "We have a big lead over our competitors.",
+   "ex_ko": "경쟁사보다 크게 앞서 있어요.",
+   "cat": "m",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2026-12-10-ent-w3.mp3",
+   "wa": "news/audio/2026-12-10-ent-k3.mp3"
+  },
+  {
+   "en": "face",
+   "ko": "맞서다, 상대하다",
+   "pos": "동",
+   "easy": "play or deal with someone",
+   "ex": "We will face a hard negotiation tomorrow.",
+   "ex_ko": "내일 어려운 협상을 해야 해요.",
+   "cat": "m",
+   "ipa": "/feɪs/",
+   "aud": "news/audio/2026-12-10-ent-w4.mp3",
+   "wa": "news/audio/2026-12-10-ent-k4.mp3"
+  }
+ ]
+}

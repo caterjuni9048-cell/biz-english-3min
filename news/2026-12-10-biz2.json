@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-10",
+ "kind": "biz",
+ "title": "Nu Skin Agrees to Be Bought and Go Private",
+ "title_ko": "누스킨, 인수 합의로 비상장 회사 된다",
+ "paras": [
+  "Nu Skin, a US company that sells beauty and wellness products, is leaving the stock market. On December 9, it agreed to be bought by an investment group led by Sandlot Partners. The group also includes Nu Skin's founders.",
+  "The buyers will pay $5.30 in cash for each share. That is 46.8% more than the stock's closing price on December 8, and the deal values the company at about $320 million. Nu Skin's shares jumped about 42% after the news.",
+  "The deal is expected to close in the first half of 2027, but it still needs approval from shareholders and regulators. After that, Nu Skin will become a private company, and its shares will no longer trade on the New York Stock Exchange. Going private can give a company more time to change without pressure from the market."
+ ],
+ "paras_ko": [
+  "미용·건강 제품을 파는 미국 회사 누스킨이 주식시장을 떠납니다. 12월 9일 누스킨은 샌드랏 파트너스가 이끄는 투자 그룹에 인수되는 데 합의했습니다. 이 그룹에는 누스킨 창업자들도 들어 있습니다.",
+  "인수자들은 주당 현금 5.30달러를 냅니다. 12월 8일 종가보다 46.8% 높은 가격이며, 회사 가치는 약 3억 2,000만 달러입니다. 소식이 나온 뒤 누스킨 주가는 약 42% 뛰었습니다.",
+  "거래는 2027년 상반기에 마무리될 예정이지만, 아직 주주와 규제 당국의 승인이 필요합니다. 그 뒤 누스킨은 비상장 회사가 되고, 주식은 더 이상 뉴욕증권거래소에서 거래되지 않습니다. 비상장 전환은 시장의 압박 없이 회사가 변화할 시간을 줄 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Nu Skin (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001021561/000114036126047473/ef20087430_ex99-1.htm",
+   "published": "2026-12-09"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nu-skin-stock-surges-42-172521321.html"
+  },
+  {
+   "name": "Direct Selling News",
+   "url": "https://www.directsellingnews.com/2026/12/09/nu-skin-agrees-to-go-private-in-320-million-deal/",
+   "published": "2026-12-09"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much will the buyers pay per share?",
+   "q_ko": "인수자들은 주당 얼마를 내나요?",
+   "opts": [
+    "$5.30",
+    "$46.80",
+    "$320"
+   ],
+   "opts_ko": [
+    "5.30달러",
+    "46.80달러",
+    "320달러"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 주당 5.30달러입니다."
+  },
+  {
+   "q": "Who is in the investment group?",
+   "q_ko": "투자 그룹에는 누가 있나요?",
+   "opts": [
+    "The US government",
+    "Sandlot Partners and Nu Skin's founders",
+    "Only Nu Skin's workers"
+   ],
+   "opts_ko": [
+    "미국 정부",
+    "샌드랏 파트너스와 누스킨 창업자들",
+    "누스킨 직원들만"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 샌드랏 파트너스가 이끌고 창업자들도 포함됩니다."
+  },
+  {
+   "q": "What will happen to Nu Skin's shares after the deal?",
+   "q_ko": "거래 후 누스킨 주식은 어떻게 되나요?",
+   "opts": [
+    "They will double in price",
+    "They will move to a Korean market",
+    "They will no longer trade on the NYSE"
+   ],
+   "opts_ko": [
+    "가격이 두 배가 된다",
+    "한국 시장으로 옮긴다",
+    "뉴욕증권거래소에서 더 이상 거래되지 않는다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 더 이상 거래되지 않습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "wellness",
+   "ko": "건강, 웰빙",
+   "pos": "명",
+   "easy": "being healthy in body and mind",
+   "ex": "Wellness products are popular in Korea.",
+   "ex_ko": "한국에서 건강 제품이 인기 있어요.",
+   "cat": "p",
+   "ipa": "/ˈwɛlnəs/",
+   "aud": "news/audio/2026-12-10-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-10-biz2-k0.mp3"
+  },
+  {
+   "en": "founders",
+   "ko": "창업자",
+   "pos": "명",
+   "base": "founder",
+   "easy": "people who started a company",
+   "ex": "The founders still own part of the business.",
+   "ex_ko": "창업자들이 아직 회사 일부를 갖고 있어요.",
+   "cat": "m",
+   "ipa": "/ˈfaʊndərz/",
+   "aud": "news/audio/2026-12-10-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-10-biz2-k1.mp3"
+  },
+  {
+   "en": "closing price",
+   "ko": "종가",
+   "pos": "구",
+   "easy": "the last price of a stock in a day",
+   "ex": "The closing price was higher than yesterday.",
+   "ex_ko": "종가가 어제보다 높았어요.",
+   "cat": "m",
+   "ipa": "/ˈkloʊzɪŋ ˈpraɪs/",
+   "aud": "news/audio/2026-12-10-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-10-biz2-k2.mp3"
+  },
+  {
+   "en": "jumped",
+   "ko": "급등했다",
+   "pos": "동",
+   "base": "jump",
+   "easy": "went up suddenly",
+   "ex": "Orders jumped before the holiday.",
+   "ex_ko": "연휴 전에 주문이 급증했어요.",
+   "cat": "m",
+   "ipa": "/dʒʌmpt/",
+   "aud": "news/audio/2026-12-10-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-10-biz2-k3.mp3"
+  },
+  {
+   "en": "private",
+   "ko": "비상장의, 개인 소유의",
+   "pos": "형",
+   "easy": "not traded on a stock market",
+   "ex": "It is a private company owned by one family.",
+   "ex_ko": "한 가족이 소유한 비상장 회사예요.",
+   "cat": "m",
+   "ipa": "/ˈpraɪvət/",
+   "aud": "news/audio/2026-12-10-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-10-biz2-k4.mp3"
+  }
+ ]
+}

@@ -593,5 +593,33 @@
 "kind": "ent",
 "title": "Stephen Curry Scores 47 as Warriors Edge Pelicans",
 "title_ko": "스테픈 커리 47점, 워리어스 펠리컨스에 1점 차 승리"
+},
+{
+"id": "2026-12-10",
+"date": "2026-12-10",
+"kind": "biz",
+"title": "The US Fed Raises Interest Rates to 4%–4.25%",
+"title_ko": "미국 연준, 기준금리 4~4.25%로 인상"
+},
+{
+"id": "2026-12-10-biz2",
+"date": "2026-12-10",
+"kind": "biz",
+"title": "Nu Skin Agrees to Be Bought and Go Private",
+"title_ko": "누스킨, 인수 합의로 비상장 회사 된다"
+},
+{
+"id": "2026-12-10-hot",
+"date": "2026-12-10",
+"kind": "hot",
+"title": "Canva Launches Cora, One AI Agent for All Your Designs",
+"title_ko": "캔바, 디자인을 한 번에 돕는 AI 에이전트 '코라' 출시"
+},
+{
+"id": "2026-12-10-ent",
+"date": "2026-12-10",
+"kind": "ent",
+"title": "Wembanyama Leads Spurs Back to the NBA Cup Final",
+"title_ko": "웸반야마 활약, 스퍼스 NBA컵 결승 진출"
 }
 ]

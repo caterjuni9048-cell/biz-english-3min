@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-10",
+ "kind": "biz",
+ "title": "The US Fed Raises Interest Rates to 4%–4.25%",
+ "title_ko": "미국 연준, 기준금리 4~4.25%로 인상",
+ "paras": [
+  "The US central bank has raised interest rates again. On December 9, at its last meeting of 2026, the Federal Reserve lifted its key rate by a quarter of a percentage point to a range of 4% to 4.25%. It was the Fed's second rate hike this year.",
+  "The Fed is worried about inflation, which has stayed above its 2% target for a long time. Fed Chair Kevin Warsh said the decision was no surprise. Officials' forecasts show two more small increases in 2027.",
+  "Higher US rates can affect businesses around the world. Loans in dollars become more expensive, and the value of the dollar can change. Korea's central bank also raised rates recently, so companies that borrow money or trade in dollars should check their costs carefully in the new year."
+ ],
+ "paras_ko": [
+  "미국 중앙은행이 또 금리를 올렸습니다. 12월 9일 2026년 마지막 회의에서 연방준비제도(연준)는 기준금리를 0.25%포인트 올려 4~4.25%로 정했습니다. 올해 두 번째 인상입니다.",
+  "연준은 오랫동안 목표치 2%를 넘고 있는 물가를 걱정하고 있습니다. 케빈 워시 연준 의장은 이번 결정이 놀랄 일이 아니라고 말했습니다. 위원들의 전망은 2027년에 두 번 더 소폭 인상을 보여 줍니다.",
+  "미국 금리가 오르면 전 세계 기업이 영향을 받을 수 있습니다. 달러 대출이 비싸지고 달러 가치도 바뀔 수 있습니다. 한국은행도 최근 금리를 올렸으므로, 돈을 빌리거나 달러로 거래하는 회사는 새해 비용을 꼼꼼히 확인하는 것이 좋습니다."
+ ],
+ "sources": [
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+   "published": "2026-12-09"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "published": "2026-12-09"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the Fed's new rate range?",
+   "q_ko": "연준의 새 금리 범위는 얼마인가요?",
+   "opts": [
+    "2% to 2.25%",
+    "4% to 4.25%",
+    "5% to 5.25%"
+   ],
+   "opts_ko": [
+    "2~2.25%",
+    "4~4.25%",
+    "5~5.25%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 4~4.25%입니다."
+  },
+  {
+   "q": "Why is the Fed raising rates?",
+   "q_ko": "연준은 왜 금리를 올리나요?",
+   "opts": [
+    "Inflation has stayed above its target",
+    "Too many people have jobs",
+    "The dollar is too weak"
+   ],
+   "opts_ko": [
+    "물가가 목표치를 계속 넘어서",
+    "일자리가 너무 많아서",
+    "달러가 너무 약해서"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 물가가 2% 목표를 넘고 있습니다."
+  },
+  {
+   "q": "What do officials' forecasts show for 2027?",
+   "q_ko": "위원들의 2027년 전망은 어떤가요?",
+   "opts": [
+    "Big rate cuts",
+    "No change at all",
+    "Two more small increases"
+   ],
+   "opts_ko": [
+    "큰 폭의 인하",
+    "전혀 변화 없음",
+    "두 번 더 소폭 인상"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 2027년에 두 번 더 소폭 인상입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "central bank",
+   "ko": "중앙은행",
+   "pos": "구",
+   "easy": "the main bank that controls a country's money",
+   "ex": "The central bank meets every six weeks.",
+   "ex_ko": "중앙은행은 6주마다 회의를 해요.",
+   "cat": "m",
+   "ipa": "/ˈsɛntrəl ˈbæŋk/",
+   "aud": "news/audio/2026-12-10-w0.mp3",
+   "wa": "news/audio/2026-12-10-k0.mp3"
+  },
+  {
+   "en": "hike",
+   "ko": "인상",
+   "pos": "명",
+   "easy": "a sudden increase",
+   "ex": "The price hike surprised our customers.",
+   "ex_ko": "가격 인상에 고객들이 놀랐어요.",
+   "cat": "m",
+   "ipa": "/haɪk/",
+   "aud": "news/audio/2026-12-10-w1.mp3",
+   "wa": "news/audio/2026-12-10-k1.mp3"
+  },
+  {
+   "en": "target",
+   "ko": "목표",
+   "pos": "명",
+   "easy": "a goal or number you aim for",
+   "ex": "Our sales target is $2 million.",
+   "ex_ko": "우리 매출 목표는 200만 달러예요.",
+   "cat": "m",
+   "ipa": "/ˈtɑːrɡɪt/",
+   "aud": "news/audio/2026-12-10-w2.mp3",
+   "wa": "news/audio/2026-12-10-k2.mp3"
+  },
+  {
+   "en": "increases",
+   "ko": "인상, 증가",
+   "pos": "명",
+   "base": "increase",
+   "easy": "times when something goes up",
+   "ex": "There were two price increases this year.",
+   "ex_ko": "올해 가격 인상이 두 번 있었어요.",
+   "cat": "m",
+   "ipa": "/ˈɪŋkriːsɪz/",
+   "aud": "news/audio/2026-12-10-w3.mp3",
+   "wa": "news/audio/2026-12-10-k3.mp3"
+  },
+  {
+   "en": "borrow",
+   "ko": "빌리다",
+   "pos": "동",
+   "easy": "get money that you must pay back",
+   "ex": "We may borrow money to buy a new truck.",
+   "ex_ko": "새 트럭을 사려고 돈을 빌릴 수도 있어요.",
+   "cat": "m",
+   "ipa": "/ˈbɑːroʊ/",
+   "aud": "news/audio/2026-12-10-w4.mp3",
+   "wa": "news/audio/2026-12-10-k4.mp3"
+  }
+ ]
+}
