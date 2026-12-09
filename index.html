@@ -47,6 +47,16 @@
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
 #app{max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+/* 태블릿: 화면이 넓고(700px 이상) 높이도 충분할 때(가로로 눕힌 폰 제외) 전체를 키우고 폭을 넓힌다 */
+@media (min-width:700px) and (min-height:600px){body{padding-block:32px 56px}#app{max-width:600px;zoom:1.2}}
+@media (min-width:1000px) and (min-height:700px){#app{max-width:680px;zoom:1.3}}
+/* 홈 화면 두 칸: 좁은 화면에서는 칸 틀이 없는 것처럼 동작, 가로로 넓은 태블릿에서만 왼쪽(오늘 학습)·오른쪽(설정·기타) */
+.hgrid,.hcol{display:contents}
+@media (min-width:1100px) and (min-height:600px) and (orientation:landscape){
+  #app.wide{max-width:1040px;zoom:1.15}
+  #app.wide .hgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  #app.wide .hcol{display:flex;flex-direction:column;gap:20px;min-width:0}
+}
 h1{font-size:26px;line-height:1.2;margin:0;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
 h2{font-size:13px;margin:0;font-weight:600;color:var(--muted);letter-spacing:.04em}
 p{margin:0}
@@ -528,7 +538,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v40",APP_DATE="2026-12-09";
+var APP_VER="v41",APP_DATE="2026-12-09";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -736,6 +746,7 @@ function advance(){
 var app=document.getElementById("app");
 function render(){
   ROUNDS[0].name="새 표현 "+perDay()+"개 배우기";
+  app.classList.toggle("wide",view==="home");
   if(view==="home")app.innerHTML=homeHTML();
   else if(view==="session")app.innerHTML=sessionHTML();
   else if(view==="result")app.innerHTML=resultHTML();
@@ -759,6 +770,7 @@ function homeHTML(){
   h+='<div class="top"><div><p class="mono">'+(t.getMonth()+1)+"월 "+t.getDate()+"일 "+"일월화수목금토".charAt(t.getDay())+'요일 · '+APP_VER+'</p><h1>3분 비즈니스 영어</h1></div>'+
      '<p class="streak">'+(st?st+"일 연속":"오늘 시작")+"</p></div>";
   var si=streakInfo(),gl=S.goal||5,wd=weekDone();
+  h+='<div class="hgrid"><div class="hcol">';
   h+='<div class="goal"><div class="gtop"><b>이번 주 목표 '+Math.min(wd,gl)+" / "+gl+'일</b><span>'+(wd>=gl?"목표 달성":"남은 "+(gl-wd)+"일")+'</span></div><i class="gbar"><u style="width:'+Math.min(100,wd/gl*100)+'%"></u></i><p class="note">연속 보호권: '+(si.usedThisWeek?"이번 주에 사용함":"이번 주 1개 남음")+' · 하루를 빠져도 주 1회는 연속 일수가 이어집니다.</p></div>';
   h+='<div class="block"><h2>오늘의 세 판</h2><div class="rounds">';
   ROUNDS.forEach(function(r,i){
@@ -772,6 +784,7 @@ function homeHTML(){
   h+="</div>";
   h+=newsCardHTML();
   h+=bookCardHTML();
+  h+='</div><div class="hcol">';
   h+=nfCardHTML();
   h+=weekHTML();
   var left=ITEMS.filter(function(x){return !S.items[x.id];}).length;
@@ -814,6 +827,7 @@ function homeHTML(){
   h+=backupHTML();
   h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
   if(NATIVE)h+='<p class="note ver"><button class="ghost small" data-act="appupd"'+(UPD.busy?" disabled":"")+'>앱 업데이트 (새 버전 자동 설치)</button></p>'+(UPD.msg?'<p class="note ver" id="updmsg">'+esc(UPD.msg)+"</p>":"");
+  h+='</div></div>';
   return h;
 }
 function sessionHTML(){
@@ -1481,6 +1495,8 @@ function lvDyn(){var n=LV.nat,o={a:"",b:"",hx:null,col:"var(--accent)"};if(!n)re
     o.by=lvY(Math.max(-9,Math.min(9,L.ema+L.off)));o.bon=performance.now()/1000-L.lastV<0.12;}
   return o;}
 function lvSVG(){
+  /* 화면 폭에 맞춰 그래프 좌표 폭을 정해 글자·선 굵기가 태블릿에서 과하게 커지지 않게 한다 */
+  try{var aw=document.getElementById("app").clientWidth;if(aw)LVW=Math.max(320,Math.min(700,Math.round(aw-64)));}catch(x){}
   var n=LV.nat,h='<svg id="lvsvg" data-k="'+lvKey()+'" viewBox="0 0 '+LVW+' '+LVH+'" role="img" aria-label="원어민과 내 목소리 높낮이 그래프"><line x1="8" x2="'+(LVW-8)+'" y1="'+lvY(0)+'" y2="'+lvY(0)+'" style="stroke:var(--line)" stroke-dasharray="3 4"/>';
   h+='<text x="10" y="14" font-size="10" style="fill:var(--muted)">높게</text><text x="10" y="'+(LVH-6)+'" font-size="10" style="fill:var(--muted)">낮게</text>';
   var ln=function(id,d,col,w,op){return '<path'+(id?' id="'+id+'"':"")+' d="'+d+'" fill="none" style="stroke:'+col+(op?";opacity:"+op:"")+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>';};
