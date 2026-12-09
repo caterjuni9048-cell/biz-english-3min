@@ -43,4 +43,6 @@
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <!-- 내 차례 진동 -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- 앱 안에서 새 버전 설치 화면 띄우기 -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 </manifest>

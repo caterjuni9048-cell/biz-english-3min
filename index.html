@@ -528,7 +528,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v39",APP_DATE="2026-12-07";
+var APP_VER="v40",APP_DATE="2026-12-09";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -559,6 +559,27 @@ function save(){
 var C=window.claude&&typeof window.claude.use==="function"?window.claude:null;
 /* 설치형 안드로이드 앱(Capacitor) 안에서 도는지. 앱이면 폰 알림·폰 안 음성 인식·서버 뉴스를 쓴다 */
 var NATIVE=(function(){try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());}catch(x){return false;}})();
+/* 앱 업데이트: 최신 릴리스를 확인해 더 새 빌드면 앱 안에서 받아 설치 화면을 띄운다(안드로이드는 '설치' 한 번은 직접 눌러야 함) */
+var UPD={msg:"",busy:false},REL_URL="https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest";
+function updMsg(m){UPD.msg=m;var el=document.getElementById("updmsg");if(el)el.textContent=m;else render();}
+function appUpdate(){
+  var U=capP("AppUpdater");if(!U){openExt(REL_URL);return;}
+  if(UPD.busy)return;UPD.busy=true;UPD.msg="새 버전 확인 중…";render();
+  var done=function(m){UPD.busy=false;UPD.msg=m;render();};
+  Promise.all([U.info(),fetch("https://api.github.com/repos/caterjuni9048-cell/biz-english-3min/releases/latest",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("rel");return r.json();})]).then(function(a){
+    var cur=+(a[0]&&a[0].code)||0,rel=a[1]||{},m=/-b(\d+)$/.exec(rel.tag_name||""),nb=m?+m[1]:0;
+    var ap=(rel.assets||[]).filter(function(x){return /\.apk$/.test(x.name);})[0];
+    if(!ap||!nb){done("새 버전 정보를 읽지 못했습니다. 잠시 뒤 다시 눌러 주세요.");return;}
+    var tag=(/app-(v\d+)/.exec(rel.tag_name)||[])[1]||rel.tag_name;
+    if(nb<=cur){done("이미 최신 버전입니다 ("+APP_VER+").");return;}
+    updMsg(tag+" 받는 중… 0%");
+    try{U.addListener("progress",function(p){if(p&&p.installer)updMsg("설치 화면에서 '업데이트(설치)'를 눌러 주세요.");else if(p)updMsg(tag+" 받는 중… "+p.pct+"%");});}catch(x){}
+    return U.install({url:ap.browser_download_url}).then(function(r){
+      if(r&&r.status==="permission")done("처음 한 번만: '이 출처 허용'을 켜고 뒤로 돌아오면 설치 화면이 바로 나옵니다.");
+      else done("설치 화면에서 '업데이트(설치)'를 눌러 주세요.");
+    });
+  }).catch(function(){done("새 버전을 받지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.");});
+}
 function capP(n){try{return NATIVE&&window.Capacitor.Plugins&&window.Capacitor.Plugins[n]||null;}catch(x){return null;}}
 /* 바깥 주소 열기: 앱에서는 크롬(사용자 로그인 유지), 웹에서는 새 탭 */
 function openExt(u){var B=capP("Browser");if(B){B.open({url:u}).catch(function(){window.open(u,"_blank");});return;}window.open(u,"_blank","noopener");}
@@ -792,7 +813,7 @@ function homeHTML(){
   h+='<p class="note">'+(syncState==="synced"?"학습 기록이 내 계정에 저장됩니다. 다른 기기에서 열어도 이어집니다.":"학습 기록은 이 폰의 브라우저에 저장됩니다. 브라우저 기록을 지우면 사라지니 가끔 백업해 두세요.")+"</p>";
   h+=backupHTML();
   h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
-  if(NATIVE)h+='<p class="note ver"><a href="#" data-act="appupd">앱 업데이트 확인 (새 버전 받기)</a></p>';
+  if(NATIVE)h+='<p class="note ver"><button class="ghost small" data-act="appupd"'+(UPD.busy?" disabled":"")+'>앱 업데이트 (새 버전 자동 설치)</button></p>'+(UPD.msg?'<p class="note ver" id="updmsg">'+esc(UPD.msg)+"</p>":"");
   return h;
 }
 function sessionHTML(){
@@ -2852,7 +2873,7 @@ app.addEventListener("click",function(e){
   else if(a==="nfon"){nfOn();}
   else if(a==="nfoff"){nfOff();}
   else if(a==="nftest"&&NATIVE){var P1=nfState();if(!P1.on)return;var L1=capP("LocalNotifications");L1.schedule({notifications:[{id:99999,title:"3분 영어 · 시험 알림",body:"알림이 잘 옵니다!",schedule:{at:new Date(Date.now()+5000),allowWhileIdle:true},smallIcon:"ic_stat_notify",extra:{go:"home"}}]}).then(function(){NF.msg="5초 뒤 시험 알림이 옵니다. 앱을 닫거나 화면을 꺼 두고 확인해 보세요.";render();},function(e){NF.msg="시험 알림 실패: "+((e&&e.message)||e);render();});}
-  else if(a==="appupd"){e&&e.preventDefault&&e.preventDefault();openExt("https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest");}
+  else if(a==="appupd"){e&&e.preventDefault&&e.preventDefault();appUpdate();}
   else if(a==="nfexact"){var L2=capP("LocalNotifications");if(L2&&L2.changeExactNotificationSetting)L2.changeExactNotificationSetting().then(nlExact,nlExact);}
   else if(a==="nftest"){var P0=nfState();if(!P0.on)return;NF.msg="시험 알림을 보내는 중…";render();nfSave().then(function(){return nfPost("/test",{id:P0.id});}).then(function(j){NF.msg=j.ok?"보냈습니다. 몇 초 안에 알림이 오는지 확인해 주세요.":"알림 서버가 보내기에 실패했습니다(코드 "+j.status+"). '알림 다시 연결'을 눌러 주세요.";render();},function(){NF.msg="알림 서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.";render();});}
   else if(a==="nfadd"){var tv=(document.getElementById("nftime")||{}).value||"";var c0=nfState().cfg;if(/^\d{2}:\d{2}$/.test(tv)&&c0.times.indexOf(tv)<0&&c0.times.length<12){c0.times.push(tv);c0.times.sort();nfChanged();}}
