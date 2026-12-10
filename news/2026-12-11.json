@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-11",
+ "kind": "biz",
+ "title": "US Ports Expect the Busiest December on Record",
+ "title_ko": "미국 항만, 사상 가장 바쁜 12월 예상",
+ "paras": [
+  "US ports are having an unusually long peak season. In its Global Port Tracker report released on December 9, the National Retail Federation (NRF) said imports in December could reach 2.32 million TEU. That would be 15.5% more than a year earlier and the busiest December on record.",
+  "The report also expects November to be the busiest November ever, at about 2.23 million TEU. For the whole of 2026, imports are forecast to reach 26.6 million TEU, up 4.4% from 2025. These numbers are much higher than the NRF's forecast just one month ago.",
+  "Strong holiday shopping is one reason. Another is that many retailers are bringing in goods early, before proposed new tariffs. For shippers, this means space on ships and in warehouses can stay tight, so it is wise to book early and keep in close contact with forwarders."
+ ],
+ "paras_ko": [
+  "미국 항만의 성수기가 유난히 길어지고 있습니다. 12월 9일 발표된 '글로벌 포트 트래커' 보고서에서 미국소매협회(NRF)는 12월 수입량이 232만 TEU에 이를 수 있다고 밝혔습니다. 1년 전보다 15.5% 많은 양이며, 사상 가장 바쁜 12월이 됩니다.",
+  "보고서는 11월도 약 223만 TEU로 역대 가장 바쁜 11월이 될 것으로 예상합니다. 2026년 전체 수입량은 2,660만 TEU로 2025년보다 4.4% 늘 것으로 전망됩니다. 이 숫자들은 불과 한 달 전 NRF 전망보다 훨씬 높습니다.",
+  "연말 쇼핑 수요가 강한 것이 한 이유입니다. 또 다른 이유는 많은 소매업체가 새 관세가 생기기 전에 물건을 미리 들여오고 있기 때문입니다. 화주에게는 선박과 창고 공간이 계속 빠듯할 수 있다는 뜻이니, 일찍 예약하고 포워더와 긴밀히 연락하는 것이 현명합니다."
+ ],
+ "sources": [
+  {
+   "name": "FreightWaves",
+   "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record"
+  },
+  {
+   "name": "The Maritime Executive",
+   "url": "https://maritime-executive.com/article/import-cargo-volume-defies-forecasts-extending-peak-season"
+  },
+  {
+   "name": "Eyecare Business",
+   "url": "https://eyecarebusiness.com/news/2026/nrf-global-port-tracker-update"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much cargo could US ports import in December?",
+   "q_ko": "12월 미국 항만 수입량은 얼마나 될 수 있나요?",
+   "opts": [
+    "2.32 million TEU",
+    "26.6 million TEU",
+    "15.5 million TEU"
+   ],
+   "opts_ko": [
+    "232만 TEU",
+    "2,660만 TEU",
+    "1,550만 TEU"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 232만 TEU입니다."
+  },
+  {
+   "q": "What is the forecast for the whole of 2026?",
+   "q_ko": "2026년 전체 전망은 얼마인가요?",
+   "opts": [
+    "2.23 million TEU",
+    "26.6 million TEU",
+    "25.4 million TEU"
+   ],
+   "opts_ko": [
+    "223만 TEU",
+    "2,660만 TEU",
+    "2,540만 TEU"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 2,660만 TEU입니다."
+  },
+  {
+   "q": "Why are retailers bringing in goods early?",
+   "q_ko": "소매업체들은 왜 물건을 미리 들여오나요?",
+   "opts": [
+    "Because ships are cheaper in winter",
+    "Because stores are closing",
+    "Because of proposed new tariffs"
+   ],
+   "opts_ko": [
+    "겨울에 배가 싸서",
+    "매장이 문을 닫아서",
+    "새 관세가 제안돼서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 새 관세가 생기기 전에 들여옵니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "peak season",
+   "ko": "성수기",
+   "pos": "구",
+   "easy": "the busiest time of the year",
+   "ex": "Rates go up during peak season.",
+   "ex_ko": "성수기에는 운임이 올라요.",
+   "cat": "t",
+   "ipa": "/ˈpiːk ˈsiːzən/",
+   "aud": "news/audio/2026-12-11-w0.mp3",
+   "wa": "news/audio/2026-12-11-k0.mp3"
+  },
+  {
+   "en": "imports",
+   "ko": "수입(품)",
+   "pos": "명",
+   "base": "import",
+   "easy": "goods brought in from other countries",
+   "ex": "Our imports from China grew this year.",
+   "ex_ko": "올해 중국산 수입이 늘었어요.",
+   "cat": "t",
+   "ipa": "/ɪmˈpɔːrts/",
+   "aud": "news/audio/2026-12-11-w1.mp3",
+   "wa": "news/audio/2026-12-11-k1.mp3"
+  },
+  {
+   "en": "retailers",
+   "ko": "소매업체",
+   "pos": "명",
+   "base": "retailer",
+   "easy": "companies that sell to customers in shops",
+   "ex": "Many retailers order early for Christmas.",
+   "ex_ko": "많은 소매업체가 크리스마스를 위해 일찍 주문해요.",
+   "cat": "m",
+   "ipa": "/ˈriːteɪlərz/",
+   "aud": "news/audio/2026-12-11-w2.mp3",
+   "wa": "news/audio/2026-12-11-k2.mp3"
+  },
+  {
+   "en": "tariffs",
+   "ko": "관세",
+   "pos": "명",
+   "base": "tariff",
+   "easy": "taxes on goods from other countries",
+   "ex": "New tariffs may raise our costs.",
+   "ex_ko": "새 관세로 비용이 오를 수 있어요.",
+   "cat": "m",
+   "ipa": "/ˈtærɪfs/",
+   "aud": "news/audio/2026-12-11-w3.mp3",
+   "wa": "news/audio/2026-12-11-k3.mp3"
+  },
+  {
+   "en": "tight",
+   "ko": "빠듯한",
+   "pos": "형",
+   "easy": "with very little free space or time",
+   "ex": "Space on the ship is tight this month.",
+   "ex_ko": "이번 달 선적 공간이 빠듯해요.",
+   "cat": "t",
+   "ipa": "/taɪt/",
+   "aud": "news/audio/2026-12-11-w4.mp3",
+   "wa": "news/audio/2026-12-11-k4.mp3"
+  }
+ ]
+}

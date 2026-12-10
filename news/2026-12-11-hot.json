@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-11",
+ "kind": "hot",
+ "title": "Google's AI Glasses Go on Sale in the US and Korea",
+ "title_ko": "구글 AI 안경, 미국·한국에서 판매 시작",
+ "paras": [
+  "Smart glasses are now in stores. On December 10, Google's Gemini-powered glasses, called Intelligent Eyewear, went on sale in the United States and South Korea. Google made them together with Samsung.",
+  "The glasses come in frames from two eyewear brands. Warby Parker frames start at $395, and Gentle Monster frames start at $449. In South Korea, people can try and buy Gentle Monster models at the brand's stores.",
+  "The glasses have a camera, speakers and microphones, so users can talk to Google's Gemini AI assistant, but there is no screen inside the lenses. To use them, people need a compatible phone. Many experts think glasses could be the next big device after smartphones. Would you wear AI glasses to work?"
+ ],
+ "paras_ko": [
+  "스마트 안경이 이제 매장에 나왔습니다. 12월 10일 구글의 제미나이 기반 안경 '인텔리전트 아이웨어'가 미국과 한국에서 판매를 시작했습니다. 구글은 삼성과 함께 이 안경을 만들었습니다.",
+  "안경은 두 안경 브랜드의 테로 나옵니다. 와비파커 테는 395달러부터, 젠틀몬스터 테는 449달러부터입니다. 한국에서는 젠틀몬스터 매장에서 모델을 써 보고 살 수 있습니다.",
+  "안경에는 카메라, 스피커, 마이크가 있어 구글의 제미나이 AI 비서와 대화할 수 있지만, 렌즈 안에 화면은 없습니다. 쓰려면 호환되는 휴대폰이 필요합니다. 많은 전문가는 안경이 스마트폰 다음의 큰 기기가 될 수 있다고 봅니다. AI 안경을 쓰고 출근하시겠어요?"
+ ],
+ "sources": [
+  {
+   "name": "MLQ",
+   "url": "https://mlq.ai/news/googles-gemini-glasses-go-on-sale-at-warby-parker-and-gentle-monster/"
+  },
+  {
+   "name": "ShiftDelete.Net",
+   "url": "https://shiftdelete.net/en/samsung-intelligent-eyewear-on-sale-price-specs"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/11/13/samsung-google-gemini-ai-smart-glasses-gentle-monster-warby-parker/8511794603007/",
+   "published": "2026-11-13"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where did the glasses go on sale?",
+   "q_ko": "안경은 어디에서 판매를 시작했나요?",
+   "opts": [
+    "In the US and South Korea",
+    "In Japan only",
+    "In Europe"
+   ],
+   "opts_ko": [
+    "미국과 한국",
+    "일본만",
+    "유럽"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 미국과 한국입니다."
+  },
+  {
+   "q": "What is the starting price of Warby Parker frames?",
+   "q_ko": "와비파커 테의 시작 가격은 얼마인가요?",
+   "opts": [
+    "$449",
+    "$395",
+    "$999"
+   ],
+   "opts_ko": [
+    "449달러",
+    "395달러",
+    "999달러"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 395달러부터입니다."
+  },
+  {
+   "q": "What do the glasses NOT have?",
+   "q_ko": "안경에 없는 것은 무엇인가요?",
+   "opts": [
+    "A camera",
+    "Microphones",
+    "A screen inside the lenses"
+   ],
+   "opts_ko": [
+    "카메라",
+    "마이크",
+    "렌즈 안 화면"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 렌즈 안에 화면은 없습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "frames",
+   "ko": "안경테",
+   "pos": "명",
+   "base": "frame",
+   "easy": "the part of glasses that holds the lenses",
+   "ex": "I chose black frames for my new glasses.",
+   "ex_ko": "새 안경으로 검은 테를 골랐어요.",
+   "cat": "p",
+   "ipa": "/freɪmz/",
+   "aud": "news/audio/2026-12-11-hot-w0.mp3",
+   "wa": "news/audio/2026-12-11-hot-k0.mp3"
+  },
+  {
+   "en": "brands",
+   "ko": "브랜드",
+   "pos": "명",
+   "base": "brand",
+   "easy": "names of products from a company",
+   "ex": "We sell three brands of coffee.",
+   "ex_ko": "커피 브랜드 세 가지를 팔아요.",
+   "cat": "m",
+   "ipa": "/brændz/",
+   "aud": "news/audio/2026-12-11-hot-w1.mp3",
+   "wa": "news/audio/2026-12-11-hot-k1.mp3"
+  },
+  {
+   "en": "assistant",
+   "ko": "비서, 도우미",
+   "pos": "명",
+   "easy": "a person or program that helps you",
+   "ex": "My assistant will send you the invoice.",
+   "ex_ko": "제 비서가 송장을 보내드릴 거예요.",
+   "cat": "p",
+   "ipa": "/əˈsɪstənt/",
+   "aud": "news/audio/2026-12-11-hot-w2.mp3",
+   "wa": "news/audio/2026-12-11-hot-k2.mp3"
+  },
+  {
+   "en": "compatible",
+   "ko": "호환되는",
+   "pos": "형",
+   "easy": "able to work together",
+   "ex": "Is this charger compatible with my phone?",
+   "ex_ko": "이 충전기 제 폰에 호환되나요?",
+   "cat": "t",
+   "ipa": "/kəmˈpætɪbəl/",
+   "aud": "news/audio/2026-12-11-hot-w3.mp3",
+   "wa": "news/audio/2026-12-11-hot-k3.mp3"
+  },
+  {
+   "en": "device",
+   "ko": "기기",
+   "pos": "명",
+   "easy": "a machine or tool, like a phone",
+   "ex": "Please turn off your device during the meeting.",
+   "ex_ko": "회의 중에는 기기를 꺼 주세요.",
+   "cat": "t",
+   "ipa": "/dɪˈvaɪs/",
+   "aud": "news/audio/2026-12-11-hot-w4.mp3",
+   "wa": "news/audio/2026-12-11-hot-k4.mp3"
+  }
+ ]
+}

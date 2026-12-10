@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-11",
+ "kind": "ent",
+ "title": "Real Madrid Win 4-2 at Arsenal to Reach the Last 16",
+ "title_ko": "레알 마드리드, 아스널 원정 4-2 승리로 16강 확정",
+ "paras": [
+  "Real Madrid put on a show in London. On Wednesday, December 9, they beat Arsenal 4-2 at the Emirates Stadium in the Champions League and became the first team to reach the round of 16.",
+  "All six goals came in the first half. Kylian Mbappe scored twice, and Yan Diomande and Jude Bellingham also scored for Madrid. Martin Odegaard and Viktor Gyokeres scored for Arsenal, but it was not enough.",
+  "It was Real Madrid's first ever victory over Arsenal. The Spanish club has now won all six of its games in this season's league phase and moved to the top of the table. Big European matches like this are popular topics in offices around the world. Who is your favorite football team?"
+ ],
+ "paras_ko": [
+  "레알 마드리드가 런던에서 멋진 경기를 펼쳤습니다. 12월 9일 수요일, 레알은 챔피언스리그에서 에미레이츠 스타디움 원정으로 아스널을 4-2로 꺾고 가장 먼저 16강 진출을 확정했습니다.",
+  "여섯 골이 모두 전반전에 나왔습니다. 킬리안 음바페가 두 골을 넣었고, 얀 디오만데와 주드 벨링엄도 레알의 골을 넣었습니다. 아스널은 마르틴 외데고르와 빅토르 요케레스가 골을 넣었지만 부족했습니다.",
+  "레알 마드리드가 아스널을 이긴 것은 이번이 처음입니다. 이 스페인 클럽은 이번 시즌 리그 단계 여섯 경기를 모두 이겨 순위표 맨 위로 올라섰습니다. 이런 유럽 빅매치는 전 세계 사무실에서 인기 있는 대화 주제입니다. 좋아하는 축구팀이 어디예요?"
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401915367"
+  },
+  {
+   "name": "UEFA",
+   "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/"
+  },
+  {
+   "name": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/result/kylian-mbappe-stars-in-thriller-as-real-madrid-beat-arsenal-4-2_610849.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Arsenal 4, Real Madrid 2",
+    "Real Madrid 4, Arsenal 2",
+    "Real Madrid 6, Arsenal 0"
+   ],
+   "opts_ko": [
+    "아스널 4, 레알 2",
+    "레알 4, 아스널 2",
+    "레알 6, 아스널 0"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 레알이 4-2로 이겼습니다."
+  },
+  {
+   "q": "How many goals did Mbappe score?",
+   "q_ko": "음바페는 몇 골을 넣었나요?",
+   "opts": [
+    "Two",
+    "One",
+    "Four"
+   ],
+   "opts_ko": [
+    "두 골",
+    "한 골",
+    "네 골"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 두 골을 넣었습니다."
+  },
+  {
+   "q": "What is special about this win for Real Madrid?",
+   "q_ko": "이번 승리가 레알에게 특별한 이유는 무엇인가요?",
+   "opts": [
+    "It was their 100th win",
+    "It was played in Madrid",
+    "It was their first ever win over Arsenal"
+   ],
+   "opts_ko": [
+    "100번째 승리여서",
+    "마드리드에서 열려서",
+    "아스널을 처음 이겨서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 아스널을 상대로 한 첫 승리입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "put on a show",
+   "ko": "멋진 경기를 펼치다",
+   "pos": "구",
+   "easy": "perform very well in front of people",
+   "ex": "The team put on a show for the fans.",
+   "ex_ko": "팀이 팬들 앞에서 멋진 경기를 펼쳤어요.",
+   "cat": "p",
+   "ipa": "/ˌpʊtˌ ɔn ə ˈʃoʊ/",
+   "aud": "news/audio/2026-12-11-ent-w0.mp3",
+   "wa": "news/audio/2026-12-11-ent-k0.mp3"
+  },
+  {
+   "en": "half",
+   "ko": "전반·후반, 절반",
+   "pos": "명",
+   "easy": "one of two equal parts",
+   "ex": "We finished half of the order today.",
+   "ex_ko": "오늘 주문의 절반을 끝냈어요.",
+   "cat": "p",
+   "ipa": "/hæf/",
+   "aud": "news/audio/2026-12-11-ent-w1.mp3",
+   "wa": "news/audio/2026-12-11-ent-k1.mp3"
+  },
+  {
+   "en": "enough",
+   "ko": "충분한",
+   "pos": "형",
+   "easy": "as much as needed",
+   "ex": "We don't have enough boxes for this order.",
+   "ex_ko": "이번 주문에 쓸 상자가 충분하지 않아요.",
+   "cat": "m",
+   "ipa": "/ɪˈnʌf/",
+   "aud": "news/audio/2026-12-11-ent-w2.mp3",
+   "wa": "news/audio/2026-12-11-ent-k2.mp3"
+  },
+  {
+   "en": "league",
+   "ko": "리그",
+   "pos": "명",
+   "easy": "a group of teams that play each other",
+   "ex": "He plays in the top league in Spain.",
+   "ex_ko": "그는 스페인 최상위 리그에서 뛰어요.",
+   "cat": "p",
+   "ipa": "/liːɡ/",
+   "aud": "news/audio/2026-12-11-ent-w3.mp3",
+   "wa": "news/audio/2026-12-11-ent-k3.mp3"
+  },
+  {
+   "en": "favorite",
+   "ko": "가장 좋아하는",
+   "pos": "형",
+   "easy": "liked more than others",
+   "ex": "What is your favorite restaurant near the office?",
+   "ex_ko": "회사 근처에서 제일 좋아하는 식당이 어디예요?",
+   "cat": "p",
+   "ipa": "/ˈfeɪvərɪt/",
+   "aud": "news/audio/2026-12-11-ent-w4.mp3",
+   "wa": "news/audio/2026-12-11-ent-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-11",
+ "kind": "biz",
+ "title": "Broadcom's AI Chip Sales Soar 245%",
+ "title_ko": "브로드컴 AI 칩 매출 245% 급증",
+ "paras": [
+  "Chip maker Broadcom is riding the AI boom. On December 9, the company reported revenue of about $35.4 billion for its fiscal fourth quarter, nearly double the figure from a year earlier and above what analysts had expected.",
+  "Its sales of AI chips jumped 245% from a year earlier. Broadcom makes custom chips and networking parts that big tech companies use in their AI data centers. Its earnings per share were also better than forecast.",
+  "The company gave a strong outlook too. It expects revenue of about $38.7 billion in the next quarter, which would be twice as much as a year earlier. Broadcom's board also approved a plan to buy back up to $20 billion of its own shares. As more companies build AI systems, demand for these chips keeps growing."
+ ],
+ "paras_ko": [
+  "반도체 회사 브로드컴이 AI 붐을 타고 있습니다. 12월 9일 이 회사는 회계연도 4분기 매출이 약 354억 달러라고 발표했습니다. 1년 전의 거의 두 배이며, 분석가들의 예상보다 많았습니다.",
+  "AI 칩 매출은 1년 전보다 245% 뛰었습니다. 브로드컴은 빅테크 기업들이 AI 데이터센터에서 쓰는 맞춤형 칩과 네트워크 부품을 만듭니다. 주당순이익도 예상보다 좋았습니다.",
+  "회사는 밝은 전망도 내놓았습니다. 다음 분기 매출을 약 387억 달러로 예상하는데, 1년 전의 두 배 수준입니다. 브로드컴 이사회는 최대 200억 달러어치 자사주를 사들이는 계획도 승인했습니다. 더 많은 회사가 AI 시스템을 만들면서 이런 칩 수요는 계속 늘고 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "published": "2026-12-09"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html"
+  },
+  {
+   "name": "US News America",
+   "url": "https://usnewsamerica.com/broadcom-ai-chip-revenue-rises-245-percent-to-22-3-billion-as-adobe-shares-fall-on-2027-outlook/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Broadcom's AI chip sales grow?",
+   "q_ko": "브로드컴 AI 칩 매출은 얼마나 늘었나요?",
+   "opts": [
+    "35%",
+    "97%",
+    "245%"
+   ],
+   "opts_ko": [
+    "35%",
+    "97%",
+    "245%"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 245% 뛰었습니다."
+  },
+  {
+   "q": "What does Broadcom make?",
+   "q_ko": "브로드컴은 무엇을 만드나요?",
+   "opts": [
+    "Custom chips and networking parts",
+    "Smartphones and laptops",
+    "Electric cars"
+   ],
+   "opts_ko": [
+    "맞춤형 칩과 네트워크 부품",
+    "스마트폰과 노트북",
+    "전기차"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 맞춤형 칩과 네트워크 부품입니다."
+  },
+  {
+   "q": "How much revenue does Broadcom expect next quarter?",
+   "q_ko": "브로드컴은 다음 분기 매출을 얼마로 예상하나요?",
+   "opts": [
+    "About $20 billion",
+    "About $38.7 billion",
+    "About $18 billion"
+   ],
+   "opts_ko": [
+    "약 200억 달러",
+    "약 387억 달러",
+    "약 180억 달러"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 약 387억 달러입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "revenue",
+   "ko": "매출",
+   "pos": "명",
+   "easy": "money a company gets from sales",
+   "ex": "Our revenue grew 10% this year.",
+   "ex_ko": "올해 매출이 10% 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛvəˌnuː/",
+   "aud": "news/audio/2026-12-11-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-11-biz2-k0.mp3"
+  },
+  {
+   "en": "analysts",
+   "ko": "분석가",
+   "pos": "명",
+   "base": "analyst",
+   "easy": "experts who study companies and markets",
+   "ex": "Analysts expect higher prices next year.",
+   "ex_ko": "분석가들은 내년에 가격이 오를 것으로 봐요.",
+   "cat": "m",
+   "ipa": "/ˈænəˌlɪsts/",
+   "aud": "news/audio/2026-12-11-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-11-biz2-k1.mp3"
+  },
+  {
+   "en": "custom",
+   "ko": "맞춤형의",
+   "pos": "형",
+   "easy": "made for one special customer",
+   "ex": "We make custom boxes for each client.",
+   "ex_ko": "고객마다 맞춤형 상자를 만들어요.",
+   "cat": "t",
+   "ipa": "/ˈkʌstəm/",
+   "aud": "news/audio/2026-12-11-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-11-biz2-k2.mp3"
+  },
+  {
+   "en": "outlook",
+   "ko": "전망",
+   "pos": "명",
+   "easy": "what people think will happen",
+   "ex": "The outlook for next year is good.",
+   "ex_ko": "내년 전망이 좋아요.",
+   "cat": "m",
+   "ipa": "/ˈaʊtlʊk/",
+   "aud": "news/audio/2026-12-11-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-11-biz2-k3.mp3"
+  },
+  {
+   "en": "buy back",
+   "ko": "되사다",
+   "pos": "구",
+   "easy": "purchase something you sold before",
+   "ex": "The company will buy back its shares.",
+   "ex_ko": "회사가 자사주를 사들일 거예요.",
+   "cat": "m",
+   "ipa": "/ˈbaɪ ˈbæk/",
+   "aud": "news/audio/2026-12-11-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-11-biz2-k4.mp3"
+  }
+ ]
+}

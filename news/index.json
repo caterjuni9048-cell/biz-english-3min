@@ -621,5 +621,33 @@
 "kind": "ent",
 "title": "Wembanyama Leads Spurs Back to the NBA Cup Final",
 "title_ko": "웸반야마 활약, 스퍼스 NBA컵 결승 진출"
+},
+{
+"id": "2026-12-11",
+"date": "2026-12-11",
+"kind": "biz",
+"title": "US Ports Expect the Busiest December on Record",
+"title_ko": "미국 항만, 사상 가장 바쁜 12월 예상"
+},
+{
+"id": "2026-12-11-biz2",
+"date": "2026-12-11",
+"kind": "biz",
+"title": "Broadcom's AI Chip Sales Soar 245%",
+"title_ko": "브로드컴 AI 칩 매출 245% 급증"
+},
+{
+"id": "2026-12-11-hot",
+"date": "2026-12-11",
+"kind": "hot",
+"title": "Google's AI Glasses Go on Sale in the US and Korea",
+"title_ko": "구글 AI 안경, 미국·한국에서 판매 시작"
+},
+{
+"id": "2026-12-11-ent",
+"date": "2026-12-11",
+"kind": "ent",
+"title": "Real Madrid Win 4-2 at Arsenal to Reach the Last 16",
+"title_ko": "레알 마드리드, 아스널 원정 4-2 승리로 16강 확정"
 }
 ]
