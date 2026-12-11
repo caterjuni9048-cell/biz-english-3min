@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-12",
+ "kind": "ent",
+ "title": "Sindarov Becomes the New World Chess Champion",
+ "title_ko": "신다로프, 새 세계 체스 챔피언 등극",
+ "paras": [
+  "There is a new king of chess. On December 10, Javokhir Sindarov of Uzbekistan became world chess champion after drawing Game 13 against India's Gukesh Dommaraju in Geneva. The draw gave him an unbeatable 7.5–5.5 lead, so the last game did not need to be played.",
+  "Sindarov, who is 21, is the 19th undisputed world champion in chess history and the first from his country. He took control of the match early by winning Games 5 and 6 after four draws.",
+  "It is rare for a world championship match to finish before the final game. Young players like Sindarov and Gukesh are bringing new fans to the game, and many people now follow every move online. Chess can also be a nice topic for small talk: \"Do you play chess?\""
+ ],
+ "paras_ko": [
+  "체스에 새 왕이 탄생했습니다. 12월 10일 우즈베키스탄의 자보히르 신다로프가 제네바에서 인도의 구케시 돔마라주와 13국을 무승부로 마치며 세계 체스 챔피언이 됐습니다. 이 무승부로 7.5대 5.5로 앞서 역전이 불가능해져, 마지막 대국은 치를 필요가 없었습니다.",
+  "21세인 신다로프는 체스 역사상 19번째 통합 세계 챔피언이자 우즈베키스탄 최초의 챔피언입니다. 그는 네 번의 무승부 뒤 5국과 6국을 연달아 이기며 일찍 주도권을 잡았습니다.",
+  "세계 선수권 대결이 마지막 대국 전에 끝나는 경우는 드뭅니다. 신다로프와 구케시 같은 젊은 선수들이 새 팬들을 끌어들이고 있고, 많은 사람이 이제 온라인으로 한 수 한 수를 지켜봅니다. 체스는 가벼운 대화 주제로도 좋습니다. \"체스 두세요?\""
+ ],
+ "sources": [
+  {
+   "name": "ChessBase",
+   "url": "https://en.chessbase.com/post/world-championship-2026-13"
+  },
+  {
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/sports/chess/uzbekistans-sindarov-beats-gukesh-become-19th-world-chess-champion-rcna613943"
+  },
+  {
+   "name": "Chess.com",
+   "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who became the new world chess champion?",
+   "q_ko": "새 세계 체스 챔피언은 누구인가요?",
+   "opts": [
+    "Gukesh Dommaraju",
+    "Javokhir Sindarov",
+    "Magnus Carlsen"
+   ],
+   "opts_ko": [
+    "구케시 돔마라주",
+    "자보히르 신다로프",
+    "망누스 칼센"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 자보히르 신다로프입니다."
+  },
+  {
+   "q": "What was the final score of the match?",
+   "q_ko": "대결의 최종 점수는 어땠나요?",
+   "opts": [
+    "6.5–6.5",
+    "7–6",
+    "7.5–5.5"
+   ],
+   "opts_ko": [
+    "6.5대 6.5",
+    "7대 6",
+    "7.5대 5.5"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 7.5대 5.5입니다."
+  },
+  {
+   "q": "Which games did Sindarov win early in the match?",
+   "q_ko": "신다로프가 초반에 이긴 대국은 몇 국인가요?",
+   "opts": [
+    "Games 5 and 6",
+    "Games 1 and 2",
+    "Games 12 and 13"
+   ],
+   "opts_ko": [
+    "5국과 6국",
+    "1국과 2국",
+    "12국과 13국"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 5국과 6국을 이겼습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "drawing",
+   "ko": "비기는 것",
+   "pos": "동",
+   "base": "draw",
+   "easy": "finishing a game with no winner",
+   "ex": "They are drawing the match 1-1.",
+   "ex_ko": "경기가 1대 1로 비기고 있어요.",
+   "cat": "p",
+   "ipa": "/ˈdrɔːɪŋ/",
+   "aud": "news/audio/2026-12-12-ent-w0.mp3",
+   "wa": "news/audio/2026-12-12-ent-k0.mp3"
+  },
+  {
+   "en": "unbeatable",
+   "ko": "이길 수 없는",
+   "pos": "형",
+   "easy": "too strong to be beaten",
+   "ex": "Our price is unbeatable in this market.",
+   "ex_ko": "우리 가격은 이 시장에서 최저예요.",
+   "cat": "m",
+   "ipa": "/ʌnˈbiːtəbəl/",
+   "aud": "news/audio/2026-12-12-ent-w1.mp3",
+   "wa": "news/audio/2026-12-12-ent-k1.mp3"
+  },
+  {
+   "en": "undisputed",
+   "ko": "확실한, 이견 없는",
+   "pos": "형",
+   "easy": "accepted by everyone",
+   "ex": "He is the undisputed leader of the team.",
+   "ex_ko": "그는 팀의 확실한 리더예요.",
+   "cat": "p",
+   "ipa": "/ʌndɪsˈpjuːtɪd/",
+   "aud": "news/audio/2026-12-12-ent-w2.mp3",
+   "wa": "news/audio/2026-12-12-ent-k2.mp3"
+  },
+  {
+   "en": "control",
+   "ko": "주도권, 통제",
+   "pos": "명",
+   "easy": "power to decide what happens",
+   "ex": "We need more control over delivery times.",
+   "ex_ko": "배송 시간을 더 잘 관리해야 해요.",
+   "cat": "m",
+   "ipa": "/kənˈtroʊl/",
+   "aud": "news/audio/2026-12-12-ent-w3.mp3",
+   "wa": "news/audio/2026-12-12-ent-k3.mp3"
+  },
+  {
+   "en": "rare",
+   "ko": "드문",
+   "pos": "형",
+   "easy": "not happening often",
+   "ex": "Late payments are rare with this client.",
+   "ex_ko": "이 고객은 결제가 늦는 일이 드물어요.",
+   "cat": "m",
+   "ipa": "/rɛr/",
+   "aud": "news/audio/2026-12-12-ent-w4.mp3",
+   "wa": "news/audio/2026-12-12-ent-k4.mp3"
+  }
+ ]
+}

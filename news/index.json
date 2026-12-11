@@ -649,5 +649,33 @@
 "kind": "ent",
 "title": "Real Madrid Win 4-2 at Arsenal to Reach the Last 16",
 "title_ko": "레알 마드리드, 아스널 원정 4-2 승리로 16강 확정"
+},
+{
+"id": "2026-12-12",
+"date": "2026-12-12",
+"kind": "biz",
+"title": "Costco's Sales Jump 12.7% in Its First Quarter",
+"title_ko": "코스트코 1분기 매출 12.7% 증가"
+},
+{
+"id": "2026-12-12-biz2",
+"date": "2026-12-12",
+"kind": "biz",
+"title": "DHL and Sinotrans Team Up on Project Logistics",
+"title_ko": "DHL·시노트랜스, 대형 프로젝트 물류에서 협력 확대"
+},
+{
+"id": "2026-12-12-hot",
+"date": "2026-12-12",
+"kind": "hot",
+"title": "Google Reveals What the World Searched for in 2026",
+"title_ko": "구글, 2026년 '올해의 검색어' 공개"
+},
+{
+"id": "2026-12-12-ent",
+"date": "2026-12-12",
+"kind": "ent",
+"title": "Sindarov Becomes the New World Chess Champion",
+"title_ko": "신다로프, 새 세계 체스 챔피언 등극"
 }
 ]

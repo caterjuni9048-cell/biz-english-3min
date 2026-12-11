@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-12",
+ "kind": "biz",
+ "title": "DHL and Sinotrans Team Up on Project Logistics",
+ "title_ko": "DHL·시노트랜스, 대형 프로젝트 물류에서 협력 확대",
+ "paras": [
+  "Two big logistics companies are working more closely together. DHL Global Forwarding and Sinotrans Engineering Logistics have signed a memorandum of understanding, or MoU, to expand their cooperation in industrial project logistics. The news was reported on December 10.",
+  "Project logistics means moving very large or heavy equipment, such as parts for factories and power plants. The two companies plan to work together on the whole chain, including customs clearance, chartering ships, carrying heavy and oversized cargo, and inland transport.",
+  "Their main goal is to support Chinese companies that are building projects overseas. The deal builds on a wider agreement that DHL Group and Sinotrans signed in February 2026. An MoU is not a final contract, but it shows that both sides want to do more business together."
+ ],
+ "paras_ko": [
+  "두 대형 물류 회사가 더 가까이 협력합니다. DHL 글로벌 포워딩과 시노트랜스 엔지니어링 로지스틱스가 산업 프로젝트 물류 협력을 넓히는 양해각서(MoU)를 맺었습니다. 이 소식은 12월 10일 보도됐습니다.",
+  "프로젝트 물류는 공장이나 발전소 부품처럼 아주 크거나 무거운 장비를 옮기는 일입니다. 두 회사는 통관, 선박 용선, 중량·초대형 화물 운송, 내륙 운송까지 전 과정을 함께할 계획입니다.",
+  "주요 목표는 해외에서 프로젝트를 짓는 중국 기업을 돕는 것입니다. 이번 협약은 DHL 그룹과 시노트랜스가 2026년 2월에 맺은 더 넓은 합의를 바탕으로 합니다. 양해각서는 최종 계약은 아니지만, 양측이 함께 더 많은 사업을 하고 싶어 한다는 뜻입니다."
+ ],
+ "sources": [
+  {
+   "name": "DataPortuaria",
+   "url": "https://dataportuaria.com/en/internacional/logistics/dhl-global-forwarding-and-sinotrans-sign-memorandum-of-understanding-to-expand-cooperation-in-industrial-project-logistics-180103",
+   "published": "2026-12-10"
+  },
+  {
+   "name": "Container News",
+   "url": "https://container-news.com/dhl-global-forwarding-and-sinotrans-expand-cooperation-in-project-logistics/"
+  },
+  {
+   "name": "WiseVoter",
+   "url": "https://wisevoter.com/world/2026/12/11/dhl-sinotrans-industrial-project-logistics-memorandum",
+   "published": "2026-12-11"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What did the two companies sign?",
+   "q_ko": "두 회사는 무엇에 서명했나요?",
+   "opts": [
+    "A final sales contract",
+    "A memorandum of understanding",
+    "A loan agreement"
+   ],
+   "opts_ko": [
+    "최종 판매 계약",
+    "양해각서",
+    "대출 계약"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 양해각서(MoU)에 서명했습니다."
+  },
+  {
+   "q": "What does project logistics mean?",
+   "q_ko": "프로젝트 물류는 무슨 뜻인가요?",
+   "opts": [
+    "Moving very large or heavy equipment",
+    "Delivering small parcels to homes",
+    "Selling ships"
+   ],
+   "opts_ko": [
+    "아주 크거나 무거운 장비를 옮기는 일",
+    "가정에 작은 소포를 배달하는 일",
+    "선박을 파는 일"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 크거나 무거운 장비를 옮기는 일입니다."
+  },
+  {
+   "q": "Who is the main focus of the cooperation?",
+   "q_ko": "협력의 주요 대상은 누구인가요?",
+   "opts": [
+    "European airlines",
+    "Korean retailers",
+    "Chinese companies building projects overseas"
+   ],
+   "opts_ko": [
+    "유럽 항공사",
+    "한국 소매업체",
+    "해외 프로젝트를 짓는 중국 기업"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 해외에서 프로젝트를 짓는 중국 기업입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "cooperation",
+   "ko": "협력",
+   "pos": "명",
+   "easy": "working together",
+   "ex": "Thank you for your cooperation.",
+   "ex_ko": "협조해 주셔서 감사합니다.",
+   "cat": "m",
+   "ipa": "/koʊˌɑːpəˈreɪʃən/",
+   "aud": "news/audio/2026-12-12-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-12-biz2-k0.mp3"
+  },
+  {
+   "en": "equipment",
+   "ko": "장비",
+   "pos": "명",
+   "easy": "machines and tools for a job",
+   "ex": "The equipment will arrive by ship.",
+   "ex_ko": "장비는 배로 도착해요.",
+   "cat": "t",
+   "ipa": "/ɪˈkwɪpmənt/",
+   "aud": "news/audio/2026-12-12-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-12-biz2-k1.mp3"
+  },
+  {
+   "en": "customs clearance",
+   "ko": "통관",
+   "pos": "구",
+   "easy": "getting goods approved to enter a country",
+   "ex": "Customs clearance took two days.",
+   "ex_ko": "통관에 이틀 걸렸어요.",
+   "cat": "t",
+   "ipa": "/ˈkʌstəmz ˈklɪrəns/",
+   "aud": "news/audio/2026-12-12-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-12-biz2-k2.mp3"
+  },
+  {
+   "en": "oversized",
+   "ko": "초대형의",
+   "pos": "형",
+   "easy": "bigger than normal size",
+   "ex": "Oversized cargo needs a special truck.",
+   "ex_ko": "초대형 화물은 특수 트럭이 필요해요.",
+   "cat": "t",
+   "ipa": "/ˌoʊvərˈsaɪzd/",
+   "aud": "news/audio/2026-12-12-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-12-biz2-k3.mp3"
+  },
+  {
+   "en": "inland",
+   "ko": "내륙의",
+   "pos": "형",
+   "easy": "inside a country, away from the sea",
+   "ex": "Inland transport costs are rising.",
+   "ex_ko": "내륙 운송비가 오르고 있어요.",
+   "cat": "t",
+   "ipa": "/ˈɪnlənd/",
+   "aud": "news/audio/2026-12-12-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-12-biz2-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-12",
+ "kind": "biz",
+ "title": "Costco's Sales Jump 12.7% in Its First Quarter",
+ "title_ko": "코스트코 1분기 매출 12.7% 증가",
+ "paras": [
+  "Shoppers keep filling their carts at Costco. On December 10, the warehouse club reported net sales of $74.36 billion for the 12 weeks ended November 22, its first quarter of fiscal 2027. That was 12.7% more than a year earlier.",
+  "Profit also grew. Net income was about $2.51 billion, or $5.66 per share, up from $4.50 a year ago. Sales at stores open for at least a year rose 11%, and online sales grew almost 20%.",
+  "Costco opened 12 warehouses during the quarter and now has 952 around the world. The company plans to reach 1,000 warehouses by fiscal 2028. Big retailers like Costco buy huge amounts of goods from suppliers in many countries, so their growth is good news for exporters and logistics companies."
+ ],
+ "paras_ko": [
+  "쇼핑객들이 코스트코에서 계속 카트를 채우고 있습니다. 12월 10일 이 창고형 할인점은 11월 22일까지 12주 동안인 2027 회계연도 1분기 순매출이 743억 6,000만 달러라고 발표했습니다. 1년 전보다 12.7% 늘었습니다.",
+  "이익도 늘었습니다. 순이익은 약 25억 1,000만 달러, 주당 5.66달러로, 1년 전 4.50달러보다 많았습니다. 1년 이상 운영한 매장의 매출은 11% 늘었고, 온라인 매출은 약 20% 증가했습니다.",
+  "코스트코는 이번 분기에 창고형 매장 12곳을 열어 전 세계 952곳이 됐습니다. 2028 회계연도까지 1,000곳을 목표로 합니다. 코스트코 같은 대형 유통업체는 여러 나라 공급업체에서 엄청난 양의 상품을 사기 때문에, 이들의 성장은 수출업체와 물류 회사에 좋은 소식입니다."
+ ],
+ "sources": [
+  {
+   "name": "Costco",
+   "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+   "published": "2026-12-10"
+  },
+  {
+   "name": "Stock Titan",
+   "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
+  },
+  {
+   "name": "TradingKey",
+   "url": "https://www.tradingkey.com/news/presentation/262345485-"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Costco's net sales grow?",
+   "q_ko": "코스트코 순매출은 얼마나 늘었나요?",
+   "opts": [
+    "11%",
+    "12.7%",
+    "20%"
+   ],
+   "opts_ko": [
+    "11%",
+    "12.7%",
+    "20%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 12.7% 늘었습니다."
+  },
+  {
+   "q": "How much were earnings per share?",
+   "q_ko": "주당순이익은 얼마였나요?",
+   "opts": [
+    "$5.66",
+    "$4.50",
+    "$74.36"
+   ],
+   "opts_ko": [
+    "5.66달러",
+    "4.50달러",
+    "74.36달러"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 주당 5.66달러입니다."
+  },
+  {
+   "q": "How many warehouses does Costco plan to have by fiscal 2028?",
+   "q_ko": "코스트코는 2028 회계연도까지 매장을 몇 곳으로 늘릴 계획인가요?",
+   "opts": [
+    "952",
+    "12",
+    "1,000"
+   ],
+   "opts_ko": [
+    "952곳",
+    "12곳",
+    "1,000곳"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 1,000곳이 목표입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "net sales",
+   "ko": "순매출",
+   "pos": "구",
+   "easy": "total sales after returns and discounts",
+   "ex": "Our net sales rose last quarter.",
+   "ex_ko": "지난 분기 순매출이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈnɛt ˈseɪlz/",
+   "aud": "news/audio/2026-12-12-w0.mp3",
+   "wa": "news/audio/2026-12-12-k0.mp3"
+  },
+  {
+   "en": "quarter",
+   "ko": "분기",
+   "pos": "명",
+   "easy": "three months of a business year",
+   "ex": "We will launch the product next quarter.",
+   "ex_ko": "다음 분기에 제품을 출시해요.",
+   "cat": "m",
+   "ipa": "/ˈkwɔːrtər/",
+   "aud": "news/audio/2026-12-12-w1.mp3",
+   "wa": "news/audio/2026-12-12-k1.mp3"
+  },
+  {
+   "en": "profit",
+   "ko": "이익",
+   "pos": "명",
+   "easy": "money left after paying costs",
+   "ex": "Our profit was higher than expected.",
+   "ex_ko": "이익이 예상보다 높았어요.",
+   "cat": "m",
+   "ipa": "/ˈprɑːfɪt/",
+   "aud": "news/audio/2026-12-12-w2.mp3",
+   "wa": "news/audio/2026-12-12-k2.mp3"
+  },
+  {
+   "en": "warehouses",
+   "ko": "창고, 창고형 매장",
+   "pos": "명",
+   "base": "warehouse",
+   "easy": "large buildings for storing or selling goods",
+   "ex": "We rent two warehouses near the port.",
+   "ex_ko": "항구 근처에 창고 두 곳을 빌려요.",
+   "cat": "t",
+   "ipa": "/ˈwɛrhaʊzɪz/",
+   "aud": "news/audio/2026-12-12-w3.mp3",
+   "wa": "news/audio/2026-12-12-k3.mp3"
+  },
+  {
+   "en": "suppliers",
+   "ko": "공급업체",
+   "pos": "명",
+   "base": "supplier",
+   "easy": "companies that sell goods to other companies",
+   "ex": "We work with suppliers in Vietnam.",
+   "ex_ko": "베트남 공급업체들과 일해요.",
+   "cat": "m",
+   "ipa": "/səˈplaɪərz/",
+   "aud": "news/audio/2026-12-12-w4.mp3",
+   "wa": "news/audio/2026-12-12-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-12",
+ "kind": "hot",
+ "title": "Google Reveals What the World Searched for in 2026",
+ "title_ko": "구글, 2026년 '올해의 검색어' 공개",
+ "paras": [
+  "What were people curious about this year? On December 9, Google released its Year in Search lists for 2026. The lists show trending searches, which means topics whose searches grew the most compared with 2025, not simply the most searched words.",
+  "In the United States, the FIFA World Cup was the top trending search. This makes sense, because the tournament was held in North America this summer. Christopher Nolan's film The Odyssey was the top trending movie both in the US and around the world.",
+  "In music, Bad Bunny was the top trending musician. These lists are a fun way to look back at the year, and they can also help businesses understand what customers care about. What do you think was the biggest topic in Korea this year?"
+ ],
+ "paras_ko": [
+  "올해 사람들은 무엇을 궁금해했을까요? 12월 9일 구글은 2026년 '올해의 검색어' 목록을 공개했습니다. 이 목록은 단순히 가장 많이 검색된 단어가 아니라, 2025년보다 검색이 가장 크게 늘어난 '급상승 검색어'를 보여 줍니다.",
+  "미국에서는 FIFA 월드컵이 급상승 검색어 1위였습니다. 올여름 북미에서 대회가 열렸으니 이해가 됩니다. 크리스토퍼 놀란 감독의 영화 '오디세이'는 미국과 전 세계에서 모두 급상승 영화 1위였습니다.",
+  "음악에서는 배드 버니가 급상승 음악가 1위였습니다. 이런 목록은 한 해를 돌아보는 재미있는 방법이고, 기업이 고객의 관심사를 이해하는 데도 도움이 됩니다. 올해 한국에서 가장 큰 화제는 무엇이었다고 생각하세요?"
+ ],
+ "sources": [
+  {
+   "name": "Search Engine Land",
+   "url": "https://searchengineland.com/google-top-trending-searches-2026-503854"
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/google-year-in-search-2026-3742812/"
+  },
+  {
+   "name": "LiveNOW from FOX",
+   "url": "https://www.livenowfox.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What do the Year in Search lists show?",
+   "q_ko": "올해의 검색어 목록은 무엇을 보여 주나요?",
+   "opts": [
+    "Searches that grew the most compared with 2025",
+    "The oldest websites",
+    "Google's profits"
+   ],
+   "opts_ko": [
+    "2025년보다 가장 크게 늘어난 검색어",
+    "가장 오래된 웹사이트",
+    "구글의 이익"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 검색이 가장 크게 늘어난 주제입니다."
+  },
+  {
+   "q": "What was the top trending search in the US?",
+   "q_ko": "미국 급상승 검색어 1위는 무엇이었나요?",
+   "opts": [
+    "Bad Bunny",
+    "The Odyssey",
+    "The FIFA World Cup"
+   ],
+   "opts_ko": [
+    "배드 버니",
+    "오디세이",
+    "FIFA 월드컵"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: FIFA 월드컵입니다."
+  },
+  {
+   "q": "Which film was the top trending movie?",
+   "q_ko": "급상승 영화 1위는 무엇이었나요?",
+   "opts": [
+    "Swapped",
+    "The Odyssey",
+    "Possible Love"
+   ],
+   "opts_ko": [
+    "스왑드",
+    "오디세이",
+    "가능한 사랑"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: '오디세이'입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "curious",
+   "ko": "궁금한",
+   "pos": "형",
+   "easy": "wanting to know something",
+   "ex": "I am curious about the new product.",
+   "ex_ko": "신제품이 궁금해요.",
+   "cat": "p",
+   "ipa": "/ˈkjʊrriəs/",
+   "aud": "news/audio/2026-12-12-hot-w0.mp3",
+   "wa": "news/audio/2026-12-12-hot-k0.mp3"
+  },
+  {
+   "en": "trending",
+   "ko": "인기 급상승 중인",
+   "pos": "형",
+   "easy": "becoming popular quickly",
+   "ex": "This color is trending on social media.",
+   "ex_ko": "이 색이 SNS에서 인기 급상승 중이에요.",
+   "cat": "m",
+   "ipa": "/ˈtrɛndɪŋ/",
+   "aud": "news/audio/2026-12-12-hot-w1.mp3",
+   "wa": "news/audio/2026-12-12-hot-k1.mp3"
+  },
+  {
+   "en": "compared with",
+   "ko": "~와 비교하여",
+   "pos": "구",
+   "easy": "when you look at two things together",
+   "ex": "Sales are up compared with last year.",
+   "ex_ko": "작년과 비교해 매출이 늘었어요.",
+   "cat": "m",
+   "ipa": "/kəmˈpɛrd wɪð/",
+   "aud": "news/audio/2026-12-12-hot-w2.mp3",
+   "wa": "news/audio/2026-12-12-hot-k2.mp3"
+  },
+  {
+   "en": "tournament",
+   "ko": "대회, 토너먼트",
+   "pos": "명",
+   "easy": "a sports competition with many teams",
+   "ex": "Our company joined a golf tournament.",
+   "ex_ko": "우리 회사가 골프 대회에 참가했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʊrnəmənt/",
+   "aud": "news/audio/2026-12-12-hot-w3.mp3",
+   "wa": "news/audio/2026-12-12-hot-k3.mp3"
+  },
+  {
+   "en": "look back",
+   "ko": "돌아보다",
+   "pos": "구",
+   "easy": "think about the past",
+   "ex": "Let's look back at this year's sales.",
+   "ex_ko": "올해 매출을 돌아봐요.",
+   "cat": "p",
+   "ipa": "/ˈlʊk ˈbæk/",
+   "aud": "news/audio/2026-12-12-hot-w4.mp3",
+   "wa": "news/audio/2026-12-12-hot-k4.mp3"
+  }
+ ]
+}
