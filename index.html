@@ -199,6 +199,30 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .gtop span{font-size:13px;color:var(--muted)}
 .gbar{display:block;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
 .gbar u{display:block;height:100%;background:var(--good);border-radius:4px}
+/* v44 엘리베이터 홈: 로비 + 층 */
+:root{--lcd-bg:#13262A;--lcd-ink:#BFEFD9}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--lcd-bg:#0B1A1C;--lcd-ink:#9ED9BF}}
+:root[data-theme="dark"]{--lcd-bg:#0B1A1C;--lcd-ink:#9ED9BF}
+.lcd{background:var(--lcd-bg);color:var(--lcd-ink);border-radius:14px;padding:12px 16px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.lcd-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.lcd-floor{font-family:var(--mono);font-size:22px;font-weight:700;letter-spacing:.02em;margin:0;line-height:1.2;color:var(--lcd-ink);outline:none}
+.lcd .mono{font-family:var(--mono);color:var(--lcd-ink)}
+.lcd-bar{display:block;height:8px;border-radius:4px;background:rgba(127,127,127,.35);overflow:hidden}
+.lcd-bar u{display:block;height:100%;background:var(--lcd-ink);border-radius:4px}
+.lcd-note{margin:0;font-size:13px;line-height:1.45;color:var(--lcd-ink)}
+.fpanel{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fbtn{display:flex;align-items:center;gap:10px;min-height:64px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);text-align:left;min-width:0}
+.fbtn.fwide{grid-column:1/-1}
+.fnum{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:14px}
+.ftx{display:flex;flex-direction:column;min-width:0;gap:2px}
+.ftx b{font-size:15px;line-height:1.3}
+.ftx span{font-size:13px;color:var(--muted);line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.flobby{align-self:flex-start;min-height:48px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600}
+.fgroup{margin:6px 0 -8px;font-size:15px;font-weight:700;color:var(--ink)}
+.fnote{margin:0;font-size:14px;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink)}
+#app.home .chip,#app.home .ghost,#app.home .xbtn{min-height:48px}
+#app.home summary{padding-block:13px}
+#app.home button:focus-visible,#app.home a:focus-visible,#app.home summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .xgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .xbtn{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface)}
 .xbtn b{font-size:16px}
@@ -558,7 +582,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v43",APP_DATE="2026-12-12";
+var APP_VER="v44",APP_DATE="2026-12-12";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -766,7 +790,11 @@ function advance(){
 var app=document.getElementById("app");
 function render(){
   ROUNDS[0].name="새 표현 "+perDay()+"개 배우기";
-  app.classList.toggle("wide",view==="home");
+  if(PREVVIEW==="home"&&view!=="home"&&FLOOR!=="lobby")FSCROLL[FLOOR]=window.scrollY||0;
+  var backHome=view==="home"&&PREVVIEW!=="home";PREVVIEW=view;
+  var pwi=document.getElementById("bkpw");if(pwi)BK.pwDraft=pwi.value;if(bkPw())BK.pwDraft="";
+  app.classList.toggle("wide",view==="home"&&FLOOR==="lobby");
+  app.classList.toggle("home",view==="home");
   if(view==="home")app.innerHTML=homeHTML();
   else if(view==="session")app.innerHTML=sessionHTML();
   else if(view==="result")app.innerHTML=resultHTML();
@@ -784,14 +812,110 @@ function render(){
   else if(view==="quiz")app.innerHTML=quizHTML();
   else if(view==="airl")app.innerHTML=airlHTML();
   else if(view==="aireview")app.innerHTML=callHTML();
+  var pwo=document.getElementById("bkpw");if(pwo&&BK.pwDraft&&!pwo.value)pwo.value=BK.pwDraft;
+  histSync();
+  if(backHome){var y=FSCROLL[FLOOR]||0;setTimeout(function(){window.scrollTo(0,y);var fh=document.getElementById("floorh");if(fh)try{fh.focus({preventScroll:true});}catch(x){}},0);}
+}
+/* v44 엘리베이터 홈: FLOOR는 메모리 값(저장 안 함). 앱을 새로 열면 항상 로비. */
+var FLOORS=["lobby","news","book","extra","words","settings"],FLOOR="lobby",FSCROLL={},PREVVIEW="home",HIST=0,IGNPOP=0,FFOCUS=null;
+var FLOORINFO={news:["2F","오늘의 뉴스"],book:["3F","원서 책장"],extra:["4F","추가 연습·AI"],words:["5F","표현장"],settings:["6F","설정·기록"]};
+function goFloor(f){
+  if(FLOORS.indexOf(f)<0)f="lobby";
+  var prev=FLOOR;FFOCUS=f==="lobby"&&prev!=="lobby"?prev:null;FLOOR=f;view="home";FSCROLL[f]=0;
+  render();window.scrollTo(0,0);
+  setTimeout(function(){var el=FFOCUS?document.querySelector('[data-act="floor"][data-f="'+FFOCUS+'"]'):(f!=="lobby"?document.getElementById("floorh"):null);if(el)try{el.focus({preventScroll:true});}catch(x){}},0);
+}
+/* 웹(PWA)의 뒤로가기: 로비가 아닌 상태(층·하위 화면·수업)에 들어가면 기록 1칸을 넣고, 뒤로가기는 앱 안에서 처리한다 */
+function histSync(){
+  if(NATIVE||C)return;
+  var base=view==="home"&&FLOOR==="lobby";
+  if(!base&&!HIST){try{history.pushState({b3:1},"");HIST=1;}catch(x){}}
+  else if(base&&HIST){HIST=0;IGNPOP=1;try{history.back();}catch(x){IGNPOP=0;}}
+}
+if(!NATIVE&&!C)window.addEventListener("popstate",function(e){
+  if(IGNPOP){IGNPOP=0;return;}
+  if(e.state&&e.state.b3){IGNPOP=1;history.back();return;}   /* 앞으로가기는 무시 */
+  HIST=0;
+  if(view!=="home"){var hb=document.querySelector('[data-act="home"],[data-act="quit"]');if(hb)hb.click();else{view="home";render();}}
+  else if(FLOOR!=="lobby")goFloor("lobby");
+  histSync();
+});
+function floorBtn(f,sub,wide){var fi=FLOORINFO[f];
+  return '<button class="fbtn'+(wide?" fwide":"")+'" data-act="floor" data-f="'+f+'" aria-label="'+fi[0].replace("F","층 ")+fi[1]+(sub?", "+esc(sub):"")+'"><span class="fnum" aria-hidden="true">'+fi[0]+'</span><span class="ftx" aria-hidden="true"><b>'+fi[1]+"</b><span>"+esc(sub)+"</span></span></button>";}
+function lcdHTML(){
+  var d=day(),gl=S.goal||5,wd=weekDone(),si=streakInfo(),dn=[0,1,2].filter(function(i){return d.done[i];}).length;
+  return '<div class="lcd"><div class="lcd-row"><span class="lcd-floor">1F 로비</span><span class="mono">오늘 '+dn+' / 3판</span></div>'+
+    '<div class="lcd-row"><b>이번 주 목표 '+Math.min(wd,gl)+" / "+gl+'일</b><span>'+(wd>=gl?"목표 달성":"남은 "+(gl-wd)+"일")+'</span></div>'+
+    '<i class="lcd-bar"><u style="width:'+Math.min(100,wd/gl*100)+'%"></u></i>'+
+    '<p class="lcd-note">연속 보호권: '+(si.usedThisWeek?"이번 주에 사용함":"이번 주 1개 남음")+' · 하루를 빠져도 주 1회는 연속 일수가 이어집니다.</p></div>';
+}
+function lobbySubs(){
+  var nw="오늘 기사 보기";
+  if(NW.idx&&NW.idx.length){var ld=NW.idx[NW.idx.length-1].date,x=NW.idx.filter(function(y){return y.date===ld;})[0];if(x)nw=x.title_ko||x.title;}
+  else if(NW.idx&&!NW.idx.length)nw=NW.err?"불러오지 못함 · 다시 보기":"아직 올라온 뉴스 없음";
+  var bk=bkPw()?"책 "+BOOKS.length+"권 · 이어 읽기":"처음 한 번 원서 암호 입력";
+  return {news:nw,book:bk,extra:"따라 말하기·대화 듣기·받아쓰기·AI 등 7종",words:"배운 표현 "+learnedCount()+" / "+ITEMS.length+" · 내 문장 추가",settings:"목표·하루 개수·듣기 속도·알림·백업·버전"};
+}
+function floorHTML(){
+  var fi=FLOORINFO[FLOOR],d=day(),h="";
+  h+='<button class="flobby" data-act="floor" data-f="lobby">← 1F 로비</button>';
+  h+='<div class="lcd"><h1 class="lcd-floor" id="floorh" tabindex="-1">'+fi[0]+" "+fi[1]+"</h1></div>";
+  if(FLOOR==="news")h+=newsCardHTML();
+  else if(FLOOR==="book")h+=bookCardHTML();
+  else if(FLOOR==="extra")h+=extraHTML();
+  else if(FLOOR==="words"){
+    var left=ITEMS.filter(function(x){return !S.items[x.id];}).length;
+    h+='<div class="block"><h2>새로 배울 표현 '+left+'개 남음</h2>'+(left<perDay()*5?'<p class="note">'+(left?"곧 새 표현이 바닥납니다. ":"새 표현을 모두 배웠습니다. 복습은 계속됩니다. ")+"실제로 쓰는 문장을 직접 추가할 수 있습니다.</p>":"")+'<button class="ghost small" data-act="add">내 문장 추가</button></div>';
+    h+='<div class="block"><h2>배운 표현 '+learnedCount()+" / "+ITEMS.length+'</h2><div class="bars">';
+    ["m","p","t"].forEach(function(c){var n=learnedCount(c);
+      h+='<div class="bar"><span>'+CAT[c]+'</span><i><u style="width:'+(n/CATN[c]*100)+"%;background:var("+CATVAR[c]+')"></u></i><span>'+n+" / "+CATN[c]+"</span></div>";});
+    h+="</div></div>";
+    h+='<button class="ghost" data-act="list">표현 목록 보기</button>';
+  }
+  else if(FLOOR==="settings"){
+    h+='<p class="fgroup" role="heading" aria-level="2">학습 설정</p>';
+    h+='<div class="block"><h2>주간 목표</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="goal" data-v="'+n+'" aria-pressed="'+((S.goal||5)===n)+'">주 '+n+"일</button>";}).join("")+'</div><p class="note">세 판이나 추가 연습을 하나라도 하면 그날은 공부한 날로 칩니다.</p></div>';
+    h+='<div class="block"><h2>하루 새 표현 개수</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="perday" data-v="'+n+'" aria-pressed="'+(perDay()===n)+'">'+n+"개</button>";}).join("")+'</div><p class="note">'+(d["new"].length?"오늘은 이미 정해져 있어 내일부터 적용됩니다.":"바로 적용됩니다.")+"</p></div>";
+    h+='<div class="block"><h2>새 표현을 고를 분야</h2><div class="chips">';
+    [["all","골고루"],["m","메일"],["p","전화"],["t","회의"]].forEach(function(c){
+      h+='<button class="chip" data-act="focus" data-f="'+c[0]+'" aria-pressed="'+(S.focus===c[0])+'">'+c[1]+"</button>";
+    });
+    h+='</div><p class="note">내일부터 배울 새 표현에 적용됩니다.</p></div>';
+    h+='<div class="block"><h2>듣기 속도</h2><div class="chips">'+
+       '<button class="chip" data-act="speed" data-v="0" aria-pressed="'+!S.slow+'">보통</button>'+
+       '<button class="chip" data-act="speed" data-v="1" aria-pressed="'+!!S.slow+'">느리게 (0.75배)</button></div></div>';
+    if(dictOK()||aiSupported()||WEBA){
+      var th=S.auto===false?"off":String(S.think||3);
+      h+='<div class="block"><h2>3판 자동 말하기</h2><div class="chips">'+
+        [["3","3초 생각 후"],["5","5초 생각 후"],["off","끄기 (직접 누르기)"]].map(function(c){return '<button class="chip" data-act="auto" data-v="'+c[0]+'" aria-pressed="'+(th===c[0])+'">'+c[1]+"</button>";}).join("")+
+        '</div><p class="note">문제가 나오면 생각할 시간 뒤에 마이크가 자동으로 켜지고, 말을 멈추면 바로 채점합니다.</p></div>';
+    }
+    if(aiSupported()){
+      h+='<div class="block"><h2>말하기 인식 방식</h2><div class="chips">'+
+        '<button class="chip" data-act="engine" data-v="web" aria-pressed="'+(S.engine!=="ai")+'">기본 (빠름)</button>'+
+        '<button class="chip" data-act="engine" data-v="ai" aria-pressed="'+(S.engine==="ai")+'">AI 정밀 (시험판)</button></div>'+
+        (S.engine==="ai"?'<p class="note" id="aistat">'+esc(aiStatusText())+"</p>"+(!AI.ready&&!AI.loading?'<button class="ghost small" data-act="aiload">AI 모델 미리 받기</button>':""):'<p class="note">AI 정밀은 폰 안에서 도는 음성 인식 AI가 정답 문장을 참고해 받아 적습니다. 발음이 서툴러도 더 잘 알아듣지만 문장마다 1~3초 더 걸립니다.</p>')+"</div>";
+    }
+    var nf=nfCardHTML();
+    if(nf)h+='<p class="fgroup" role="heading" aria-level="2">알림</p>'+nf;
+    h+='<p class="fgroup" role="heading" aria-level="2">학습 기록·데이터 관리</p>';
+    h+='<p class="note">'+(syncState==="synced"?"학습 기록이 내 계정에 저장됩니다. 다른 기기에서 열어도 이어집니다.":"학습 기록은 이 폰의 브라우저에 저장됩니다. 브라우저 기록을 지우면 사라지니 가끔 백업해 두세요.")+"</p>";
+    h+=backupHTML();
+    h+='<p class="fgroup" role="heading" aria-level="2">앱 관리</p>';
+    if(C)h+='<div class="notice"><b>말하기 연습은 폰 주소에서</b><p>폰 브라우저에서 아래 주소를 열면 3판에서 바로 말할 수 있습니다. 이 링크와 학습 기록은 따로 저장됩니다.</p><a href="'+PAGES+'" target="_blank" rel="noopener">'+PAGES+'</a></div>';
+    h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
+    if(NATIVE)h+='<p class="note ver"><button class="ghost small" data-act="appupd"'+(UPD.busy?" disabled":"")+'>앱 업데이트 (새 버전 자동 설치)</button></p>'+(UPD.msg?'<p class="note ver" id="updmsg">'+esc(UPD.msg)+"</p>":"");
+  }
+  return h;
 }
 function homeHTML(){
+  if(FLOOR!=="lobby")return floorHTML();
   var d=day(),nx=nextRound(),t=new Date(),st=streak(),h="";
+  nwInit();bkLoadMeta();
   h+='<div class="top"><div><p class="mono">'+(t.getMonth()+1)+"월 "+t.getDate()+"일 "+"일월화수목금토".charAt(t.getDay())+'요일 · '+APP_VER+'</p><h1>3분 비즈니스 영어</h1></div>'+
      '<p class="streak">'+(st?st+"일 연속":"오늘 시작")+"</p></div>";
-  var si=streakInfo(),gl=S.goal||5,wd=weekDone();
+  h+=lcdHTML();
   h+='<div class="hgrid"><div class="hcol">';
-  h+='<div class="goal"><div class="gtop"><b>이번 주 목표 '+Math.min(wd,gl)+" / "+gl+'일</b><span>'+(wd>=gl?"목표 달성":"남은 "+(gl-wd)+"일")+'</span></div><i class="gbar"><u style="width:'+Math.min(100,wd/gl*100)+'%"></u></i><p class="note">연속 보호권: '+(si.usedThisWeek?"이번 주에 사용함":"이번 주 1개 남음")+' · 하루를 빠져도 주 1회는 연속 일수가 이어집니다.</p></div>';
   h+='<div class="block"><h2>오늘의 세 판</h2><div class="rounds">';
   ROUNDS.forEach(function(r,i){
     var cls=d.done[i]?"done":(i===nx?"next":"");
@@ -802,51 +926,14 @@ function homeHTML(){
   if(nx>=0)h+='<button class="cta" data-act="start" data-n="'+nx+'">'+(nx+1)+"판 시작</button>";
   else h+='<p class="note">오늘 세 판을 모두 끝냈습니다. 내일 새 표현 '+perDay()+'개가 열립니다.</p>';
   h+="</div>";
-  h+=newsCardHTML();
-  h+=bookCardHTML();
-  h+='</div><div class="hcol">';
-  h+=nfCardHTML();
-  h+=weekHTML();
-  var left=ITEMS.filter(function(x){return !S.items[x.id];}).length;
-  h+='<div class="block"><h2>새로 배울 표현 '+left+'개 남음</h2>'+(left<perDay()*5?'<p class="note">'+(left?"곧 새 표현이 바닥납니다. ":"새 표현을 모두 배웠습니다. 복습은 계속됩니다. ")+"실제로 쓰는 문장을 직접 추가할 수 있습니다.</p>":"")+'<button class="ghost small" data-act="add">내 문장 추가</button></div>';
-  h+='<div class="block"><h2>주간 목표</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="goal" data-v="'+n+'" aria-pressed="'+((S.goal||5)===n)+'">주 '+n+"일</button>";}).join("")+'</div><p class="note">세 판이나 추가 연습을 하나라도 하면 그날은 공부한 날로 칩니다.</p></div>';
-  h+='<div class="block"><h2>하루 새 표현 개수</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="perday" data-v="'+n+'" aria-pressed="'+(perDay()===n)+'">'+n+"개</button>";}).join("")+'</div><p class="note">'+(d["new"].length?"오늘은 이미 정해져 있어 내일부터 적용됩니다.":"바로 적용됩니다.")+"</p></div>";
-  h+='<div class="block"><h2>새 표현을 고를 분야</h2><div class="chips">';
-  [["all","골고루"],["m","메일"],["p","전화"],["t","회의"]].forEach(function(c){
-    h+='<button class="chip" data-act="focus" data-f="'+c[0]+'" aria-pressed="'+(S.focus===c[0])+'">'+c[1]+"</button>";
-  });
-  h+='</div><p class="note">내일부터 배울 새 표현에 적용됩니다.</p></div>';
-  h+='<div class="block"><h2>배운 표현 '+learnedCount()+" / "+ITEMS.length+'</h2><div class="bars">';
-  ["m","p","t"].forEach(function(c){
-    var n=learnedCount(c);
-    h+='<div class="bar"><span>'+CAT[c]+'</span><i><u style="width:'+(n/CATN[c]*100)+"%;background:var("+CATVAR[c]+')"></u></i><span>'+n+" / "+CATN[c]+"</span></div>";
-  });
-  h+="</div></div>";
-  h+=extraHTML();
-  h+=installHTML();
   var wn=(d.wrong||[]).length;
   if(wn)h+='<button class="ghost" data-act="wrong">오늘 틀린 문장 '+wn+'개 다시 보기</button>';
-  h+='<button class="ghost" data-act="list">표현 목록 보기</button>';
-  h+='<div class="block"><h2>듣기 속도</h2><div class="chips">'+
-     '<button class="chip" data-act="speed" data-v="0" aria-pressed="'+!S.slow+'">보통</button>'+
-     '<button class="chip" data-act="speed" data-v="1" aria-pressed="'+!!S.slow+'">느리게 (0.75배)</button></div></div>';
-  if(dictOK()||aiSupported()||WEBA){
-    var th=S.auto===false?"off":String(S.think||3);
-    h+='<div class="block"><h2>3판 자동 말하기</h2><div class="chips">'+
-      [["3","3초 생각 후"],["5","5초 생각 후"],["off","끄기 (직접 누르기)"]].map(function(c){return '<button class="chip" data-act="auto" data-v="'+c[0]+'" aria-pressed="'+(th===c[0])+'">'+c[1]+"</button>";}).join("")+
-      '</div><p class="note">문제가 나오면 생각할 시간 뒤에 마이크가 자동으로 켜지고, 말을 멈추면 바로 채점합니다.</p></div>';
-  }
-  if(aiSupported()){
-    h+='<div class="block"><h2>말하기 인식 방식</h2><div class="chips">'+
-      '<button class="chip" data-act="engine" data-v="web" aria-pressed="'+(S.engine!=="ai")+'">기본 (빠름)</button>'+
-      '<button class="chip" data-act="engine" data-v="ai" aria-pressed="'+(S.engine==="ai")+'">AI 정밀 (시험판)</button></div>'+
-      (S.engine==="ai"?'<p class="note" id="aistat">'+esc(aiStatusText())+"</p>"+(!AI.ready&&!AI.loading?'<button class="ghost small" data-act="aiload">AI 모델 미리 받기</button>':""):'<p class="note">AI 정밀은 폰 안에서 도는 음성 인식 AI가 정답 문장을 참고해 받아 적습니다. 발음이 서툴러도 더 잘 알아듣지만 문장마다 1~3초 더 걸립니다.</p>')+"</div>";
-  }
-  if(C)h+='<div class="notice"><b>말하기 연습은 폰 주소에서</b><p>폰 브라우저에서 아래 주소를 열면 3판에서 바로 말할 수 있습니다. 이 링크와 학습 기록은 따로 저장됩니다.</p><a href="'+PAGES+'" target="_blank" rel="noopener">'+PAGES+'</a></div>';
-  h+='<p class="note">'+(syncState==="synced"?"학습 기록이 내 계정에 저장됩니다. 다른 기기에서 열어도 이어집니다.":"학습 기록은 이 폰의 브라우저에 저장됩니다. 브라우저 기록을 지우면 사라지니 가끔 백업해 두세요.")+"</p>";
-  h+=backupHTML();
-  h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
-  if(NATIVE)h+='<p class="note ver"><button class="ghost small" data-act="appupd"'+(UPD.busy?" disabled":"")+'>앱 업데이트 (새 버전 자동 설치)</button></p>'+(UPD.msg?'<p class="note ver" id="updmsg">'+esc(UPD.msg)+"</p>":"");
+  h+=weekHTML();
+  h+='</div><div class="hcol">';
+  if(NATIVE&&(UPD.busy||UPD.msg))h+='<p class="fnote" role="status" id="updmsg">'+esc(UPD.msg||"앱 업데이트 진행 중…")+"</p>";
+  h+=installHTML();
+  var sb=lobbySubs();
+  h+='<div class="fpanel" role="group" aria-label="층 안내">'+floorBtn("news",sb.news)+floorBtn("book",sb.book)+floorBtn("extra",sb.extra)+floorBtn("words",sb.words)+floorBtn("settings",sb.settings,true)+"</div>";
   h+='</div></div>';
   return h;
 }
@@ -1285,7 +1372,7 @@ if(C){
   C.use("dictation").then(function(d){if(d){CLA=d;wireDict(d);pickDict();if(curRecall())render();}}).catch(function(){});
 }else{
   if(NATIVE){var LN0=capP("LocalNotifications");if(LN0){try{LN0.addListener("localNotificationActionPerformed",function(e){var g=e&&e.notification&&e.notification.extra&&e.notification.extra.go;if(g==="airl"){view="airl";render();window.scrollTo(0,0);}});}catch(x){}if(S.push&&S.push.on)nlApply();nlExact();}
-    var AP=capP("App");if(AP){try{AP.addListener("resume",function(){if(S.push&&S.push.on)nlApply();});AP.addListener("backButton",function(){if(view!=="home"){var hb=document.querySelector('[data-act="home"],[data-act="quit"]');if(hb)hb.click();else{view="home";render();}}else{AP.minimizeApp();}});}catch(x){}}}
+    var AP=capP("App");if(AP){try{AP.addListener("resume",function(){if(S.push&&S.push.on)nlApply();});AP.addListener("backButton",function(){if(view==="home"&&FLOOR!=="lobby"){goFloor("lobby");return;}if(view!=="home"){var hb=document.querySelector('[data-act="home"],[data-act="quit"]');if(hb)hb.click();else{view="home";render();}}else{AP.minimizeApp();}});}catch(x){}}}
   WEBA=webSpeech();if(WEBA)wireDict(WEBA);
   if(NATIVE&&!WEBA&&S.engine!=="ai"){S.engine="ai";save();}
   wireDict(AIA);pickDict();
@@ -2816,7 +2903,8 @@ app.addEventListener("click",function(e){
   var b=e.target.closest("[data-act]");if(!b||b.disabled)return;
   var a=b.getAttribute("data-act"),st=ses&&ses.st,s=ses&&ses.steps[ses.i];
   if(S.engine==="ai"&&(a==="next"||a==="mic"||a==="redo"||a==="nowsay"||a==="prac"||a==="rpmic"||(a==="start"&&b.getAttribute("data-n")==="2")))aiPrepare();
-  if(a==="start"){startRound(+b.getAttribute("data-n"));window.scrollTo(0,0);}
+  if(a==="start"){FLOOR="lobby";startRound(+b.getAttribute("data-n"));window.scrollTo(0,0);}
+  else if(a==="floor"){goFloor(b.getAttribute("data-f"));}
   else if(a==="focus"){S.focus=b.getAttribute("data-f");save();render();}
   else if(a==="list"){view="list";render();window.scrollTo(0,0);}
   else if(a==="install"){var ev=INS.evt;INS.evt=null;if(ev){ev.prompt();(ev.userChoice||Promise.resolve({})).then(function(r){if(r&&r.outcome==="accepted")INS.done=true;render();});}render();}
