@@ -328,6 +328,26 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .page .ko.one{margin:4px 0 10px;padding:6px 10px;border-left:3px solid var(--ribbon);background:color-mix(in srgb,var(--mark) 22%,transparent);border-radius:4px}
 .page .ko{display:block;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--pmuted);margin-top:2px}
 .page .foot{text-align:center;color:var(--pmuted);font-size:13px;margin-top:16px}
+.shelf .gap{height:16px}
+.shelf-info .where{display:block;font-size:13px;color:var(--pmuted);margin-top:2px}
+.cover.cv-dll{background:linear-gradient(160deg,#5D86B8 0%,#3E648F 55%,#2A4769 100%)}
+.cover.cv-dll .t{top:14px;font-size:14px;letter-spacing:1px;line-height:1.2;padding:0 8px;word-spacing:100px}
+.cover.cv-dll .a{top:72px;font-size:8px;letter-spacing:1.5px}
+.cover.cv-dll .h{left:40px;right:40px;bottom:10px;height:26px;border-radius:0;background:none;box-shadow:none;
+  border-left:2px solid #F4EBD8;border-right:2px solid #F4EBD8;border-top:0}
+.cover.cv-dll .h::before{content:"";position:absolute;left:50%;top:-14px;width:12px;height:12px;margin-left:-7px;border:2px solid #F4EBD8;border-radius:50%}
+.page .txt.lay p{margin:0 0 12px}
+.page .lk-date,.page .lk-loc{text-align:right;color:var(--pmuted);font-style:italic;margin-bottom:4px}
+.page .lk-sal{font-style:italic}
+.page .lk-close,.page .lk-sig{text-align:right;margin-bottom:2px}
+.page .lk-sig{font-style:italic}
+.page .lk-head{text-align:center;letter-spacing:1px}
+.page .lk-line{margin:0 0 2px 18px}
+.page .txt.flow.lay::first-letter{float:none;font-size:inherit;padding:0;color:inherit}
+.page .fig{margin:14px auto;text-align:center}
+.page .fig img{max-width:100%;max-height:260px;height:auto;mix-blend-mode:multiply;border-radius:4px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .page .fig img{mix-blend-mode:normal;filter:invert(.88) sepia(.2)}}
+:root[data-theme="dark"] .page .fig img{mix-blend-mode:normal;filter:invert(.88) sepia(.2)}
 .abar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 6px}
 .abar .pl{width:42px;height:42px;border-radius:50%;border:0;background:var(--ribbon);color:#fff;font-size:16px;cursor:pointer;flex:0 0 auto}
 .abar .lb{flex:1;min-width:0;font-size:14px;line-height:1.3}.abar .lb span{display:block;font-size:12px;color:var(--muted)}
@@ -521,7 +541,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v41",APP_DATE="2026-12-09";
+var APP_VER="v42",APP_DATE="2026-12-12";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -1952,9 +1972,14 @@ function nwAnswer(qi,oi){
   render();
 }
 
-/* ===== 원서 읽기 (Holes): 하루 약 130단어. 본문·해설은 암호로 잠긴 파일(book/holes/*.enc)을 폰에서 풀어 읽는다.
+/* ===== 원서 읽기 (책장: Holes, 키다리 아저씨): 하루 약 130단어. 본문·해설은 암호로 잠긴 파일(book/holes/*.enc)을 폰에서 풀어 읽는다.
    암호는 준만 가진다(비공개 저장소 KEY.txt). 소리는 책 QR의 출판사 구글 드라이브 MP3에서 그날 구간만 재생 ===== */
-var BK={key:null,meta:null,cur:null,day:0,ko:false,koOne:{},ans:{},added:{},err:"",loading:false,playing:false,sent:-1,follow:-1,keyMsg:""};
+/* 책장에 꽂힌 책들. dir 아래 meta.enc(목록)·dNNN.enc(하루치)·aNNN.bin(그날 소리). 키다리 아저씨는 저작권이 끝난 책이라 그림(img/)은 그대로 둔다 */
+var BOOKS=[{id:"holes",dir:"book/holes/",name:"Holes",t:"HOLES",a:"LOUIS SACHAR",note:"오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다."},
+  {id:"dll",dir:"book/dll/",name:"키다리 아저씨",t:"DADDY LONG LEGS",a:"JEAN WEBSTER",note:"1912년 원작(저작권 만료)과 LibriVox 무료 낭독(Jo Karabasz)입니다. 그림은 작가가 직접 그린 것입니다."}];
+function bkB(id){id=id||BK.bid;for(var i=0;i<BOOKS.length;i++)if(BOOKS[i].id===id)return BOOKS[i];return BOOKS[0];}
+function bkMeta(id){return BK.metas[id||BK.bid]||null;}
+var BK={bid:"holes",metas:{},loadingB:{},errB:{},key:null,meta:null,cur:null,day:0,ko:false,koOne:{},ans:{},added:{},err:"",loading:false,playing:false,sent:-1,follow:-1,keyMsg:""};
 var bkPlayer=null,bkStopAt=0,bkTimer=0;
 function bkPw(){return S.bookKey||"";}
 function bkKey(){
@@ -1979,53 +2004,61 @@ function bkStore(url){
       return fetch(url).then(function(r2){if(!r2.ok)throw new Error("net");return ca.put(url,r2.clone()).then(function(){return r2;},function(){return r2;});});});},
     function(){return fetch(url).then(function(r){if(!r.ok)throw new Error("net");return r;});});
 }
-function bkAudUrl(c){return NBASE+"book/holes/a"+("00"+c.day).slice(-3)+".bin?v="+(c.a0||0)+"_"+c.e;}
+function bkAudUrl(c){return NBASE+bkB().dir+"a"+("00"+c.day).slice(-3)+".bin?v="+(c.a0||0)+"_"+c.e;}
 function bkPrefetch(d){
-  if(!BK.meta||d>BK.meta.days.length)return;
+  var M=bkMeta();if(!M||d>M.days.length)return;
   bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){return bkStore(bkAudUrl(x));}).catch(function(){});
 }
-function bkGet(name){
-  return Promise.all([bkKey(),bkNet(NBASE+"book/holes/"+name).then(function(r){return r.text();})]).then(function(a){
+function bkGet(name,bid){
+  return Promise.all([bkKey(),bkNet(NBASE+bkB(bid).dir+name).then(function(r){return r.text();})]).then(function(a){
     var raw=atob(a[1].trim()),u=new Uint8Array(raw.length);for(var i=0;i<raw.length;i++)u[i]=raw.charCodeAt(i);
     return crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(0,12)},a[0],u.slice(12)).then(function(b){return JSON.parse(new TextDecoder().decode(b));},function(){throw new Error("badkey");});
   });
 }
-function bkState(){if(!S.book)S.book={next:1,done:{}};return S.book;}
+function bkState(bid){bid=bid||BK.bid;if(bid==="holes"){if(!S.book)S.book={next:1,done:{}};return S.book;}
+  S.books=S.books||{};if(!S.books[bid])S.books[bid]={next:1,done:{}};return S.books[bid];}
 function bkErrText(e){var m=e&&e.message;return m==="badkey"?"암호가 맞지 않습니다. 다시 넣어 주세요.":m==="net"?"원서 자료를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.":m==="nokey"?"":(m||"불러오지 못했습니다.");}
 function bkLoadMeta(){
-  if(BK.meta||BK.loading||!bkPw())return;
-  BK.loading=true;
-  bkGet("meta.enc").then(function(m){BK.loading=false;BK.meta=m;BK.err="";if(view==="home"||view==="book")render();},
-    function(e){BK.loading=false;BK.err=bkErrText(e);if(e&&e.message==="badkey"){S.bookKey="";BK.key=null;save();BK.keyMsg=BK.err;}if(view==="home"||view==="book")render();});
+  if(!bkPw())return;
+  BOOKS.forEach(function(b){var id=b.id;
+    if(BK.metas[id]||BK.loadingB[id]||BK.errB[id])return;   /* 실패한 책은 암호를 다시 넣거나 앱을 다시 열 때까지 재시도하지 않는다(무한 반복 방지) */
+    BK.loadingB[id]=true;
+    bkGet("meta.enc",id).then(function(m){BK.loadingB[id]=false;BK.metas[id]=m;BK.errB[id]="";if(view==="home"||view==="book")render();},
+      function(e){BK.loadingB[id]=false;BK.errB[id]=bkErrText(e);if(e&&e.message==="badkey"){S.bookKey="";BK.key=null;BK.metas={};save();BK.keyMsg=BK.errB[id];}if(view==="home"||view==="book")render();});});
+}
+function bkShelfRow(b){
+  var M=bkMeta(b.id);
+  if(!M)return '<div class="shelf-row"><div class="shelf-info"><b class="serif">'+esc(b.name)+'</b><span class="sum">'+(BK.errB[b.id]?esc(BK.errB[b.id]):"불러오는 중…")+"</span></div></div>";
+  var st=bkState(b.id),n=Math.min(st.next,M.days.length),m=M.days[n-1],nd=Object.keys(st.done).length;
+  if(!m)return "";
+  var pc=Math.round(nd*100/M.total);
+  var where=m.hd?esc(m.hd+(m.dt?" · "+m.dt:"")):"Chapter "+m.ch+(m.parts>1?" ("+m.part+"/"+m.parts+")":"");
+  return '<div class="shelf-row">'
+    +'<button class="cover cv-'+b.id+'" data-act="bkopen" data-b="'+b.id+'" data-d="'+m.day+'" aria-label="'+esc(b.name)+' 오늘 쪽 열기"><span class="rb"></span><span class="t">'+b.t+'</span><span class="a">'+b.a+'</span><span class="h"></span></button>'
+    +'<div class="shelf-info"><b class="serif">'+esc(b.name)+" · Day "+m.day+'</b><span class="where">'+where+'</span><span class="sum">'+esc(m.sum_ko||"")+'</span>'
+    +'<div class="prog" aria-hidden="true"><i style="width:'+Math.max(pc,1)+'%"></i></div><div class="prog-t">'+nd+'일 읽음 · '+pc+'% · 전체 약 '+M.total+'일'+(st.done[m.day]?' · 오늘 완료':'')+'</div></div></div>';
 }
 function bookCardHTML(){
-  var h='<div class="block"><h2>원서 읽기 · Holes</h2>';
+  var h='<div class="block"><h2>원서 읽기 · 내 책장</h2>';
   if(!bkPw()){
     h+='<p class="note">하루 약 130단어(책 반쪽)씩 읽고, 해석·핵심 표현 5개·문제 3개를 풀고, 그 부분 오디오북을 듣습니다. 처음 한 번 원서 암호를 넣어 주세요.</p>';
     if(BK.keyMsg)h+='<p class="note" style="color:var(--bad)">'+esc(BK.keyMsg)+"</p>";
     return h+'<div class="two"><input id="bkpw" class="code" style="flex:1;min-width:0" placeholder="원서 암호 (예: abcd-efgh-...)" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="cta alt" data-act="bkpw">확인</button></div></div>';
   }
   bkLoadMeta();
-  if(!BK.meta)return h+'<p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
-  var st=bkState(),n=Math.min(st.next,BK.meta.days.length),m=BK.meta.days[n-1],nd=Object.keys(st.done).length;
-  if(!m)return h+'<p class="note">아직 준비된 분량이 없습니다.</p></div>';
-  var pc=Math.round(nd*100/BK.meta.total);
-  h+='<div class="bk"><div class="shelf"><div class="shelf-row">'
-    +'<button class="cover" data-act="bkopen" data-d="'+m.day+'" aria-label="Holes 오늘 쪽 열기"><span class="rb"></span><span class="t">HOLES</span><span class="a">LOUIS SACHAR</span><span class="h"></span></button>'
-    +'<div class="shelf-info"><b class="serif">Day '+m.day+' · Chapter '+m.ch+(m.parts>1?' ('+m.part+'/'+m.parts+')':'')+'</b><span class="sum">'+esc(m.sum_ko||"")+'</span>'
-    +'<div class="prog" aria-hidden="true"><i style="width:'+Math.max(pc,1)+'%"></i></div><div class="prog-t">'+nd+'일 읽음 · '+pc+'% · 전체 약 '+BK.meta.total+'일'+(st.done[m.day]?' · 오늘 완료':'')+'</div></div>'
-    +'</div><div class="plank"></div></div></div>';
-  return h+"</div>";
+  h+='<div class="bk"><div class="shelf">';
+  BOOKS.forEach(function(b,i){h+=bkShelfRow(b)+'<div class="plank"></div>'+(i<BOOKS.length-1?'<div class="gap"></div>':"");});
+  return h+"</div></div></div>";
 }
-function bkOpen(d){
-  bkStop();d=+d;BK.day=d;BK.cur=null;BK.ans={};BK.ko=false;BK.koOne={};BK.added={};BK.err="";BK.sent=-1;view="book";render();window.scrollTo(0,0);
-  bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){if(BK.day!==d)return;BK.cur=x;var dn=bkState().done[d];if(dn&&dn.ans)BK.ans=dn.ans;render();setTimeout(function(){bkStore(bkAudUrl(x)).catch(function(){});bkPrefetch(d+1);},1500);},
-    function(e){if(BK.day!==d)return;BK.err=bkErrText(e);render();});
+function bkOpen(d,bid){
+  bkStop();if(bid&&bid!==BK.bid){BK.bid=bid;}d=+d;BK.day=d;BK.cur=null;BK.ans={};BK.ko=false;BK.koOne={};BK.added={};BK.err="";BK.sent=-1;view="book";render();window.scrollTo(0,0);
+  var bb=BK.bid;bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){if(BK.day!==d||BK.bid!==bb)return;BK.cur=x;var dn=bkState().done[d];if(dn&&dn.ans)BK.ans=dn.ans;render();setTimeout(function(){bkStore(bkAudUrl(x)).catch(function(){});bkPrefetch(d+1);},1500);},
+    function(e){if(BK.day!==d||BK.bid!==bb)return;BK.err=bkErrText(e);render();});
 }
 var bkTok=0;
 var bkAud={day:0,url:"",p:null};
 function bkAudio(){
-  var d=BK.cur.day;if(bkAud.day===d&&bkAud.p)return bkAud.p;
+  var d=BK.bid+BK.cur.day;if(bkAud.day===d&&bkAud.p)return bkAud.p;
   if(bkAud.url){try{URL.revokeObjectURL(bkAud.url);}catch(x){}}
   bkAud={day:d,url:"",p:null};
   var p=Promise.all([bkKey(),bkStore(bkAudUrl(BK.cur)).then(function(r){return r.arrayBuffer();})]).then(function(a){
@@ -2064,7 +2097,7 @@ function bkPlay(i){
   },function(e){fail(e&&e.message==="net"?"오디오를 받지 못했습니다. 인터넷 연결을 확인해 주세요.":"오디오를 풀지 못했습니다.");});
 }
 function bookHTML(){
-  var c=BK.cur,h=backBar("원서 읽기 · Holes",c?"Day "+c.day:"");
+  var c=BK.cur,B=bkB(),h=backBar("원서 읽기 · "+B.name,c?"Day "+c.day:"");
   if(!c)return h+'<div class="card"><p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
   h+='<div class="bk block">';
   var all=BK.playing&&BK.sent<0;
@@ -2072,13 +2105,20 @@ function bookHTML(){
     +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
   h+='<div class="tabs"><button data-act="bkko" aria-pressed="'+!!BK.ko+'">한국어 해석</button></div>';
-  h+='<article class="page serif"><div class="bkname">HOLES · LOUIS SACHAR</div><div class="chap">Chapter '+c.ch+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
-  h+='<div class="txt'+(BK.ko?"":" flow")+'" lang="en">';
+  h+='<article class="page serif'+(c.hd?" letter":"")+'"><div class="bkname">'+B.t+" · "+B.a+'</div><div class="chap">'+(c.hd?esc(c.hd):"Chapter "+c.ch)+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
+  var lay=c.sents.some(function(x){return x.k;}),fig={};(c.imgs||[]).forEach(function(g){(fig[g.i]=fig[g.i]||[]).push(g);});
+  var figH=function(i){return (fig[i]||[]).map(function(g){return '<figure class="fig"><img src="'+NBASE+B.dir+"img/"+esc(g.f)+'" alt="'+esc(g.alt||"")+'" loading="lazy"></figure>';}).join("");};
+  h+='<div class="txt'+(BK.ko?"":" flow")+(lay?" lay":"")+'" lang="en">'+figH(-1);
+  var open=false;
   c.sents.forEach(function(x,i){var on=BK.playing&&(BK.sent===i||(BK.sent<0&&BK.follow===i));
     var sp='<span class="st'+(on?" on":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+esc(x.en)+'</span>';
-    h+=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+(BK.koOne[i]?'<span class="ko one" lang="ko">'+esc(x.ko)+'</span>':" ");});
+    var one=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+(BK.koOne[i]?'<span class="ko one" lang="ko">'+esc(x.ko)+'</span>':" ");
+    if(lay){if(x.para||i===0||x.k!==(c.sents[i-1]||{}).k&&x.k!=="p"){if(open)h+="</p>";h+='<p class="lk lk-'+(x.k||"p")+'">';open=true;}h+=one;
+      if(fig[i]){h+="</p>"+figH(i);open=false;if(c.sents[i+1]&&!c.sents[i+1].para){h+='<p class="lk lk-'+(c.sents[i+1].k||"p")+'">';open=true;}}}
+    else h+=one+figH(i);});
+  if(open)h+="</p>";
   h+='</div><div class="foot">— '+c.day+' —</div></article>';
-  h+='<p class="note">오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다.</p>';
+  h+='<p class="note">'+esc(B.note)+'</p>';
   var done=Object.keys(BK.ans).length>=c.qs.length;
   h+='<div class="note-paper"><h3>독해 노트</h3>';
   c.qs.forEach(function(q,qi){
@@ -2094,8 +2134,8 @@ function bookHTML(){
     h+='<div class="wcard"><div class="w" lang="en">'+esc(w.en)+" "+posTag(w.pos)+'</div><div class="m">'+esc(w.ko)+'</div><p class="ex" lang="en">'+esc(w.ex)+'</p><div class="m">'+esc(w.ex_ko)+(w.tip_ko?" · "+esc(w.tip_ko):"")+"</div>"
       +(on?'<span class="badge add">복습에 추가됨</span>':'<button class="ghost small add" data-act="bkadd" data-k="'+k+'">＋ 복습에 추가</button>')+"</div>";});
   h+='</div><p class="note">추가한 예문은 다음 날부터 매일 세 판에 나옵니다.</p>';
-  var tot=BK.meta?BK.meta.days.length:0;
-  h+='<div class="turn">'+(c.day>1?'<button class="prev" data-act="bkopen" data-d="'+(c.day-1)+'">‹ Day '+(c.day-1)+"</button>":"<span></span>")+(c.day<tot?'<button data-act="bkopen" data-d="'+(c.day+1)+'">Day '+(c.day+1)+" ›</button>":"")+"</div>";
+  var M=bkMeta(),tot=M?M.days.length:0;
+  h+='<div class="turn">'+(c.day>1?'<button class="prev" data-act="bkopen" data-b="'+B.id+'" data-d="'+(c.day-1)+'">‹ Day '+(c.day-1)+"</button>":"<span></span>")+(c.day<tot?'<button data-act="bkopen" data-b="'+B.id+'" data-d="'+(c.day+1)+'">Day '+(c.day+1)+" ›</button>":"")+"</div>";
   return h+"</div>";
 }
 function bkNextRate(){var r=nwRate(),k=NRATES.indexOf(r);return NRATES[(k+1)%NRATES.length];}
@@ -2890,8 +2930,8 @@ app.addEventListener("click",function(e){
   else if(a==="nwplay"){nwPlay();}
   else if(a==="nwko"){NW.ko=!NW.ko;render();}
   else if(a==="nwrate"){S.nwRate=+b.getAttribute("data-v");save();if(nwPlayer)nwPlayer.playbackRate=nwRate();if(bkPlayer)bkPlayer.playbackRate=nwRate();render();}
-  else if(a==="bkpw"){var iv=document.getElementById("bkpw"),pw=iv?iv.value.trim():"";if(!pw)return;S.bookKey=pw;BK.key=null;BK.meta=null;BK.keyMsg="";BK.err="";save();render();}
-  else if(a==="bkopen"){bkOpen(b.getAttribute("data-d"));}
+  else if(a==="bkpw"){var iv=document.getElementById("bkpw"),pw=iv?iv.value.trim():"";if(!pw)return;S.bookKey=pw;BK.key=null;BK.metas={};BK.errB={};BK.keyMsg="";BK.err="";save();render();}
+  else if(a==="bkopen"){bkOpen(b.getAttribute("data-d"),b.getAttribute("data-b"));}
   else if(a==="bkplay"){bkPlay(null);}
   else if(a==="bksent"){if(BK.lp){BK.lp=false;return;}bkPlay(+b.getAttribute("data-i"));}
   else if(a==="bkko"){BK.ko=!BK.ko;render();}
