@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-13",
+ "kind": "biz",
+ "title": "US Inflation Stays at 3.7% as Energy Prices Fall",
+ "title_ko": "미국 물가 상승률 3.7% 유지, 에너지 가격은 하락",
+ "paras": [
+  "Prices in the United States dipped a little last month. On December 10, the Bureau of Labor Statistics said its consumer price index fell 0.1% in November from October. Compared with a year earlier, prices were 3.7% higher, which matched forecasts.",
+  "Lower energy costs, including cheaper gasoline, pulled the monthly number down. But core inflation, which leaves out food and energy, still rose 0.2% in the month and was 2.9% higher than a year ago.",
+  "Inflation of 3.7% is still well above the Federal Reserve's 2% goal, which is one reason the Fed has been raising interest rates. For importers selling in the US, high inflation can make customers more careful about prices, so clear value is important in sales talks."
+ ],
+ "paras_ko": [
+  "미국 물가가 지난달 조금 내려갔습니다. 12월 10일 미국 노동통계국은 11월 소비자물가지수가 10월보다 0.1% 떨어졌다고 발표했습니다. 1년 전과 비교하면 3.7% 높았고, 예상과 같았습니다.",
+  "휘발유 등 에너지 비용 하락이 월간 수치를 끌어내렸습니다. 하지만 식품과 에너지를 뺀 근원물가는 한 달 동안 0.2% 올랐고, 1년 전보다 2.9% 높았습니다.",
+  "3.7%는 여전히 연준 목표인 2%를 크게 넘는 수준이며, 연준이 금리를 올려 온 이유 중 하나입니다. 미국에 물건을 파는 수입업체 입장에서는 물가가 높으면 고객이 가격에 더 신중해지므로, 영업 대화에서 분명한 가치를 보여 주는 것이 중요합니다."
+ ],
+ "sources": [
+  {
+   "name": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "published": "2026-12-10"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "published": "2026-12-10"
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did prices change from October to November?",
+   "q_ko": "10월에서 11월 사이 물가는 얼마나 변했나요?",
+   "opts": [
+    "Fell 0.1%",
+    "Rose 3.7%",
+    "Rose 2.9%"
+   ],
+   "opts_ko": [
+    "0.1% 하락",
+    "3.7% 상승",
+    "2.9% 상승"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 0.1% 떨어졌습니다."
+  },
+  {
+   "q": "What pulled the monthly number down?",
+   "q_ko": "월간 수치를 끌어내린 것은 무엇인가요?",
+   "opts": [
+    "Higher rents",
+    "Lower energy costs",
+    "More expensive food"
+   ],
+   "opts_ko": [
+    "임대료 상승",
+    "에너지 비용 하락",
+    "식품 가격 상승"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 에너지 비용 하락입니다."
+  },
+  {
+   "q": "What is the Fed's inflation goal?",
+   "q_ko": "연준의 물가 목표는 얼마인가요?",
+   "opts": [
+    "3.7%",
+    "2.9%",
+    "2%"
+   ],
+   "opts_ko": [
+    "3.7%",
+    "2.9%",
+    "2%"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2%입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "dipped",
+   "ko": "조금 떨어졌다",
+   "pos": "동",
+   "base": "dip",
+   "easy": "went down a little",
+   "ex": "Sales dipped in January.",
+   "ex_ko": "1월에 매출이 조금 줄었어요.",
+   "cat": "m",
+   "ipa": "/dɪpt/",
+   "aud": "news/audio/2026-12-13-w0.mp3",
+   "wa": "news/audio/2026-12-13-k0.mp3"
+  },
+  {
+   "en": "matched",
+   "ko": "일치했다",
+   "pos": "동",
+   "base": "match",
+   "easy": "was the same as",
+   "ex": "The final price matched our quote.",
+   "ex_ko": "최종 가격이 견적과 같았어요.",
+   "cat": "m",
+   "ipa": "/mætʃt/",
+   "aud": "news/audio/2026-12-13-w1.mp3",
+   "wa": "news/audio/2026-12-13-k1.mp3"
+  },
+  {
+   "en": "gasoline",
+   "ko": "휘발유",
+   "pos": "명",
+   "easy": "fuel for cars",
+   "ex": "Gasoline is cheaper this week.",
+   "ex_ko": "이번 주 휘발유가 더 싸요.",
+   "cat": "t",
+   "ipa": "/ˈɡæsəˌliːn/",
+   "aud": "news/audio/2026-12-13-w2.mp3",
+   "wa": "news/audio/2026-12-13-k2.mp3"
+  },
+  {
+   "en": "goal",
+   "ko": "목표",
+   "pos": "명",
+   "easy": "something you want to reach",
+   "ex": "Our goal is to ship within two days.",
+   "ex_ko": "목표는 이틀 안에 출고하는 거예요.",
+   "cat": "m",
+   "ipa": "/ɡoʊl/",
+   "aud": "news/audio/2026-12-13-w3.mp3",
+   "wa": "news/audio/2026-12-13-k3.mp3"
+  },
+  {
+   "en": "careful",
+   "ko": "신중한",
+   "pos": "형",
+   "easy": "thinking before acting",
+   "ex": "Customers are careful with money now.",
+   "ex_ko": "요즘 고객들은 돈 쓰는 데 신중해요.",
+   "cat": "p",
+   "ipa": "/ˈkɛrfəl/",
+   "aud": "news/audio/2026-12-13-w4.mp3",
+   "wa": "news/audio/2026-12-13-k4.mp3"
+  }
+ ]
+}

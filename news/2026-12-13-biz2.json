@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-13",
+ "kind": "biz",
+ "title": "The UK Economy Shows No Growth in October",
+ "title_ko": "영국 경제, 10월 성장률 0%",
+ "paras": [
+  "The UK economy stood still in October. Figures from the Office for National Statistics (ONS), released on December 11, showed that gross domestic product, or GDP, did not grow at all during the month. Economists had expected a small rise of 0.1%.",
+  "The services sector, which is the biggest part of the UK economy, shrank by 0.1%. However, production rose 0.3% and construction grew 0.7%. A fall in car sales also weighed on the result.",
+  "The picture is not all bad. Over the three months to October, the economy still grew by 0.6% compared with the three months before. Many companies are watching to see if demand picks up during the holiday season. For exporters to the UK, slow growth may mean buyers ask for better prices."
+ ],
+ "paras_ko": [
+  "영국 경제가 10월에 제자리걸음을 했습니다. 12월 11일 영국 통계청(ONS)이 발표한 자료에 따르면 국내총생산(GDP)이 한 달 동안 전혀 늘지 않았습니다. 경제학자들은 0.1% 소폭 성장을 예상했습니다.",
+  "영국 경제에서 가장 큰 부분인 서비스업은 0.1% 줄었습니다. 반면 생산은 0.3%, 건설은 0.7% 늘었습니다. 자동차 판매 감소도 결과에 부담이 됐습니다.",
+  "상황이 모두 나쁜 것은 아닙니다. 10월까지 3개월 동안 경제는 그 이전 3개월보다 여전히 0.6% 성장했습니다. 많은 기업이 연말 시즌에 수요가 살아날지 지켜보고 있습니다. 영국에 수출하는 업체라면 성장 둔화로 바이어가 더 좋은 가격을 요구할 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "ONS",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+   "published": "2026-12-11"
+  },
+  {
+   "name": "Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/uk-economy-flatlines-october-no-071140587.html"
+  },
+  {
+   "name": "IFA Magazine",
+   "url": "https://ifamagazine.com/uk-gdp-experts-react-as-growth-stalls-in-october/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did the UK economy grow in October?",
+   "q_ko": "영국 경제는 10월에 얼마나 성장했나요?",
+   "opts": [
+    "0.1%",
+    "0.6%",
+    "0%"
+   ],
+   "opts_ko": [
+    "0.1%",
+    "0.6%",
+    "0%"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 전혀 성장하지 않았습니다."
+  },
+  {
+   "q": "Which part of the economy shrank?",
+   "q_ko": "경제의 어느 부분이 줄었나요?",
+   "opts": [
+    "Services",
+    "Construction",
+    "Production"
+   ],
+   "opts_ko": [
+    "서비스업",
+    "건설",
+    "생산"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 서비스업이 0.1% 줄었습니다."
+  },
+  {
+   "q": "How much did the economy grow over the three months to October?",
+   "q_ko": "10월까지 3개월 동안 경제는 얼마나 성장했나요?",
+   "opts": [
+    "0.1%",
+    "0.6%",
+    "0.7%"
+   ],
+   "opts_ko": [
+    "0.1%",
+    "0.6%",
+    "0.7%"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 0.6% 성장했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "figures",
+   "ko": "수치, 통계",
+   "pos": "명",
+   "base": "figure",
+   "easy": "numbers that show facts",
+   "ex": "The sales figures will come out on Monday.",
+   "ex_ko": "매출 수치는 월요일에 나와요.",
+   "cat": "m",
+   "ipa": "/ˈfɪɡjərz/",
+   "aud": "news/audio/2026-12-13-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-13-biz2-k0.mp3"
+  },
+  {
+   "en": "sector",
+   "ko": "부문, 업종",
+   "pos": "명",
+   "easy": "one part of the economy",
+   "ex": "The services sector is growing fast.",
+   "ex_ko": "서비스 부문이 빠르게 성장하고 있어요.",
+   "cat": "m",
+   "ipa": "/ˈsɛktər/",
+   "aud": "news/audio/2026-12-13-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-13-biz2-k1.mp3"
+  },
+  {
+   "en": "shrank",
+   "ko": "줄어들었다",
+   "pos": "동",
+   "base": "shrink",
+   "easy": "became smaller",
+   "ex": "Our market share shrank last year.",
+   "ex_ko": "작년에 시장 점유율이 줄었어요.",
+   "cat": "m",
+   "ipa": "/ʃræŋk/",
+   "aud": "news/audio/2026-12-13-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-13-biz2-k2.mp3"
+  },
+  {
+   "en": "construction",
+   "ko": "건설",
+   "pos": "명",
+   "easy": "building houses, roads and other structures",
+   "ex": "Construction costs are rising.",
+   "ex_ko": "건설 비용이 오르고 있어요.",
+   "cat": "m",
+   "ipa": "/kənsˈtrʌkʃən/",
+   "aud": "news/audio/2026-12-13-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-13-biz2-k3.mp3"
+  },
+  {
+   "en": "picks up",
+   "ko": "회복되다, 살아나다",
+   "pos": "구",
+   "base": "pick up",
+   "easy": "gets better or increases",
+   "ex": "We hope business picks up next month.",
+   "ex_ko": "다음 달엔 장사가 살아나길 바라요.",
+   "cat": "m",
+   "ipa": "/ˈpɪksˈ ʌp/",
+   "aud": "news/audio/2026-12-13-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-13-biz2-k4.mp3"
+  }
+ ]
+}

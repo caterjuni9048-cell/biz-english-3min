@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-13",
+ "kind": "ent",
+ "title": "Liverpool Held to a 0-0 Draw by Leeds at Anfield",
+ "title_ko": "리버풀, 안필드에서 리즈와 0-0 무승부",
+ "paras": [
+  "Liverpool could not find a goal at home. On Saturday, December 12, they drew 0-0 with Leeds United at Anfield in the Premier League.",
+  "Liverpool had more of the ball and more good chances, but Leeds goalkeeper James Trafford made several important saves. In one big moment, a Leeds defender also cleared a shot off the goal line. Some fans booed at the final whistle because they had hoped for a win.",
+  "For Leeds, a point at Anfield is a good result. For Liverpool, it was a frustrating afternoon. Goalless draws are not always exciting, but they can still be tense to watch until the very end. Here is an easy question for Monday small talk: \"Did you watch the Liverpool game?\""
+ ],
+ "paras_ko": [
+  "리버풀이 홈에서 골을 넣지 못했습니다. 12월 12일 토요일, 리버풀은 프리미어리그 안필드 경기에서 리즈 유나이티드와 0-0으로 비겼습니다.",
+  "리버풀은 공을 더 많이 갖고 좋은 기회도 더 많이 만들었지만, 리즈 골키퍼 제임스 트래퍼드가 여러 번 중요한 선방을 했습니다. 한 장면에서는 리즈 수비수가 골라인 위에서 슛을 걷어 내기도 했습니다. 승리를 기대했던 일부 팬들은 경기 종료 때 야유를 보냈습니다.",
+  "리즈에게는 안필드 원정 승점 1점이 좋은 결과입니다. 리버풀에게는 답답한 오후였습니다. 0-0 경기가 늘 재미있지는 않지만, 끝까지 긴장감 있게 볼 수 있습니다. 월요일 가벼운 대화용 질문입니다. \"리버풀 경기 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591"
+  },
+  {
+   "name": "NBC Sports",
+   "url": "https://www.nbcsports.com/soccer/live/liverpool-vs-leeds-live-updates-score-goals-highlights-stats-2026-december-12"
+  },
+  {
+   "name": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/match-report-liverpool-0-0-leeds-united-premier-league"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the score?",
+   "q_ko": "점수는 어땠나요?",
+   "opts": [
+    "0-0",
+    "1-0",
+    "2-2"
+   ],
+   "opts_ko": [
+    "0-0",
+    "1-0",
+    "2-2"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 0-0 무승부였습니다."
+  },
+  {
+   "q": "Who made several important saves?",
+   "q_ko": "여러 번 중요한 선방을 한 사람은 누구인가요?",
+   "opts": [
+    "A Liverpool striker",
+    "The referee",
+    "Leeds goalkeeper James Trafford"
+   ],
+   "opts_ko": [
+    "리버풀 공격수",
+    "심판",
+    "리즈 골키퍼 제임스 트래퍼드"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 리즈 골키퍼 트래퍼드입니다."
+  },
+  {
+   "q": "How did some fans react at the final whistle?",
+   "q_ko": "경기 종료 때 일부 팬들은 어떻게 반응했나요?",
+   "opts": [
+    "They sang happily",
+    "They booed",
+    "They left the city"
+   ],
+   "opts_ko": [
+    "즐겁게 노래했다",
+    "야유했다",
+    "도시를 떠났다"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 일부 팬들이 야유를 보냈습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "drew",
+   "ko": "비겼다",
+   "pos": "동",
+   "base": "draw",
+   "easy": "finished with the same score",
+   "ex": "The two teams drew 1-1.",
+   "ex_ko": "두 팀이 1대 1로 비겼어요.",
+   "cat": "p",
+   "ipa": "/druː/",
+   "aud": "news/audio/2026-12-13-ent-w0.mp3",
+   "wa": "news/audio/2026-12-13-ent-k0.mp3"
+  },
+  {
+   "en": "saves",
+   "ko": "선방",
+   "pos": "명",
+   "base": "save",
+   "easy": "stopping the ball from going into the goal",
+   "ex": "The goalkeeper made five saves.",
+   "ex_ko": "골키퍼가 다섯 번 선방했어요.",
+   "cat": "p",
+   "ipa": "/seɪvz/",
+   "aud": "news/audio/2026-12-13-ent-w1.mp3",
+   "wa": "news/audio/2026-12-13-ent-k1.mp3"
+  },
+  {
+   "en": "booed",
+   "ko": "야유했다",
+   "pos": "동",
+   "base": "boo",
+   "easy": "shouted to show you are not happy",
+   "ex": "The crowd booed the bad decision.",
+   "ex_ko": "관중이 나쁜 판정에 야유했어요.",
+   "cat": "p",
+   "ipa": "/buːd/",
+   "aud": "news/audio/2026-12-13-ent-w2.mp3",
+   "wa": "news/audio/2026-12-13-ent-k2.mp3"
+  },
+  {
+   "en": "frustrating",
+   "ko": "답답한",
+   "pos": "형",
+   "easy": "making you feel upset because things do not work",
+   "ex": "The long delay was frustrating.",
+   "ex_ko": "긴 지연이 답답했어요.",
+   "cat": "p",
+   "ipa": "/frʌsˈtreɪtɪŋ/",
+   "aud": "news/audio/2026-12-13-ent-w3.mp3",
+   "wa": "news/audio/2026-12-13-ent-k3.mp3"
+  },
+  {
+   "en": "tense",
+   "ko": "긴장된",
+   "pos": "형",
+   "easy": "nervous and full of stress",
+   "ex": "The last minutes of the meeting were tense.",
+   "ex_ko": "회의 마지막 몇 분은 긴장감이 돌았어요.",
+   "cat": "p",
+   "ipa": "/tɛns/",
+   "aud": "news/audio/2026-12-13-ent-w4.mp3",
+   "wa": "news/audio/2026-12-13-ent-k4.mp3"
+  }
+ ]
+}

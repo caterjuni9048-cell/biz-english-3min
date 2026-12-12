@@ -677,5 +677,33 @@
 "kind": "ent",
 "title": "Sindarov Becomes the New World Chess Champion",
 "title_ko": "신다로프, 새 세계 체스 챔피언 등극"
+},
+{
+"id": "2026-12-13",
+"date": "2026-12-13",
+"kind": "biz",
+"title": "US Inflation Stays at 3.7% as Energy Prices Fall",
+"title_ko": "미국 물가 상승률 3.7% 유지, 에너지 가격은 하락"
+},
+{
+"id": "2026-12-13-biz2",
+"date": "2026-12-13",
+"kind": "biz",
+"title": "The UK Economy Shows No Growth in October",
+"title_ko": "영국 경제, 10월 성장률 0%"
+},
+{
+"id": "2026-12-13-hot",
+"date": "2026-12-13",
+"kind": "hot",
+"title": "DeepMind's AlphaFold Kinome Maps How Cells Send Signals",
+"title_ko": "딥마인드 '알파폴드 키놈', 세포 신호 전달 지도 공개"
+},
+{
+"id": "2026-12-13-ent",
+"date": "2026-12-13",
+"kind": "ent",
+"title": "Liverpool Held to a 0-0 Draw by Leeds at Anfield",
+"title_ko": "리버풀, 안필드에서 리즈와 0-0 무승부"
 }
 ]

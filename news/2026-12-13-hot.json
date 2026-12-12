@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-13",
+ "kind": "hot",
+ "title": "DeepMind's AlphaFold Kinome Maps How Cells Send Signals",
+ "title_ko": "딥마인드 '알파폴드 키놈', 세포 신호 전달 지도 공개",
+ "paras": [
+  "Google DeepMind has a new tool for biology. On December 10, it released AlphaFold Kinome, an AI model built on AlphaFold 3. It predicts which kinase, a kind of enzyme that passes signals inside cells, acts on which part of a protein.",
+  "Cells use these signals to grow, move and respond to their surroundings. When the signals go wrong, diseases such as cancer can develop. Knowing which kinase does what can help scientists understand illness and design new medicines.",
+  "DeepMind shared more than 150 million predictions for six species, including humans, mice and yeast, through the AlphaFold Database. The data is free for academic use. However, the company is keeping the model itself private. AI is quickly becoming an important helper in science labs. Do you think AI will help find new medicines?"
+ ],
+ "paras_ko": [
+  "구글 딥마인드가 생물학을 위한 새 도구를 내놨습니다. 12월 10일 딥마인드는 알파폴드 3을 바탕으로 만든 AI 모델 '알파폴드 키놈'을 공개했습니다. 이 모델은 세포 안에서 신호를 전달하는 효소인 키나아제가 단백질의 어느 부분에 작용하는지 예측합니다.",
+  "세포는 이런 신호로 자라고, 움직이고, 주변에 반응합니다. 신호가 잘못되면 암 같은 병이 생길 수 있습니다. 어떤 키나아제가 무슨 일을 하는지 알면 과학자들이 병을 이해하고 새 약을 설계하는 데 도움이 됩니다.",
+  "딥마인드는 인간, 쥐, 효모 등 6개 종에 대한 1억 5,000만 개가 넘는 예측을 알파폴드 데이터베이스로 공유했습니다. 자료는 학술용으로 무료입니다. 다만 모델 자체는 공개하지 않습니다. AI는 빠르게 과학 실험실의 중요한 조수가 되고 있습니다. AI가 새 약을 찾는 데 도움이 될까요?"
+ ],
+ "sources": [
+  {
+   "name": "EMBL",
+   "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
+  },
+  {
+   "name": "The Defiant",
+   "url": "https://thedefiant.io/frontier/ai/deepmind-releases-alphafold-kinome-signaling-predictions"
+  },
+  {
+   "name": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What does AlphaFold Kinome predict?",
+   "q_ko": "알파폴드 키놈은 무엇을 예측하나요?",
+   "opts": [
+    "Weather in cities",
+    "Which kinase acts on which part of a protein",
+    "Stock prices"
+   ],
+   "opts_ko": [
+    "도시의 날씨",
+    "어떤 키나아제가 단백질의 어느 부분에 작용하는지",
+    "주가"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 키나아제가 단백질 어디에 작용하는지 예측합니다."
+  },
+  {
+   "q": "How many predictions did DeepMind share?",
+   "q_ko": "딥마인드는 예측을 몇 개 공유했나요?",
+   "opts": [
+    "More than 150 million",
+    "About 6",
+    "About 3,000"
+   ],
+   "opts_ko": [
+    "1억 5,000만 개 이상",
+    "약 6개",
+    "약 3,000개"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 1억 5,000만 개가 넘습니다."
+  },
+  {
+   "q": "What is DeepMind keeping private?",
+   "q_ko": "딥마인드가 공개하지 않는 것은 무엇인가요?",
+   "opts": [
+    "The predictions",
+    "The list of species",
+    "The model itself"
+   ],
+   "opts_ko": [
+    "예측 결과",
+    "종 목록",
+    "모델 자체"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 모델 자체는 공개하지 않습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "predicts",
+   "ko": "예측하다",
+   "pos": "동",
+   "base": "predict",
+   "easy": "says what will happen or what is true",
+   "ex": "The system predicts delivery times.",
+   "ex_ko": "시스템이 배송 시간을 예측해요.",
+   "cat": "t",
+   "ipa": "/prɪˈdɪkts/",
+   "aud": "news/audio/2026-12-13-hot-w0.mp3",
+   "wa": "news/audio/2026-12-13-hot-k0.mp3"
+  },
+  {
+   "en": "signals",
+   "ko": "신호",
+   "pos": "명",
+   "base": "signal",
+   "easy": "messages that carry information",
+   "ex": "The sensor sends signals to the computer.",
+   "ex_ko": "센서가 컴퓨터로 신호를 보내요.",
+   "cat": "t",
+   "ipa": "/ˈsɪɡnəlz/",
+   "aud": "news/audio/2026-12-13-hot-w1.mp3",
+   "wa": "news/audio/2026-12-13-hot-k1.mp3"
+  },
+  {
+   "en": "respond",
+   "ko": "반응하다, 응답하다",
+   "pos": "동",
+   "easy": "answer or react",
+   "ex": "Please respond to the email by Friday.",
+   "ex_ko": "금요일까지 이메일에 답해 주세요.",
+   "cat": "p",
+   "ipa": "/rɪˈspɑːnd/",
+   "aud": "news/audio/2026-12-13-hot-w2.mp3",
+   "wa": "news/audio/2026-12-13-hot-k2.mp3"
+  },
+  {
+   "en": "design",
+   "ko": "설계하다",
+   "pos": "동",
+   "easy": "plan how to make something",
+   "ex": "We design our own packaging.",
+   "ex_ko": "포장은 우리가 직접 설계해요.",
+   "cat": "m",
+   "ipa": "/dɪˈzaɪn/",
+   "aud": "news/audio/2026-12-13-hot-w3.mp3",
+   "wa": "news/audio/2026-12-13-hot-k3.mp3"
+  },
+  {
+   "en": "academic",
+   "ko": "학술의",
+   "pos": "형",
+   "easy": "related to schools and research",
+   "ex": "This report is for academic use only.",
+   "ex_ko": "이 보고서는 학술용으로만 쓸 수 있어요.",
+   "cat": "p",
+   "ipa": "/ˌækəˈdɛmɪk/",
+   "aud": "news/audio/2026-12-13-hot-w4.mp3",
+   "wa": "news/audio/2026-12-13-hot-k4.mp3"
+  }
+ ]
+}
