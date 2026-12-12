@@ -814,26 +814,27 @@ function render(){
   else if(view==="aireview")app.innerHTML=callHTML();
   var pwo=document.getElementById("bkpw");if(pwo&&BK.pwDraft&&!pwo.value)pwo.value=BK.pwDraft;
   histSync();
-  if(backHome){var y=FSCROLL[FLOOR]||0;setTimeout(function(){window.scrollTo(0,y);var fh=document.getElementById("floorh");if(fh)try{fh.focus({preventScroll:true});}catch(x){}},0);}
+  if(backHome){var y=FSCROLL[FLOOR]||0,fl0=FLOOR;setTimeout(function(){if(view!=="home"||FLOOR!==fl0)return;window.scrollTo(0,y);var fh=document.getElementById("floorh");if(fh)try{fh.focus({preventScroll:true});}catch(x){}},0);}
 }
 /* v44 엘리베이터 홈: FLOOR는 메모리 값(저장 안 함). 앱을 새로 열면 항상 로비. */
 var FLOORS=["lobby","news","book","extra","words","settings"],FLOOR="lobby",FSCROLL={},PREVVIEW="home",HIST=0,IGNPOP=0,FFOCUS=null;
+try{if(history.state&&history.state.b3)HIST=1;}catch(x){}   /* 새로고침 뒤 남은 기록 칸과 맞춘다 */
 var FLOORINFO={news:["2F","오늘의 뉴스"],book:["3F","원서 책장"],extra:["4F","추가 연습·AI"],words:["5F","표현장"],settings:["6F","설정·기록"]};
 function goFloor(f){
   if(FLOORS.indexOf(f)<0)f="lobby";
   var prev=FLOOR;FFOCUS=f==="lobby"&&prev!=="lobby"?prev:null;FLOOR=f;view="home";FSCROLL[f]=0;
   render();window.scrollTo(0,0);
-  setTimeout(function(){var el=FFOCUS?document.querySelector('[data-act="floor"][data-f="'+FFOCUS+'"]'):(f!=="lobby"?document.getElementById("floorh"):null);if(el)try{el.focus({preventScroll:true});}catch(x){}},0);
+  setTimeout(function(){if(FLOOR!==f||view!=="home")return;var el=FFOCUS?document.querySelector('[data-act="floor"][data-f="'+FFOCUS+'"]'):(f!=="lobby"?document.getElementById("floorh"):null);if(el)try{el.focus({preventScroll:true});}catch(x){}},0);
 }
 /* 웹(PWA)의 뒤로가기: 로비가 아닌 상태(층·하위 화면·수업)에 들어가면 기록 1칸을 넣고, 뒤로가기는 앱 안에서 처리한다 */
 function histSync(){
-  if(NATIVE||C)return;
+  if(NATIVE||C||IGNPOP)return;   /* 되돌리기 처리 중에는 기록을 건드리지 않는다(끝나면 다시 맞춤) */
   var base=view==="home"&&FLOOR==="lobby";
   if(!base&&!HIST){try{history.pushState({b3:1},"");HIST=1;}catch(x){}}
   else if(base&&HIST){HIST=0;IGNPOP=1;try{history.back();}catch(x){IGNPOP=0;}}
 }
 if(!NATIVE&&!C)window.addEventListener("popstate",function(e){
-  if(IGNPOP){IGNPOP=0;return;}
+  if(IGNPOP){IGNPOP=0;histSync();return;}
   if(e.state&&e.state.b3){IGNPOP=1;history.back();return;}   /* 앞으로가기는 무시 */
   HIST=0;
   if(view!=="home"){var hb=document.querySelector('[data-act="home"],[data-act="quit"]');if(hb)hb.click();else{view="home";render();}}
