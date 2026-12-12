@@ -20,25 +20,25 @@
 /* Layout: one narrow phone column. Home = today's three rounds as a numbered sequence; a round = one card per screen with a single action at the bottom. */
 :root{
   color-scheme:light dark;
-  --bg:#EEF1F5; --surface:#FFFFFF; --ink:#141C26; --muted:#5A6878; --line:#D5DCE5;
-  --accent:#1B55C8; --on-accent:#FFFFFF; --soft:#E3EBFA;
-  --mail:#1B55C8; --phone:#0B7A6E; --meet:#8A3D8F;
-  --near:#A85F00; --good:#12754A; --good-bg:#DDF2E6; --bad:#B3321F; --bad-bg:#FBE4DF;
+  --bg:#E8EDF0; --surface:#F8FAFB; --ink:#18242D; --muted:#43545F; --line:#788A94;
+  --accent:#235C66; --on-accent:#FFFFFF; --soft:#D9E8EA;
+  --mail:#1B55C8; --phone:#096B61; --meet:#8A3D8F;
+  --near:#925300; --good:#12754A; --good-bg:#DDF2E6; --bad:#B3321F; --bad-bg:#FBE4DF;
   --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0F141A; --surface:#19212B; --ink:#E9EEF4; --muted:#96A4B4; --line:#2C3743;
-    --accent:#7BA6FF; --on-accent:#0B1322; --soft:#1E2B45;
+    --bg:#151C22; --surface:#25313A; --ink:#F4F8FA; --muted:#C0D0D9; --line:#667B88;
+    --accent:#91E6DC; --on-accent:#13292B; --soft:#1F3A3C;
     --mail:#7BA6FF; --phone:#4FC9B8; --meet:#D08BD5;
     --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0F141A; --surface:#19212B; --ink:#E9EEF4; --muted:#96A4B4; --line:#2C3743;
-  --accent:#7BA6FF; --on-accent:#0B1322; --soft:#1E2B45;
+  --bg:#151C22; --surface:#25313A; --ink:#F4F8FA; --muted:#C0D0D9; --line:#667B88;
+  --accent:#91E6DC; --on-accent:#13292B; --soft:#1F3A3C;
   --mail:#7BA6FF; --phone:#4FC9B8; --meet:#D08BD5;
   --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16;
   color-scheme:dark;
@@ -199,29 +199,61 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .gtop span{font-size:13px;color:var(--muted)}
 .gbar{display:block;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
 .gbar u{display:block;height:100%;background:var(--good);border-radius:4px}
-/* v44 엘리베이터 홈: 로비 + 층 */
-:root{--lcd-bg:#13262A;--lcd-ink:#BFEFD9}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--lcd-bg:#0B1A1C;--lcd-ink:#9ED9BF}}
-:root[data-theme="dark"]{--lcd-bg:#0B1A1C;--lcd-ink:#9ED9BF}
-.lcd{background:var(--lcd-bg);color:var(--lcd-ink);border-radius:14px;padding:12px 16px;display:flex;flex-direction:column;gap:6px;font-size:14px}
-.lcd-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.lcd-floor{font-family:var(--mono);font-size:22px;font-weight:700;letter-spacing:.02em;margin:0;line-height:1.2;color:var(--lcd-ink);outline:none}
-.lcd .mono{font-family:var(--mono);color:var(--lcd-ink)}
-.lcd-bar{display:block;height:8px;border-radius:4px;background:rgba(127,127,127,.35);overflow:hidden}
-.lcd-bar u{display:block;height:100%;background:var(--lcd-ink);border-radius:4px}
-.lcd-note{margin:0;font-size:13px;line-height:1.45;color:var(--lcd-ink)}
-.fpanel{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.fbtn{display:flex;align-items:center;gap:10px;min-height:64px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);text-align:left;min-width:0}
-.fbtn.fwide{grid-column:1/-1}
-.fnum{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:14px}
-.ftx{display:flex;flex-direction:column;min-width:0;gap:2px}
-.ftx b{font-size:15px;line-height:1.3}
-.ftx span{font-size:13px;color:var(--muted);line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
-.flobby{align-self:flex-start;min-height:48px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600}
+/* v44 엘리베이터 홈(시안 S): 로비 + 5~8층, 수업 화면 머리 */
+:root{--lcd-bg:#102622;--lcd-ink:#A4F8CE;--lcd-rule:#66877D}
+.tlabel{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent)}
+.thead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.thead h1{font-size:22px}
+.thead .tt{flex:1;min-width:0}
+.tower{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;flex:none}
+.lback{flex:none;width:48px;height:48px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;display:grid;place-items:center}
+.thead .cnt{font-family:var(--mono);font-size:14px;color:var(--muted);flex:none}
+.lcd{background:var(--lcd-bg);color:var(--lcd-ink);border:4px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:6px;font-family:var(--mono)}
+.lcd small{font-size:13px;letter-spacing:.04em;color:var(--lcd-ink)}
+.lcd-floor{font-family:var(--mono);font-size:32px;font-weight:700;line-height:1.2;margin:0;color:var(--lcd-ink);outline:none;letter-spacing:.01em}
+.lcd-bot{border-top:1px solid var(--lcd-rule);padding-top:8px;font-size:13px;margin:0;color:var(--lcd-ink)}
+.lcd-bar{display:block;height:6px;border-radius:3px;background:rgba(164,248,206,.22);overflow:hidden;margin-top:2px}
+.lcd-bar u{display:block;height:100%;background:var(--lcd-ink);border-radius:3px;transition:width .25s}
+@media (prefers-reduced-motion: reduce){.lcd-bar u{transition:none}}
+.fdir{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
+.fdir h2{font-size:14px;color:var(--ink);letter-spacing:0;margin:0 0 12px}
+.floors{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px}
+.flr{display:flex;align-items:center;gap:8px;min-width:0;min-height:56px;padding:4px 0;border:0;background:transparent;color:var(--ink);text-align:left}
+.flr .num{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--muted);background:var(--bg);font-family:var(--mono);font-size:22px;font-weight:700;box-shadow:inset 0 -3px 0 var(--line)}
+.flr .nm{font-size:13px;font-weight:700;line-height:1.35}
+.flr .nm i{font-style:normal;font-weight:600;color:var(--muted)}
+.flr.active .num{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.flr.current .num{border-color:var(--accent);border-width:3px}
+.flr.current{cursor:default}
+.prim{width:100%;min-height:52px;border:0;border-radius:8px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:16px;padding:10px}
+.tstats{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin:-4px 0 -6px;color:var(--ink)}
+.tnews{border-top:1px solid var(--line)}
+.tnews summary{display:flex;align-items:center;justify-content:space-between;font-weight:700;min-height:48px;cursor:pointer}
+.tnews .nl{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--ink);padding:8px 0;min-height:48px;font-size:15px}
+.tnews p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.tret{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font-size:16px}
 .fgroup{margin:6px 0 -8px;font-size:15px;font-weight:700;color:var(--ink)}
-.fnote{margin:0;font-size:14px;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink)}
-#app.home .chip,#app.home .ghost,#app.home .xbtn{min-height:48px}
+.fnote{margin:0;font-size:14px;padding:10px 14px;border-radius:8px;background:var(--soft);color:var(--ink)}
+#app.home .chip,#app.home .ghost,#app.home .xbtn,#app.session .ghost{min-height:48px}
 #app.home summary{padding-block:13px}
+#app.home .tnews summary{padding-block:0}
+/* 시안 S 폭: 폰 400px, 600px 이상 600px(기존 태블릿 확대 대신) */
+#app.home,#app.session{max-width:400px}
+@media (min-width:600px){#app.home,#app.session{max-width:600px}.flr .num{width:60px;height:60px}.flr .nm{font-size:16px}}
+@media (min-width:700px) and (min-height:600px){#app.home,#app.session{zoom:1}}
+/* 시안 S 수업 본문 */
+#app.session .card{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0 22px}
+#app.session .cat{font-family:var(--sans);font-weight:700;color:var(--accent)}
+#app.session .ko{color:var(--ink);font-size:16px}
+#app.session .ko.big{font-size:20px}
+#app.session .en{font-size:26px;font-weight:700}
+#app.session .listen{border-radius:8px;min-height:48px;padding:10px 16px}
+#app.session .tip{background:var(--surface);border-radius:0;border-left:3px solid var(--accent);padding:12px}
+#app.session .tip b{display:block;margin-bottom:4px}
+#app.session .tip p{margin:0}
+#app.session .cta{border-radius:8px;min-height:52px;font-weight:700}
+#app.session .opt,#app.session .tok{border-radius:8px}
+#app button:focus-visible,#app a:focus-visible,#app summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 #app.home button:focus-visible,#app.home a:focus-visible,#app.home summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .xgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .xbtn{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface)}
@@ -793,10 +825,11 @@ function render(){
   if(PREVVIEW==="home"&&view!=="home"&&FLOOR!=="lobby")FSCROLL[FLOOR]=window.scrollY||0;
   var backHome=view==="home"&&PREVVIEW!=="home";PREVVIEW=view;
   var pwi=document.getElementById("bkpw");if(pwi)BK.pwDraft=pwi.value;if(bkPw())BK.pwDraft="";
-  app.classList.toggle("wide",view==="home"&&FLOOR==="lobby");
+  app.classList.toggle("wide",false);
+  app.classList.toggle("session",view==="session");
   app.classList.toggle("home",view==="home");
   if(view==="home")app.innerHTML=homeHTML();
-  else if(view==="session")app.innerHTML=sessionHTML();
+  else if(view==="session")app.innerHTML=sessionHTML()+'<button class="tret" data-act="quit">1층 로비로 돌아가기</button>';
   else if(view==="result")app.innerHTML=resultHTML();
   else if(view==="list")app.innerHTML=listHTML();
   else if(view==="wrong")app.innerHTML=wrongHTML();
@@ -817,9 +850,8 @@ function render(){
   if(backHome){var y=FSCROLL[FLOOR]||0,fl0=FLOOR;setTimeout(function(){if(view!=="home"||FLOOR!==fl0)return;window.scrollTo(0,y);var fh=document.getElementById("floorh");if(fh)try{fh.focus({preventScroll:true});}catch(x){}},0);}
 }
 /* v44 엘리베이터 홈: FLOOR는 메모리 값(저장 안 함). 앱을 새로 열면 항상 로비. */
-var FLOORS=["lobby","news","book","extra","words","settings"],FLOOR="lobby",FSCROLL={},PREVVIEW="home",HIST=0,IGNPOP=0,FFOCUS=null;
+var FLOORS=["lobby","news","book","extra","settings"],FLOOR="lobby",FSCROLL={},PREVVIEW="home",HIST=0,IGNPOP=0,FFOCUS=null;
 try{if(history.state&&history.state.b3)HIST=1;}catch(x){}   /* 새로고침 뒤 남은 기록 칸과 맞춘다 */
-var FLOORINFO={news:["2F","오늘의 뉴스"],book:["3F","원서 책장"],extra:["4F","추가 연습·AI"],words:["5F","표현장"],settings:["6F","설정·기록"]};
 function goFloor(f){
   if(FLOORS.indexOf(f)<0)f="lobby";
   var prev=FLOOR;FFOCUS=f==="lobby"&&prev!=="lobby"?prev:null;FLOOR=f;view="home";FSCROLL[f]=0;
@@ -841,30 +873,52 @@ if(!NATIVE&&!C)window.addEventListener("popstate",function(e){
   else if(FLOOR!=="lobby")goFloor("lobby");
   histSync();
 });
-function floorBtn(f,sub,wide){var fi=FLOORINFO[f];
-  return '<button class="fbtn'+(wide?" fwide":"")+'" data-act="floor" data-f="'+f+'" aria-label="'+fi[0].replace("F","층 ")+fi[1]+(sub?", "+esc(sub):"")+'"><span class="fnum" aria-hidden="true">'+fi[0]+'</span><span class="ftx" aria-hidden="true"><b>'+fi[1]+"</b><span>"+esc(sub)+"</span></span></button>";}
-function lcdHTML(){
-  var d=day(),gl=S.goal||5,wd=weekDone(),si=streakInfo(),dn=[0,1,2].filter(function(i){return d.done[i];}).length;
-  return '<div class="lcd"><div class="lcd-row"><span class="lcd-floor">1F 로비</span><span class="mono">오늘 '+dn+' / 3판</span></div>'+
-    '<div class="lcd-row"><b>이번 주 목표 '+Math.min(wd,gl)+" / "+gl+'일</b><span>'+(wd>=gl?"목표 달성":"남은 "+(gl-wd)+"일")+'</span></div>'+
-    '<i class="lcd-bar"><u style="width:'+Math.min(100,wd/gl*100)+'%"></u></i>'+
-    '<p class="lcd-note">연속 보호권: '+(si.usedThisWeek?"이번 주에 사용함":"이번 주 1개 남음")+' · 하루를 빠져도 주 1회는 연속 일수가 이어집니다.</p></div>';
-}
-function lobbySubs(){
-  var nw="오늘 기사 보기";
-  if(NW.idx&&NW.idx.length){var ld=NW.idx[NW.idx.length-1].date,x=NW.idx.filter(function(y){return y.date===ld;})[0];if(x)nw=x.title_ko||x.title;}
-  else if(NW.idx&&!NW.idx.length)nw=NW.err?"불러오지 못함 · 다시 보기":"아직 올라온 뉴스 없음";
-  var bk=bkPw()?"책 "+BOOKS.length+"권 · 이어 읽기":"처음 한 번 원서 암호 입력";
-  return {news:nw,book:bk,extra:"따라 말하기·대화 듣기·받아쓰기·AI 등 7종",words:"배운 표현 "+learnedCount()+" / "+ITEMS.length+" · 내 문장 추가",settings:"목표·하루 개수·듣기 속도·알림·백업·버전"};
+var FLOORINFO={news:[5,"NEWS","오늘의 뉴스","오늘 올라온 비즈니스 기사"],book:[6,"BOOKS","원서 책장","원서 읽기 · 내 책장"],extra:[7,"PRACTICE","추가 연습·AI","따라 말하기 · 대화 · 받아쓰기 · AI"],settings:[8,"RECORDS","학습 기록·설정","기록 · 목표 · 알림 · 백업"]};
+var NEWSOPEN=true;
+document.addEventListener("toggle",function(e){if(e.target&&e.target.id==="tnews")NEWSOPEN=e.target.open;},true);
+function z2(n){return (n<10?"0":"")+n;}
+var TOWER='<svg class="tower" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V3h16v19M2 22h20M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 22v-4h4v4"/></svg>';
+function lcdBox(top,floor,bot,id){return '<div class="lcd"><small>'+top+'</small><'+(id?'h1 id="'+id+'" tabindex="-1"':'p')+' class="lcd-floor">'+floor+'</'+(id?'h1':'p')+'><p class="lcd-bot">'+bot+"</p></div>";}
+function flrBtn(n,label,attrs,cls){return '<button class="flr'+(cls?" "+cls:"")+'" '+attrs+'><span class="num" aria-hidden="true">'+n+'</span><span class="nm">'+label+"</span></button>";}
+function towerHTML(){
+  var d=day(),nx=nextRound(),t=new Date(),st=streak(),si=streakInfo(),gl=S.goal||5,wd=weekDone(),h="";
+  var dn=[0,1,2].filter(function(i){return d.done[i];}).length;
+  nwInit();bkLoadMeta();
+  h+='<div class="thead"><div class="tt"><p class="tlabel">ENGLISH TOWER · '+(t.getMonth()+1)+"월 "+t.getDate()+'일</p><h1>3분 비즈니스 영어</h1></div>'+TOWER+"</div>";
+  h+=lcdBox("CURRENT FLOOR","01 F · LOBBY","오늘 "+dn+" / 3판 · 주간 "+Math.min(wd,gl)+" / "+gl+"일");
+  var fb={};
+  ["news","book","extra","settings"].forEach(function(f){var fi=FLOORINFO[f];fb[f]=flrBtn(fi[0],fi[2],'data-act="floor" data-f="'+f+'" aria-label="'+fi[0]+"층 "+fi[2]+'"');});
+  ROUNDS.forEach(function(r,i){
+    var lab=(i+1)+"판 · "+r.name+(d.done[i]?" <i>✓ 완료</i>":"");
+    fb["r"+i]=flrBtn(i+2,lab,'data-act="start" data-n="'+i+'" aria-label="'+(i+2)+"층 "+(i+1)+"판 "+esc(r.name)+(d.done[i]?" 완료":i===nx?" 다음 차례":"")+'"',i===nx?"active":"");
+  });
+  var lobby=flrBtn(1,"로비 · 홈",'aria-current="page" aria-label="1층 로비 홈, 지금 있는 층"',"current");
+  h+='<nav class="fdir" aria-label="엘리베이터 층 선택"><h2>FLOOR DIRECTORY · 층별 안내</h2><div class="floors">'+fb.settings+fb.extra+fb.book+fb.news+fb.r2+fb.r1+fb.r0+lobby+"</div></nav>";
+  if(nx>=0)h+='<button class="prim" data-act="start" data-n="'+nx+'">↑ '+(nx+2)+"층으로 이동 · "+(nx+1)+"판 시작</button>";
+  else h+='<button class="prim" data-act="floor" data-f="extra">↑ 7층으로 이동 · 추가 연습</button>';
+  h+='<div class="tstats"><span>'+(nx>=0?"오늘의 세 판 · 약 8분":"오늘 세 판 완료 · 내일 새 표현 "+perDay()+"개")+"</span><span>보호권 "+(si.usedThisWeek?0:1)+"개"+(st?" · "+st+"일 연속":"")+"</span></div>";
+  var nw="";
+  if(NW.idx&&NW.idx.length){var ld=NW.idx[NW.idx.length-1].date;
+    NW.idx.filter(function(y){return y.date===ld;}).slice(0,2).forEach(function(x){nw+='<button class="nl" data-act="nwopen" data-d="'+x.id+'" lang="en">'+esc(x.title)+"</button>";});}
+  else nw='<p>'+(NW.loading||!NW.idx?"기사를 불러오는 중입니다.":NW.err?"뉴스를 불러오지 못했습니다. 5층에서 다시 시도하세요.":"아직 올라온 뉴스가 없습니다.")+"</p>";
+  h+='<details class="tnews" id="tnews"'+(NEWSOPEN?" open":"")+'><summary>5F · 오늘의 뉴스</summary>'+nw+"</details>";
+  if(NATIVE&&(UPD.busy||UPD.msg))h+='<p class="fnote" role="status" id="updmsg">'+esc(UPD.msg||"앱 업데이트 진행 중…")+"</p>";
+  return h;
 }
 function floorHTML(){
   var fi=FLOORINFO[FLOOR],d=day(),h="";
-  h+='<button class="flobby" data-act="floor" data-f="lobby">← 1F 로비</button>';
-  h+='<div class="lcd"><h1 class="lcd-floor" id="floorh" tabindex="-1">'+fi[0]+" "+fi[1]+"</h1></div>";
+  h+='<div class="thead"><button class="lback" data-act="floor" data-f="lobby" aria-label="1층 로비로">←</button><div class="tt"><p class="tlabel">'+z2(fi[0])+" F · "+fi[1]+'</p><p style="margin:0;font-size:20px;font-weight:700">'+fi[2]+"</p></div></div>";
+  h+=lcdBox("CURRENT FLOOR",z2(fi[0])+" F · "+fi[1],fi[3],"floorh");
   if(FLOOR==="news")h+=newsCardHTML();
   else if(FLOOR==="book")h+=bookCardHTML();
   else if(FLOOR==="extra")h+=extraHTML();
-  else if(FLOOR==="words"){
+  else if(FLOOR==="settings"){
+    var si=streakInfo(),gl=S.goal||5,wd=weekDone();
+    h+='<p class="fgroup" role="heading" aria-level="2">학습 기록</p>';
+    h+='<div class="goal"><div class="gtop"><b>이번 주 목표 '+Math.min(wd,gl)+" / "+gl+'일</b><span>'+(wd>=gl?"목표 달성":"남은 "+(gl-wd)+"일")+'</span></div><i class="gbar"><u style="width:'+Math.min(100,wd/gl*100)+'%"></u></i><p class="note">연속 보호권: '+(si.usedThisWeek?"이번 주에 사용함":"이번 주 1개 남음")+' · 하루를 빠져도 주 1회는 연속 일수가 이어집니다.</p></div>';
+    h+=weekHTML();
+    var wn=(d.wrong||[]).length;
+    if(wn)h+='<button class="ghost" data-act="wrong">오늘 틀린 문장 '+wn+'개 다시 보기</button>';
     var left=ITEMS.filter(function(x){return !S.items[x.id];}).length;
     h+='<div class="block"><h2>새로 배울 표현 '+left+'개 남음</h2>'+(left<perDay()*5?'<p class="note">'+(left?"곧 새 표현이 바닥납니다. ":"새 표현을 모두 배웠습니다. 복습은 계속됩니다. ")+"실제로 쓰는 문장을 직접 추가할 수 있습니다.</p>":"")+'<button class="ghost small" data-act="add">내 문장 추가</button></div>';
     h+='<div class="block"><h2>배운 표현 '+learnedCount()+" / "+ITEMS.length+'</h2><div class="bars">';
@@ -872,8 +926,6 @@ function floorHTML(){
       h+='<div class="bar"><span>'+CAT[c]+'</span><i><u style="width:'+(n/CATN[c]*100)+"%;background:var("+CATVAR[c]+')"></u></i><span>'+n+" / "+CATN[c]+"</span></div>";});
     h+="</div></div>";
     h+='<button class="ghost" data-act="list">표현 목록 보기</button>';
-  }
-  else if(FLOOR==="settings"){
     h+='<p class="fgroup" role="heading" aria-level="2">학습 설정</p>';
     h+='<div class="block"><h2>주간 목표</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="goal" data-v="'+n+'" aria-pressed="'+((S.goal||5)===n)+'">주 '+n+"일</button>";}).join("")+'</div><p class="note">세 판이나 추가 연습을 하나라도 하면 그날은 공부한 날로 칩니다.</p></div>';
     h+='<div class="block"><h2>하루 새 표현 개수</h2><div class="chips">'+[3,5,7].map(function(n){return '<button class="chip" data-act="perday" data-v="'+n+'" aria-pressed="'+(perDay()===n)+'">'+n+"개</button>";}).join("")+'</div><p class="note">'+(d["new"].length?"오늘은 이미 정해져 있어 내일부터 적용됩니다.":"바로 적용됩니다.")+"</p></div>";
@@ -899,52 +951,32 @@ function floorHTML(){
     }
     var nf=nfCardHTML();
     if(nf)h+='<p class="fgroup" role="heading" aria-level="2">알림</p>'+nf;
-    h+='<p class="fgroup" role="heading" aria-level="2">학습 기록·데이터 관리</p>';
+    h+='<p class="fgroup" role="heading" aria-level="2">데이터 관리</p>';
     h+='<p class="note">'+(syncState==="synced"?"학습 기록이 내 계정에 저장됩니다. 다른 기기에서 열어도 이어집니다.":"학습 기록은 이 폰의 브라우저에 저장됩니다. 브라우저 기록을 지우면 사라지니 가끔 백업해 두세요.")+"</p>";
     h+=backupHTML();
     h+='<p class="fgroup" role="heading" aria-level="2">앱 관리</p>';
+    h+=installHTML();
     if(C)h+='<div class="notice"><b>말하기 연습은 폰 주소에서</b><p>폰 브라우저에서 아래 주소를 열면 3판에서 바로 말할 수 있습니다. 이 링크와 학습 기록은 따로 저장됩니다.</p><a href="'+PAGES+'" target="_blank" rel="noopener">'+PAGES+'</a></div>';
     h+='<p class="note ver">3분 영어 '+APP_VER+' · '+APP_DATE+(NATIVE?' · 설치형 앱':'')+'</p>';
     if(NATIVE)h+='<p class="note ver"><button class="ghost small" data-act="appupd"'+(UPD.busy?" disabled":"")+'>앱 업데이트 (새 버전 자동 설치)</button></p>'+(UPD.msg?'<p class="note ver" id="updmsg">'+esc(UPD.msg)+"</p>":"");
   }
+  h+='<button class="tret" data-act="floor" data-f="lobby">1층 로비로 돌아가기</button>';
   return h;
 }
-function homeHTML(){
-  if(FLOOR!=="lobby")return floorHTML();
-  var d=day(),nx=nextRound(),t=new Date(),st=streak(),h="";
-  nwInit();bkLoadMeta();
-  h+='<div class="top"><div><p class="mono">'+(t.getMonth()+1)+"월 "+t.getDate()+"일 "+"일월화수목금토".charAt(t.getDay())+'요일 · '+APP_VER+'</p><h1>3분 비즈니스 영어</h1></div>'+
-     '<p class="streak">'+(st?st+"일 연속":"오늘 시작")+"</p></div>";
-  h+=lcdHTML();
-  h+='<div class="hgrid"><div class="hcol">';
-  h+='<div class="block"><h2>오늘의 세 판</h2><div class="rounds">';
-  ROUNDS.forEach(function(r,i){
-    var cls=d.done[i]?"done":(i===nx?"next":"");
-    var s=d.done[i]?"완료":(i===nx?"지금":"대기");
-    h+='<button class="round '+cls+'" data-act="start" data-n="'+i+'"><span class="n">'+(d.done[i]?"✓":(i+1))+'</span><span class="t"><b>'+r.name+"</b><span>"+r.sub+'</span></span><span class="s">'+s+"</span></button>";
-  });
-  h+="</div>";
-  if(nx>=0)h+='<button class="cta" data-act="start" data-n="'+nx+'">'+(nx+1)+"판 시작</button>";
-  else h+='<p class="note">오늘 세 판을 모두 끝냈습니다. 내일 새 표현 '+perDay()+'개가 열립니다.</p>';
-  h+="</div>";
-  var wn=(d.wrong||[]).length;
-  if(wn)h+='<button class="ghost" data-act="wrong">오늘 틀린 문장 '+wn+'개 다시 보기</button>';
-  h+=weekHTML();
-  h+='</div><div class="hcol">';
-  if(NATIVE&&(UPD.busy||UPD.msg))h+='<p class="fnote" role="status" id="updmsg">'+esc(UPD.msg||"앱 업데이트 진행 중…")+"</p>";
-  h+=installHTML();
-  var sb=lobbySubs();
-  h+='<div class="fpanel" role="group" aria-label="층 안내">'+floorBtn("news",sb.news)+floorBtn("book",sb.book)+floorBtn("extra",sb.extra)+floorBtn("words",sb.words)+floorBtn("settings",sb.settings,true)+"</div>";
-  h+='</div></div>';
-  return h;
+function homeHTML(){return FLOOR!=="lobby"?floorHTML():towerHTML();}
+var STEPNAME={learn:"새 표현",order:"단어 순서",hear:"듣고 뜻 고르기",choice:"문장 고르기",recall:"말하기"};
+function lessonHead(it,s){
+  var fl=ses.n+2,i=ses.i+1,N=ses.steps.length;
+  return '<div class="thead"><button class="lback" data-act="quit" aria-label="그만하고 1층 로비로">←</button><div class="tt"><p class="tlabel">'+z2(fl)+" F · "+(CATEN[it.cat]||"LESSON")+'</p><p style="margin:0;font-size:20px;font-weight:700">'+esc(ROUNDS[ses.n].name)+'</p></div><span class="cnt">'+i+" / "+N+"</span></div>"+
+    '<div class="lcd"><small>LEARNING FLOOR</small><p class="lcd-floor">'+z2(fl)+" F · "+z2(i)+"/"+z2(N)+'</p><p class="lcd-bot">'+(ses.n+1)+"판 진행 중 · "+(STEPNAME[s.k]||"")+'</p><i class="lcd-bar" aria-hidden="true"><u style="width:'+(ses.i/N*100)+'%"></u></i></div>';
 }
 function sessionHTML(){
   var s=ses.steps[ses.i],it=BYID[s.id],st=ses.st,h="";
-  h+='<div class="sbar"><button class="x" data-act="quit" aria-label="그만하기">×</button><div class="prog"><u style="width:'+(ses.i/ses.steps.length*100)+'%"></u></div><span class="mono">'+(ses.i+1)+"/"+ses.steps.length+"</span></div>";
-  var cat='<span class="cat '+it.cat+'">'+CATEN[it.cat]+" · "+CAT[it.cat]+"</span>";
+  h+=lessonHead(it,s);
+  var cat='<span class="cat '+it.cat+'">업무 '+CAT[it.cat]+" · "+CATEN[it.cat]+"</span>";
   if(s.k==="learn"){
-    h+='<div class="card">'+cat+'<p class="ko">'+esc(it.ko)+'</p><p class="en" lang="en">'+esc(it.en)+"</p>"+ipaLine(it.en,it.id)+listenBtn(it.id,"듣기")+easyLine(it)+'<p class="tip">'+esc(it.tip)+"</p></div>";
-    h+='<p class="note">소리 내어 두 번 따라 읽고 넘어가세요.</p>'+cmpHTML(it.id)+'<button class="cta" data-act="next">다음</button>';
+    h+='<div class="card">'+cat+'<p class="ko">'+esc(it.ko)+'</p><p class="en" lang="en">'+esc(it.en)+"</p>"+ipaLine(it.en,it.id)+listenBtn(it.id,"듣기")+easyLine(it)+'<div class="tip"><b>학습 포인트</b><p>'+esc(it.tip)+"</p></div></div>";
+    h+='<p class="note">소리 내어 두 번 따라 읽고 넘어가세요.</p>'+cmpHTML(it.id)+'<button class="cta" data-act="next">다음 표현 ↑</button>';
   }else if(s.k==="order"){
     h+='<div class="card">'+cat+'<p class="ko big">'+esc(it.ko)+'</p><div class="slot" aria-label="내가 만든 문장">';
     st.picked.forEach(function(bi,pi){h+='<button class="tok" lang="en" data-act="unpick" data-p="'+pi+'"'+(st.res!==null?" disabled":"")+">"+esc(st.bank[bi].w)+"</button>";});
