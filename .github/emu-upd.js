@@ -39,5 +39,17 @@ const dismissAnr = () => { for (let k = 0; k < 3; k++) { const f = sh('adb shell
   await wait(3000); dismissAnr();
   console.log('focus3', sh('adb shell dumpsys window | grep -i mCurrentFocus'));
   shot('u3_second_press');
+  // 정리 시험 ①: 아직 설치 안 된 새 버전 파일(update.apk)은 앱을 다시 켜도 남아 있어야 한다
+  const A = 'com.bizeng3min.app', ls = () => sh(`adb shell run-as ${A} ls -l cache/`);
+  sh(`adb shell am force-stop ${A}`); sh(`adb shell am start -n ${A}/.MainActivity`); await wait(10000);
+  console.log('cleanup1 (new apk should stay)', ls());
+  // 정리 시험 ②: 지금 앱과 같은(=이미 설치된) 버전 파일과 받다 만 파일(update.part)은 앱을 켜면 지워져야 한다
+  sh(`adb shell am force-stop ${A}`);
+  sh('adb push app/android/app/build/outputs/apk/debug/app-debug.apk /data/local/tmp/old.apk');
+  sh(`adb shell "cat /data/local/tmp/old.apk | run-as ${A} sh -c 'cat > cache/update.apk'"`);
+  sh(`adb shell "echo x | run-as ${A} sh -c 'cat > cache/update.part'"`);
+  console.log('cleanup2 before', ls());
+  sh(`adb shell am start -n ${A}/.MainActivity`); await wait(10000);
+  console.log('cleanup2 after (both should be gone)', ls());
   ws.close();
 })().catch(e => console.log('ERR', e.message)).finally(() => process.exit(0));
