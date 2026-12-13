@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-14",
+ "kind": "ent",
+ "title": "Manchester City and Chelsea Draw 3-3 in a Wild Game",
+ "title_ko": "맨시티–첼시, 난타전 끝에 3-3 무승부",
+ "paras": [
+  "Fans at the Etihad Stadium saw six goals on Saturday, December 12. Manchester City and Chelsea drew 3-3 in an exciting Premier League match.",
+  "Chelsea went ahead in the first half when Levi Colwill scored. City then turned the game around with goals from Erling Haaland and Iliman Ndiaye. But Chelsea answered with a header from Morgan Rogers and another goal from Cole Palmer. Late in the game, City got their third goal after a long VAR review, when the ball went in off Colwill.",
+  "After the draw, City stayed second in the table, three points behind the leaders, Arsenal. Chelsea are now unbeaten in three games. Matches like this are great for small talk: \"What did you think of the VAR decision?\""
+ ],
+ "paras_ko": [
+  "12월 12일 토요일 에티하드 스타디움의 팬들은 여섯 골을 봤습니다. 맨체스터 시티와 첼시가 흥미진진한 프리미어리그 경기에서 3-3으로 비겼습니다.",
+  "전반전에 리바이 콜윌의 골로 첼시가 앞서갔습니다. 이후 시티가 엘링 홀란과 일리만 은디아예의 골로 경기를 뒤집었습니다. 하지만 첼시는 모건 로저스의 헤더와 콜 파머의 골로 응수했습니다. 경기 막판 긴 VAR 판독 끝에 공이 콜윌을 맞고 들어가며 시티가 세 번째 골을 얻었습니다.",
+  "무승부 뒤 시티는 선두 아스널에 승점 3점 뒤진 2위를 지켰습니다. 첼시는 3경기 연속 무패입니다. 이런 경기는 가벼운 대화 주제로 딱 좋습니다. \"그 VAR 판정 어떻게 생각하세요?\""
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league"
+  },
+  {
+   "name": "NBC Sports",
+   "url": "https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12"
+  },
+  {
+   "name": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/man-city/result/six-goals-and-more-var-drama-man-city-chelsea-share-spoils-in-topsy-turvy-contest_611088.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Man City 3, Chelsea 3",
+    "Man City 2, Chelsea 1",
+    "Chelsea 3, Man City 1"
+   ],
+   "opts_ko": [
+    "맨시티 3, 첼시 3",
+    "맨시티 2, 첼시 1",
+    "첼시 3, 맨시티 1"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 3-3 무승부입니다."
+  },
+  {
+   "q": "Who scored Chelsea's first goal?",
+   "q_ko": "첼시의 첫 골은 누가 넣었나요?",
+   "opts": [
+    "Cole Palmer",
+    "Erling Haaland",
+    "Levi Colwill"
+   ],
+   "opts_ko": [
+    "콜 파머",
+    "엘링 홀란",
+    "리바이 콜윌"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 리바이 콜윌입니다."
+  },
+  {
+   "q": "Where are City in the table after the draw?",
+   "q_ko": "무승부 후 시티는 몇 위인가요?",
+   "opts": [
+    "First",
+    "Second",
+    "Seventh"
+   ],
+   "opts_ko": [
+    "1위",
+    "2위",
+    "7위"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 2위를 지켰습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "turned around",
+   "ko": "뒤집었다, 역전했다",
+   "pos": "구",
+   "base": "turn around",
+   "easy": "changed a bad situation into a good one",
+   "ex": "The new manager turned the team around.",
+   "ex_ko": "새 감독이 팀을 바꿔 놓았어요.",
+   "cat": "p",
+   "ipa": "/ˈtɜːrnd əˈraʊnd/",
+   "aud": "news/audio/2026-12-14-ent-w0.mp3",
+   "wa": "news/audio/2026-12-14-ent-k0.mp3"
+  },
+  {
+   "en": "header",
+   "ko": "헤더, 머리로 넣은 골",
+   "pos": "명",
+   "easy": "hitting the ball with your head",
+   "ex": "He scored with a header.",
+   "ex_ko": "그는 헤더로 골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈhɛdər/",
+   "aud": "news/audio/2026-12-14-ent-w1.mp3",
+   "wa": "news/audio/2026-12-14-ent-k1.mp3"
+  },
+  {
+   "en": "review",
+   "ko": "판독, 검토",
+   "pos": "명",
+   "easy": "a careful second look",
+   "ex": "The contract is under review.",
+   "ex_ko": "계약서는 검토 중이에요.",
+   "cat": "m",
+   "ipa": "/rɪˈvjuː/",
+   "aud": "news/audio/2026-12-14-ent-w2.mp3",
+   "wa": "news/audio/2026-12-14-ent-k2.mp3"
+  },
+  {
+   "en": "unbeaten",
+   "ko": "무패의",
+   "pos": "형",
+   "easy": "not having lost",
+   "ex": "The team is unbeaten this month.",
+   "ex_ko": "그 팀은 이번 달 무패예요.",
+   "cat": "p",
+   "ipa": "/ʌnˈbiːtn̩/",
+   "aud": "news/audio/2026-12-14-ent-w3.mp3",
+   "wa": "news/audio/2026-12-14-ent-k3.mp3"
+  },
+  {
+   "en": "decision",
+   "ko": "결정, 판정",
+   "pos": "명",
+   "easy": "a choice someone makes",
+   "ex": "We need your decision by Friday.",
+   "ex_ko": "금요일까지 결정해 주세요.",
+   "cat": "m",
+   "ipa": "/dɪˈsɪʒən/",
+   "aud": "news/audio/2026-12-14-ent-w4.mp3",
+   "wa": "news/audio/2026-12-14-ent-k4.mp3"
+  }
+ ]
+}

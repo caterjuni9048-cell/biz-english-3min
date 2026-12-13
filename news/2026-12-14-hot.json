@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-14",
+ "kind": "hot",
+ "title": "The Geminid Meteor Shower Lights Up the December Sky",
+ "title_ko": "쌍둥이자리 유성우, 12월 밤하늘 수놓아",
+ "paras": [
+  "Look up this week! The Geminid meteor shower, often called the best meteor shower of the year, reaches its peak around the night of December 13 and the morning of December 14.",
+  "Under very dark skies, people may see more than 100 meteors an hour, but in real life the number is usually lower, especially near city lights. This year the moon is a thin crescent that sets early in the evening, so the sky should be nice and dark.",
+  "You do not need a telescope. Experts suggest finding a dark place away from lights, giving your eyes about 20 minutes to adjust, and looking at a wide part of the sky. Meteors often come in groups, so be patient. It is also a fun topic to share with coworkers: \"Did you see any shooting stars?\""
+ ],
+ "paras_ko": [
+  "이번 주에는 하늘을 올려다보세요! 흔히 한 해 최고의 유성우로 불리는 쌍둥이자리 유성우가 12월 13일 밤부터 14일 아침 무렵 절정에 이릅니다.",
+  "아주 어두운 하늘에서는 시간당 100개가 넘는 유성을 볼 수도 있지만, 실제로는 특히 도시 불빛 근처에서 보통 그보다 적습니다. 올해는 가느다란 초승달이 저녁 일찍 지기 때문에 하늘이 꽤 어두울 것입니다.",
+  "망원경은 필요 없습니다. 전문가들은 불빛에서 먼 어두운 곳을 찾고, 눈이 어둠에 익숙해지도록 약 20분을 기다린 뒤, 하늘의 넓은 부분을 보라고 조언합니다. 유성은 몰려서 오는 경우가 많으니 인내심을 가지세요. 동료와 나누기 좋은 주제이기도 합니다. \"별똥별 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "EarthSky",
+   "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/"
+  },
+  {
+   "name": "Forbes",
+   "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/",
+   "published": "2026-12-12"
+  },
+  {
+   "name": "BBC Sky at Night Magazine",
+   "url": "https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide"
+  }
+ ],
+ "qs": [
+  {
+   "q": "When does the Geminid meteor shower peak?",
+   "q_ko": "쌍둥이자리 유성우는 언제 절정인가요?",
+   "opts": [
+    "Around December 13 to 14",
+    "In early January",
+    "On Christmas Day"
+   ],
+   "opts_ko": [
+    "12월 13~14일 무렵",
+    "1월 초",
+    "크리스마스 당일"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 12월 13일 밤부터 14일 아침 무렵입니다."
+  },
+  {
+   "q": "Why should the sky be dark this year?",
+   "q_ko": "올해 하늘이 어두울 이유는 무엇인가요?",
+   "opts": [
+    "Cities will turn off lights",
+    "There will be heavy clouds",
+    "The thin moon sets early in the evening"
+   ],
+   "opts_ko": [
+    "도시가 불을 끈다",
+    "구름이 많이 낀다",
+    "가느다란 달이 저녁 일찍 진다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 초승달이 일찍 집니다."
+  },
+  {
+   "q": "What do you need to watch the meteors?",
+   "q_ko": "유성을 보려면 무엇이 필요한가요?",
+   "opts": [
+    "A telescope",
+    "No special equipment, just a dark place",
+    "A special app"
+   ],
+   "opts_ko": [
+    "망원경",
+    "특별한 장비 없이 어두운 곳",
+    "특별한 앱"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 망원경은 필요 없고 어두운 곳이면 됩니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "peak",
+   "ko": "절정, 최고점",
+   "pos": "명",
+   "easy": "the highest point",
+   "ex": "Sales reach their peak in December.",
+   "ex_ko": "매출은 12월에 최고점에 이르러요.",
+   "cat": "m",
+   "ipa": "/piːk/",
+   "aud": "news/audio/2026-12-14-hot-w0.mp3",
+   "wa": "news/audio/2026-12-14-hot-k0.mp3"
+  },
+  {
+   "en": "crescent",
+   "ko": "초승달",
+   "pos": "명",
+   "easy": "a thin curved shape of the moon",
+   "ex": "A crescent moon was in the sky.",
+   "ex_ko": "하늘에 초승달이 떠 있었어요.",
+   "cat": "p",
+   "ipa": "/ˈkrɛsənt/",
+   "aud": "news/audio/2026-12-14-hot-w1.mp3",
+   "wa": "news/audio/2026-12-14-hot-k1.mp3"
+  },
+  {
+   "en": "telescope",
+   "ko": "망원경",
+   "pos": "명",
+   "easy": "a tool to see far things in the sky",
+   "ex": "He bought a telescope for his son.",
+   "ex_ko": "그는 아들에게 망원경을 사 줬어요.",
+   "cat": "p",
+   "ipa": "/ˈtɛlɪˌskoʊp/",
+   "aud": "news/audio/2026-12-14-hot-w2.mp3",
+   "wa": "news/audio/2026-12-14-hot-k2.mp3"
+  },
+  {
+   "en": "adjust",
+   "ko": "적응하다, 조정하다",
+   "pos": "동",
+   "easy": "change to fit new conditions",
+   "ex": "It takes time to adjust to a new job.",
+   "ex_ko": "새 일에 적응하려면 시간이 걸려요.",
+   "cat": "p",
+   "ipa": "/əˈdʒʌst/",
+   "aud": "news/audio/2026-12-14-hot-w3.mp3",
+   "wa": "news/audio/2026-12-14-hot-k3.mp3"
+  },
+  {
+   "en": "patient",
+   "ko": "참을성 있는",
+   "pos": "형",
+   "easy": "able to wait calmly",
+   "ex": "Please be patient while we check your order.",
+   "ex_ko": "주문 확인하는 동안 조금만 기다려 주세요.",
+   "cat": "p",
+   "ipa": "/ˈpeɪʃənt/",
+   "aud": "news/audio/2026-12-14-hot-w4.mp3",
+   "wa": "news/audio/2026-12-14-hot-k4.mp3"
+  }
+ ]
+}

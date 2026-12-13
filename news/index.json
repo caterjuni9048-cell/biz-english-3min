@@ -705,5 +705,33 @@
 "kind": "ent",
 "title": "Liverpool Held to a 0-0 Draw by Leeds at Anfield",
 "title_ko": "리버풀, 안필드에서 리즈와 0-0 무승부"
+},
+{
+"id": "2026-12-14",
+"date": "2026-12-14",
+"kind": "biz",
+"title": "Korea Lowers Fuel Price Caps by 60 Won per Liter",
+"title_ko": "정부, 유류 최고가격 리터당 60원 인하"
+},
+{
+"id": "2026-12-14-biz2",
+"date": "2026-12-14",
+"kind": "biz",
+"title": "BP's US Unit Signs Gas Deal with Azerbaijan's SOCAR",
+"title_ko": "BP 미국 법인, 아제르바이잔 SOCAR와 가스 개발 계약"
+},
+{
+"id": "2026-12-14-hot",
+"date": "2026-12-14",
+"kind": "hot",
+"title": "The Geminid Meteor Shower Lights Up the December Sky",
+"title_ko": "쌍둥이자리 유성우, 12월 밤하늘 수놓아"
+},
+{
+"id": "2026-12-14-ent",
+"date": "2026-12-14",
+"kind": "ent",
+"title": "Manchester City and Chelsea Draw 3-3 in a Wild Game",
+"title_ko": "맨시티–첼시, 난타전 끝에 3-3 무승부"
 }
 ]

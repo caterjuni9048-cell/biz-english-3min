@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-14",
+ "kind": "biz",
+ "title": "Korea Lowers Fuel Price Caps by 60 Won per Liter",
+ "title_ko": "정부, 유류 최고가격 리터당 60원 인하",
+ "paras": [
+  "Filling up the tank in Korea just got a little cheaper. On December 11, the Ministry of Trade, Industry and Energy said it would lower the price caps on gasoline, diesel and kerosene by 60 won per liter from December 12. It was the first cut since late June.",
+  "The new maximum prices are 1,724 won for gasoline, 1,713 won for diesel and 1,320 won for kerosene. Officials said falling global oil prices and a stronger won made the cut possible.",
+  "The government will now review the caps every two weeks instead of every four weeks. Fuel is a big cost for trucking and delivery, so lower prices can help logistics companies. For drivers, it is a small but welcome relief during the cold winter months."
+ ],
+ "paras_ko": [
+  "한국에서 주유비가 조금 싸졌습니다. 12월 11일 산업통상자원부는 12월 12일부터 휘발유, 경유, 등유의 최고가격을 리터당 60원 내린다고 밝혔습니다. 6월 말 이후 첫 인하입니다.",
+  "새 최고가격은 휘발유 1,724원, 경유 1,713원, 등유 1,320원입니다. 당국은 국제 유가 하락과 원화 강세 덕분에 인하가 가능했다고 설명했습니다.",
+  "정부는 앞으로 4주가 아니라 2주마다 최고가격을 다시 검토합니다. 연료는 화물 운송과 배송에 큰 비용이라, 가격이 내리면 물류 회사에 도움이 될 수 있습니다. 운전자에게는 추운 겨울철에 작지만 반가운 부담 완화입니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/policy/20261211/korea-cuts-fuel-price-caps-by-w60-per-liter-ending-5-month-freeze",
+   "published": "2026-12-11"
+  },
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10967231"
+  },
+  {
+   "name": "The Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/en/article/202612112309007/",
+   "published": "2026-12-11"
+  }
+ ],
+ "qs": [
+  {
+   "q": "By how much were the fuel price caps lowered?",
+   "q_ko": "유류 최고가격은 얼마나 내렸나요?",
+   "opts": [
+    "60 won per liter",
+    "150 won per liter",
+    "1,724 won per liter"
+   ],
+   "opts_ko": [
+    "리터당 60원",
+    "리터당 150원",
+    "리터당 1,724원"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 리터당 60원입니다."
+  },
+  {
+   "q": "What is the new maximum price for diesel?",
+   "q_ko": "경유의 새 최고가격은 얼마인가요?",
+   "opts": [
+    "1,724 won",
+    "1,320 won",
+    "1,713 won"
+   ],
+   "opts_ko": [
+    "1,724원",
+    "1,320원",
+    "1,713원"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 경유는 1,713원입니다."
+  },
+  {
+   "q": "How often will the government review the caps now?",
+   "q_ko": "정부는 이제 얼마나 자주 최고가격을 검토하나요?",
+   "opts": [
+    "Every four weeks",
+    "Every two weeks",
+    "Once a year"
+   ],
+   "opts_ko": [
+    "4주마다",
+    "2주마다",
+    "1년에 한 번"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 2주마다 검토합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "diesel",
+   "ko": "경유",
+   "pos": "명",
+   "easy": "fuel used by trucks and some cars",
+   "ex": "Our trucks run on diesel.",
+   "ex_ko": "우리 트럭은 경유를 써요.",
+   "cat": "t",
+   "ipa": "/ˈdiːzəl/",
+   "aud": "news/audio/2026-12-14-w0.mp3",
+   "wa": "news/audio/2026-12-14-k0.mp3"
+  },
+  {
+   "en": "maximum",
+   "ko": "최대의, 최고",
+   "pos": "형",
+   "easy": "the highest possible",
+   "ex": "The maximum weight per box is 20 kg.",
+   "ex_ko": "상자당 최대 무게는 20kg이에요.",
+   "cat": "t",
+   "ipa": "/ˈmæksɪməm/",
+   "aud": "news/audio/2026-12-14-w1.mp3",
+   "wa": "news/audio/2026-12-14-k1.mp3"
+  },
+  {
+   "en": "officials",
+   "ko": "당국자, 관계자",
+   "pos": "명",
+   "base": "official",
+   "easy": "people who work for the government",
+   "ex": "Officials will announce the new rules.",
+   "ex_ko": "관계자들이 새 규칙을 발표할 거예요.",
+   "cat": "m",
+   "ipa": "/əˈfɪʃəlz/",
+   "aud": "news/audio/2026-12-14-w2.mp3",
+   "wa": "news/audio/2026-12-14-k2.mp3"
+  },
+  {
+   "en": "review",
+   "ko": "검토하다",
+   "pos": "동",
+   "easy": "look at again carefully",
+   "ex": "We review our prices every month.",
+   "ex_ko": "매달 가격을 검토해요.",
+   "cat": "m",
+   "ipa": "/rɪˈvjuː/",
+   "aud": "news/audio/2026-12-14-w3.mp3",
+   "wa": "news/audio/2026-12-14-k3.mp3"
+  },
+  {
+   "en": "relief",
+   "ko": "부담 완화, 안도",
+   "pos": "명",
+   "easy": "feeling better after a problem gets smaller",
+   "ex": "Lower fuel prices are a relief for drivers.",
+   "ex_ko": "유가 하락은 운전자에게 안도가 돼요.",
+   "cat": "p",
+   "ipa": "/rɪˈliːf/",
+   "aud": "news/audio/2026-12-14-w4.mp3",
+   "wa": "news/audio/2026-12-14-k4.mp3"
+  }
+ ]
+}

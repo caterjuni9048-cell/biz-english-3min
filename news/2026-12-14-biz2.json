@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-14",
+ "kind": "biz",
+ "title": "BP's US Unit Signs Gas Deal with Azerbaijan's SOCAR",
+ "title_ko": "BP 미국 법인, 아제르바이잔 SOCAR와 가스 개발 계약",
+ "paras": [
+  "BP is bringing in a new partner for natural gas in the United States. On December 13, bpx energy, BP's US onshore business, said it had signed a definitive agreement with SOCAR Haynesville Energy, the US arm of Azerbaijan's state oil company.",
+  "Under the deal, SOCAR will take a non-operated stake in a natural gas development in North Louisiana. That means SOCAR will invest money, while bpx will keep running the project. Drilling is expected to be completed in 2027. The companies did not share the financial terms.",
+  "The two sides also signed a framework agreement to discuss more projects, including possible work on about 12,000 acres in East Texas. It is SOCAR's first investment in BP's US onshore business. Partnerships like this let companies share costs and risks on big energy projects."
+ ],
+ "paras_ko": [
+  "BP가 미국 천연가스 사업에 새 파트너를 들입니다. 12월 13일 BP의 미국 육상 사업 부문인 bpx 에너지는 아제르바이잔 국영 석유회사의 미국 법인 SOCAR 헤인즈빌 에너지와 확정 계약을 맺었다고 밝혔습니다.",
+  "계약에 따라 SOCAR는 루이지애나 북부 천연가스 개발 사업에 운영권 없는 지분을 갖게 됩니다. SOCAR는 돈을 투자하고, 사업 운영은 bpx가 계속 맡는다는 뜻입니다. 시추는 2027년에 끝날 예정입니다. 두 회사는 금액을 공개하지 않았습니다.",
+  "양측은 텍사스 동부 약 12,000에이커 개발 가능성 등 추가 사업을 논의하는 기본 협약도 맺었습니다. 이번이 SOCAR의 BP 미국 육상 사업 첫 투자입니다. 이런 협력은 회사들이 대형 에너지 사업의 비용과 위험을 나눌 수 있게 해 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "PR Newswire (bpx energy)",
+   "url": "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html",
+   "published": "2026-12-13"
+  },
+  {
+   "name": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090"
+  },
+  {
+   "name": "KELO (Reuters)",
+   "url": "https://kelo.com/2026/12/13/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets/",
+   "published": "2026-12-13"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where is the gas development in the deal?",
+   "q_ko": "계약에 포함된 가스 개발 사업은 어디에 있나요?",
+   "opts": [
+    "North Louisiana",
+    "Alaska",
+    "Azerbaijan"
+   ],
+   "opts_ko": [
+    "루이지애나 북부",
+    "알래스카",
+    "아제르바이잔"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 루이지애나 북부입니다."
+  },
+  {
+   "q": "Who will keep running the project?",
+   "q_ko": "누가 사업 운영을 계속 맡나요?",
+   "opts": [
+    "SOCAR",
+    "The US government",
+    "bpx energy"
+   ],
+   "opts_ko": [
+    "SOCAR",
+    "미국 정부",
+    "bpx 에너지"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: bpx가 계속 운영합니다."
+  },
+  {
+   "q": "When is drilling expected to be completed?",
+   "q_ko": "시추는 언제 끝날 예정인가요?",
+   "opts": [
+    "This month",
+    "In 2027",
+    "In 2030"
+   ],
+   "opts_ko": [
+    "이번 달",
+    "2027년",
+    "2030년"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 2027년입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "partner",
+   "ko": "파트너, 협력사",
+   "pos": "명",
+   "easy": "a person or company you work with",
+   "ex": "We found a new partner in Vietnam.",
+   "ex_ko": "베트남에서 새 협력사를 찾았어요.",
+   "cat": "m",
+   "ipa": "/ˈpɑːrtnər/",
+   "aud": "news/audio/2026-12-14-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-14-biz2-k0.mp3"
+  },
+  {
+   "en": "definitive",
+   "ko": "확정적인",
+   "pos": "형",
+   "easy": "final and official",
+   "ex": "We signed a definitive contract yesterday.",
+   "ex_ko": "어제 확정 계약에 서명했어요.",
+   "cat": "m",
+   "ipa": "/dɪˈfɪnɪˌtɪv/",
+   "aud": "news/audio/2026-12-14-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-14-biz2-k1.mp3"
+  },
+  {
+   "en": "stake",
+   "ko": "지분",
+   "pos": "명",
+   "easy": "a share of ownership in a business",
+   "ex": "The bank holds a 10% stake in the company.",
+   "ex_ko": "은행이 그 회사 지분 10%를 갖고 있어요.",
+   "cat": "m",
+   "ipa": "/steɪk/",
+   "aud": "news/audio/2026-12-14-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-14-biz2-k2.mp3"
+  },
+  {
+   "en": "framework",
+   "ko": "기본 틀, 기본 협약",
+   "pos": "명",
+   "easy": "a basic structure for future plans",
+   "ex": "We agreed on a framework for next year's orders.",
+   "ex_ko": "내년 주문의 기본 틀에 합의했어요.",
+   "cat": "m",
+   "ipa": "/ˈfreɪmwɜːrk/",
+   "aud": "news/audio/2026-12-14-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-14-biz2-k3.mp3"
+  },
+  {
+   "en": "risks",
+   "ko": "위험",
+   "pos": "명",
+   "base": "risk",
+   "easy": "chances that something bad will happen",
+   "ex": "Insurance reduces our shipping risks.",
+   "ex_ko": "보험이 운송 위험을 줄여 줘요.",
+   "cat": "m",
+   "ipa": "/rɪsks/",
+   "aud": "news/audio/2026-12-14-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-14-biz2-k4.mp3"
+  }
+ ]
+}
