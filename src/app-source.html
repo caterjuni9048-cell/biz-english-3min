@@ -624,7 +624,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v46",APP_DATE="2026-12-13";
+var APP_VER="v47",APP_DATE="2026-12-13";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -656,7 +656,7 @@ var C=window.claude&&typeof window.claude.use==="function"?window.claude:null;
 /* 설치형 안드로이드 앱(Capacitor) 안에서 도는지. 앱이면 폰 알림·폰 안 음성 인식·서버 뉴스를 쓴다 */
 var NATIVE=(function(){try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());}catch(x){return false;}})();
 /* 앱 업데이트: 최신 릴리스를 확인해 더 새 빌드면 앱 안에서 받아 설치 화면을 띄운다(안드로이드는 '설치' 한 번은 직접 눌러야 함) */
-var UPD={msg:"",busy:false},REL_URL="https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest";
+var UPD={msg:"",busy:false,lh:null},REL_URL="https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest";
 function updMsg(m){UPD.msg=m;var el=document.getElementById("updmsg");if(el)el.textContent=m;else render();}
 function appUpdate(){
   var U=capP("AppUpdater");if(!U){openExt(REL_URL);return;}
@@ -668,13 +668,16 @@ function appUpdate(){
     if(!ap||!nb){done("새 버전 정보를 읽지 못했습니다. 잠시 뒤 다시 눌러 주세요.");return;}
     var tag=(/app-(v\d+)/.exec(rel.tag_name)||[])[1]||rel.tag_name;
     if(nb<=cur){done("이미 최신 버전입니다 ("+APP_VER+").");return;}
-    updMsg(tag+" 받는 중… 0%");
-    try{U.addListener("progress",function(p){if(p&&p.installer)updMsg("설치 화면에서 '업데이트(설치)'를 눌러 주세요.");else if(p)updMsg(tag+" 받는 중… "+p.pct+"%");});}catch(x){}
-    return U.install({url:ap.browser_download_url}).then(function(r){
+    var mb=ap.size?" ("+Math.round(ap.size/1048576)+"MB)":"",dg=/^sha256:[0-9a-f]{64}$/.test(ap.digest||"")?ap.digest.slice(7):"";
+    updMsg(tag+mb+" 받는 중… 0%");
+    /* 진행률 알림은 한 번만 걸고, 이전에 걸어 둔 것은 지운다(버튼을 여러 번 눌러도 쌓이지 않게) */
+    if(UPD.lh){try{UPD.lh.remove();}catch(x){}UPD.lh=null;}
+    try{Promise.resolve(U.addListener("progress",function(p){if(p&&p.installer)updMsg("설치 화면에서 '업데이트(설치)'를 눌러 주세요.");else if(p&&UPD.busy)updMsg(tag+mb+" 받는 중… "+p.pct+"%");})).then(function(h){UPD.lh=h;});}catch(x){}
+    return U.install({url:ap.browser_download_url,sha256:dg}).then(function(r){
       if(r&&r.status==="permission")done("처음 한 번만: '이 출처 허용'을 켜고 뒤로 돌아오면 설치 화면이 바로 나옵니다.");
       else done("설치 화면에서 '업데이트(설치)'를 눌러 주세요.");
-    });
-  }).catch(function(){done("새 버전을 받지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.");});
+    },function(e){if(UPD.lh){try{UPD.lh.remove();}catch(x){}UPD.lh=null;}done(/checksum/.test(String(e&&e.message||e))?"받은 파일이 원본과 달라 설치하지 않았습니다. 다시 눌러 주세요.":"새 버전을 받지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.");});
+  }).catch(function(){done("새 버전 정보를 받지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.");});
 }
 function capP(n){try{return NATIVE&&window.Capacitor.Plugins&&window.Capacitor.Plugins[n]||null;}catch(x){return null;}}
 /* 바깥 주소 열기: 앱에서는 크롬(사용자 로그인 유지), 웹에서는 새 탭 */

@@ -13,14 +13,27 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const ev = (expr, aw) => new Promise(r => { const i = ++id; pend[i] = d => r(d.result && d.result.result && d.result.result.value); ws.send(JSON.stringify({ id: i, method: 'Runtime.evaluate', params: { expression: expr, returnByValue: true, awaitPromise: !!aw } })); setTimeout(() => r('timeout'), 15000); });
   console.log('ver', await ev(`(document.querySelector('.ver')||{}).textContent`));
   console.log('info', JSON.stringify(await ev(`window.Capacitor.Plugins.AppUpdater.info()`, true)));
+  // 새 화면(엘리베이터): 8층 설정으로 이동한 뒤 맨 아래로
+  console.log('floor', await ev(`(function(){var b=document.querySelector('[data-act="floor"][data-f="settings"]');if(b)b.click();return !!b})()`));
+  await wait(1500);
   await ev(`window.scrollTo(0,document.body.scrollHeight)`); await wait(500);
   console.log('click', await ev(`(function(){var b=document.querySelector('[data-act="appupd"]');if(b)b.click();return !!b})()`));
   for (let i = 0; i < 40; i++) { await wait(3000); const m = await ev(`(document.getElementById('updmsg')||{}).textContent`); console.log('msg', i, m); if (m === 'timeout' || /허용|설치 화면|못했|최신/.test(m || '')) break; }
   await wait(3000); shot('u1_after_download');
+  console.log('cache1', sh('adb shell run-as com.bizeng3min.app ls -l cache/'));
   console.log('focus1', sh('adb shell dumpsys window | grep -i mCurrentFocus'));
   sh('adb shell appops set com.bizeng3min.app REQUEST_INSTALL_PACKAGES allow');
   sh('adb shell input keyevent KEYCODE_BACK'); await wait(5000);
   shot('u2_after_allow');
   console.log('focus2', sh('adb shell dumpsys window | grep -i mCurrentFocus'));
+  // 설치 화면을 닫고 앱으로 돌아와 한 번 더 누르면: 받아 둔 파일을 지문으로 확인하고 다시 받지 않아야 한다
+  sh('adb shell input keyevent KEYCODE_BACK'); await wait(3000);
+  sh('adb shell am start -n com.bizeng3min.app/.MainActivity'); await wait(3000);
+  const t0 = Date.now();
+  console.log('click2', await ev(`(function(){var b=document.querySelector('[data-act="appupd"]');if(b)b.click();return !!b})()`));
+  for (let i = 0; i < 20; i++) { await wait(1000); const m = await ev(`(document.getElementById('updmsg')||{}).textContent`); console.log('msg2', i, m); if (m === 'timeout' || /허용|설치 화면|못했|최신|원본/.test(m || '')) break; }
+  console.log('second press seconds', Math.round((Date.now() - t0) / 1000));
+  console.log('focus3', sh('adb shell dumpsys window | grep -i mCurrentFocus'));
+  shot('u3_second_press');
   ws.close();
 })().catch(e => console.log('ERR', e.message)).finally(() => process.exit(0));
