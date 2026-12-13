@@ -358,6 +358,17 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .page .lk-sig{font-style:italic}
 .page .lk-head{text-align:center;letter-spacing:1px}
 .page .lk-line{margin:0 0 2px 18px}
+.cover.cv-dn{background:linear-gradient(160deg,#8E2B2B 0%,#6E1F22 55%,#4A1417 100%)}
+.cover.cv-dn .t{top:14px;font-size:13px;letter-spacing:1px;line-height:1.25;padding:0 8px;word-spacing:100px}
+.cover.cv-dn .a{top:76px;font-size:7px;letter-spacing:1px}
+.cover.cv-dn .h{left:30px;right:30px;bottom:12px;height:22px;border-radius:2px;background:#F4EBD8;box-shadow:inset 0 -3px 0 #C9B48A}
+.cover.cv-dn .h::before{content:"";position:absolute;left:50%;top:3px;bottom:3px;width:1px;background:#8E2B2B}
+.cover.cv-sm{background:linear-gradient(160deg,#4F7A55 0%,#355C3B 55%,#223F28 100%)}
+.cover.cv-sm .t{top:12px;font-size:10px;letter-spacing:.5px;line-height:1.25;padding:0 7px}
+.cover.cv-sm .a{top:84px;font-size:7px;letter-spacing:1px}
+.cover.cv-sm .h{left:28px;right:28px;bottom:12px;height:18px;border-radius:1px;background:#F4EBD8;box-shadow:none}
+.cover.cv-sm .h::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(to bottom right,transparent 49%,#B9A57A 50%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49%,#B9A57A 50%) right/50% 100% no-repeat}
+.page.bk-dn .lk-date{text-align:left;font-style:normal;font-weight:700;color:var(--ribbon);margin:6px 0 2px}
 .page .txt.flow.lay::first-letter{float:none;font-size:inherit;padding:0;color:inherit}
 .page .fig{margin:14px auto;text-align:center}
 .page .fig img{max-width:100%;max-height:260px;height:auto;mix-blend-mode:multiply;border-radius:4px}
@@ -558,7 +569,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v43",APP_DATE="2026-12-12";
+var APP_VER="v44",APP_DATE="2026-12-13";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -1989,11 +2000,13 @@ function nwAnswer(qi,oi){
   render();
 }
 
-/* ===== 원서 읽기 (책장: Holes, 키다리 아저씨): 하루 약 130단어. 본문·해설은 암호로 잠긴 파일(book/holes/*.enc)을 폰에서 풀어 읽는다.
+/* ===== 원서 읽기 (책장: Holes, 키다리 아저씨, 무명씨의 일기, 자수성가 상인의 편지): 하루 약 130단어. 본문·해설은 암호로 잠긴 파일(book/holes/*.enc)을 폰에서 풀어 읽는다.
    암호는 준만 가진다(비공개 저장소 KEY.txt). 소리는 책 QR의 출판사 구글 드라이브 MP3에서 그날 구간만 재생 ===== */
 /* 책장에 꽂힌 책들. dir 아래 meta.enc(목록)·dNNN.enc(하루치)·aNNN.bin(그날 소리). 키다리 아저씨는 저작권이 끝난 책이라 그림(img/)은 그대로 둔다 */
 var BOOKS=[{id:"holes",dir:"book/holes/",name:"Holes",t:"HOLES",a:"LOUIS SACHAR",note:"오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다."},
-  {id:"dll",dir:"book/dll/",name:"키다리 아저씨",t:"DADDY LONG LEGS",a:"JEAN WEBSTER",note:"1912년 원작(저작권 만료)과 LibriVox 무료 낭독(Jo Karabasz)입니다. 그림은 작가가 직접 그린 것입니다."}];
+  {id:"dll",dir:"book/dll/",name:"키다리 아저씨",t:"DADDY LONG LEGS",a:"JEAN WEBSTER",note:"1912년 원작(저작권 만료)과 LibriVox 무료 낭독(Jo Karabasz)입니다. 그림은 작가가 직접 그린 것입니다."},
+  {id:"dn",dir:"book/dn/",name:"무명씨의 일기",t:"DIARY OF A NOBODY",a:"G. & W. GROSSMITH",note:"1892년 원작(저작권 만료)과 LibriVox 무료 낭독(Martin Clifton)입니다."},
+  {id:"sm",dir:"book/sm/",name:"자수성가 상인의 편지",t:"LETTERS FROM A SELF-MADE MERCHANT",a:"G. H. LORIMER",note:"1902년 원작(저작권 만료)과 LibriVox 무료 낭독입니다. 그림은 1903년판 책에 실린 삽화입니다."}];
 function bkB(id){id=id||BK.bid;for(var i=0;i<BOOKS.length;i++)if(BOOKS[i].id===id)return BOOKS[i];return BOOKS[0];}
 function bkMeta(id){return BK.metas[id||BK.bid]||null;}
 var BK={bid:"holes",metas:{},loadingB:{},errB:{},key:null,meta:null,cur:null,day:0,ko:false,koOne:{},ans:{},added:{},err:"",loading:false,playing:false,sent:-1,follow:-1,keyMsg:""};
@@ -2122,7 +2135,7 @@ function bookHTML(){
     +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
   h+='<div class="tabs"><button data-act="bkko" aria-pressed="'+!!BK.ko+'">한국어 해석</button></div>';
-  h+='<article class="page serif'+(c.hd?" letter":"")+'"><div class="bkname">'+B.t+" · "+B.a+'</div><div class="chap">'+(c.hd?esc(c.hd):"Chapter "+c.ch)+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
+  h+='<article class="page serif bk-'+B.id+(c.hd?" letter":"")+'"><div class="bkname">'+B.t+" · "+B.a+'</div><div class="chap">'+(c.hd?esc(c.hd):"Chapter "+c.ch)+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
   var lay=c.sents.some(function(x){return x.k;}),fig={};(c.imgs||[]).forEach(function(g){(fig[g.i]=fig[g.i]||[]).push(g);});
   var figH=function(i){return (fig[i]||[]).map(function(g){return '<figure class="fig"><img src="'+NBASE+B.dir+"img/"+esc(g.f)+'" alt="'+esc(g.alt||"")+'" loading="lazy"></figure>';}).join("");};
   h+='<div class="txt'+(BK.ko?"":" flow")+(lay?" lay":"")+'" lang="en">'+figH(-1);
