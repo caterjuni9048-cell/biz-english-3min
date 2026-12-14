@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-15",
+ "kind": "hot",
+ "title": "Chile's Rubin Observatory Officially Opens",
+ "title_ko": "칠레 루빈 천문대 공식 개관",
+ "paras": [
+  "A new giant eye on the universe has officially opened. On December 10 and 11, the United States and Chile held events to mark the inauguration of the Vera C. Rubin Observatory, which sits on Cerro Pachon, a mountain in northern Chile.",
+  "The observatory has an 8.4-meter telescope and the world's largest digital camera built for astronomy. Over ten years, it will take pictures of the southern sky again and again, making a kind of movie of the changing universe.",
+  "Scientists hope the data will help them find new asteroids, study exploding stars and learn more about dark matter. To celebrate the opening, part of the growing sky map was added to the Rubin Skyviewer app, so anyone can explore it. Have you ever looked at the night sky through a telescope?"
+ ],
+ "paras_ko": [
+  "우주를 보는 새로운 거대한 눈이 공식적으로 문을 열었습니다. 12월 10~11일 미국과 칠레는 칠레 북부의 세로 파촌 산 위에 있는 '베라 C. 루빈 천문대' 개관을 기념하는 행사를 열었습니다.",
+  "이 천문대에는 지름 8.4미터 망원경과 천문학용으로 만든 세계 최대 디지털카메라가 있습니다. 10년 동안 남반구 하늘을 반복해서 찍어, 변하는 우주를 담은 일종의 영화를 만들게 됩니다.",
+  "과학자들은 이 자료로 새 소행성을 찾고, 폭발하는 별을 연구하고, 암흑물질에 대해 더 알게 되기를 기대합니다. 개관을 기념해 계속 커지는 하늘 지도의 일부가 '루빈 스카이뷰어' 앱에 추가돼 누구나 둘러볼 수 있습니다. 망원경으로 밤하늘을 본 적 있나요?"
+ ],
+ "sources": [
+  {
+   "name": "NSF",
+   "url": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile"
+  },
+  {
+   "name": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/node/4861900",
+   "published": "2026-12-11"
+  },
+  {
+   "name": "CNN Chile",
+   "url": "https://cnnchile.com/pais/chile-inaugurara-el-observatorio-vera-c-rubin-cuenta-con-la-camara-digital-mas-grande-del-mundo-y-fotografiara-el-cielo-por-10-anos"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where is the Rubin Observatory?",
+   "q_ko": "루빈 천문대는 어디에 있나요?",
+   "opts": [
+    "In Hawaii",
+    "On a mountain in northern Chile",
+    "In space"
+   ],
+   "opts_ko": [
+    "하와이",
+    "칠레 북부의 산 위",
+    "우주"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 칠레 북부 세로 파촌 산 위에 있습니다."
+  },
+  {
+   "q": "What is special about its camera?",
+   "q_ko": "이 천문대 카메라의 특별한 점은 무엇인가요?",
+   "opts": [
+    "It is the world's largest digital camera for astronomy",
+    "It is the oldest camera",
+    "It only takes black-and-white photos"
+   ],
+   "opts_ko": [
+    "천문학용 세계 최대 디지털카메라다",
+    "가장 오래된 카메라다",
+    "흑백 사진만 찍는다"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 천문학용 세계 최대 디지털카메라입니다."
+  },
+  {
+   "q": "How long will it photograph the southern sky?",
+   "q_ko": "남반구 하늘을 얼마나 오래 찍나요?",
+   "opts": [
+    "One month",
+    "One year",
+    "Ten years"
+   ],
+   "opts_ko": [
+    "한 달",
+    "1년",
+    "10년"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 10년 동안 찍습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "universe",
+   "ko": "우주",
+   "pos": "명",
+   "easy": "all of space and everything in it",
+   "ex": "The universe is very large.",
+   "ex_ko": "우주는 아주 커요.",
+   "cat": "p",
+   "ipa": "/ˈjuːnɪˌvɜːrs/",
+   "aud": "news/audio/2026-12-15-hot-w0.mp3",
+   "wa": "news/audio/2026-12-15-hot-k0.mp3"
+  },
+  {
+   "en": "inauguration",
+   "ko": "개관식, 취임식",
+   "pos": "명",
+   "easy": "a ceremony to start something officially",
+   "ex": "The inauguration of the new factory is next week.",
+   "ex_ko": "새 공장 준공식이 다음 주예요.",
+   "cat": "m",
+   "ipa": "/ɪˌnɔːɡjəˈreɪʃən/",
+   "aud": "news/audio/2026-12-15-hot-w1.mp3",
+   "wa": "news/audio/2026-12-15-hot-k1.mp3"
+  },
+  {
+   "en": "astronomy",
+   "ko": "천문학",
+   "pos": "명",
+   "easy": "the science of stars and planets",
+   "ex": "She studied astronomy at university.",
+   "ex_ko": "그녀는 대학에서 천문학을 공부했어요.",
+   "cat": "p",
+   "ipa": "/əsˈtrɑːnəmi/",
+   "aud": "news/audio/2026-12-15-hot-w2.mp3",
+   "wa": "news/audio/2026-12-15-hot-k2.mp3"
+  },
+  {
+   "en": "celebrate",
+   "ko": "기념하다, 축하하다",
+   "pos": "동",
+   "easy": "do something fun for a special event",
+   "ex": "Let's celebrate the new contract tonight.",
+   "ex_ko": "오늘 밤 새 계약을 축하해요.",
+   "cat": "p",
+   "ipa": "/ˈsɛləˌbreɪt/",
+   "aud": "news/audio/2026-12-15-hot-w3.mp3",
+   "wa": "news/audio/2026-12-15-hot-k3.mp3"
+  },
+  {
+   "en": "explore",
+   "ko": "둘러보다, 탐험하다",
+   "pos": "동",
+   "easy": "look around to learn about something",
+   "ex": "You can explore our products on the website.",
+   "ex_ko": "웹사이트에서 제품을 둘러볼 수 있어요.",
+   "cat": "p",
+   "ipa": "/ɛksˈplɔːr/",
+   "aud": "news/audio/2026-12-15-hot-w4.mp3",
+   "wa": "news/audio/2026-12-15-hot-k4.mp3"
+  }
+ ]
+}

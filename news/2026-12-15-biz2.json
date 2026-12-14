@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-15",
+ "kind": "biz",
+ "title": "BP Agrees to Sell Its North Sea Business for Up to $3.6 Billion",
+ "title_ko": "BP, 북해 사업을 최대 36억 달러에 매각 합의",
+ "paras": [
+  "BP is leaving the UK North Sea after more than 60 years. The energy giant has agreed to sell its oil and gas business there to Serica Energy for up to $3.6 billion.",
+  "The sale covers four producing fields: ETAP in the central North Sea, and Clair, Clair Ridge and Glen Lyon west of Shetland. About $2.45 billion will be paid when the deal is completed. Up to $1.15 billion more depends on future production and project goals. Serica will also take on the cost of closing down old equipment in the future.",
+  "The deal is expected to close by the end of 2027, but it still needs approval from regulators and Serica's shareholders. BP's chief executive said the North Sea assets no longer compete for money inside BP's wider business. Selling older assets helps big companies focus on their main plans."
+ ],
+ "paras_ko": [
+  "BP가 60년 넘게 이어 온 영국 북해 사업에서 철수합니다. 이 에너지 대기업은 북해 석유·가스 사업을 세리카 에너지에 최대 36억 달러에 팔기로 합의했습니다.",
+  "매각 대상은 생산 중인 유전 네 곳입니다. 북해 중부의 ETAP와 셰틀랜드 서쪽의 클레어, 클레어 리지, 글렌 라이언입니다. 거래 완료 시 약 24억 5,000만 달러를 받고, 최대 11억 5,000만 달러는 향후 생산량과 사업 목표에 따라 추가로 받습니다. 세리카는 앞으로 오래된 설비를 철거하는 비용도 떠안습니다.",
+  "거래는 2027년 말까지 마무리될 예정이지만, 아직 규제 당국과 세리카 주주들의 승인이 필요합니다. BP 최고경영자는 북해 자산이 더 이상 BP의 전체 사업 안에서 투자금을 두고 경쟁하지 못한다고 말했습니다. 오래된 자산을 팔면 대기업이 핵심 계획에 집중하는 데 도움이 됩니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "published": "2026-12-14"
+  },
+  {
+   "name": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/offshore/drilling-production/bp-serica-north-sea-sale"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836",
+   "published": "2026-12-14"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who is buying BP's North Sea business?",
+   "q_ko": "BP의 북해 사업을 사는 회사는 어디인가요?",
+   "opts": [
+    "Serica Energy",
+    "SOCAR",
+    "Shell"
+   ],
+   "opts_ko": [
+    "세리카 에너지",
+    "SOCAR",
+    "셸"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 세리카 에너지입니다."
+  },
+  {
+   "q": "How many producing fields are in the sale?",
+   "q_ko": "매각에 포함된 생산 유전은 몇 곳인가요?",
+   "opts": [
+    "Two",
+    "Four",
+    "Sixty"
+   ],
+   "opts_ko": [
+    "두 곳",
+    "네 곳",
+    "예순 곳"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 네 곳입니다."
+  },
+  {
+   "q": "When is the deal expected to close?",
+   "q_ko": "거래는 언제 마무리될 예정인가요?",
+   "opts": [
+    "Next week",
+    "In 2030",
+    "By the end of 2027"
+   ],
+   "opts_ko": [
+    "다음 주",
+    "2030년",
+    "2027년 말까지"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2027년 말까지입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "giant",
+   "ko": "대기업, 거대 기업",
+   "pos": "명",
+   "easy": "a very large and powerful company",
+   "ex": "The tech giant opened a new office in Seoul.",
+   "ex_ko": "그 IT 대기업이 서울에 새 사무실을 열었어요.",
+   "cat": "m",
+   "ipa": "/dʒaɪənt/",
+   "aud": "news/audio/2026-12-15-biz2-w0.mp3",
+   "wa": "news/audio/2026-12-15-biz2-k0.mp3"
+  },
+  {
+   "en": "fields",
+   "ko": "유전, 밭",
+   "pos": "명",
+   "base": "field",
+   "easy": "areas where oil or gas is found",
+   "ex": "The company owns three gas fields.",
+   "ex_ko": "그 회사는 가스전 세 곳을 갖고 있어요.",
+   "cat": "m",
+   "ipa": "/fiːldz/",
+   "aud": "news/audio/2026-12-15-biz2-w1.mp3",
+   "wa": "news/audio/2026-12-15-biz2-k1.mp3"
+  },
+  {
+   "en": "completed",
+   "ko": "완료된",
+   "pos": "동",
+   "base": "complete",
+   "easy": "finished",
+   "ex": "The order was completed yesterday.",
+   "ex_ko": "주문이 어제 완료됐어요.",
+   "cat": "m",
+   "ipa": "/kəmˈpliːtɪd/",
+   "aud": "news/audio/2026-12-15-biz2-w2.mp3",
+   "wa": "news/audio/2026-12-15-biz2-k2.mp3"
+  },
+  {
+   "en": "assets",
+   "ko": "자산",
+   "pos": "명",
+   "base": "asset",
+   "easy": "things a company owns that have value",
+   "ex": "The company sold some assets to pay debts.",
+   "ex_ko": "회사가 빚을 갚으려고 자산 일부를 팔았어요.",
+   "cat": "m",
+   "ipa": "/ˈæsɛts/",
+   "aud": "news/audio/2026-12-15-biz2-w3.mp3",
+   "wa": "news/audio/2026-12-15-biz2-k3.mp3"
+  },
+  {
+   "en": "focus",
+   "ko": "집중하다",
+   "pos": "동",
+   "easy": "give most attention to one thing",
+   "ex": "Let's focus on our biggest customers.",
+   "ex_ko": "가장 큰 고객에게 집중합시다.",
+   "cat": "m",
+   "ipa": "/ˈfoʊkəs/",
+   "aud": "news/audio/2026-12-15-biz2-w4.mp3",
+   "wa": "news/audio/2026-12-15-biz2-k4.mp3"
+  }
+ ]
+}

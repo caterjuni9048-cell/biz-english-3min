@@ -733,5 +733,33 @@
 "kind": "ent",
 "title": "Manchester City and Chelsea Draw 3-3 in a Wild Game",
 "title_ko": "맨시티–첼시, 난타전 끝에 3-3 무승부"
+},
+{
+"id": "2026-12-15",
+"date": "2026-12-15",
+"kind": "biz",
+"title": "Japan's Big Manufacturers Are the Most Upbeat in 35 Years",
+"title_ko": "일본 대형 제조업 체감경기, 35년 만에 최고"
+},
+{
+"id": "2026-12-15-biz2",
+"date": "2026-12-15",
+"kind": "biz",
+"title": "BP Agrees to Sell Its North Sea Business for Up to $3.6 Billion",
+"title_ko": "BP, 북해 사업을 최대 36억 달러에 매각 합의"
+},
+{
+"id": "2026-12-15-hot",
+"date": "2026-12-15",
+"kind": "hot",
+"title": "Chile's Rubin Observatory Officially Opens",
+"title_ko": "칠레 루빈 천문대 공식 개관"
+},
+{
+"id": "2026-12-15-ent",
+"date": "2026-12-15",
+"kind": "ent",
+"title": "Celtics Beat Spurs to Win Their First NBA Cup",
+"title_ko": "셀틱스, 스퍼스 꺾고 첫 NBA컵 우승"
 }
 ]

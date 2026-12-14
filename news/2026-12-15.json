@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-15",
+ "kind": "biz",
+ "title": "Japan's Big Manufacturers Are the Most Upbeat in 35 Years",
+ "title_ko": "일본 대형 제조업 체감경기, 35년 만에 최고",
+ "paras": [
+  "Japanese factories are feeling confident. The Bank of Japan's quarterly Tankan survey, released on December 14, showed that the mood index for large manufacturers rose to 27 from 24 in September. That was better than forecasts and the highest level in about 35 years.",
+  "It was the seventh quarter in a row that the index improved. The mood of large non-manufacturers, such as retailers and service companies, also edged up to 36 from 35. However, big manufacturers expect conditions to get a little worse over the next three months.",
+  "Companies also said they expect inflation of about 2.5% in the coming years, above the central bank's 2% target. The Bank of Japan holds a policy meeting later this week, and many people think it may raise interest rates. Korean companies that trade with Japan should watch the yen closely."
+ ],
+ "paras_ko": [
+  "일본 공장들이 자신감을 느끼고 있습니다. 12월 14일 발표된 일본은행의 분기별 단칸 조사에서 대형 제조업 체감지수는 9월의 24에서 27로 올랐습니다. 예상보다 좋았고, 약 35년 만에 가장 높은 수준입니다.",
+  "지수가 좋아진 것은 7분기 연속입니다. 소매·서비스 회사 등 대형 비제조업의 체감지수도 35에서 36으로 소폭 올랐습니다. 다만 대형 제조업체들은 앞으로 3개월 동안 상황이 조금 나빠질 것으로 예상합니다.",
+  "기업들은 앞으로 몇 년간 물가 상승률을 약 2.5%로 예상한다고 답했는데, 이는 중앙은행 목표치 2%보다 높습니다. 일본은행은 이번 주 후반 정책회의를 여는데, 많은 사람이 금리를 올릴 수 있다고 봅니다. 일본과 거래하는 한국 기업은 엔화를 주의 깊게 지켜봐야 합니다."
+ ],
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/japan-business-sentiment-hits-35-052209123.html"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/japan-tankan-large-manufacturers-december-2026/"
+  },
+  {
+   "name": "International Finance",
+   "url": "https://internationalfinance.com/economy/japan-business-sentiment-hits-35-year-high-strengthening-boj-rate-hike-prospects/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the mood index for large manufacturers?",
+   "q_ko": "대형 제조업 체감지수는 얼마였나요?",
+   "opts": [
+    "24",
+    "27",
+    "36"
+   ],
+   "opts_ko": [
+    "24",
+    "27",
+    "36"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 27로 올랐습니다."
+  },
+  {
+   "q": "How many quarters in a row has the index improved?",
+   "q_ko": "지수는 몇 분기 연속 좋아졌나요?",
+   "opts": [
+    "Seven",
+    "Three",
+    "Thirty-five"
+   ],
+   "opts_ko": [
+    "7분기",
+    "3분기",
+    "35분기"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 7분기 연속입니다."
+  },
+  {
+   "q": "What inflation do companies expect in the coming years?",
+   "q_ko": "기업들은 앞으로 몇 년간 물가 상승률을 얼마로 예상하나요?",
+   "opts": [
+    "1%",
+    "2%",
+    "About 2.5%"
+   ],
+   "opts_ko": [
+    "1%",
+    "2%",
+    "약 2.5%"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 약 2.5%입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "confident",
+   "ko": "자신감 있는",
+   "pos": "형",
+   "easy": "sure that things will go well",
+   "ex": "We are confident about next year's sales.",
+   "ex_ko": "내년 매출에 자신 있어요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːnfɪdənt/",
+   "aud": "news/audio/2026-12-15-w0.mp3",
+   "wa": "news/audio/2026-12-15-k0.mp3"
+  },
+  {
+   "en": "survey",
+   "ko": "조사, 설문",
+   "pos": "명",
+   "easy": "a set of questions to many people",
+   "ex": "Please fill out our customer survey.",
+   "ex_ko": "고객 설문에 응답해 주세요.",
+   "cat": "m",
+   "ipa": "/ˈsɜːrveɪ/",
+   "aud": "news/audio/2026-12-15-w1.mp3",
+   "wa": "news/audio/2026-12-15-k1.mp3"
+  },
+  {
+   "en": "mood",
+   "ko": "분위기, 기분",
+   "pos": "명",
+   "easy": "how people feel",
+   "ex": "The mood in the office is positive.",
+   "ex_ko": "사무실 분위기가 좋아요.",
+   "cat": "p",
+   "ipa": "/muːd/",
+   "aud": "news/audio/2026-12-15-w2.mp3",
+   "wa": "news/audio/2026-12-15-k2.mp3"
+  },
+  {
+   "en": "edged up",
+   "ko": "소폭 올랐다",
+   "pos": "구",
+   "base": "edge up",
+   "easy": "rose a little",
+   "ex": "Prices edged up last month.",
+   "ex_ko": "지난달 가격이 소폭 올랐어요.",
+   "cat": "m",
+   "ipa": "/ˈɛdʒdˈ ʌp/",
+   "aud": "news/audio/2026-12-15-w3.mp3",
+   "wa": "news/audio/2026-12-15-k3.mp3"
+  },
+  {
+   "en": "conditions",
+   "ko": "상황, 여건",
+   "pos": "명",
+   "base": "condition",
+   "easy": "the situation at a time",
+   "ex": "Market conditions are hard this year.",
+   "ex_ko": "올해 시장 여건이 어려워요.",
+   "cat": "m",
+   "ipa": "/kənˈdɪʃənz/",
+   "aud": "news/audio/2026-12-15-w4.mp3",
+   "wa": "news/audio/2026-12-15-k4.mp3"
+  }
+ ]
+}

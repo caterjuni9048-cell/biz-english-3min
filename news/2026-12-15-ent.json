@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-15",
+ "kind": "ent",
+ "title": "Celtics Beat Spurs to Win Their First NBA Cup",
+ "title_ko": "셀틱스, 스퍼스 꺾고 첫 NBA컵 우승",
+ "paras": [
+  "The Boston Celtics are NBA Cup champions for the first time. On Friday, December 11, they beat the San Antonio Spurs 94-84 in the final at Hinkle Fieldhouse in Indianapolis.",
+  "It was a tough, defensive game with few easy points. Paul George led Boston with 22 points, and he scored 15 of them in the fourth quarter. Victor Wembanyama tried to lead a comeback for the Spurs, but Boston held on.",
+  "Jayson Tatum was named the tournament's most valuable player, or MVP, for his strong play throughout the event, even though he scored only 14 points in the final. For the Spurs, it was a second loss in a row in the NBA Cup final. Do you prefer high-scoring games or close defensive battles?"
+ ],
+ "paras_ko": [
+  "보스턴 셀틱스가 처음으로 NBA컵 챔피언이 됐습니다. 12월 11일 금요일, 셀틱스는 인디애나폴리스 힝클 필드하우스에서 열린 결승에서 샌안토니오 스퍼스를 94-84로 이겼습니다.",
+  "쉬운 득점이 적은 치열한 수비전이었습니다. 폴 조지가 22점으로 보스턴을 이끌었고, 그중 15점을 4쿼터에 넣었습니다. 빅터 웸반야마가 스퍼스의 추격을 이끌었지만 보스턴이 끝까지 버텼습니다.",
+  "제이슨 테이텀은 결승에서 14점에 그쳤지만 대회 내내 활약해 대회 최우수선수(MVP)로 뽑혔습니다. 스퍼스에게는 NBA컵 결승 2년 연속 패배입니다. 점수가 많이 나는 경기와 접전 수비전 중 어떤 쪽을 더 좋아하세요?"
+ ],
+ "sources": [
+  {
+   "name": "NBA.com",
+   "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+  },
+  {
+   "name": "theScore",
+   "url": "https://www.thescore.com/nba/news/3681757/george-shines-in-4"
+  },
+  {
+   "name": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/celtics-win-2026-nba-cup-jayson-tatum-named-mvp.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the score of the final?",
+   "q_ko": "결승 점수는 어땠나요?",
+   "opts": [
+    "Spurs 94, Celtics 84",
+    "Celtics 94, Spurs 84",
+    "Celtics 22, Spurs 14"
+   ],
+   "opts_ko": [
+    "스퍼스 94, 셀틱스 84",
+    "셀틱스 94, 스퍼스 84",
+    "셀틱스 22, 스퍼스 14"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 94-84로 이겼습니다."
+  },
+  {
+   "q": "Who led Boston in scoring?",
+   "q_ko": "보스턴 최다 득점자는 누구인가요?",
+   "opts": [
+    "Paul George",
+    "Jayson Tatum",
+    "Victor Wembanyama"
+   ],
+   "opts_ko": [
+    "폴 조지",
+    "제이슨 테이텀",
+    "빅터 웸반야마"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 폴 조지가 22점입니다."
+  },
+  {
+   "q": "Who was named tournament MVP?",
+   "q_ko": "대회 MVP로 뽑힌 선수는 누구인가요?",
+   "opts": [
+    "Paul George",
+    "Victor Wembanyama",
+    "Jayson Tatum"
+   ],
+   "opts_ko": [
+    "폴 조지",
+    "빅터 웸반야마",
+    "제이슨 테이텀"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 제이슨 테이텀입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "champions",
+   "ko": "우승자, 챔피언",
+   "pos": "명",
+   "base": "champion",
+   "easy": "the winners of a competition",
+   "ex": "They were champions three years in a row.",
+   "ex_ko": "그들은 3년 연속 우승했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃæmpiənz/",
+   "aud": "news/audio/2026-12-15-ent-w0.mp3",
+   "wa": "news/audio/2026-12-15-ent-k0.mp3"
+  },
+  {
+   "en": "defensive",
+   "ko": "수비의",
+   "pos": "형",
+   "easy": "about stopping the other side",
+   "ex": "Our team played a defensive game.",
+   "ex_ko": "우리 팀은 수비 위주로 경기했어요.",
+   "cat": "p",
+   "ipa": "/dɪˈfɛnsɪv/",
+   "aud": "news/audio/2026-12-15-ent-w1.mp3",
+   "wa": "news/audio/2026-12-15-ent-k1.mp3"
+  },
+  {
+   "en": "comeback",
+   "ko": "역전, 반격",
+   "pos": "명",
+   "easy": "a return to winning after losing",
+   "ex": "The company made a strong comeback this year.",
+   "ex_ko": "회사가 올해 크게 반등했어요.",
+   "cat": "m",
+   "ipa": "/ˈkʌmbæk/",
+   "aud": "news/audio/2026-12-15-ent-w2.mp3",
+   "wa": "news/audio/2026-12-15-ent-k2.mp3"
+  },
+  {
+   "en": "held on",
+   "ko": "버텼다",
+   "pos": "구",
+   "base": "hold on",
+   "easy": "kept going and did not lose",
+   "ex": "We held on until the last order shipped.",
+   "ex_ko": "마지막 주문이 나갈 때까지 버텼어요.",
+   "cat": "p",
+   "ipa": "/ˈhɛldˈ ɔn/",
+   "aud": "news/audio/2026-12-15-ent-w3.mp3",
+   "wa": "news/audio/2026-12-15-ent-k3.mp3"
+  },
+  {
+   "en": "throughout",
+   "ko": "내내",
+   "pos": "전",
+   "easy": "during the whole time",
+   "ex": "Prices stayed high throughout the year.",
+   "ex_ko": "가격이 1년 내내 높았어요.",
+   "cat": "m",
+   "ipa": "/θruːˈaʊt/",
+   "aud": "news/audio/2026-12-15-ent-w4.mp3",
+   "wa": "news/audio/2026-12-15-ent-k4.mp3"
+  }
+ ]
+}
