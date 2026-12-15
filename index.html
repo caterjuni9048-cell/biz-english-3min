@@ -23,7 +23,7 @@
   --bg:#E8EDF0; --surface:#F8FAFB; --ink:#18242D; --muted:#43545F; --line:#788A94;
   --accent:#235C66; --on-accent:#FFFFFF; --soft:#D9E8EA;
   --mail:#1B55C8; --phone:#096B61; --meet:#8A3D8F;
-  --near:#925300; --good:#12754A; --good-bg:#DDF2E6; --bad:#B3321F; --bad-bg:#FBE4DF;
+  --near:#925300; --good:#12754A; --good-bg:#DDF2E6; --bad:#B3321F; --bad-bg:#FBE4DF; --on-bad:#FFFFFF;
   --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
@@ -32,7 +32,7 @@
     --bg:#151C22; --surface:#25313A; --ink:#F4F8FA; --muted:#C0D0D9; --line:#667B88;
     --accent:#91E6DC; --on-accent:#13292B; --soft:#1F3A3C;
     --mail:#7BA6FF; --phone:#4FC9B8; --meet:#D08BD5;
-    --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16;
+    --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16; --on-bad:#2A0F0A;
     color-scheme:dark;
   }
 }
@@ -40,7 +40,7 @@
   --bg:#151C22; --surface:#25313A; --ink:#F4F8FA; --muted:#C0D0D9; --line:#667B88;
   --accent:#91E6DC; --on-accent:#13292B; --soft:#1F3A3C;
   --mail:#7BA6FF; --phone:#4FC9B8; --meet:#D08BD5;
-  --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16;
+  --near:#F0A94A; --good:#62D39A; --good-bg:#143326; --bad:#FF8E7A; --bad-bg:#3A1B16; --on-bad:#2A0F0A;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -140,7 +140,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .say textarea:focus{outline:none;border-color:var(--accent)}
 .mic{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:72px;border-radius:12px;border:1.5px solid var(--accent);background:var(--soft);color:var(--accent);font-size:13px;font-weight:600}
 .mic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-.mic.on{background:var(--bad);border-color:var(--bad);color:#fff}
+.mic.on{background:var(--bad);border-color:var(--bad);color:var(--on-bad)}
 .howto{font-size:14px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .howto summary{cursor:pointer;font-weight:600;color:var(--accent)}
 .howto ol{margin:8px 0;padding-left:20px;display:flex;flex-direction:column;gap:4px;color:var(--ink)}
@@ -660,7 +660,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v51",APP_DATE="2026-12-15";
+var APP_VER="v52",APP_DATE="2026-12-15";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -693,7 +693,7 @@ var C=window.claude&&typeof window.claude.use==="function"?window.claude:null;
 var NATIVE=(function(){try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());}catch(x){return false;}})();
 /* 앱 업데이트: 최신 릴리스를 확인해 더 새 빌드면 앱 안에서 받아 설치 화면을 띄운다(안드로이드는 '설치' 한 번은 직접 눌러야 함) */
 var UPD={msg:"",busy:false,lh:null},REL_URL="https://github.com/caterjuni9048-cell/biz-english-3min/releases/latest";
-function updMsg(m){UPD.msg=m;var el=document.getElementById("updmsg");if(el)el.textContent=m;else render();}
+function updMsg(m){UPD.msg=m;var el=document.getElementById("updmsg");if(el)el.textContent=m;else if(view==="home")render();}  /* 다른 화면(입력 중 등)은 다시 그리지 않는다 */
 function appUpdate(){
   var U=capP("AppUpdater");if(!U){openExt(REL_URL);return;}
   if(UPD.busy)return;UPD.busy=true;UPD.msg="새 버전 확인 중…";render();
@@ -791,12 +791,12 @@ function studied(k){var x=S.days[k];return !!(x&&((x.done&&(x.done[0]||x.done[1]
 function weekStart(k){var p=k.split("-"),d=new Date(+p[0],+p[1]-1,+p[2]),w=(d.getDay()+6)%7;return addDays(k,-w);}
 /* 연속 일수: 한 주에 하루는 빠져도 이어진다(보호권) */
 function streakInfo(){
-  var n=0,d=today(),used={};
-  if(!studied(d))d=addDays(d,-1);
+  var n=0,d=today(),used={},skipT=false;
+  if(!studied(d)){d=addDays(d,-1);skipT=true;}
   for(var g=0;g<4000;g++){
     if(studied(d)){n++;d=addDays(d,-1);continue;}
     var wk=weekStart(d),prev=addDays(d,-1);
-    if(n>0&&!used[wk]&&studied(prev)){used[wk]=d;d=prev;continue;}
+    if((n>0||(skipT&&g===0))&&!used[wk]&&studied(prev)){used[wk]=d;d=prev;continue;}
     break;
   }
   return {n:n,usedThisWeek:!!used[weekStart(today())]};
@@ -837,6 +837,7 @@ function startRound(n){
     shuffle(ids).forEach(function(id,k){steps.push({k:n===1?(k%2&&hasAudio(id)?"hear":"choice"):"recall",id:id});});
   }
   ses={n:n,steps:steps,i:0,total:0,right:0,st:null};
+  if(!steps.length){d.done[n]=1;save();view="result";render();window.scrollTo(0,0);return;}  /* 복습할 표현이 없는 날: 빈 판으로 멈추지 않고 바로 완료 */
   view="session";save();enter();render();
 }
 function enter(){
@@ -865,7 +866,8 @@ function answered(ok){
   if(ok===false&&!s.again)ses.steps.push({k:s.k,id:s.id,again:true});
 }
 function advance(){
-  clearAuto();stopDict();clearBoth();stopMine();clearTimeout(LVSEG);
+  if(DICT&&DICT.active())dictDrop=true;  /* 앞 문제에서 아직 듣던 말이 다음 문제에 들어가지 않게 */
+  recCancel();clearAuto();stopDict();clearBoth();stopMine();clearTimeout(LVSEG);
   ses.i++;
   if(ses.i>=ses.steps.length){day().done[ses.n]=1;save();nfPing();view="result";}
   else enter();
@@ -1000,7 +1002,7 @@ function floorHTML(){
         [["3","3초 생각 후"],["5","5초 생각 후"],["off","끄기 (직접 누르기)"]].map(function(c){return '<button class="chip" data-act="auto" data-v="'+c[0]+'" aria-pressed="'+(th===c[0])+'">'+c[1]+"</button>";}).join("")+
         '</div><p class="note">문제가 나오면 생각할 시간 뒤에 마이크가 자동으로 켜지고, 말을 멈추면 바로 채점합니다.</p></div>';
     }
-    if(aiSupported()){
+    if(aiSupported()&&(WEBA||CLA)){  /* 앱(안드로이드)은 기본 인식이 없어 AI만 쓴다: 고르는 칸을 숨긴다 */
       h+='<div class="block"><h2>말하기 인식 방식</h2><div class="chips">'+
         '<button class="chip" data-act="engine" data-v="web" aria-pressed="'+(S.engine!=="ai")+'">기본 (빠름)</button>'+
         '<button class="chip" data-act="engine" data-v="ai" aria-pressed="'+(S.engine==="ai")+'">AI 정밀 (시험판)</button></div>'+
@@ -1184,7 +1186,7 @@ function pracHTML(p){
   }
   return h+"</div>";
 }
-var DICT=null,dictOff=false,WEBA=null,CLA=null;
+var DICT=null,dictOff=false,dictDrop=false,WEBA=null,CLA=null;
 /* 말소리를 받을 곳: 3판 문제 칸, 또는 결과 화면의 연습 칸 */
 var OVR=null;
 function sink(){
@@ -1207,15 +1209,16 @@ function syncBox(){
 }
 function stopDict(){if(DICT&&DICT.active()){DICT.stop().catch(function(){});}}
 function wireDict(d){
-  d.onPartial(function(e){if(d!==DICT)return;var st=sink();if(!st)return;
+  d.onPartial(function(e){if(d!==DICT||dictDrop)return;var st=sink();if(!st)return;
     if(st===OVR){if(e.speech||e.text)st.heard=true;if(!e.speech)st.partial=e.text;if(OVR.onUpdate)OVR.onUpdate();return;}
     if(ses&&st===ses.st.prac){if(!e.speech){st.partial=e.text;syncBox();}return;}
     if(e.speech){if(!st.heard){st.heard=true;render();}return;}
     if(e.text&&!st.heard){st.heard=true;st.partial=e.text;render();return;}
     st.partial=e.text;syncBox();});
-  d.onFinal(function(e){if(d!==DICT)return;var st=sink();if(st){st.text=st.text?st.text+e.text:e.text.replace(/^\s+/,"");st.partial="";syncBox();}});
+  d.onFinal(function(e){if(d!==DICT||dictDrop)return;var st=sink();if(st){st.text=st.text?st.text+e.text:e.text.replace(/^\s+/,"");st.partial="";syncBox();}});
   d.onState(function(e){
     if(d!==DICT)return;
+    if(dictDrop){if(e.state==="idle"){dictDrop=false;var nr=curRecall();if(nr&&nr.phase==="listen")setTimeout(function(){if(curRecall()===nr&&nr.phase==="listen"&&!(DICT&&DICT.active()))startListen();},150);}return;}
     var st=sink(),on=e.state!=="idle";
     if(e.state==="idle"&&(e.reason==="not_granted"||e.reason==="unavailable"))dictOff=true;
     if(!st)return;
@@ -1383,12 +1386,14 @@ function aiConcat16(chunks,sr){
   return out;
 }
 function aiEnd(reason){AI.act=false;aiEmit(AI.cb.p,{text:""});aiEmit(AI.cb.s,{state:"idle",reason:reason});micIdle(4000);}
+/* 화면을 떠날 때 녹음 중이던 것은 버린다(다른 화면에서 재생되지 않게) */
+function recCancel(){var r=AI.rec;if(r&&r.mode==="rec"){AI.rec=null;REC.act=false;micIdle(4000);}if(LV.phase==="rec")LV.phase="idle";}
 function aiStopRec(){
   var r=AI.rec;AI.rec=null;if(!r)return;
   if(r.mode==="rec"){
     REC.act=false;micIdle(4000);
     if(r.speech){REC.last={id:REC.id,data:rawConcat(r.buf)};REC.err="";}else REC.err="말소리가 들리지 않았습니다. 다시 녹음해 보세요.";
-    render();if(REC.last&&REC.last.id===REC.id&&r.speech)setTimeout(function(){playBoth(REC.id);},300);
+    render();var v0=view,i0=ses&&ses.i;if(REC.last&&REC.last.id===REC.id&&r.speech)setTimeout(function(){if(view===v0&&(ses&&ses.i)===i0&&REC.last&&REC.last.id===REC.id)playBoth(REC.id);},300);
     return;
   }
   if(!r.speech){aiEnd("no_speech");return;}
@@ -1915,7 +1920,7 @@ function shadowListen(){
 }
 function shadowGo(){
   var id=SH.list[SH.i];SH.msg="";
-  if(!(AUD&&AUD[id])){speak(id);setTimeout(shadowListen,2500);SH.phase="play";render();return;}
+  if(!(AUD&&AUD[id])){speak(id);var k0=SH.i;setTimeout(function(){if(SH.phase==="play"&&view==="shadow"&&SH.i===k0&&SH.list[k0])shadowListen();},2500);SH.phase="play";render();return;}
   SH.phase="play";render();speak(id);
   var fin=function(){player.removeEventListener("ended",fin);if(SH.phase==="play")shadowListen();};
   player.addEventListener("ended",fin);
@@ -1944,7 +1949,8 @@ function dictHTML(){
 /* ---- C. 대화 듣기 ---- */
 var DG={pick:-1,line:-1,ans:{},show:false,order:{},err:"",loading:false};
 var dlgPlayer=null;
-function ensureDlgAudio(cb){
+function ensureDlgAudio(cb0){
+  var k0=DG.pick,cb=function(){if(view==="dlg"&&DG.pick===k0&&DG.pick>=0)cb0();};
   if(window.BIZ_DIALOG_AUDIO){cb();return;}
   if(DG.loading)return;DG.loading=true;render();
   var s=document.createElement("script");s.src="dialog-audio.js";
@@ -2105,7 +2111,7 @@ function nwLinkAud(){
   nwFetch("news/ex-audio.json").then(function(m){var ch=false;(S.custom||[]).forEach(function(c){if(!c.aud&&m&&m[c.en]){c.aud=m[c.en];ch=true;}});if(ch){buildItems();save();if(view!=="session")render();}},function(){});
 }
 function nwInit(){
-  if(NW.idx||NW.loading)return;NW.loading=true;nwLinkAud();
+  if((NW.idx&&!NW.err)||NW.loading)return;NW.loading=true;nwLinkAud();
   nwFetch("news/index.json").then(function(x){NW.loading=false;NW.idx=(Array.isArray(x)?x:[]).map(nwNorm);NW.err="";if(view==="home"||view==="news")render();},
     function(){NW.loading=false;NW.idx=[];NW.err=C?"claude":"net";if(view==="home"||view==="news")render();});
 }
@@ -2297,7 +2303,7 @@ function bkFollow(t){
   var els=document.querySelectorAll(".page .st");for(var j=0;j<els.length;j++)els[j].classList.toggle("on",j===k);
   var el=els[k];if(el){var r=el.getBoundingClientRect();if(r.top<90||r.bottom>window.innerHeight-90)el.scrollIntoView({block:"center",behavior:"smooth"});}
 }
-function bkStop(){bkTok++;clearInterval(bkTimer);bkTimer=0;clearTimeout(bkGap);if(bkPlayer){bkPlayer.onended=null;bkPlayer.ontimeupdate=null;bkPlayer.pause();}BK.playing=false;BK.sent=-1;BK.follow=-1;BK.rp=null;}
+function bkStop(){bkTok++;clearInterval(bkTimer);bkTimer=0;clearTimeout(bkGap);if(bkPlayer){bkPlayer.onended=null;bkPlayer.ontimeupdate=null;bkPlayer.pause();}BK.playing=false;BK.hold=false;BK.sent=-1;BK.follow=-1;BK.rp=null;try{if(navigator.mediaSession)navigator.mediaSession.playbackState="none";}catch(x){}}
 /* 반복 듣기: 한 번 / 문단 / 오늘 쪽 / 챕터 × 2번·3번·계속 */
 var BKREPM=[["one","한 번"],["para","문단"],["day","오늘 쪽"],["ch","챕터"]],BKREPN=[[2,"2번"],[3,"3번"],[0,"계속"]],bkGap=0;
 function bkRep(){var r=S.bkRep||{};return {m:/^(one|para|day|ch)$/.test(r.m)?r.m:"one",n:[2,3,0].indexOf(r.n)>=0?r.n:2};}
@@ -2335,8 +2341,8 @@ function bkPlaySeg(c,sa,sb,done){
       if(done){bkPlayer.pause();done();}else{bkStop();if(view==="book")render();}};
     /* 화면이 꺼져 타이머가 느려져도 재생 진행 이벤트로 멈출 곳을 확인한다 */
     var chk=function(){if(tok!==bkTok)return;if(bkPlayer.currentTime>=bkStopAt){end();return;}if(BK.sent<0)bkFollow(bkPlayer.currentTime+a0);};
-    var go=function(){if(tok!==bkTok)return;try{bkPlayer.currentTime=Math.max(0,s0-0.15);}catch(x){}var pr=bkPlayer.play();if(pr&&pr.catch)pr.catch(function(){fail("오디오를 재생하지 못했습니다.");});
-      clearInterval(bkTimer);bkTimer=setInterval(chk,120);bkPlayer.ontimeupdate=chk;};
+    var go=function(){if(tok!==bkTok)return;try{bkPlayer.currentTime=Math.max(0,s0-0.15);}catch(x){}var pr=BK.hold?null:bkPlayer.play();if(pr&&pr.catch)pr.catch(function(){fail("오디오를 재생하지 못했습니다.");});
+      clearInterval(bkTimer);bkTimer=setInterval(chk,120);bkPlayer.ontimeupdate=chk;bkMedia();};
     bkPlayer.onended=end;
     bkPlayer.onerror=function(){fail("오디오를 불러오지 못했습니다.");};
     if(bkPlayer.readyState>=1)go();else bkPlayer.addEventListener("loadedmetadata",function f(){bkPlayer.removeEventListener("loadedmetadata",f);go();});
@@ -2376,6 +2382,25 @@ function bkRpNext(){
   if(more){r.k++;r.i=0;return later(function(){bkLoadDay(r.days[0]);});}
   bkRpEnd();
 }
+/* 차 핸들·이어폰·잠금화면 버튼: 재생/일시정지, 다음·이전(문단 반복은 문단, 챕터 반복은 쪽) */
+function bkMedia(){var ms=navigator.mediaSession;if(!ms||!BK.cur)return;
+  try{var B=bkB();ms.metadata=new MediaMetadata({title:B.name+" · Day "+BK.cur.day+(BK.rp?" · "+bkRpLabel(BK.cur):""),artist:B.a,album:"3분 비즈니스 영어",artwork:[{src:"icon-512.png",sizes:"512x512",type:"image/png"}]});
+    ms.playbackState="playing";
+    if(bkMedia.on)return;bkMedia.on=1;
+    ms.setActionHandler("play",function(){if(BK.playing&&BK.hold){bkResume();}else if(!BK.playing&&BK.cur&&view==="book")bkPlay(null);});
+    ms.setActionHandler("pause",function(){if(BK.playing&&bkPlayer){BK.hold=true;bkPlayer.pause();ms.playbackState="paused";if(view==="book")render();}});
+    ms.setActionHandler("stop",function(){bkStop();if(view==="book")render();});
+    ms.setActionHandler("nexttrack",function(){bkSkip(1);});
+    ms.setActionHandler("previoustrack",function(){bkSkip(-1);});
+  }catch(x){}}
+function bkSkip(d){var r=BK.rp,c=BK.cur;if(!BK.playing||!c)return;
+  if(!r){if(d<0&&BK.sent<0)bkReplay();return;}
+  bkStop();BK.playing=true;BK.sent=-1;BK.rp=r;r.k=1;
+  if(r.m==="para"){r.p=Math.max(0,Math.min(bkParas(c).length-1,r.p+d));return bkRpGo();}
+  if(r.m==="ch"){r.i=Math.max(0,Math.min(r.days.length-1,(r.i||0)+d));if(r.days[r.i]===c.day)return bkRpGo();return bkLoadDay(r.days[r.i]);}
+  bkRpGo();}
+function bkResume(){BK.hold=false;if(bkPlayer&&bkTimer)bkPlayer.play().catch(function(){});try{navigator.mediaSession.playbackState="playing";}catch(x){}if(view==="book")render();}
+function bkReplay(){bkStop();bkPlay(null);}
 function bkRpEnd(){bkStop();if(view==="book")render();}
 /* 챕터 듣기: 다음 쪽을 불러와 화면을 넘기고 이어서 재생 */
 function bkLoadDay(d){
@@ -2464,8 +2489,8 @@ function bookHTML(){
   if(!c)return h+'<div class="card"><p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
   h+='<div class="bk block">';
   var all=BK.playing&&BK.sent<0,RM=bkRep().m,idle={one:"오늘 쪽 듣기",para:"문단 반복 듣기",day:"오늘 쪽 반복 듣기",ch:"챕터 반복 듣기"}[RM];
-  var lab=all?(BK.rp&&BK.rp.days&&BK.cur.day!==BK.rp.days[BK.rp.i||0]?"다음 쪽 여는 중…":BK.rp?bkRpLabel(c):"듣는 중…"):idle;
-  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":idle)+'">'+(all?"■":"▶")+'</button><div class="lb"><b class="bklab">'+lab+'</b><span>문장 누르기: '+(RM==="para"?"그 문단부터":"듣기")+' · 길게: 해석 · 밑줄 단어: 뜻</span></div>'
+  var lab=all?(BK.rp&&BK.rp.days&&BK.cur.day!==BK.rp.days[BK.rp.i||0]?"다음 쪽 여는 중…":BK.rp?bkRpLabel(c):"듣는 중…"):idle;if(all&&BK.hold)lab="일시정지 · "+lab;
+  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?(BK.hold?"이어 듣기":"멈추기"):idle)+'">'+(all&&!BK.hold?"■":"▶")+'</button><div class="lb"><b class="bklab">'+lab+'</b><span>문장 누르기: '+(RM==="para"?"그 문단부터":"듣기")+' · 길게: 해석 · 밑줄 단어: 뜻</span></div>'
     +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
   h+=bkRepHTML(c);
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
@@ -2477,7 +2502,7 @@ function bookHTML(){
   var open=false;
   var PP=BK.playing&&BK.rp&&BK.rp.m==="para"?bkParas(c)[BK.rp.p]:null;
   c.sents.forEach(function(x,i){var on=BK.playing&&(BK.sent===i||(BK.sent<0&&BK.follow===i));
-    var sp='<span class="st'+(on?" on":"")+(PP&&i>=PP[0]&&i<=PP[1]?" pp":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+bkEnHTML(i,x.en)+'</span>';
+    var sp='<span class="st'+(on?" on":"")+(PP&&i>=PP[0]&&i<=PP[1]?" pp":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'">'+bkEnHTML(i,x.en)+'</span>';
     var one=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+(BK.koOne[i]?'<span class="ko one" lang="ko">'+esc(x.ko)+'</span>':" ");
     if(lay){if(x.para||i===0||x.k!==(c.sents[i-1]||{}).k&&x.k!=="p"){if(open)h+="</p>";h+='<p class="lk lk-'+(x.k||"p")+'">';open=true;}h+=one;
       if(fig[i]){h+="</p>"+figH(i);open=false;if(c.sents[i+1]&&!c.sents[i+1].para){h+='<p class="lk lk-'+(c.sents[i+1].k||"p")+'">';open=true;}}}
@@ -2631,7 +2656,7 @@ function notifyHTML(){
 }
 
 /* ---- 단어 스피드 퀴즈 (A: 60초 타임어택, B: 10문제) ---- */
-var QZ={dir:"mix",kind:"time",phase:"menu",cur:null,score:0,combo:0,maxCombo:0,right:0,total:0,wrong:[],left:60,qLeft:5,i:0,timer:0,lock:false,list:null,newBest:false,only:null};
+var QZ={msg:"",dir:"mix",kind:"time",phase:"menu",cur:null,score:0,combo:0,maxCombo:0,right:0,total:0,wrong:[],left:60,qLeft:5,i:0,timer:0,lock:false,list:null,newBest:false,only:null};
 function qzS(){if(!S.qz)S.qz={best:{},w:{},news:[]};if(!S.qz.news)S.qz.news=[];return S.qz;}
 function qzKeepNews(x){if(!x||!x.words)return;var q=qzS(),ch=false;x.words.forEach(function(w){if(!w||!w.en||!w.ko)return;var old=q.news.filter(function(o){return o.en===w.en;})[0];if(!old){q.news.push({en:String(w.en),ko:String(w.ko),wa:w.wa||"",pos:w.pos||""});ch=true;}else{if(!old.wa&&w.wa){old.wa=w.wa;ch=true;}if(!old.pos&&w.pos){old.pos=w.pos;ch=true;}}});if(q.news.length>200)q.news=q.news.slice(-200);if(ch)save();}
 function qzKo(t){t=String(t).split(" (")[0].split(", 줄여서")[0].split(" / ")[0];return t.replace(/\s+$/,"");}
@@ -2672,7 +2697,9 @@ function qzNext(){
   if(dir==="ek"||dir==="listen")qzSay(w,dir==="listen");
 }
 function qzStart(only){
-  QZ.pool=qzPool();if(QZ.dir==="listen")QZ.pool=QZ.pool.filter(function(w){return !!qzSrc(w);});if(QZ.pool.length<4)return;
+  var P=qzPool();if(QZ.dir==="listen")P=P.filter(function(w){return !!qzSrc(w);});
+  if(P.length<4){QZ.msg=QZ.dir==="listen"?(window.BIZ_WORD_AUDIO?"소리가 있는 단어가 4개가 안 됩니다. 다른 방향을 골라 주세요.":"단어 소리를 받는 중입니다. 잠시 뒤 다시 눌러 주세요."):"단어가 4개 이상 있어야 시작할 수 있습니다.";render();return;}
+  QZ.pool=P;QZ.msg="";
   try{if(!qzCtx){var A0=window.AudioContext||window.webkitAudioContext;qzCtx=new A0();}qzCtx.resume();if(!qzPlayer)qzPlayer=new Audio();}catch(x){}
   QZ.only=only&&only.length?only:null;QZ.score=0;QZ.combo=0;QZ.maxCombo=0;QZ.right=0;QZ.total=0;QZ.wrong=[];QZ.i=0;QZ.newBest=false;QZ.cur=null;
   if(QZ.kind==="ten"){var src=QZ.only||QZ.pool,L=[];var guard=0;while(L.length<Math.min(10,src.length)&&guard++<500){var w=QZ.only?src[L.length%src.length]:qzPick(src);if(L.indexOf(w)<0||QZ.only)L.push(w);}QZ.list=QZ.only?shuffle(src).slice(0,10):L;}
@@ -2746,13 +2773,13 @@ function matchHTML(){
   return h;
 }
 function quizHTML(){
-  var h=backBar("단어 스피드 퀴즈"),pool=QZ.pool||qzPool();
+  var h=backBar("단어 스피드 퀴즈"),pool=QZ.phase==="menu"?qzPool():(QZ.pool||qzPool());
   if(QZ.phase==="menu"){
     var b=qzS().best;
     h+='<div class="block"><h2>방향</h2><div class="chips">'+["mix","ek","ke","listen"].map(function(d){return '<button class="chip" data-act="qzdir" data-v="'+d+'" aria-pressed="'+(QZ.dir===d)+'">'+QZDIR[d]+"</button>";}).join("")+"</div></div>";
     h+='<div class="block"><h2>방식</h2><div class="chips">'+["time","ten"].map(function(d){return '<button class="chip" data-act="qzkind" data-v="'+d+'" aria-pressed="'+(QZ.kind===d)+'">'+QZKIND[d]+"</button>";}).join("")+'</div><p class="note">'+(QZ.kind==="time"?"60초 동안 최대한 많이 맞히세요. 연속으로 맞히면 점수가 더 올라갑니다.":"10문제를 문제당 5초 안에 고르세요.")+"</p></div>";
     h+='<div class="block"><h2>소리</h2><div class="chips"><button class="chip" data-act="qzsound" aria-pressed="'+qzSoundOn()+'">'+(qzSoundOn()?"켜짐 (발음 + 효과음)":"꺼짐")+"</button></div>"+(QZ.dir==="listen"&&!qzSoundOn()?'<p class="note">듣고 고르기는 소리가 꺼져 있어도 발음을 들려줍니다.</p>':"")+"</div>";
-    h+='<button class="cta" data-act="qzgo"'+(pool.length<4?" disabled":"")+">시작</button>";
+    h+='<button class="cta" data-act="qzgo"'+(pool.length<4?" disabled":"")+">시작</button>"+(QZ.msg?'<p class="note" style="color:var(--bad)">'+esc(QZ.msg)+"</p>":"");
     h+='<p class="note">단어 '+pool.length+"개 · 배운 단어와 틀렸던 단어가 더 자주 나옵니다. 뉴스를 열어 보면 그 뉴스 단어도 추가됩니다.</p>";
     var keys=Object.keys(b);if(keys.length){h+='<div class="block"><h2>최고 기록</h2>';keys.forEach(function(k){var p=k.split("-");h+='<div class="li"><div><b>'+QZKIND[p[0]]+"</b><span>"+QZDIR[p[1]]+'</span></div><span class="badge">'+b[k]+"점</span></div>";});h+="</div>";}
     return h;
@@ -3206,6 +3233,8 @@ app.addEventListener("change",function(e){var t=e.target;if(t&&(t.id==="nffrom"|
   document.addEventListener("contextmenu",function(e){if(e.target&&e.target.closest&&e.target.closest(".page .st"))e.preventDefault();});
 })();
 if(NATIVE)document.addEventListener("click",function(e){var t=e.target&&e.target.closest&&e.target.closest("a[href]");if(!t)return;var u=t.getAttribute("href")||"";if(/^https?:/i.test(u)){e.preventDefault();openExt(u);}},true);
+/* 키보드: 버튼 역할을 하는 글(원서 문장 등)도 Enter·Space로 누를 수 있게 */
+app.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var t=e.target;if(!t||t.tagName==="BUTTON"||t.getAttribute("role")!=="button")return;e.preventDefault();t.click();});
 app.addEventListener("click",function(e){
   var b=e.target.closest("[data-act]");if(!b||b.disabled)return;
   var a=b.getAttribute("data-act"),st=ses&&ses.st,s=ses&&ses.steps[ses.i];
@@ -3318,7 +3347,7 @@ app.addEventListener("click",function(e){
   else if(a==="mtsrc"){MT.src=b.getAttribute("data-v");mtNew();render();}
   else if(a==="mtnew"){mtNew();render();window.scrollTo(0,0);}
   else if(a==="mtpick"){mtPick(b.getAttribute("data-s"),b.getAttribute("data-id"));}
-  else if(a==="xquiz"){QZ.phase="menu";QZ.pool=null;view="quiz";qzLoadAudio();render();window.scrollTo(0,0);}
+  else if(a==="xquiz"){QZ.phase="menu";QZ.pool=null;QZ.msg="";view="quiz";qzLoadAudio();render();window.scrollTo(0,0);}
   else if(a==="qzdir"){QZ.dir=b.getAttribute("data-v");render();}
   else if(a==="qzkind"){QZ.kind=b.getAttribute("data-v");render();}
   else if(a==="qzgo"){qzStart(null);window.scrollTo(0,0);}
@@ -3351,7 +3380,7 @@ app.addEventListener("click",function(e){
   else if(a==="nwrate"){S.nwRate=+b.getAttribute("data-v");save();if(nwPlayer)nwPlayer.playbackRate=nwRate();if(bkPlayer)bkPlayer.playbackRate=nwRate();render();}
   else if(a==="bkpw"){var iv=document.getElementById("bkpw"),pw=iv?iv.value.trim():"";if(!pw)return;S.bookKey=pw;BK.key=null;BK.metas={};BK.errB={};BK.keyMsg="";BK.err="";save();render();}
   else if(a==="bkopen"){bkOpen(b.getAttribute("data-d"),b.getAttribute("data-b"));}
-  else if(a==="bkplay"){bkPlay(null);}
+  else if(a==="bkplay"){if(BK.playing&&BK.hold&&BK.sent<0)bkResume();else bkPlay(null);}
   else if(a==="bkrep"||a==="bkrepn"){var R=bkRep();if(a==="bkrep")R.m=b.getAttribute("data-m");else R.n=+b.getAttribute("data-v");S.bkRep=R;save();if(BK.playing&&BK.rp)bkStop();render();}
   else if(a==="bksent"){if(BK.lp){BK.lp=false;return;}bkPlay(+b.getAttribute("data-i"));}
   else if(a==="bkko"){BK.ko=!BK.ko;render();}
@@ -3385,7 +3414,7 @@ app.addEventListener("click",function(e){
     render();var bi2=document.getElementById("bkin");if(bi2)bi2.value=v;
   }
   else if(a==="bkdo"){if(bk.pending){S=bk.pending;buildItems();bk.pending=null;save();bk.mode="";bk.msg="기록을 불러왔습니다.";render();}}
-  else if(a==="home"||a==="quit"){clearAuto();bkStop();if(OVR){OVR.done=null;}stopDict();OVR=null;dlgStop();stopMine();if(REC.act)aiStopRec();if(RP.ctl)RP.ctl.abort();if(ML.ctl&&ML.busy)ML.ctl.abort();nwStop();if(view==="aireview"&&CALL.phase!=="start"&&CALL.phase!=="end")callEnd();SH.phase="idle";view="home";ses=null;render();window.scrollTo(0,0);}
+  else if(a==="home"||a==="quit"){clearAuto();bkStop();if(OVR){OVR.done=null;}stopDict();OVR=null;dlgStop();stopMine();recCancel();if(RP.ctl)RP.ctl.abort();if(ML.ctl&&ML.busy)ML.ctl.abort();nwStop();if(view==="aireview"&&CALL.phase!=="start"&&CALL.phase!=="end")callEnd();SH.phase="idle";view="home";ses=null;render();window.scrollTo(0,0);}
   else if(a==="speak"){speak(b.getAttribute("data-id"));}
   else if(a==="speakeasy"){speakEasy(b.getAttribute("data-id"));}
   else if(a==="next"){advance();}
@@ -3408,7 +3437,7 @@ app.addEventListener("click",function(e){
   else if(a==="pracstop"){stopDict();}
   else if(a==="manual"){clearAuto();st.phase="manual";stopDict();render();}
   else if(a==="auto"){var v2=b.getAttribute("data-v");if(v2==="off")S.auto=false;else{S.auto=true;S.think=+v2;}save();render();}
-  else if(a==="engine"){S.engine=b.getAttribute("data-v");pickDict();if(S.engine==="ai")aiLoad();save();render();}
+  else if(a==="engine"){S.engine=b.getAttribute("data-v");if(S.engine!=="ai"&&!WEBA&&!CLA)S.engine="ai";pickDict();if(S.engine==="ai")aiLoad();save();render();}
   else if(a==="aiload"){aiLoad();render();}
   else if(a==="self"){var v=b.getAttribute("data-ok");answered(v==="1"?true:v==="mid"?"mid":false);advance();}
   else if(a==="hint"){
