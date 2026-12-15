@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-15",
+ "kind": "kc",
+ "title": "ENHYPEN Plan Their First Solo Concert in the Middle East",
+ "title_ko": "엔하이픈, 중동에서 첫 단독 콘서트 연다",
+ "paras": [
+  "K-pop group ENHYPEN will hold its first solo concert in the Middle East. The show is set for April 2, 2027, at Etihad Arena on Yas Island in Abu Dhabi, the capital of the United Arab Emirates. The group shared the news with fans in mid-December through the fan app Weverse.",
+  "The Abu Dhabi date is a new stop on ENHYPEN's BLOOD SAGA world tour. The tour started in Seoul in May 2026. Since then, the group has performed for fans in Asia and in North and South America.",
+  "A solo concert means the whole show belongs to one artist. It is different from a festival, where many acts share the stage. For fans in the region, it will be a chance to see a full ENHYPEN show close to home. Etihad Arena is a large indoor venue that hosts concerts and sports events."
+ ],
+ "paras_ko": [
+  "케이팝 그룹 엔하이픈이 중동에서 첫 단독 콘서트를 연다. 공연은 2027년 4월 2일, 아랍에미리트의 수도 아부다비 야스섬에 있는 에티하드 아레나에서 열린다. 그룹은 12월 중순 팬 앱 위버스를 통해 팬들에게 이 소식을 알렸다.",
+  "아부다비 공연은 엔하이픈의 월드투어 'BLOOD SAGA'에 새로 더해진 일정이다. 투어는 2026년 5월 서울에서 시작했다. 그 뒤로 그룹은 아시아와 북미·남미의 팬들 앞에서 공연했다.",
+  "단독 콘서트는 공연 전체를 한 아티스트가 맡는다는 뜻이다. 여러 가수가 무대를 나눠 쓰는 페스티벌과는 다르다. 이 지역 팬들에게는 가까운 곳에서 엔하이픈의 공연 전체를 볼 기회가 된다. 에티하드 아레나는 콘서트와 스포츠 경기가 열리는 큰 실내 공연장이다."
+ ],
+ "sources": [
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/entertainment/enhypen-to-make-middle-east-solo-concert-debut-in-abu-dhabi-next-april/13022145",
+   "published": "2026-12-14"
+  },
+  {
+   "name": "allkpop",
+   "url": "https://www.allkpop.com/article/2026/12/enhypen-add-first-middle-east-solo-concert-in-abu-dhabi-to-blood-saga-tour",
+   "published": "2026-12-14"
+  },
+  {
+   "name": "Sports Kyunghyang",
+   "url": "https://sports.khan.co.kr/en/article/202612141539007/",
+   "published": "2026-12-14"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the main point of this news?",
+   "q_ko": "이 뉴스의 핵심은 무엇인가요?",
+   "opts": [
+    "ENHYPEN will start a new world tour in Seoul.",
+    "ENHYPEN will hold its first solo concert in the Middle East.",
+    "ENHYPEN will join a festival in Abu Dhabi."
+   ],
+   "opts_ko": [
+    "엔하이픈이 서울에서 새 월드투어를 시작한다.",
+    "엔하이픈이 중동에서 첫 단독 콘서트를 연다.",
+    "엔하이픈이 아부다비의 페스티벌에 참가한다."
+   ],
+   "a": 1,
+   "why_ko": "첫 문장에 중동 첫 단독 콘서트를 연다고 나옵니다."
+  },
+  {
+   "q": "When is the Abu Dhabi show?",
+   "q_ko": "아부다비 공연은 언제인가요?",
+   "opts": [
+    "April 2, 2027",
+    "May 2026",
+    "Mid-December 2026"
+   ],
+   "opts_ko": [
+    "2027년 4월 2일",
+    "2026년 5월",
+    "2026년 12월 중순"
+   ],
+   "a": 0,
+   "why_ko": "공연은 2027년 4월 2일입니다. 2026년 5월은 투어 시작, 12월 중순은 발표 시기입니다."
+  },
+  {
+   "q": "How is a solo concert different from a festival?",
+   "q_ko": "단독 콘서트는 페스티벌과 어떻게 다른가요?",
+   "opts": [
+    "It is always held outdoors.",
+    "It is only for fans in Korea.",
+    "The whole show belongs to one artist."
+   ],
+   "opts_ko": [
+    "항상 야외에서 열린다.",
+    "한국 팬만 볼 수 있다.",
+    "공연 전체를 한 아티스트가 맡는다."
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단에 단독 콘서트는 공연 전체가 한 아티스트의 것이라고 나옵니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "solo concert",
+   "ko": "단독 콘서트",
+   "easy": "a show by one artist",
+   "pos": "구",
+   "ex": "My daughter wants to go to their solo concert in Seoul.",
+   "ex_ko": "제 딸이 서울에서 열리는 그 그룹의 단독 콘서트에 가고 싶어 해요.",
+   "cat": "p",
+   "ipa": "/ˈsoʊloʊ ˈkɑːnsərt/",
+   "aud": "news/audio/2026-12-15-kc-w0.mp3",
+   "wa": "news/audio/2026-12-15-kc-k0.mp3"
+  },
+  {
+   "en": "venue",
+   "ko": "(공연·행사) 장소",
+   "easy": "place",
+   "pos": "명",
+   "ex": "Is the venue for the trade show close to your office?",
+   "ex_ko": "무역 박람회 장소가 사무실에서 가까운가요?",
+   "cat": "t",
+   "ipa": "/ˈvɛnjuː/",
+   "aud": "news/audio/2026-12-15-kc-w1.mp3",
+   "wa": "news/audio/2026-12-15-kc-k1.mp3"
+  },
+  {
+   "en": "stop",
+   "ko": "(여정 중) 들르는 곳",
+   "easy": "place to visit",
+   "pos": "명",
+   "ex": "Busan was our last stop on the business trip.",
+   "ex_ko": "부산이 이번 출장의 마지막 방문지였어요.",
+   "cat": "t",
+   "ipa": "/stɑːp/",
+   "aud": "news/audio/2026-12-15-kc-w2.mp3",
+   "wa": "news/audio/2026-12-15-kc-k2.mp3"
+  },
+  {
+   "en": "performed",
+   "base": "perform",
+   "ko": "공연했다",
+   "easy": "played a show",
+   "pos": "동",
+   "ex": "Have you heard that a K-pop group performed in your city last month?",
+   "ex_ko": "지난달에 케이팝 그룹이 당신 도시에서 공연했다는 얘기 들으셨어요?",
+   "cat": "p",
+   "ipa": "/pərˈfɔːrmd/",
+   "aud": "news/audio/2026-12-15-kc-w3.mp3",
+   "wa": "news/audio/2026-12-15-kc-k3.mp3"
+  },
+  {
+   "en": "region",
+   "ko": "지역",
+   "easy": "area",
+   "pos": "명",
+   "ex": "K-dramas are very popular in your region, aren't they?",
+   "ex_ko": "당신 지역에서 케이 드라마가 아주 인기 많죠?",
+   "cat": "t",
+   "ipa": "/ˈriːdʒən/",
+   "aud": "news/audio/2026-12-15-kc-w4.mp3",
+   "wa": "news/audio/2026-12-15-kc-k4.mp3"
+  }
+ ]
+}
