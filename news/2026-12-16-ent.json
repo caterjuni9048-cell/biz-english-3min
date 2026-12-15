@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-16",
+ "kind": "ent",
+ "title": "Arsenal Beat Bournemouth 4-1 to Go Six Points Clear",
+ "title_ko": "아스널, 본머스 4-1 대파하고 6점 차 선두",
+ "paras": [
+  "Arsenal are back to winning ways. On Sunday, December 13, they beat Bournemouth 4-1 at the Emirates Stadium and moved six points clear at the top of the Premier League.",
+  "Kai Havertz opened the scoring from the penalty spot, but James Hill pulled Bournemouth level. After that, Arsenal took control. Captain Martin Odegaard scored twice, and the home side finished the game with a comfortable win.",
+  "The victory ended a run of six games without a win in all competitions. It also came one day after Manchester City, who are second, were held to a 3-3 draw by Chelsea. For Arsenal fans, it was a happy way to start the week. Here is an easy question for small talk with partners: \"Do you think Arsenal will win the league this year?\""
+ ],
+ "paras_ko": [
+  "아스널이 다시 이기기 시작했습니다. 12월 13일 일요일, 아스널은 에미레이츠 스타디움에서 본머스를 4-1로 꺾고 프리미어리그 선두를 6점 차로 벌렸습니다.",
+  "카이 하베르츠가 페널티킥으로 첫 골을 넣었지만, 제임스 힐이 본머스의 동점골을 넣었습니다. 그 뒤 아스널이 경기를 장악했습니다. 주장 마르틴 외데고르가 두 골을 넣었고, 홈팀은 여유 있는 승리로 경기를 마쳤습니다.",
+  "이번 승리로 모든 대회 6경기 연속 무승이 끝났습니다. 또 2위 맨체스터 시티가 첼시와 3-3으로 비긴 바로 다음 날이었습니다. 아스널 팬들에게는 한 주를 기분 좋게 시작하는 방법이었습니다. 거래처와 가볍게 나눌 질문입니다. \"올해 아스널이 우승할 것 같아요?\""
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878746/afc-bournemouth-arsenal"
+  },
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/4668588711014480232"
+  },
+  {
+   "name": "KSAT (AP)",
+   "url": "https://www.ksat.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/",
+   "published": "2026-12-13"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Arsenal 4, Bournemouth 1",
+    "Bournemouth 4, Arsenal 1",
+    "Arsenal 3, Bournemouth 3"
+   ],
+   "opts_ko": [
+    "아스널 4, 본머스 1",
+    "본머스 4, 아스널 1",
+    "아스널 3, 본머스 3"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 4-1로 이겼습니다."
+  },
+  {
+   "q": "How many goals did Martin Odegaard score?",
+   "q_ko": "마르틴 외데고르는 몇 골을 넣었나요?",
+   "opts": [
+    "One",
+    "Three",
+    "Two"
+   ],
+   "opts_ko": [
+    "한 골",
+    "세 골",
+    "두 골"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 두 골을 넣었습니다."
+  },
+  {
+   "q": "How far ahead are Arsenal at the top of the table?",
+   "q_ko": "아스널은 선두에서 몇 점 앞서 있나요?",
+   "opts": [
+    "Three points",
+    "Six points",
+    "One point"
+   ],
+   "opts_ko": [
+    "3점",
+    "6점",
+    "1점"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 6점 차입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "clear",
+   "ko": "앞선, 떨어진",
+   "pos": "형",
+   "easy": "ahead of others by a certain amount",
+   "ex": "We are two weeks clear of the deadline.",
+   "ex_ko": "마감보다 2주 앞서 있어요.",
+   "cat": "p",
+   "ipa": "/klɪr/",
+   "aud": "news/audio/2026-12-16-ent-w0.mp3",
+   "wa": "news/audio/2026-12-16-ent-k0.mp3"
+  },
+  {
+   "en": "penalty",
+   "ko": "페널티킥, 벌칙",
+   "pos": "명",
+   "easy": "a free kick at goal after a foul",
+   "ex": "He scored from a penalty.",
+   "ex_ko": "그는 페널티킥으로 골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈpɛnəlti/",
+   "aud": "news/audio/2026-12-16-ent-w1.mp3",
+   "wa": "news/audio/2026-12-16-ent-k1.mp3"
+  },
+  {
+   "en": "level",
+   "ko": "동점의, 같은",
+   "pos": "형",
+   "easy": "having the same score",
+   "ex": "The two teams were level at half-time.",
+   "ex_ko": "두 팀은 전반전에 동점이었어요.",
+   "cat": "p",
+   "ipa": "/ˈlɛvəl/",
+   "aud": "news/audio/2026-12-16-ent-w2.mp3",
+   "wa": "news/audio/2026-12-16-ent-k2.mp3"
+  },
+  {
+   "en": "comfortable",
+   "ko": "여유 있는, 편안한",
+   "pos": "형",
+   "easy": "easy, with no stress",
+   "ex": "We have a comfortable lead over our rivals.",
+   "ex_ko": "경쟁사보다 여유 있게 앞서 있어요.",
+   "cat": "m",
+   "ipa": "/ˈkʌmftəbəl/",
+   "aud": "news/audio/2026-12-16-ent-w3.mp3",
+   "wa": "news/audio/2026-12-16-ent-k3.mp3"
+  },
+  {
+   "en": "league",
+   "ko": "리그",
+   "pos": "명",
+   "easy": "a group of teams that play each other",
+   "ex": "Which team will win the league?",
+   "ex_ko": "어느 팀이 리그 우승할까요?",
+   "cat": "p",
+   "ipa": "/liːɡ/",
+   "aud": "news/audio/2026-12-16-ent-w4.mp3",
+   "wa": "news/audio/2026-12-16-ent-k4.mp3"
+  }
+ ]
+}

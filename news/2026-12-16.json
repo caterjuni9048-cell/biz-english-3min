@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-16",
+ "kind": "biz",
+ "title": "China's Factory Growth Slows, Shoppers Stay Careful",
+ "title_ko": "중국 11월 공장 생산 둔화, 소비도 부진",
+ "paras": [
+  "China's economy lost some speed last month. Data released on December 15 showed that industrial output grew 4.6% in November from a year earlier. That was slower than October's 4.8% and below the 5% that economists had expected.",
+  "Shoppers were also careful. Retail sales rose only 0.5%, a little better than October but weaker than forecast. Car sales fell sharply, because many people had bought cars earlier. Without cars, retail sales grew a healthier 2.8%.",
+  "Investment is another weak point. Fixed-asset investment, such as spending on factories, roads and buildings, fell 8.9% in the first 11 months of the year. China is a huge market for Korean parts and materials, so slower demand there can affect orders. Companies may want to watch their Chinese customers closely in the new year."
+ ],
+ "paras_ko": [
+  "중국 경제가 지난달 속도를 조금 잃었습니다. 12월 15일 발표된 자료에 따르면 11월 산업생산은 1년 전보다 4.6% 늘었습니다. 10월의 4.8%보다 느렸고, 경제학자들이 예상한 5%보다 낮았습니다.",
+  "소비자들도 신중했습니다. 소매판매는 0.5% 증가에 그쳐 10월보다는 조금 나았지만 예상보다 약했습니다. 많은 사람이 미리 차를 샀기 때문에 자동차 판매가 크게 줄었습니다. 자동차를 빼면 소매판매는 2.8%로 더 양호했습니다.",
+  "투자도 약한 부분입니다. 공장, 도로, 건물 등에 쓰는 고정자산투자는 올해 1~11월 8.9% 줄었습니다. 중국은 한국 부품과 소재의 거대한 시장이라, 그곳 수요가 둔화하면 주문에 영향을 줄 수 있습니다. 새해에는 중국 고객사를 주의 깊게 살펴보는 것이 좋겠습니다."
+ ],
+ "sources": [
+  {
+   "name": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html"
+  },
+  {
+   "name": "US News America",
+   "url": "https://usnewsamerica.com/china-industrial-output-rises-4-6-percent-in-november-as-retail-sales-grow-0-5-percent-and-investment-falls-8-9-percent/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did China's industrial output grow in November?",
+   "q_ko": "11월 중국 산업생산은 얼마나 늘었나요?",
+   "opts": [
+    "4.6%",
+    "5%",
+    "8.9%"
+   ],
+   "opts_ko": [
+    "4.6%",
+    "5%",
+    "8.9%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 4.6% 늘었습니다."
+  },
+  {
+   "q": "Why did car sales fall sharply?",
+   "q_ko": "자동차 판매는 왜 크게 줄었나요?",
+   "opts": [
+    "Cars became illegal",
+    "Many people had bought cars earlier",
+    "Factories stopped making cars"
+   ],
+   "opts_ko": [
+    "자동차가 금지돼서",
+    "많은 사람이 미리 차를 사서",
+    "공장이 생산을 멈춰서"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 미리 차를 샀기 때문입니다."
+  },
+  {
+   "q": "What happened to fixed-asset investment?",
+   "q_ko": "고정자산투자는 어떻게 됐나요?",
+   "opts": [
+    "It doubled",
+    "It rose 2.8%",
+    "It fell 8.9%"
+   ],
+   "opts_ko": [
+    "두 배가 됐다",
+    "2.8% 늘었다",
+    "8.9% 줄었다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 8.9% 줄었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "industrial output",
+   "ko": "산업생산",
+   "pos": "구",
+   "easy": "the amount factories produce",
+   "ex": "Industrial output rose this quarter.",
+   "ex_ko": "이번 분기 산업생산이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ɪnˈdʌstrɪəlˈ aʊtpʊt/",
+   "aud": "news/audio/2026-12-16-w0.mp3",
+   "wa": "news/audio/2026-12-16-k0.mp3"
+  },
+  {
+   "en": "retail sales",
+   "ko": "소매판매",
+   "pos": "구",
+   "easy": "sales of goods to normal customers",
+   "ex": "Retail sales are strong before Christmas.",
+   "ex_ko": "크리스마스 전에는 소매판매가 강해요.",
+   "cat": "m",
+   "ipa": "/ˈriːteɪl ˈseɪlz/",
+   "aud": "news/audio/2026-12-16-w1.mp3",
+   "wa": "news/audio/2026-12-16-k1.mp3"
+  },
+  {
+   "en": "sharply",
+   "ko": "급격히",
+   "pos": "부",
+   "easy": "very quickly and by a lot",
+   "ex": "Prices rose sharply last month.",
+   "ex_ko": "지난달 가격이 급격히 올랐어요.",
+   "cat": "m",
+   "ipa": "/ˈʃɑːrpli/",
+   "aud": "news/audio/2026-12-16-w2.mp3",
+   "wa": "news/audio/2026-12-16-k2.mp3"
+  },
+  {
+   "en": "investment",
+   "ko": "투자",
+   "pos": "명",
+   "easy": "money spent to make more money later",
+   "ex": "The new machine is a good investment.",
+   "ex_ko": "새 기계는 좋은 투자예요.",
+   "cat": "m",
+   "ipa": "/ɪnˈvɛstmənt/",
+   "aud": "news/audio/2026-12-16-w3.mp3",
+   "wa": "news/audio/2026-12-16-k3.mp3"
+  },
+  {
+   "en": "materials",
+   "ko": "소재, 재료",
+   "pos": "명",
+   "base": "material",
+   "easy": "things used to make products",
+   "ex": "We import materials from Japan.",
+   "ex_ko": "일본에서 소재를 수입해요.",
+   "cat": "t",
+   "ipa": "/məˈtɪriəlz/",
+   "aud": "news/audio/2026-12-16-w4.mp3",
+   "wa": "news/audio/2026-12-16-k4.mp3"
+  }
+ ]
+}

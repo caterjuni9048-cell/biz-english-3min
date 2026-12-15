@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-16",
+ "kind": "kc",
+ "title": "Netflix's 'Tantara' Tops Charts Across Asia",
+ "title_ko": "넷플릭스 '탄타라', 아시아 여러 나라 1위",
+ "paras": [
+  "A new Korean drama is winning fans across Asia. Tantara, a Netflix series starring Song Hye-kyo and Gong Yoo, premiered on December 11. Just one day later, it was the number one show on Netflix in South Korea.",
+  "According to the streaming chart site FlixPatrol, the drama also ranked first in Hong Kong, Indonesia, the Philippines and Vietnam on December 12. It entered the top 10 in many other countries and territories as well.",
+  "The series is being released in parts, with new episodes planned for December 18 and December 25. Both lead actors are famous around the world for earlier hit dramas, so many overseas fans were waiting for this show. Korean dramas often top Netflix charts in Asia, which shows how strong K-content has become. It is an easy topic with partners: \"Have you seen any new Korean dramas lately?\""
+ ],
+ "paras_ko": [
+  "새 한국 드라마가 아시아 곳곳에서 팬을 모으고 있습니다. 송혜교와 공유가 주연한 넷플릭스 시리즈 '탄타라'가 12월 11일 공개됐습니다. 바로 다음 날 한국 넷플릭스 1위에 올랐습니다.",
+  "스트리밍 순위 사이트 플릭스패트롤에 따르면, 이 드라마는 12월 12일 홍콩, 인도네시아, 필리핀, 베트남에서도 1위를 했습니다. 다른 여러 나라와 지역에서도 톱10에 들었습니다.",
+  "이 시리즈는 나눠서 공개되며, 새 회차는 12월 18일과 25일에 나올 예정입니다. 두 주연 배우는 이전 히트 드라마로 전 세계에서 유명해, 많은 해외 팬이 이 작품을 기다렸습니다. 한국 드라마는 아시아 넷플릭스 순위 1위에 자주 오르는데, 이는 K콘텐츠가 얼마나 강해졌는지 보여 줍니다. 거래처와 나누기 쉬운 주제입니다. \"요즘 새 한국 드라마 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "India TV News",
+   "url": "https://www.indiatvnews.com/entertainment/korean/tantara-tops-netflix-korea-charts-despite-criticism-around-song-hye-kyo-and-gong-yoo-s-late-appearance-2026-12-13-1061750",
+   "published": "2026-12-13"
+  },
+  {
+   "name": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/en/phim-moi-cua-song-hye-kyo-dan-dau-netflix-viet-nam"
+  },
+  {
+   "name": "FlixPatrol",
+   "url": "https://flixpatrol.com/title/tantara/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who stars in Tantara?",
+   "q_ko": "'탄타라'에는 누가 출연하나요?",
+   "opts": [
+    "Song Hye-kyo and Gong Yoo",
+    "BTS and BLACKPINK",
+    "Two new actors"
+   ],
+   "opts_ko": [
+    "송혜교와 공유",
+    "BTS와 블랙핑크",
+    "신인 배우 두 명"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 송혜교와 공유입니다."
+  },
+  {
+   "q": "Where did the drama rank first on December 12, besides Korea?",
+   "q_ko": "한국 외에 12월 12일 이 드라마가 1위를 한 곳은 어디인가요?",
+   "opts": [
+    "The US and Canada",
+    "Hong Kong, Indonesia, the Philippines and Vietnam",
+    "Only Japan"
+   ],
+   "opts_ko": [
+    "미국과 캐나다",
+    "홍콩, 인도네시아, 필리핀, 베트남",
+    "일본만"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 홍콩, 인도네시아, 필리핀, 베트남입니다."
+  },
+  {
+   "q": "When are the next parts planned?",
+   "q_ko": "다음 회차는 언제 나올 예정인가요?",
+   "opts": [
+    "In March",
+    "Next year",
+    "December 18 and December 25"
+   ],
+   "opts_ko": [
+    "3월",
+    "내년",
+    "12월 18일과 25일"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 12월 18일과 25일입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "premiered",
+   "ko": "처음 공개됐다",
+   "pos": "동",
+   "base": "premiere",
+   "easy": "was shown for the first time",
+   "ex": "The show premiered last Friday.",
+   "ex_ko": "그 프로그램은 지난 금요일 처음 공개됐어요.",
+   "cat": "p",
+   "ipa": "/prəˈmɪrd/",
+   "aud": "news/audio/2026-12-16-kc-w0.mp3",
+   "wa": "news/audio/2026-12-16-kc-k0.mp3"
+  },
+  {
+   "en": "ranked",
+   "ko": "순위에 올랐다",
+   "pos": "동",
+   "base": "rank",
+   "easy": "had a position in a list",
+   "ex": "Our product ranked third in sales.",
+   "ex_ko": "우리 제품은 판매 3위에 올랐어요.",
+   "cat": "m",
+   "ipa": "/ræŋkt/",
+   "aud": "news/audio/2026-12-16-kc-w1.mp3",
+   "wa": "news/audio/2026-12-16-kc-k1.mp3"
+  },
+  {
+   "en": "territories",
+   "ko": "지역, 영토",
+   "pos": "명",
+   "base": "territory",
+   "easy": "areas that a country controls",
+   "ex": "The service is open in 20 territories.",
+   "ex_ko": "그 서비스는 20개 지역에서 이용할 수 있어요.",
+   "cat": "m",
+   "ipa": "/ˈtɛrɪˌtɔːriz/",
+   "aud": "news/audio/2026-12-16-kc-w2.mp3",
+   "wa": "news/audio/2026-12-16-kc-k2.mp3"
+  },
+  {
+   "en": "episodes",
+   "ko": "회차, 편",
+   "pos": "명",
+   "base": "episode",
+   "easy": "single parts of a TV series",
+   "ex": "I watched three episodes last night.",
+   "ex_ko": "어젯밤 세 편을 봤어요.",
+   "cat": "p",
+   "ipa": "/ˈɛpɪˌsoʊdz/",
+   "aud": "news/audio/2026-12-16-kc-w3.mp3",
+   "wa": "news/audio/2026-12-16-kc-k3.mp3"
+  },
+  {
+   "en": "lately",
+   "ko": "최근에",
+   "pos": "부",
+   "easy": "in the recent past",
+   "ex": "Have you been busy lately?",
+   "ex_ko": "요즘 바쁘셨어요?",
+   "cat": "p",
+   "ipa": "/ˈleɪtli/",
+   "aud": "news/audio/2026-12-16-kc-w4.mp3",
+   "wa": "news/audio/2026-12-16-kc-k4.mp3"
+  }
+ ]
+}
