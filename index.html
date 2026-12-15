@@ -114,6 +114,11 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .opt{padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);text-align:left;font-size:16px;line-height:1.4}
 .opt.ok{border-color:var(--good);background:var(--good-bg);color:var(--good)}
 .opt.no{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.mtgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mtcol{display:flex;flex-direction:column;gap:8px}
+.mtb{min-height:56px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;line-height:1.3;text-align:center;overflow-wrap:anywhere}
+.mtb.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.mtb.ok{border-color:var(--good);background:var(--good-bg);color:var(--good);opacity:.65}
+.mtb.no{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
 .slot{min-height:58px;border-bottom:2px solid var(--line);padding-bottom:10px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
 .bank{display:flex;flex-wrap:wrap;gap:8px}
 .tok{padding:9px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);font-size:17px;font-weight:500}
@@ -397,6 +402,9 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .shelf-info{flex:1;min-width:0;padding-bottom:10px;color:var(--ink)}
 .shelf-info b{display:block;font-size:17px}
 .shelf-info .sum{display:block;color:var(--muted);font-size:14px;margin:4px 0 8px;line-height:1.45}
+.btags{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
+.btag{font-size:12px;line-height:1.3;padding:2px 7px;border-radius:10px;border:1px solid var(--line);color:var(--muted);background:var(--surface)}
+.btag.lv1{border-color:var(--good);color:var(--good)}.btag.lv3{border-color:var(--bad);color:var(--bad)}
 .prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:var(--ribbon)}
 .prog-t{font-size:12px;color:var(--muted);margin-top:5px}
 .page{position:relative;background:var(--paper);color:var(--pink);border-radius:4px 16px 16px 4px;padding:26px 20px 18px 26px;
@@ -411,6 +419,11 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .page .txt.flow::first-letter{float:left;font-size:52px;line-height:.9;padding:6px 6px 0 0;color:var(--ribbon)}
 .page .row{display:block;margin:0 0 12px}
 .page .st{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.page .wd{text-decoration:underline dotted var(--ribbon);text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer;border-radius:3px}
+.page .wd.sel{background:color-mix(in srgb,var(--ribbon) 22%,transparent)}
+.wdpop{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(568px,calc(100% - 32px));z-index:30;background:var(--paper);color:var(--pink);border:1px solid var(--pline);border-left:4px solid var(--ribbon);border-radius:10px;padding:12px 44px 12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wdpop .w{font-size:18px;font-weight:700}.wdpop .m{font-size:15px;margin:2px 0 8px}
+.wdpop .x{position:absolute;top:6px;right:6px;width:36px;height:36px;border:0;background:none;color:var(--pmuted);font-size:20px}
 .page .ko.one{margin:4px 0 10px;padding:6px 10px;border-left:3px solid var(--ribbon);background:color-mix(in srgb,var(--mark) 22%,transparent);border-radius:4px}
 .page .ko{display:block;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--pmuted);margin-top:2px}
 .page .foot{text-align:center;color:var(--pmuted);font-size:13px;margin-top:16px}
@@ -641,7 +654,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v48",APP_DATE="2026-12-13";
+var APP_VER="v49",APP_DATE="2026-12-15";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -873,6 +886,7 @@ function render(){
   else if(view==="book")app.innerHTML=bookHTML();
   else if(view==="notify")app.innerHTML=notifyHTML();
   else if(view==="quiz")app.innerHTML=quizHTML();
+  else if(view==="match")app.innerHTML=matchHTML();
   else if(view==="airl")app.innerHTML=airlHTML();
   else if(view==="aireview")app.innerHTML=callHTML();
   var pwo=document.getElementById("bkpw");if(pwo&&BK.pwDraft&&!pwo.value)pwo.value=BK.pwDraft;
@@ -1838,6 +1852,7 @@ function extraHTML(){
   h+='<button class="xbtn" data-act="xrp"><b>AI 역할극</b><span>AI 거래처와 영어로 대화하기'+(C?"":" · Claude 링크 전용")+'</span></button>';
   h+='<button class="xbtn" data-act="xai"><b>AI 영어 통화</b><span>AI 친구와 말로 대화하며 오늘 표현 연습'+(C?"":" · Claude 링크에서")+'</span></button>';
   h+='<button class="xbtn" data-act="xquiz"><b>단어 스피드 퀴즈</b><span>60초 타임어택 · 10문제 빠른 퀴즈</span></button>';
+  h+='<button class="xbtn" data-act="xmatch"><b>단어 짝 맞추기</b><span>영어와 뜻 5쌍을 짝 지어 지우기</span></button>';
   h+='<button class="xbtn" data-act="xmail"><b>메일 첨삭</b><span>내 영어 메일 고치기'+(C?"":" · Claude 링크 전용")+'</span></button>';
   return h+"</div></div>";
 }
@@ -2150,13 +2165,16 @@ function nwAnswer(qi,oi){
 /* ===== 원서 읽기 (책장: Holes, 키다리 아저씨, 무명씨의 일기, 자수성가 상인의 편지): 하루 약 130단어. 본문·해설은 암호로 잠긴 파일(book/holes/*.enc)을 폰에서 풀어 읽는다.
    암호는 준만 가진다(비공개 저장소 KEY.txt). 소리는 책 QR의 출판사 구글 드라이브 MP3에서 그날 구간만 재생 ===== */
 /* 책장에 꽂힌 책들. dir 아래 meta.enc(목록)·dNNN.enc(하루치)·aNNN.bin(그날 소리). 키다리 아저씨는 저작권이 끝난 책이라 그림(img/)은 그대로 둔다 */
-var BOOKS=[{id:"holes",dir:"book/holes/",name:"Holes",t:"HOLES",a:"LOUIS SACHAR",note:"오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다."},
-  {id:"dll",dir:"book/dll/",name:"키다리 아저씨",t:"DADDY LONG LEGS",a:"JEAN WEBSTER",note:"1912년 원작(저작권 만료)과 LibriVox 무료 낭독(Jo Karabasz)입니다. 그림은 작가가 직접 그린 것입니다."},
-  {id:"dn",dir:"book/dn/",name:"무명씨의 일기",t:"DIARY OF A NOBODY",a:"G. & W. GROSSMITH",note:"1892년 원작(저작권 만료)과 LibriVox 무료 낭독(Martin Clifton)입니다."},
-  {id:"sm",dir:"book/sm/",name:"자수성가 상인의 편지",t:"LETTERS FROM A SELF-MADE MERCHANT",a:"G. H. LORIMER",note:"1902년 원작(저작권 만료)과 LibriVox 무료 낭독입니다. 그림은 1903년판 책에 실린 삽화입니다."}];
+var BOOKS=[{id:"holes",dir:"book/holes/",name:"Holes",t:"HOLES",a:"LOUIS SACHAR",g:"청소년 소설",lv:1,wps:9,wpd:135,sec:45,note:"오디오북을 자동으로 받아쓴 글이라 책과 조금 다를 수 있습니다."},
+  {id:"dll",dir:"book/dll/",name:"키다리 아저씨",t:"DADDY LONG LEGS",a:"JEAN WEBSTER",g:"편지 소설",lv:2,wps:14,wpd:137,sec:58,note:"1912년 원작(저작권 만료)과 LibriVox 무료 낭독(Jo Karabasz)입니다. 그림은 작가가 직접 그린 것입니다."},
+  {id:"dn",dir:"book/dn/",name:"무명씨의 일기",t:"DIARY OF A NOBODY",a:"G. & W. GROSSMITH",g:"일기 소설",lv:2,wps:17,wpd:148,sec:54,note:"1892년 원작(저작권 만료)과 LibriVox 무료 낭독(Martin Clifton)입니다."},
+  {id:"sm",dir:"book/sm/",name:"자수성가 상인의 편지",t:"LETTERS FROM A SELF-MADE MERCHANT",a:"G. H. LORIMER",g:"편지 · 사업 조언",lv:3,wps:22,wpd:165,sec:50,note:"1902년 원작(저작권 만료)과 LibriVox 무료 낭독입니다. 그림은 1903년판 책에 실린 삽화입니다."}];
+/* 책 수준: 문장 평균 단어 수로 나눔(원서 전체를 세어 둔 값). 1 쉬움(~10) 2 보통(11~18) 3 어려움(19~) */
+var BKLV=["","쉬움","보통","어려움"];
+function bkTags(b){return b.g?'<div class="btags"><span class="btag">'+esc(b.g)+'</span><span class="btag lv'+b.lv+'">'+BKLV[b.lv]+" · 문장 평균 "+b.wps+'단어</span><span class="btag">하루 '+b.wpd+"단어 · 낭독 "+b.sec+"초</span></div>":"";}
 function bkB(id){id=id||BK.bid;for(var i=0;i<BOOKS.length;i++)if(BOOKS[i].id===id)return BOOKS[i];return BOOKS[0];}
 function bkMeta(id){return BK.metas[id||BK.bid]||null;}
-var BK={bid:"holes",metas:{},loadingB:{},errB:{},key:null,meta:null,cur:null,day:0,ko:false,koOne:{},ans:{},added:{},err:"",loading:false,playing:false,sent:-1,follow:-1,keyMsg:""};
+var BK={wd:-1,wmc:null,wmap:{},bid:"holes",metas:{},loadingB:{},errB:{},key:null,meta:null,cur:null,day:0,ko:false,koOne:{},ans:{},added:{},err:"",loading:false,playing:false,sent:-1,follow:-1,keyMsg:""};
 var bkPlayer=null,bkStopAt=0,bkTimer=0;
 function bkPw(){return S.bookKey||"";}
 function bkKey(){
@@ -2205,14 +2223,14 @@ function bkLoadMeta(){
 }
 function bkShelfRow(b){
   var M=bkMeta(b.id);
-  if(!M)return '<div class="shelf-row"><div class="shelf-info"><b class="serif">'+esc(b.name)+'</b><span class="sum">'+(BK.errB[b.id]?esc(BK.errB[b.id]):"불러오는 중…")+"</span></div></div>";
+  if(!M)return '<div class="shelf-row"><div class="shelf-info"><b class="serif">'+esc(b.name)+'</b>'+bkTags(b)+'<span class="sum">'+(BK.errB[b.id]?esc(BK.errB[b.id]):"불러오는 중…")+"</span></div></div>";
   var st=bkState(b.id),n=Math.min(st.next,M.days.length),m=M.days[n-1],nd=Object.keys(st.done).length;
   if(!m)return "";
   var pc=Math.round(nd*100/M.total);
   var where=m.hd?esc(m.hd+(m.dt?" · "+m.dt:"")):"Chapter "+m.ch+(m.parts>1?" ("+m.part+"/"+m.parts+")":"");
   return '<div class="shelf-row">'
     +'<button class="cover cv-'+b.id+'" data-act="bkopen" data-b="'+b.id+'" data-d="'+m.day+'" aria-label="'+esc(b.name)+' 오늘 쪽 열기"><span class="rb"></span><span class="t">'+b.t+'</span><span class="a">'+b.a+'</span><span class="h"></span></button>'
-    +'<div class="shelf-info"><b class="serif">'+esc(b.name)+" · Day "+m.day+'</b><span class="where">'+where+'</span><span class="sum">'+esc(m.sum_ko||"")+'</span>'
+    +'<div class="shelf-info"><b class="serif">'+esc(b.name)+" · Day "+m.day+'</b>'+bkTags(b)+'<span class="where">'+where+'</span><span class="sum">'+esc(m.sum_ko||"")+'</span>'
     +'<div class="prog" aria-hidden="true"><i style="width:'+Math.max(pc,1)+'%"></i></div><div class="prog-t">'+nd+'일 읽음 · '+pc+'% · 전체 약 '+M.total+'일'+(st.done[m.day]?' · 오늘 완료':'')+'</div></div></div>';
 }
 function bookCardHTML(){
@@ -2228,7 +2246,7 @@ function bookCardHTML(){
   return h+"</div></div></div>";
 }
 function bkOpen(d,bid){
-  bkStop();if(bid&&bid!==BK.bid){BK.bid=bid;}d=+d;BK.day=d;BK.cur=null;BK.ans={};BK.ko=false;BK.koOne={};BK.added={};BK.err="";BK.sent=-1;view="book";render();window.scrollTo(0,0);
+  bkStop();if(bid&&bid!==BK.bid){BK.bid=bid;}d=+d;BK.day=d;BK.cur=null;BK.ans={};BK.ko=false;BK.koOne={};BK.added={};BK.err="";BK.sent=-1;BK.wd=-1;view="book";render();window.scrollTo(0,0);
   var bb=BK.bid;bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){if(BK.day!==d||BK.bid!==bb)return;BK.cur=x;var dn=bkState().done[d];if(dn&&dn.ans)BK.ans=dn.ans;render();setTimeout(function(){bkStore(bkAudUrl(x)).catch(function(){});bkPrefetch(d+1);},1500);},
     function(e){if(BK.day!==d||BK.bid!==bb)return;BK.err=bkErrText(e);render();});
 }
@@ -2273,12 +2291,60 @@ function bkPlay(i){
     if(bkPlayer.readyState>=1)go();else bkPlayer.addEventListener("loadedmetadata",function f(){bkPlayer.removeEventListener("loadedmetadata",f);go();});
   },function(e){fail(e&&e.message==="net"?"오디오를 받지 못했습니다. 인터넷 연결을 확인해 주세요.":"오디오를 풀지 못했습니다.");});
 }
+/* 단어 카드(w.en)를 그날 본문에서 찾기: 동사·명사 변화형, one's/someone 같은 자리, 떨어진 구동사까지 */
+var BKIRR={be:"is am are was were been being 's 're",go:"went gone goes going",get:"got gotten gets getting",take:"took taken",make:"made",give:"gave given",come:"came",see:"saw seen",keep:"kept",run:"ran running",lie:"lay lain lying lies lied",find:"found",tell:"told",say:"said says",think:"thought",bring:"brought",buy:"bought",hold:"held",leave:"left",feel:"felt",stand:"stood",sit:"sat sitting",break:"broke broken",speak:"spoke spoken",write:"wrote written",know:"knew known",throw:"threw thrown",begin:"began begun beginning",fall:"fell fallen",draw:"drew drawn",wear:"wore worn",build:"built",send:"sent",spend:"spent",lose:"lost",pay:"paid",meet:"met",catch:"caught",teach:"taught",fight:"fought",win:"won winning",shake:"shook shaken",rise:"rose risen",drive:"drove driven",ride:"rode ridden",eat:"ate eaten",do:"did done does",have:"has had having",hang:"hung",swing:"swung",dig:"dug digging",sink:"sank sunk",bear:"bore borne",strike:"struck",seek:"sought",lead:"led",feed:"fed",bite:"bit bitten",hide:"hid hidden",forget:"forgot forgotten",understand:"understood",become:"became",grow:"grew grown",blow:"blew blown",fly:"flew flown flies",show:"showed shown",sell:"sold",hear:"heard",mean:"meant",sleep:"slept",sweep:"swept",shine:"shone",shoot:"shot",light:"lit",slide:"slid",stick:"stuck",sting:"stung",swim:"swam swum",tear:"tore torn",wake:"woke woken",weep:"wept",wind:"wound",deal:"dealt",lend:"lent",bend:"bent",freeze:"froze frozen",choose:"chose chosen",steal:"stole stolen",forgive:"forgave forgiven",undertake:"undertook undertaken",overcome:"overcame",withdraw:"withdrew withdrawn",man:"men",woman:"women",child:"children",foot:"feet",tooth:"teeth",mouse:"mice",oneself:"myself yourself himself herself itself ourselves themselves"};
+var BKWILD=/^(one's|someone's|somebody's|one|someone|somebody|something|sth|sb|a|b|\.\.\.|…|~|-ing|~ing|v|v-ing|to-v|n|-ed)\??[,.]?$/i;
+function bkWild(t){return t!=="a"&&BKWILD.test(t);}
+function bkForms(t){
+  var w=t.toLowerCase(),out=[w],L=w.length,last=w.charAt(L-1),v=/[aeiou]/;
+  if(BKIRR[w])out=out.concat(BKIRR[w].split(" "));
+  if(w==="oneself")return out.slice(1);
+  if(L<3||!/^[a-z]+$/.test(w))return out;
+  if(last==="y"&&!v.test(w.charAt(L-2))){var r=w.slice(0,-1);out.push(r+"ies",r+"ied",w+"ing");}
+  else if(last==="e"){out.push(w+"s",w+"d",w.slice(0,-1)+"ing",w+"r",w+"st");}
+  else{out.push(w+"s",w+"es",w+"ed",w+"ing",w+"er",w+"est");
+    if(L>=3&&!v.test(last)&&v.test(w.charAt(L-2))&&!v.test(w.charAt(L-3))&&!/[wxy]/.test(last))out.push(w+last+"ed",w+last+"ing");}
+  return out;
+}
+var BKPART=/^(out|up|down|off|on|in|away|back|over|around|about|through|along|aside|forward)$/;
+function bkWordRe(en){
+  var raw=String(en).replace(/\([^)]*\)/g," ").replace(/[\/].*$/,"").trim(),toks=raw.split(/\s+/).filter(Boolean),parts=[],real=0;
+  while(toks.length&&bkWild(toks[toks.length-1]))toks.pop();
+  while(toks.length&&bkWild(toks[0]))toks.shift();
+  toks.forEach(function(t,i){
+    if(/^(one's|someone's|somebody's)$/i.test(t)){parts.push("[A-Za-z]+(?:'s|’s)?");return;}
+    if(bkWild(t)){parts.push("(?:[A-Za-z'’-]+\\s+){0,3}[A-Za-z'’-]+");return;}
+    if(/^oneself$/i.test(t)){parts.push("(?:"+bkForms(t).join("|")+")");return;}
+    var f=bkForms(t.replace(/[^A-Za-z'’-]/g,""));if(!f[0])return;real++;
+    var p="(?:"+f.map(function(x){return x.replace(/[-'’]/g,"[-'’]?");}).join("|")+")";
+    if(i===toks.length-1&&BKPART.test(t)&&toks.length===2)parts.push("(?:[A-Za-z'’-]+\\s+){0,2}"+p);else parts.push(p);
+  });
+  if(!real)return null;
+  try{return new RegExp("(^|[^A-Za-z'’-])("+parts.join("[\\s,]+")+")(?![A-Za-z])","i");}catch(x){return null;}
+}
+/* 반환: {문장번호: [[시작, 끝, 카드번호], ...]} — 카드마다 처음 나온 곳 한 군데, 겹치면 앞 카드 우선 */
+function bkWordMap(c){
+  var map={};if(!c||!c.words||!c.sents)return map;
+  c.words.forEach(function(w,k){var re=bkWordRe(w.en);if(!re)return;
+    for(var i=0;i<c.sents.length;i++){var s=c.sents[i].en,m=re.exec(s);if(!m)continue;var a=m.index+m[1].length,b=a+m[2].length;
+      var L=map[i]||[],clash=L.some(function(x){return a<x[1]&&b>x[0];});if(clash)continue;L.push([a,b,k]);L.sort(function(x,y){return x[0]-y[0];});map[i]=L;break;}});
+  return map;
+}
+function bkMap(){var c=BK.cur;if(!c)return {};if(BK.wmc!==c){BK.wmc=c;BK.wmap=bkWordMap(c);}return BK.wmap;}
+function bkEnHTML(i,en){var L=bkMap()[i];if(!L)return esc(en);var h="",p=0;
+  L.forEach(function(x){h+=esc(en.slice(p,x[0]))+'<span class="wd'+(BK.wd===x[2]?" sel":"")+'" data-act="bkwd" data-k="'+x[2]+'">'+esc(en.slice(x[0],x[1]))+"</span>";p=x[1];});
+  return h+esc(en.slice(p));}
+function bkInCustom(w){return (S.custom||[]).some(function(x){return x.en===w.ex;});}
+function bkPopHTML(){var c=BK.cur,w=c&&BK.wd>=0&&c.words[BK.wd];if(!w)return "";var on=BK.added[BK.wd]||bkInCustom(w);
+  return '<div class="wdpop" role="dialog" aria-label="단어 뜻"><div class="w" lang="en">'+esc(w.en)+" "+posTag(w.pos)+'</div><div class="m">'+esc(w.ko)+'</div>'
+    +(on?'<span class="badge add">복습에 추가됨</span>':'<button class="ghost small add" data-act="bkadd" data-k="'+BK.wd+'">＋ 복습에 추가</button>')
+    +'<button class="x" data-act="bkwdx" aria-label="닫기">✕</button></div>';}
 function bookHTML(){
   var c=BK.cur,B=bkB(),h=backBar("원서 읽기 · "+B.name,c?"Day "+c.day:"");
   if(!c)return h+'<div class="card"><p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
   h+='<div class="bk block">';
   var all=BK.playing&&BK.sent<0;
-  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":"오늘 쪽 듣기")+'">'+(all?"■":"▶")+'</button><div class="lb"><b>'+(all?"듣는 중…":"오늘 쪽 듣기")+'</b><span>문장 누르기: 듣기 · 길게 누르기: 해석</span></div>'
+  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":"오늘 쪽 듣기")+'">'+(all?"■":"▶")+'</button><div class="lb"><b>'+(all?"듣는 중…":"오늘 쪽 듣기")+'</b><span>문장 누르기: 듣기 · 길게: 해석 · 밑줄 단어: 뜻</span></div>'
     +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
   h+='<div class="tabs"><button data-act="bkko" aria-pressed="'+!!BK.ko+'">한국어 해석</button></div>';
@@ -2288,7 +2354,7 @@ function bookHTML(){
   h+='<div class="txt'+(BK.ko?"":" flow")+(lay?" lay":"")+'" lang="en">'+figH(-1);
   var open=false;
   c.sents.forEach(function(x,i){var on=BK.playing&&(BK.sent===i||(BK.sent<0&&BK.follow===i));
-    var sp='<span class="st'+(on?" on":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+esc(x.en)+'</span>';
+    var sp='<span class="st'+(on?" on":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+bkEnHTML(i,x.en)+'</span>';
     var one=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+(BK.koOne[i]?'<span class="ko one" lang="ko">'+esc(x.ko)+'</span>':" ");
     if(lay){if(x.para||i===0||x.k!==(c.sents[i-1]||{}).k&&x.k!=="p"){if(open)h+="</p>";h+='<p class="lk lk-'+(x.k||"p")+'">';open=true;}h+=one;
       if(fig[i]){h+="</p>"+figH(i);open=false;if(c.sents[i+1]&&!c.sents[i+1].para){h+='<p class="lk lk-'+(c.sents[i+1].k||"p")+'">';open=true;}}}
@@ -2312,6 +2378,7 @@ function bookHTML(){
       +(on?'<span class="badge add">복습에 추가됨</span>':'<button class="ghost small add" data-act="bkadd" data-k="'+k+'">＋ 복습에 추가</button>')+"</div>";});
   h+='</div><p class="note">추가한 예문은 다음 날부터 매일 세 판에 나옵니다.</p>';
   var M=bkMeta(),tot=M?M.days.length:0;
+  h+=bkPopHTML();
   h+='<div class="turn">'+(c.day>1?'<button class="prev" data-act="bkopen" data-b="'+B.id+'" data-d="'+(c.day-1)+'">‹ Day '+(c.day-1)+"</button>":"<span></span>")+(c.day<tot?'<button data-act="bkopen" data-b="'+B.id+'" data-d="'+(c.day+1)+'">Day '+(c.day+1)+" ›</button>":"")+"</div>";
   return h+"</div>";
 }
@@ -2511,6 +2578,47 @@ function qzEnd(){
   if(QZ.total>0)markExtra();else save();render();
 }
 var QZDIR={mix:"섞기",ek:"영어 → 한글",ke:"한글 → 영어",listen:"듣고 고르기"},QZKIND={time:"60초 타임어택",ten:"10문제 (문제당 5초)"};
+/* ---- 단어 짝 맞추기: 영어 5개와 뜻 5개를 짝 지어 지운다. 단어는 퀴즈와 같은 단어 모음(qzPool), 맞힘·틀림 기록도 퀴즈와 함께 쓴다 ---- */
+var MT={src:"all",ws:[],en:[],ko:[],done:{},sel:null,bad:null,miss:0,t0:0,end:0,newBest:false};
+function mtShuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function mtPool(){var p=qzPool();return MT.src==="mine"?p.filter(function(w){return /^t:u/.test(w.id)||/^n:/.test(w.id);}):p;}
+function mtNew(){
+  var pool=mtPool(),st=qzS().w,pick=[],seenKo={};
+  var ws=pool.map(function(w){var r=st[w.id]||{c:0,w:0};return {w:w,x:Math.random()*(w.learned?2:0.6)*(1+2*r.w)/(1+0.5*r.c)};}).sort(function(a,b){return b.x-a.x;});
+  for(var i=0;i<ws.length&&pick.length<5;i++){var k=ws[i].w.ko;if(seenKo[k])continue;seenKo[k]=1;pick.push(ws[i].w);}
+  MT.ws=pick;MT.en=mtShuf(pick.map(function(w){return w.id;}));MT.ko=mtShuf(pick.map(function(w){return w.id;}));
+  MT.done={};MT.sel=null;MT.bad=null;MT.miss=0;MT.t0=0;MT.end=0;MT.newBest=false;
+}
+function mtW(id){for(var i=0;i<MT.ws.length;i++)if(MT.ws[i].id===id)return MT.ws[i];return null;}
+function mtPick(side,id){
+  if(MT.end||MT.done[id]||MT.bad)return;if(!MT.t0)MT.t0=Date.now();
+  if(!MT.sel||MT.sel.s===side){MT.sel=(MT.sel&&MT.sel.s===side&&MT.sel.id===id)?null:{s:side,id:id};if(side==="en"&&MT.sel)qzSay(mtW(id));render();return;}
+  var a=MT.sel.id,st=qzS().w,ra=st[a]||(st[a]={c:0,w:0});MT.sel=null;
+  if(a===id){MT.done[id]=1;ra.c++;qzBeep(true,Object.keys(MT.done).length);
+    if(Object.keys(MT.done).length>=MT.ws.length){MT.end=Date.now();var sec=Math.round((MT.end-MT.t0)/100)/10,S2=qzS();S2.mt=S2.mt||{};var k=MT.src;
+      if(!MT.miss&&(!S2.mt[k]||sec<S2.mt[k])){S2.mt[k]=sec;MT.newBest=true;}markExtra();}
+    save();render();return;}
+  MT.miss++;ra.w++;var rb=st[id]||(st[id]={c:0,w:0});rb.w++;qzBeep(false,0);save();
+  MT.bad=side==="en"?{en:id,ko:a}:{en:a,ko:id};render();
+  setTimeout(function(){MT.bad=null;if(view==="match")render();},650);
+}
+function matchHTML(){
+  var h=backBar("단어 짝 맞추기",MT.ws.length?Object.keys(MT.done).length+" / "+MT.ws.length:"");
+  var mine=qzPool().filter(function(w){return /^t:u/.test(w.id)||/^n:/.test(w.id);}).length;
+  h+='<div class="chips" role="group" aria-label="단어 고르기"><button class="chip" data-act="mtsrc" data-v="all" aria-pressed="'+(MT.src==="all")+'">전체 단어</button><button class="chip" data-act="mtsrc" data-v="mine" aria-pressed="'+(MT.src==="mine")+'">내가 모은 단어 ('+mine+")</button></div>";
+  if(MT.ws.length<3)return h+'<p class="note">짝 맞출 단어가 모자랍니다. 원서·뉴스 단어 카드에서 \'＋ 복습에 추가\'를 누르거나 뉴스를 열어 보면 단어가 모입니다.</p>';
+  h+='<p class="note">왼쪽 영어를 누르고(발음이 나옵니다) 오른쪽에서 같은 뜻을 누르세요.</p><div class="mtgrid"><div class="mtcol" lang="en">';
+  var cls=function(side,id){return MT.done[id]?" ok":MT.bad&&MT.bad[side]===id?" no":MT.sel&&MT.sel.s===side&&MT.sel.id===id?" sel":"";};
+  MT.en.forEach(function(id){var w=mtW(id);h+='<button class="mtb'+cls("en",id)+'" data-act="mtpick" data-s="en" data-id="'+esc(id)+'"'+(MT.done[id]?" disabled":"")+' aria-pressed="'+!!(MT.sel&&MT.sel.id===id&&MT.sel.s==="en")+'">'+esc(w.en)+"</button>";});
+  h+='</div><div class="mtcol" lang="ko">';
+  MT.ko.forEach(function(id){var w=mtW(id);h+='<button class="mtb'+cls("ko",id)+'" data-act="mtpick" data-s="ko" data-id="'+esc(id)+'"'+(MT.done[id]?" disabled":"")+' aria-pressed="'+!!(MT.sel&&MT.sel.id===id&&MT.sel.s==="ko")+'">'+esc(w.ko)+"</button>";});
+  h+="</div></div>";
+  if(MT.end){var sec=Math.round((MT.end-MT.t0)/100)/10,best=(qzS().mt||{})[MT.src];
+    h+='<div class="fb '+(MT.miss?"mid":"ok")+'" role="status">'+sec+"초 · 틀림 "+MT.miss+"번"+(MT.newBest?" · 새 최고 기록!":best?" · 최고 기록 "+best+"초 (틀림 없이)":"")+"</div>";
+    h+='<button class="cta" data-act="mtnew">다음 판</button>';}
+  else h+='<p class="note">틀린 짝은 스피드 퀴즈에서도 더 자주 나옵니다.</p>';
+  return h;
+}
 function quizHTML(){
   var h=backBar("단어 스피드 퀴즈"),pool=QZ.pool||qzPool();
   if(QZ.phase==="menu"){
@@ -3078,6 +3186,10 @@ app.addEventListener("click",function(e){
     DICT.start({language:"en"}).catch(function(){OVR=null;render();});
   }
   else if(a==="xmail"){view="mail";render();window.scrollTo(0,0);}
+  else if(a==="xmatch"){qzLoadAudio();mtNew();view="match";render();window.scrollTo(0,0);}
+  else if(a==="mtsrc"){MT.src=b.getAttribute("data-v");mtNew();render();}
+  else if(a==="mtnew"){mtNew();render();window.scrollTo(0,0);}
+  else if(a==="mtpick"){mtPick(b.getAttribute("data-s"),b.getAttribute("data-id"));}
   else if(a==="xquiz"){QZ.phase="menu";QZ.pool=null;view="quiz";qzLoadAudio();render();window.scrollTo(0,0);}
   else if(a==="qzdir"){QZ.dir=b.getAttribute("data-v");render();}
   else if(a==="qzkind"){QZ.kind=b.getAttribute("data-v");render();}
@@ -3114,6 +3226,8 @@ app.addEventListener("click",function(e){
   else if(a==="bkplay"){bkPlay(null);}
   else if(a==="bksent"){if(BK.lp){BK.lp=false;return;}bkPlay(+b.getAttribute("data-i"));}
   else if(a==="bkko"){BK.ko=!BK.ko;render();}
+  else if(a==="bkwd"){if(BK.lp){BK.lp=false;return;}var wk=+b.getAttribute("data-k");BK.wd=BK.wd===wk?-1:wk;render();}
+  else if(a==="bkwdx"){BK.wd=-1;render();}
   else if(a==="bkans"){bkAnswer(+b.getAttribute("data-q"),+b.getAttribute("data-o"));}
   else if(a==="bkadd"){bkAdd(+b.getAttribute("data-k"));}
   else if(a==="nwans"){nwAnswer(+b.getAttribute("data-q"),+b.getAttribute("data-o"));}
