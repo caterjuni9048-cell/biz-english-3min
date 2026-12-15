@@ -28,6 +28,14 @@ const dmode = () => sh('adb shell dumpsys audio | grep -iE "mode" | grep -iE "MO
   shot('a1_recording');
   // 녹음이 끝나고(최대 약 10초) 4초 쉬면 마이크를 끄고 일반 모드로
   for (let i = 0; i < 12; i++) { await wait(2000); console.log('A after', (i + 1) * 2, 's', await mode(), '|', dmode()); }
+  // 직접 시험: 반향 제거를 켠 마이크 / 끈 마이크를 열었을 때 소리 모드와 실제 녹음 여부
+  const recs = () => sh('adb shell dumpsys audio | grep -A6 -i "RecordActivityMonitor" | grep -iE "session|source|silenced|rec" | head -4').replace(/\s+/g, ' ').slice(0, 220);
+  for (const ec of [true, false]) {
+    console.log('A gum ec=' + ec, await ev(`navigator.mediaDevices.getUserMedia({audio:{echoCancellation:${ec},noiseSuppression:true,autoGainControl:true}}).then(s=>{window.__s=s;return 'open '+s.getAudioTracks()[0].readyState}).catch(e=>'ERR '+e.name)`, true));
+    await wait(1500); console.log('A   open mode', await mode(), '|', dmode(), '| rec:', recs());
+    await ev(`window.__s&&window.__s.getTracks().forEach(t=>t.stop())`); await wait(1500);
+    console.log('A   closed mode', await mode(), '|', dmode(), '| rec:', recs());
+  }
   await ev(`location.reload()`); await wait(6000);
   ws.close();
 })().catch(e => console.log('A ERR', e.message)).finally(() => process.exit(0));

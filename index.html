@@ -1339,7 +1339,9 @@ function micPrepare(){
   try{if(!AI.ctx)AI.ctx=new Ctx();if(AI.ctx.state==="suspended")AI.ctx.resume();}catch(x){}
   if(AI.stream||AI.opening||AI.denied)return;
   AI.opening=true;
-  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}}).then(function(stream){
+  /* 설치형 앱: 반향 제거(echoCancellation)를 켜면 폰이 '통화용 마이크·통화 모드'로 바뀌어 차량 블루투스 미디어 소리가 끊길 수 있다.
+     말하는 동안에는 앱 소리를 내지 않으므로 앱에서는 끈다 */
+  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:!NATIVE,noiseSuppression:true,autoGainControl:true}}).then(function(stream){
     AI.stream=stream;AI.opening=false;
     var src=AI.ctx.createMediaStreamSource(stream),pr=AI.ctx.createScriptProcessor(4096,1,1),g=AI.ctx.createGain();
     g.gain.value=0;src.connect(pr);pr.connect(g);g.connect(AI.ctx.destination);
