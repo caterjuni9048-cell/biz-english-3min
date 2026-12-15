@@ -416,6 +416,9 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .page .st{cursor:pointer;border-radius:3px;transition:background .2s;-webkit-tap-highlight-color:transparent}
 .page .st:hover{background:color-mix(in srgb,var(--mark) 40%,transparent)}
 .page .st.on{background:linear-gradient(transparent 12%,var(--mark) 12%,var(--mark) 92%,transparent 92%)}
+.page .st.pp{box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 55%,transparent)}
+.rep{display:flex;align-items:center;gap:8px;margin-top:10px}.rep .rl{flex:0 0 auto;font-size:13px;color:var(--muted);min-width:32px}.rep .chips{gap:6px}.rep .chip{padding:6px 11px;font-size:13px;min-height:36px}
+.rinfo{margin:8px 0 0;font-size:13px}
 .page .txt.flow::first-letter{float:left;font-size:52px;line-height:.9;padding:6px 6px 0 0;color:var(--ribbon)}
 .page .row{display:block;margin:0 0 12px}
 .page .st{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -657,7 +660,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v50",APP_DATE="2026-12-15";
+var APP_VER="v51",APP_DATE="2026-12-15";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2294,27 +2297,115 @@ function bkFollow(t){
   var els=document.querySelectorAll(".page .st");for(var j=0;j<els.length;j++)els[j].classList.toggle("on",j===k);
   var el=els[k];if(el){var r=el.getBoundingClientRect();if(r.top<90||r.bottom>window.innerHeight-90)el.scrollIntoView({block:"center",behavior:"smooth"});}
 }
-function bkStop(){bkTok++;clearInterval(bkTimer);bkTimer=0;if(bkPlayer){bkPlayer.onended=null;bkPlayer.pause();}BK.playing=false;BK.sent=-1;BK.follow=-1;}
-function bkPlay(i){
-  var c=BK.cur;if(!c)return;
-  var same=BK.playing&&BK.sent===(i==null?-1:i);bkStop();if(same){render();return;}
-  if(player)player.pause();nwStop();
-  if(!bkPlayer)bkPlayer=new Audio();
-  var a0=c.a0||0,s0=(i==null?c.s:c.sents[i].s)-a0,s1=(i==null?c.e:c.sents[i].e)-a0;
-  var tok=++bkTok;BK.playing=true;BK.sent=i==null?-1:i;BK.err="";render();
+function bkStop(){bkTok++;clearInterval(bkTimer);bkTimer=0;clearTimeout(bkGap);if(bkPlayer){bkPlayer.onended=null;bkPlayer.ontimeupdate=null;bkPlayer.pause();}BK.playing=false;BK.sent=-1;BK.follow=-1;BK.rp=null;}
+/* 반복 듣기: 한 번 / 문단 / 오늘 쪽 / 챕터 × 2번·3번·계속 */
+var BKREPM=[["one","한 번"],["para","문단"],["day","오늘 쪽"],["ch","챕터"]],BKREPN=[[2,"2번"],[3,"3번"],[0,"계속"]],bkGap=0;
+function bkRep(){var r=S.bkRep||{};return {m:/^(one|para|day|ch)$/.test(r.m)?r.m:"one",n:[2,3,0].indexOf(r.n)>=0?r.n:2};}
+/* 문단 = [첫 문장, 끝 문장]. 문단 표시가 있는 책은 그 표시, Holes는 문장 사이 쉼이 1.2초 넘으면 새 문단. 3초 안 되는 문단(제목 한 줄 등)은 다음 문단에 붙인다 */
+function bkParas(c){
+  if(c._pp)return c._pp;var L=c.sents,mk=L.some(function(x){return x.para!=null;}),st=[0],out=[];
+  for(var i=1;i<L.length;i++){if(mk?L[i].para:(L[i].s-L[i-1].e>1.2))st.push(i);}
+  var len=function(p){return L[p[1]].e-L[p[0]].s;};
+  st.forEach(function(a,k){var p=[a,(k+1<st.length?st[k+1]:L.length)-1],last=out[out.length-1];if(last&&len(last)<3)last[1]=p[1];else out.push(p);});
+  if(out.length>1&&len(out[out.length-1])<3){out[out.length-2][1]=out[out.length-1][1];out.pop();}
+  return (c._pp=out);
+}
+function bkParaOf(c,i){var P=bkParas(c);for(var k=0;k<P.length;k++)if(i>=P[k][0]&&i<=P[k][1])return k;return 0;}
+/* 챕터: Holes는 원서 장 번호, 나머지는 장 제목이 같은 연속된 날. 20쪽이 넘는 긴 장은 고르게 나눈다 */
+function bkChKey(m){return m.hd!=null?"h:"+m.hd:"c:"+m.ch;}
+function bkChRange(d){
+  var M=bkMeta(),D=M&&M.days,x=-1;if(!D)return null;
+  for(var i=0;i<D.length;i++)if(D[i].day===d){x=i;break;}if(x<0)return null;
+  var k=bkChKey(D[x]),a=x,b=x;while(a>0&&bkChKey(D[a-1])===k)a--;while(b<D.length-1&&bkChKey(D[b+1])===k)b++;
+  var len=b-a+1,cap=20,part="";
+  if(len>cap){var n=Math.ceil(len/cap),sz=Math.ceil(len/n),q=Math.floor((x-a)/sz);part=" ("+(q+1)+"/"+n+")";a+=q*sz;b=Math.min(b,a+sz-1);}
+  var days=[];for(var j=a;j<=b;j++)days.push(D[j].day);
+  return {days:days,name:(D[x].hd!=null?D[x].hd:"Chapter "+D[x].ch)+part};
+}
+function bkChMin(n){return Math.max(1,Math.round(n*(bkB().sec||50)/nwRate()/60));}
+function bkPlaySeg(c,sa,sb,done){
+  var tok=bkTok,a0=c.a0||0,s0=sa-a0;
   var fail=function(m){if(tok!==bkTok)return;bkStop();BK.err=m;if(view==="book")render();};
   bkAudio().then(function(u){
     if(tok!==bkTok||BK.cur!==c)return;
     if(bkPlayer.getAttribute("src")!==u){bkPlayer.src=u;bkPlayer.preload="auto";}
     try{bkPlayer.preservesPitch=true;bkPlayer.webkitPreservesPitch=true;}catch(x){}
-    bkPlayer.playbackRate=nwRate();bkStopAt=s1+0.25;
+    bkPlayer.playbackRate=nwRate();bkStopAt=sb-a0+0.25;var fin=false;
+    var end=function(){if(fin||tok!==bkTok)return;fin=true;clearInterval(bkTimer);bkTimer=0;bkPlayer.ontimeupdate=null;bkPlayer.onended=null;
+      if(done){bkPlayer.pause();done();}else{bkStop();if(view==="book")render();}};
+    /* 화면이 꺼져 타이머가 느려져도 재생 진행 이벤트로 멈출 곳을 확인한다 */
+    var chk=function(){if(tok!==bkTok)return;if(bkPlayer.currentTime>=bkStopAt){end();return;}if(BK.sent<0)bkFollow(bkPlayer.currentTime+a0);};
     var go=function(){if(tok!==bkTok)return;try{bkPlayer.currentTime=Math.max(0,s0-0.15);}catch(x){}var pr=bkPlayer.play();if(pr&&pr.catch)pr.catch(function(){fail("오디오를 재생하지 못했습니다.");});
-      clearInterval(bkTimer);bkTimer=setInterval(function(){if(!bkPlayer||bkPlayer.currentTime>=bkStopAt){bkStop();if(view==="book")render();return;}if(BK.sent<0)bkFollow(bkPlayer.currentTime+a0);},120);};
-    bkPlayer.onended=function(){bkStop();if(view==="book")render();};
+      clearInterval(bkTimer);bkTimer=setInterval(chk,120);bkPlayer.ontimeupdate=chk;};
+    bkPlayer.onended=end;
     bkPlayer.onerror=function(){fail("오디오를 불러오지 못했습니다.");};
     if(bkPlayer.readyState>=1)go();else bkPlayer.addEventListener("loadedmetadata",function f(){bkPlayer.removeEventListener("loadedmetadata",f);go();});
   },function(e){fail(e&&e.message==="net"?"오디오를 받지 못했습니다. 인터넷 연결을 확인해 주세요.":"오디오를 풀지 못했습니다.");});
 }
+function bkPlay(i){
+  var c=BK.cur;if(!c)return;var R=bkRep();
+  var stop=BK.playing&&(i==null?BK.sent<0:BK.sent===i);bkStop();if(stop){render();return;}
+  if(player)player.pause();nwStop();
+  if(!bkPlayer)bkPlayer=new Audio();
+  BK.playing=true;BK.err="";BK.sent=-1;
+  if(i!=null&&R.m!=="para"){BK.sent=i;render();bkPlaySeg(c,c.sents[i].s,c.sents[i].e);return;}
+  if(R.m==="one"){render();bkPlaySeg(c,c.s,c.e);return;}
+  BK.rp={m:R.m,n:R.n,k:1,p:0,i:0};
+  if(R.m==="para"){BK.rp.p=i==null?0:bkParaOf(c,i);return bkRpGo();}
+  if(R.m==="day")return bkRpGo();
+  var r=bkChRange(c.day);if(!r){BK.rp.m="day";return bkRpGo();}
+  BK.rp.days=r.days;BK.rp.name=r.name;
+  if(r.days[0]===c.day)return bkRpGo();
+  render();bkLoadDay(r.days[0]);
+}
+function bkRpGo(){
+  var r=BK.rp,c=BK.cur;if(!r||!c)return;
+  if(r.m==="para"){var P=bkParas(c),p=P[Math.min(r.p,P.length-1)];bkPlaySeg(c,c.sents[p[0]].s,c.sents[p[1]].e,bkRpNext);}
+  else bkPlaySeg(c,c.s,c.e,bkRpNext);
+  if(view==="book")render();
+}
+function bkRpNext(){
+  var r=BK.rp,c=BK.cur,tok=bkTok;if(!r||!c)return;
+  var more=r.n===0||r.k<r.n,later=function(f){clearTimeout(bkGap);bkGap=setTimeout(function(){if(tok===bkTok)f();},800);};
+  if(r.m==="para"){
+    if(more){r.k++;return later(bkRpGo);}
+    if(r.p<bkParas(c).length-1){r.p++;r.k=1;return later(bkRpGo);}
+    return bkRpEnd();}
+  if(r.m==="day"){if(more){r.k++;return later(bkRpGo);}return bkRpEnd();}
+  if(r.i<r.days.length-1){r.i++;return bkLoadDay(r.days[r.i]);}
+  if(more){r.k++;r.i=0;return later(function(){bkLoadDay(r.days[0]);});}
+  bkRpEnd();
+}
+function bkRpEnd(){bkStop();if(view==="book")render();}
+/* 챕터 듣기: 다음 쪽을 불러와 화면을 넘기고 이어서 재생 */
+function bkLoadDay(d){
+  var tok=bkTok,bb=BK.bid;
+  if(view==="book")render();
+  bkGet("d"+("00"+d).slice(-3)+".enc").then(function(x){
+    if(tok!==bkTok||BK.bid!==bb||!BK.rp)return;
+    BK.day=d;BK.cur=x;BK.ans={};BK.koOne={};BK.added={};BK.wd=-1;BK.follow=-1;BK.rp.i=Math.max(0,BK.rp.days.indexOf(d));
+    var dn=bkState().done[d];if(dn&&dn.ans)BK.ans=dn.ans;
+    if(view==="book")window.scrollTo(0,0);
+    bkRpGo();bkPrefetch(d+1);
+  },function(e){if(tok!==bkTok)return;bkStop();BK.err=bkErrText(e)||"다음 쪽을 불러오지 못했습니다.";if(view==="book")render();});
+}
+function bkRepHTML(c){
+  var R=bkRep(),r=BK.playing&&BK.rp,h='<div class="rep"><span class="rl">반복</span><div class="chips" role="group" aria-label="반복 범위">'
+    +BKREPM.map(function(x){return '<button class="chip" data-act="bkrep" data-m="'+x[0]+'" aria-pressed="'+(R.m===x[0])+'">'+x[1]+"</button>";}).join("")+"</div></div>";
+  if(R.m==="one")return h;
+  h+='<div class="rep"><span class="rl">횟수</span><div class="chips" role="group" aria-label="반복 횟수">'
+    +BKREPN.map(function(x){return '<button class="chip" data-act="bkrepn" data-v="'+x[0]+'" aria-pressed="'+(R.n===x[0])+'">'+x[1]+"</button>";}).join("")+"</div></div>";
+  var t=R.n?R.n+"번":"계속",info;
+  if(R.m==="para")info="▶: 문단마다 "+t+" 듣고 다음 문단으로 · 문장을 누르면 그 문단부터 · 오늘 쪽 "+bkParas(c).length+"문단";
+  else if(R.m==="day")info="▶: 오늘 쪽을 "+t+" 듣습니다 · 문장 누르기는 그 문장만";
+  else{var cr=r&&r.days?{days:r.days,name:r.name}:bkChRange(c.day);
+    info=cr?"▶: "+esc(cr.name)+" · Day "+cr.days[0]+"–"+cr.days[cr.days.length-1]+" ("+cr.days.length+"쪽 · 약 "+bkChMin(cr.days.length)+"분)을 첫 쪽부터 "+t+" 듣습니다. 쪽은 자동으로 넘어갑니다.":"책 목록을 불러오는 중…";}
+  return h+'<p class="note rinfo">'+info+"</p>";
+}
+function bkRpLabel(c){var r=BK.rp,t=r.n?" · "+r.k+"/"+r.n+"번째":" · "+r.k+"번째";
+  if(r.m==="para")return "문단 "+(r.p+1)+"/"+bkParas(c).length+t;
+  if(r.m==="day")return "오늘 쪽 반복"+t;
+  return "챕터 "+((r.i||0)+1)+"/"+r.days.length+"쪽"+t;}
 /* 단어 카드(w.en)를 그날 본문에서 찾기: 동사·명사 변화형, one's/someone 같은 자리, 떨어진 구동사까지 */
 var BKIRR={be:"is am are was were been being 's 're",go:"went gone goes going",get:"got gotten gets getting",take:"took taken",make:"made",give:"gave given",come:"came",see:"saw seen",keep:"kept",run:"ran running",lie:"lay lain lying lies lied",find:"found",tell:"told",say:"said says",think:"thought",bring:"brought",buy:"bought",hold:"held",leave:"left",feel:"felt",stand:"stood",sit:"sat sitting",break:"broke broken",speak:"spoke spoken",write:"wrote written",know:"knew known",throw:"threw thrown",begin:"began begun beginning",fall:"fell fallen",draw:"drew drawn",wear:"wore worn",build:"built",send:"sent",spend:"spent",lose:"lost",pay:"paid",meet:"met",catch:"caught",teach:"taught",fight:"fought",win:"won winning",shake:"shook shaken",rise:"rose risen",drive:"drove driven",ride:"rode ridden",eat:"ate eaten",do:"did done does",have:"has had having",hang:"hung",swing:"swung",dig:"dug digging",sink:"sank sunk",bear:"bore borne",strike:"struck",seek:"sought",lead:"led",feed:"fed",bite:"bit bitten",hide:"hid hidden",forget:"forgot forgotten",understand:"understood",become:"became",grow:"grew grown",blow:"blew blown",fly:"flew flown flies",show:"showed shown",sell:"sold",hear:"heard",mean:"meant",sleep:"slept",sweep:"swept",shine:"shone",shoot:"shot",light:"lit",slide:"slid",stick:"stuck",sting:"stung",swim:"swam swum",tear:"tore torn",wake:"woke woken",weep:"wept",wind:"wound",deal:"dealt",lend:"lent",bend:"bent",freeze:"froze frozen",choose:"chose chosen",steal:"stole stolen",forgive:"forgave forgiven",undertake:"undertook undertaken",overcome:"overcame",withdraw:"withdrew withdrawn",man:"men",woman:"women",child:"children",foot:"feet",tooth:"teeth",mouse:"mice",oneself:"myself yourself himself herself itself ourselves themselves"};
 var BKWILD=/^(one's|someone's|somebody's|one|someone|somebody|something|sth|sb|a|b|\.\.\.|…|~|-ing|~ing|v|v-ing|to-v|n|-ed)\??[,.]?$/i;
@@ -2372,9 +2463,11 @@ function bookHTML(){
   var c=BK.cur,B=bkB(),h=backBar("원서 읽기 · "+B.name,c?"Day "+c.day:"");
   if(!c)return h+'<div class="card"><p class="note">'+(BK.err?esc(BK.err):"불러오는 중…")+"</p></div>";
   h+='<div class="bk block">';
-  var all=BK.playing&&BK.sent<0;
-  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":"오늘 쪽 듣기")+'">'+(all?"■":"▶")+'</button><div class="lb"><b>'+(all?"듣는 중…":"오늘 쪽 듣기")+'</b><span>문장 누르기: 듣기 · 길게: 해석 · 밑줄 단어: 뜻</span></div>'
+  var all=BK.playing&&BK.sent<0,RM=bkRep().m,idle={one:"오늘 쪽 듣기",para:"문단 반복 듣기",day:"오늘 쪽 반복 듣기",ch:"챕터 반복 듣기"}[RM];
+  var lab=all?(BK.rp&&BK.rp.days&&BK.cur.day!==BK.rp.days[BK.rp.i||0]?"다음 쪽 여는 중…":BK.rp?bkRpLabel(c):"듣는 중…"):idle;
+  h+='<div class="abar"><button class="pl" data-act="bkplay" aria-label="'+(all?"멈추기":idle)+'">'+(all?"■":"▶")+'</button><div class="lb"><b class="bklab">'+lab+'</b><span>문장 누르기: '+(RM==="para"?"그 문단부터":"듣기")+' · 길게: 해석 · 밑줄 단어: 뜻</span></div>'
     +'<button class="sp" data-act="nwrate" data-v="'+bkNextRate()+'" aria-label="듣기 속도 바꾸기">'+nwRate()+'배</button></div>';
+  h+=bkRepHTML(c);
   if(BK.err)h+='<p class="note" style="color:var(--bad)">'+esc(BK.err)+"</p>";
   h+='<div class="tabs"><button data-act="bkko" aria-pressed="'+!!BK.ko+'">한국어 해석</button></div>';
   h+='<article class="page serif bk-'+B.id+(c.hd?" letter":"")+'"><div class="bkname">'+B.t+" · "+B.a+'</div><div class="chap">'+(c.hd?esc(c.hd):"Chapter "+c.ch)+'</div><div class="orn">'+(c.parts>1?c.part+" / "+c.parts:"❦")+'</div>';
@@ -2382,8 +2475,9 @@ function bookHTML(){
   var figH=function(i){return (fig[i]||[]).map(function(g){return '<figure class="fig"><img src="'+NBASE+B.dir+"img/"+esc(g.f)+'" alt="'+esc(g.alt||"")+'" loading="lazy"></figure>';}).join("");};
   h+='<div class="txt'+(BK.ko?"":" flow")+(lay?" lay":"")+'" lang="en">'+figH(-1);
   var open=false;
+  var PP=BK.playing&&BK.rp&&BK.rp.m==="para"?bkParas(c)[BK.rp.p]:null;
   c.sents.forEach(function(x,i){var on=BK.playing&&(BK.sent===i||(BK.sent<0&&BK.follow===i));
-    var sp='<span class="st'+(on?" on":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+bkEnHTML(i,x.en)+'</span>';
+    var sp='<span class="st'+(on?" on":"")+(PP&&i>=PP[0]&&i<=PP[1]?" pp":"")+'" role="button" tabindex="0" data-act="bksent" data-i="'+i+'" aria-label="이 문장 듣기">'+bkEnHTML(i,x.en)+'</span>';
     var one=BK.ko?'<span class="row">'+sp+'<span class="ko" lang="ko">'+esc(x.ko)+'</span></span>':sp+(BK.koOne[i]?'<span class="ko one" lang="ko">'+esc(x.ko)+'</span>':" ");
     if(lay){if(x.para||i===0||x.k!==(c.sents[i-1]||{}).k&&x.k!=="p"){if(open)h+="</p>";h+='<p class="lk lk-'+(x.k||"p")+'">';open=true;}h+=one;
       if(fig[i]){h+="</p>"+figH(i);open=false;if(c.sents[i+1]&&!c.sents[i+1].para){h+='<p class="lk lk-'+(c.sents[i+1].k||"p")+'">';open=true;}}}
@@ -3258,6 +3352,7 @@ app.addEventListener("click",function(e){
   else if(a==="bkpw"){var iv=document.getElementById("bkpw"),pw=iv?iv.value.trim():"";if(!pw)return;S.bookKey=pw;BK.key=null;BK.metas={};BK.errB={};BK.keyMsg="";BK.err="";save();render();}
   else if(a==="bkopen"){bkOpen(b.getAttribute("data-d"),b.getAttribute("data-b"));}
   else if(a==="bkplay"){bkPlay(null);}
+  else if(a==="bkrep"||a==="bkrepn"){var R=bkRep();if(a==="bkrep")R.m=b.getAttribute("data-m");else R.n=+b.getAttribute("data-v");S.bkRep=R;save();if(BK.playing&&BK.rp)bkStop();render();}
   else if(a==="bksent"){if(BK.lp){BK.lp=false;return;}bkPlay(+b.getAttribute("data-i"));}
   else if(a==="bkko"){BK.ko=!BK.ko;render();}
   else if(a==="bkwd"){if(BK.lp){BK.lp=false;return;}var wk=+b.getAttribute("data-k");BK.wd=BK.wd===wk?-1:wk;render();if(BK.wd>=0)bkWdVisible();}
