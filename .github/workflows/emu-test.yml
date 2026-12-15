@@ -41,7 +41,7 @@ jobs:
           arch: x86_64
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: timeout 300 bash .github/emu-shots.sh || true
+          script: timeout 480 bash .github/emu-shots.sh || true
       - name: Publish screenshots
         if: always()
         run: |
