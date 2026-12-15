@@ -1,0 +1,83 @@
+16
+pid=2306
+A plugins ["AppUpdater","AudioRoute","Speak"]
+A mode start {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A speak1 {"status":"ok"}
+A speak2 {"status":"ok"}
+A start true
+A rec true
+A during rec 0 {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A during rec 1 {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A during rec 2 {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 2 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 4 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 6 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 8 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 10 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 12 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 14 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 16 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 18 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 20 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 22 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A after 24 s {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL 
+A gum ec=true open live
+A   open mode {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL  | rec: RecordActivityMonitor dump time: 9:00:04 AM session:225 -- source client=CAMCORDER, dev=1ch 48000Hz ENCODING_PCM_16BIT -- uid:10216 -- patch:25 -- pack:com.bizeng3min.app -- format client=1ch 48000Hz ENCODING_PCM_FLOAT, 
+A   closed mode {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL  | rec: RecordActivityMonitor dump time: 9:00:06 AM Events log: recording activity received by AudioService 12-15 08:59:31:289 rec update riid:223 uid:10216 session:217 src:CAMCORDER not silenced pack:com.bizeng3min.app 12-15 08
+A gum ec=false open live
+A   open mode {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL  | rec: RecordActivityMonitor dump time: 9:00:07 AM session:233 -- source client=CAMCORDER, dev=1ch 48000Hz ENCODING_PCM_16BIT -- uid:10216 -- patch:28 -- pack:com.bizeng3min.app -- format client=1ch 48000Hz ENCODING_PCM_FLOAT, 
+A   closed mode {"mode":0,"sco":false,"commDevice":true} | - mode (internal) = NORMAL - mode (external) = NORMAL  | rec: RecordActivityMonitor dump time: 9:00:09 AM Events log: recording activity received by AudioService 12-15 08:59:31:289 rec update riid:223 uid:10216 session:217 src:CAMCORDER not silenced pack:com.bizeng3min.app 12-15 08
+ver undefined
+info {"code":1,"name":"1.0.1"}
+api {"st":200,"left":"56"}
+floor true
+click true
+msg 0 v49 (38MB) 받는 중… 56%
+msg 1 처음 한 번만: '이 출처 허용'을 켜고 뒤로 돌아오면 설치 화면이 바로 나옵니다.
+cache1 total 38772
+drwx--S--- 6 u0_a216 u0_a216_cache     4096 2026-12-15 08:59 WebView
+-rw------- 1 u0_a216 u0_a216_cache 39687025 2026-12-15 09:00 update.apk
+
+focus1   mCurrentFocus=Window{fa0deaa u0 com.android.settings/com.android.settings.spa.SpaActivity}
+
+focus2   mCurrentFocus=Window{cfebb62 u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}
+
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+click2 true
+msg2 0 설치 화면에서 '업데이트(설치)'를 눌러 주세요.
+second press seconds 1
+focus3   mCurrentFocus=Window{a96b84c u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}
+
+cleanup1 (new apk should stay) total 38772
+drwx--S--- 6 u0_a216 u0_a216_cache     4096 2026-12-15 08:59 WebView
+-rw------- 1 u0_a216 u0_a216_cache 39687025 2026-12-15 09:00 update.apk
+
+app/android/app/build/outputs/apk/debug/app-debug.apk: 1 file pushed, 0 skipped. 164.4 MB/s (43494277 bytes in 0.252s)
+cleanup2 before total 42496
+drwx--S--- 6 u0_a216 u0_a216_cache     4096 2026-12-15 08:59 WebView
+-rw------- 1 u0_a216 u0_a216_cache 43494277 2026-12-15 09:00 update.apk
+-rw-rw-rw- 1 u0_a216 u0_a216_cache        2 2026-12-15 09:00 update.part
+
+cleanup2 after (both should be gone) total 8
+drwx--S--- 6 u0_a216 u0_a216_cache 4096 2026-12-15 08:59 WebView
+
+  mCurrentFocus=Window{d3b664a u0 com.bizeng3min.app/com.bizeng3min.app.MainActivity}
+    mNavigationBar=Window{335f02c u0 Taskbar}
+    mNavigationBarCanMove=false
+    mHasBottomNavigationBar=true
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mRemoteInsetsControllerControlsSystemBars=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,24], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,24], nonDecorFrame=[0,0][320,640], overrideNonDecorFrame=[0,0][320,616], configFrame=[0,0][320,640], overrideConfigFrame=[0,24][320,616]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,24], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,24], nonDecorFrame=[0,0][640,320], overrideNonDecorFrame=[0,0][640,296], configFrame=[0,0][640,320], overrideConfigFrame=[0,24][640,296]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,24], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,24], nonDecorFrame=[0,0][320,640], overrideNonDecorFrame=[0,0][320,616], configFrame=[0,0][320,640], overrideConfigFrame=[0,24][320,616]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,24], configInsets=[0,0][0,0], overrideConfigInsets=[0,24][0,24], nonDecorFrame=[0,0][640,320], overrideNonDecorFrame=[0,0][640,296], configFrame=[0,0][640,320], overrideConfigFrame=[0,24][640,296]}
+  WindowInsetsStateController
+    InsetsState
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+        InsetsSource id=c8180000 type=statusBars frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=c8180005 type=mandatorySystemGestures frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=c8180006 type=tappableElement frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        InsetsSource id=49b00001 type=navigationBars frame=[0,616][320,640] visible=true flags=SUPPRESS_SCRIM|ANIMATE_RESIZING sideHint=BOTTOM boundingRects=null
