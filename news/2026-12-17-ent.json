@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-17",
+ "kind": "ent",
+ "title": "Wembanyama Scores 39 as Spurs Beat the Cavaliers",
+ "title_ko": "웸반야마 39점, 스퍼스 캐벌리어스 격파",
+ "paras": [
+  "Victor Wembanyama took over late in the game. On Tuesday, December 15, he scored 39 points and grabbed 12 rebounds as the San Antonio Spurs beat the Cleveland Cavaliers 117-113 in Cleveland.",
+  "The game was close until the very end. After a three-pointer by Donovan Mitchell gave Cleveland a 111-107 lead, Wembanyama scored nine points in a row to turn the game around. Stephon Castle also helped with 23 points and 14 assists.",
+  "With the win, the Spurs improved to 22-5, the best record in the NBA. It also ended a seven-game losing streak against Cleveland that went back to December 2022. Only a few days earlier, the Spurs had lost the NBA Cup final, so this was a strong way to bounce back. Did you see Wembanyama's finish?"
+ ],
+ "paras_ko": [
+  "빅터 웸반야마가 경기 막판을 지배했습니다. 12월 15일 화요일, 그는 39점 12리바운드를 기록했고 샌안토니오 스퍼스는 클리블랜드 원정에서 캐벌리어스를 117-113으로 이겼습니다.",
+  "경기는 마지막까지 접전이었습니다. 도노번 미첼의 3점슛으로 클리블랜드가 111-107로 앞서자, 웸반야마가 연속 9점을 넣어 경기를 뒤집었습니다. 스테폰 캐슬도 23점 14어시스트로 힘을 보탰습니다.",
+  "이번 승리로 스퍼스는 22승 5패로 NBA 최고 성적이 됐습니다. 또 2022년 12월부터 이어진 클리블랜드전 7연패도 끝냈습니다. 불과 며칠 전 NBA컵 결승에서 졌던 스퍼스에게는 멋지게 다시 일어선 경기였습니다. 웸반야마의 막판 활약 보셨어요?"
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers"
+  },
+  {
+   "name": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/cavs-fight-hard-succumb-wemby-035144811.html"
+  },
+  {
+   "name": "Yahoo Sports (AP)",
+   "url": "https://sports.yahoo.com/nba/articles/cavaliers-nightmare-season-continues-117-143443645.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Wembanyama score?",
+   "q_ko": "웸반야마는 몇 점을 넣었나요?",
+   "opts": [
+    "23",
+    "39",
+    "12"
+   ],
+   "opts_ko": [
+    "23점",
+    "39점",
+    "12점"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 39점입니다."
+  },
+  {
+   "q": "What is the Spurs' record after the win?",
+   "q_ko": "승리 후 스퍼스의 성적은 어떤가요?",
+   "opts": [
+    "22-5",
+    "17-8",
+    "5-22"
+   ],
+   "opts_ko": [
+    "22승 5패",
+    "17승 8패",
+    "5승 22패"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 22승 5패입니다."
+  },
+  {
+   "q": "What did the Spurs lose a few days earlier?",
+   "q_ko": "스퍼스는 며칠 전 무엇에서 졌나요?",
+   "opts": [
+    "A friendly game in Europe",
+    "The Olympic final",
+    "The NBA Cup final"
+   ],
+   "opts_ko": [
+    "유럽 친선 경기",
+    "올림픽 결승",
+    "NBA컵 결승"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: NBA컵 결승에서 졌습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "took over",
+   "ko": "장악했다",
+   "pos": "구",
+   "base": "take over",
+   "easy": "took control of a situation",
+   "ex": "Our team took over the project last month.",
+   "ex_ko": "지난달 우리 팀이 그 프로젝트를 맡았어요.",
+   "cat": "p",
+   "ipa": "/ˈtʊkˈ oʊvər/",
+   "aud": "news/audio/2026-12-17-ent-w0.mp3",
+   "wa": "news/audio/2026-12-17-ent-k0.mp3"
+  },
+  {
+   "en": "rebounds",
+   "ko": "리바운드",
+   "pos": "명",
+   "base": "rebound",
+   "easy": "catching the ball after a missed shot",
+   "ex": "He had ten rebounds tonight.",
+   "ex_ko": "그는 오늘 밤 리바운드 10개를 잡았어요.",
+   "cat": "p",
+   "ipa": "/rɪˈbaʊndz/",
+   "aud": "news/audio/2026-12-17-ent-w1.mp3",
+   "wa": "news/audio/2026-12-17-ent-k1.mp3"
+  },
+  {
+   "en": "assists",
+   "ko": "어시스트, 도움",
+   "pos": "명",
+   "base": "assist",
+   "easy": "passes that lead to a score",
+   "ex": "She made eight assists in the game.",
+   "ex_ko": "그녀는 경기에서 어시스트 8개를 했어요.",
+   "cat": "p",
+   "ipa": "/əˈsɪsts/",
+   "aud": "news/audio/2026-12-17-ent-w2.mp3",
+   "wa": "news/audio/2026-12-17-ent-k2.mp3"
+  },
+  {
+   "en": "losing streak",
+   "ko": "연패",
+   "pos": "구",
+   "easy": "many losses in a row",
+   "ex": "The team ended its losing streak.",
+   "ex_ko": "그 팀이 연패를 끊었어요.",
+   "cat": "p",
+   "ipa": "/ˈluːzɪŋ sˈtriːk/",
+   "aud": "news/audio/2026-12-17-ent-w3.mp3",
+   "wa": "news/audio/2026-12-17-ent-k3.mp3"
+  },
+  {
+   "en": "bounce back",
+   "ko": "다시 일어서다, 회복하다",
+   "pos": "구",
+   "easy": "return to a good state after a bad time",
+   "ex": "Sales should bounce back next month.",
+   "ex_ko": "다음 달엔 매출이 회복될 거예요.",
+   "cat": "m",
+   "ipa": "/ˈbaʊns ˈbæk/",
+   "aud": "news/audio/2026-12-17-ent-w4.mp3",
+   "wa": "news/audio/2026-12-17-ent-k4.mp3"
+  }
+ ]
+}

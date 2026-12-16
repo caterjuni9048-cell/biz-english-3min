@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-17",
+ "kind": "hot",
+ "title": "OpenAI's Skydive Lets ChatGPT Use Your Mac in Real Time",
+ "title_ko": "오픈AI '스카이다이브', 챗GPT가 맥을 실시간으로 조작",
+ "paras": [
+  "Your computer may soon work by voice. On December 14, OpenAI launched Skydive, a new mode in the ChatGPT app for Mac that lets the AI see your screen and control your computer as you talk or type.",
+  "Earlier tools sent the AI one screenshot at a time, which made them slow. Skydive instead streams a live video of the desktop to the model. OpenAI says it is more than ten times faster than ChatGPT's earlier way of using a computer.",
+  "For now, Skydive is for ChatGPT Pro users outside Europe, the UK and Switzerland, and for Business Premium users around the world. OpenAI says it does not save screen images, video or audio from Skydive, and it is working on a Windows version. Would you let an AI click around your computer for you?"
+ ],
+ "paras_ko": [
+  "곧 컴퓨터를 말로 쓰게 될지도 모릅니다. 12월 14일 오픈AI는 맥용 챗GPT 앱의 새 모드 '스카이다이브'를 출시했습니다. 사용자가 말하거나 입력하는 동안 AI가 화면을 보고 컴퓨터를 조작합니다.",
+  "이전 도구는 AI에게 화면 캡처를 한 장씩 보내서 느렸습니다. 스카이다이브는 대신 바탕화면의 실시간 영상을 모델에 보냅니다. 오픈AI는 챗GPT의 이전 컴퓨터 사용 방식보다 10배 넘게 빠르다고 밝혔습니다.",
+  "현재 스카이다이브는 유럽, 영국, 스위스를 제외한 지역의 챗GPT 프로 사용자와 전 세계 비즈니스 프리미엄 사용자가 쓸 수 있습니다. 오픈AI는 스카이다이브의 화면 이미지, 영상, 음성을 저장하지 않는다고 했고, 윈도우 버전도 준비 중입니다. AI가 대신 컴퓨터를 클릭하게 두시겠어요?"
+ ],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+   "published": "2026-12-14"
+  },
+  {
+   "name": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+   "published": "2026-12-14"
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What does Skydive let ChatGPT do?",
+   "q_ko": "스카이다이브는 챗GPT가 무엇을 하게 하나요?",
+   "opts": [
+    "See the screen and control a Mac",
+    "Print documents",
+    "Fix broken laptops"
+   ],
+   "opts_ko": [
+    "화면을 보고 맥을 조작하기",
+    "문서 인쇄하기",
+    "고장 난 노트북 고치기"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 화면을 보고 컴퓨터를 조작합니다."
+  },
+  {
+   "q": "Why is Skydive faster than earlier tools?",
+   "q_ko": "스카이다이브가 이전 도구보다 빠른 이유는 무엇인가요?",
+   "opts": [
+    "It uses a bigger keyboard",
+    "It streams a live video of the desktop",
+    "It turns off the internet"
+   ],
+   "opts_ko": [
+    "더 큰 키보드를 써서",
+    "바탕화면 실시간 영상을 보내서",
+    "인터넷을 꺼서"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 실시간 영상을 보냅니다."
+  },
+  {
+   "q": "Which version is OpenAI working on next?",
+   "q_ko": "오픈AI가 다음으로 준비 중인 버전은 무엇인가요?",
+   "opts": [
+    "An iPhone game",
+    "A smart TV app",
+    "A Windows version"
+   ],
+   "opts_ko": [
+    "아이폰 게임",
+    "스마트 TV 앱",
+    "윈도우 버전"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 윈도우 버전을 준비 중입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "mode",
+   "ko": "모드, 방식",
+   "pos": "명",
+   "easy": "a way of working or using something",
+   "ex": "Switch the printer to quiet mode.",
+   "ex_ko": "프린터를 조용한 모드로 바꿔 주세요.",
+   "cat": "t",
+   "ipa": "/moʊd/",
+   "aud": "news/audio/2026-12-17-hot-w0.mp3",
+   "wa": "news/audio/2026-12-17-hot-k0.mp3"
+  },
+  {
+   "en": "control",
+   "ko": "조작하다, 제어하다",
+   "pos": "동",
+   "easy": "make something work the way you want",
+   "ex": "You can control the lights with your phone.",
+   "ex_ko": "휴대폰으로 조명을 조작할 수 있어요.",
+   "cat": "t",
+   "ipa": "/kənˈtroʊl/",
+   "aud": "news/audio/2026-12-17-hot-w1.mp3",
+   "wa": "news/audio/2026-12-17-hot-k1.mp3"
+  },
+  {
+   "en": "streams",
+   "ko": "실시간으로 보내다",
+   "pos": "동",
+   "base": "stream",
+   "easy": "sends video or sound over the internet live",
+   "ex": "The camera streams video to my phone.",
+   "ex_ko": "카메라가 내 폰으로 영상을 실시간 전송해요.",
+   "cat": "t",
+   "ipa": "/striːmz/",
+   "aud": "news/audio/2026-12-17-hot-w2.mp3",
+   "wa": "news/audio/2026-12-17-hot-k2.mp3"
+  },
+  {
+   "en": "desktop",
+   "ko": "바탕화면, 데스크톱",
+   "pos": "명",
+   "easy": "the main screen of a computer",
+   "ex": "Save the file on your desktop.",
+   "ex_ko": "파일을 바탕화면에 저장하세요.",
+   "cat": "t",
+   "ipa": "/ˈdɛsktɑːp/",
+   "aud": "news/audio/2026-12-17-hot-w3.mp3",
+   "wa": "news/audio/2026-12-17-hot-k3.mp3"
+  },
+  {
+   "en": "version",
+   "ko": "버전, 판",
+   "pos": "명",
+   "easy": "one form of a product",
+   "ex": "Please send the latest version of the price list.",
+   "ex_ko": "가격표 최신 버전을 보내 주세요.",
+   "cat": "t",
+   "ipa": "/ˈvɜːrʒən/",
+   "aud": "news/audio/2026-12-17-hot-w4.mp3",
+   "wa": "news/audio/2026-12-17-hot-k4.mp3"
+  }
+ ]
+}

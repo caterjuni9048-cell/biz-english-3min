@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-17",
+ "kind": "biz",
+ "title": "UK Inflation Holds at 3.6% in November",
+ "title_ko": "영국 11월 물가 상승률 3.6%로 유지",
+ "paras": [
+  "Prices in the United Kingdom are still rising, but not faster. Figures from the Office for National Statistics, released on December 16, showed that consumer prices were 3.6% higher in November than a year earlier. That was the same rate as in October.",
+  "Cheaper motor fuel helped keep the rate steady. Transport prices rose 6.4% over the year, down from 7.5% in October. But food prices pushed the other way, with food inflation rising to 1.5% from 0.9%. Core inflation, which leaves out food and energy, stayed at 2.8%.",
+  "Inflation is still well above the Bank of England's 2% target, so many businesses are watching what the central bank will do next. For exporters selling to the UK, steady prices can make planning a little easier, but customers may still look for good deals."
+ ],
+ "paras_ko": [
+  "영국 물가는 여전히 오르고 있지만, 더 빨라지지는 않았습니다. 12월 16일 영국 통계청 자료에 따르면 11월 소비자물가는 1년 전보다 3.6% 높았습니다. 10월과 같은 상승률입니다.",
+  "자동차 연료가 싸진 것이 상승률을 붙잡아 두는 데 도움이 됐습니다. 교통 물가는 1년 동안 6.4% 올라, 10월의 7.5%보다 낮아졌습니다. 하지만 식품 물가는 반대로 움직여, 식품 상승률이 0.9%에서 1.5%로 올랐습니다. 식품과 에너지를 뺀 근원물가는 2.8%를 유지했습니다.",
+  "물가는 여전히 영란은행 목표치 2%를 크게 웃돌아, 많은 기업이 중앙은행의 다음 행보를 지켜보고 있습니다. 영국에 수출하는 업체에는 물가가 안정되면 계획 세우기가 조금 쉬워지지만, 고객들은 여전히 좋은 조건을 찾을 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "ONS",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+   "published": "2026-12-16"
+  },
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/uk-inflation-november-2026/"
+  },
+  {
+   "name": "LeapRate",
+   "url": "https://www.leaprate.com/news/uk-inflation-holds-at-3-6-in-november-ons-says"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the UK inflation rate in November?",
+   "q_ko": "11월 영국 물가 상승률은 얼마였나요?",
+   "opts": [
+    "3.6%",
+    "2.8%",
+    "6.4%"
+   ],
+   "opts_ko": [
+    "3.6%",
+    "2.8%",
+    "6.4%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 3.6%입니다."
+  },
+  {
+   "q": "What helped keep the rate steady?",
+   "q_ko": "상승률을 붙잡아 둔 것은 무엇인가요?",
+   "opts": [
+    "More expensive food",
+    "Cheaper motor fuel",
+    "Higher rents"
+   ],
+   "opts_ko": [
+    "비싸진 식품",
+    "싸진 자동차 연료",
+    "오른 임대료"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 자동차 연료가 싸졌습니다."
+  },
+  {
+   "q": "What is the Bank of England's inflation target?",
+   "q_ko": "영란은행의 물가 목표는 얼마인가요?",
+   "opts": [
+    "3.6%",
+    "1.5%",
+    "2%"
+   ],
+   "opts_ko": [
+    "3.6%",
+    "1.5%",
+    "2%"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2%입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "figures",
+   "ko": "수치, 통계",
+   "pos": "명",
+   "base": "figure",
+   "easy": "numbers that show facts",
+   "ex": "The latest figures look good.",
+   "ex_ko": "최신 수치가 좋아 보여요.",
+   "cat": "m",
+   "ipa": "/ˈfɪɡjərz/",
+   "aud": "news/audio/2026-12-17-w0.mp3",
+   "wa": "news/audio/2026-12-17-k0.mp3"
+  },
+  {
+   "en": "steady",
+   "ko": "안정된, 꾸준한",
+   "pos": "형",
+   "easy": "not changing much",
+   "ex": "We have a steady flow of orders.",
+   "ex_ko": "주문이 꾸준히 들어와요.",
+   "cat": "m",
+   "ipa": "/ˈstɛdi/",
+   "aud": "news/audio/2026-12-17-w1.mp3",
+   "wa": "news/audio/2026-12-17-k1.mp3"
+  },
+  {
+   "en": "transport",
+   "ko": "운송, 교통",
+   "pos": "명",
+   "easy": "moving people or goods",
+   "ex": "Transport costs are a big part of our price.",
+   "ex_ko": "운송비가 가격에서 큰 부분이에요.",
+   "cat": "t",
+   "ipa": "/ˈtrænspɔːrt/",
+   "aud": "news/audio/2026-12-17-w2.mp3",
+   "wa": "news/audio/2026-12-17-k2.mp3"
+  },
+  {
+   "en": "exporters",
+   "ko": "수출업체",
+   "pos": "명",
+   "base": "exporter",
+   "easy": "companies that sell goods to other countries",
+   "ex": "Many exporters worry about exchange rates.",
+   "ex_ko": "많은 수출업체가 환율을 걱정해요.",
+   "cat": "t",
+   "ipa": "/ɛkˈspɔːrtərz/",
+   "aud": "news/audio/2026-12-17-w3.mp3",
+   "wa": "news/audio/2026-12-17-k3.mp3"
+  },
+  {
+   "en": "deals",
+   "ko": "거래 조건, 할인",
+   "pos": "명",
+   "base": "deal",
+   "easy": "good prices or business agreements",
+   "ex": "Customers are looking for good deals.",
+   "ex_ko": "고객들은 좋은 조건을 찾고 있어요.",
+   "cat": "m",
+   "ipa": "/diːlz/",
+   "aud": "news/audio/2026-12-17-w4.mp3",
+   "wa": "news/audio/2026-12-17-k4.mp3"
+  }
+ ]
+}
