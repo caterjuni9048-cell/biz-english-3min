@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-18",
+ "kind": "biz",
+ "title": "Japan's Exports Grow, but Its Trade Deficit Widens",
+ "title_ko": "일본 11월 수출 증가에도 무역적자 확대",
+ "paras": [
+  "Japan sold more goods abroad in November, but it bought even more. Data released on December 16 showed that exports rose 11.5% from a year earlier. That was less than the 15.1% that markets had expected, and slower than October's growth of 20.5%.",
+  "Imports jumped 27.5%, mainly because energy became more expensive. As a result, Japan had a trade deficit of about 1.22 trillion yen, its seventh monthly deficit in a row and bigger than forecast.",
+  "There were some bright spots. Exports to the United States rose 6.6%, and exports to China grew 8.8%. Shipments of chips were especially strong, and analysts expect demand linked to artificial intelligence to keep supporting Japan's exports. For Korean companies that compete with Japan, the yen and energy prices are two numbers worth watching."
+ ],
+ "paras_ko": [
+  "일본은 11월 해외에 물건을 더 많이 팔았지만, 더 많이 사들였습니다. 12월 16일 발표된 자료에 따르면 수출은 1년 전보다 11.5% 늘었습니다. 시장 예상치 15.1%보다 낮았고, 10월의 20.5%보다 둔화했습니다.",
+  "수입은 주로 에너지가 비싸지면서 27.5% 급증했습니다. 그 결과 일본은 약 1조 2,200억 엔의 무역적자를 냈습니다. 7개월 연속 적자이며 예상보다 컸습니다.",
+  "밝은 부분도 있었습니다. 미국 수출은 6.6%, 중국 수출은 8.8% 늘었습니다. 반도체 수출이 특히 강했고, 분석가들은 인공지능 관련 수요가 일본 수출을 계속 받쳐 줄 것으로 봅니다. 일본과 경쟁하는 한국 기업에게는 엔화와 에너지 가격이 지켜볼 만한 두 숫자입니다."
+ ],
+ "sources": [
+  {
+   "name": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/japan-trade-balance-november-2026/"
+  },
+  {
+   "name": "WHBL (Reuters)",
+   "url": "https://whbl.com/2026/12/15/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance/"
+  },
+  {
+   "name": "IndexBox",
+   "url": "https://www.indexbox.io/blog/japans-november-2026-trade-deficit-widens-as-imports-surge/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Japan's exports rise in November?",
+   "q_ko": "11월 일본 수출은 얼마나 늘었나요?",
+   "opts": [
+    "11.5%",
+    "27.5%",
+    "20.5%"
+   ],
+   "opts_ko": [
+    "11.5%",
+    "27.5%",
+    "20.5%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 11.5% 늘었습니다."
+  },
+  {
+   "q": "Why did imports jump?",
+   "q_ko": "수입이 급증한 이유는 무엇인가요?",
+   "opts": [
+    "More tourists visited",
+    "Energy became more expensive",
+    "The yen got stronger"
+   ],
+   "opts_ko": [
+    "관광객이 늘어서",
+    "에너지가 비싸져서",
+    "엔화가 강해져서"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 에너지가 비싸졌기 때문입니다."
+  },
+  {
+   "q": "How many months in a row has Japan had a trade deficit?",
+   "q_ko": "일본은 몇 달 연속 무역적자인가요?",
+   "opts": [
+    "Two",
+    "Twelve",
+    "Seven"
+   ],
+   "opts_ko": [
+    "2개월",
+    "12개월",
+    "7개월"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 7개월 연속입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "abroad",
+   "ko": "해외에",
+   "pos": "부",
+   "easy": "in or to another country",
+   "ex": "We sell most of our products abroad.",
+   "ex_ko": "제품 대부분을 해외에 팔아요.",
+   "cat": "t",
+   "ipa": "/əˈbrɔːd/",
+   "aud": "news/audio/2026-12-18-w0.mp3",
+   "wa": "news/audio/2026-12-18-k0.mp3"
+  },
+  {
+   "en": "deficit",
+   "ko": "적자",
+   "pos": "명",
+   "easy": "when you spend more than you earn",
+   "ex": "The company had a deficit last year.",
+   "ex_ko": "회사는 작년에 적자였어요.",
+   "cat": "m",
+   "ipa": "/ˈdɛfɪˌsɪt/",
+   "aud": "news/audio/2026-12-18-w1.mp3",
+   "wa": "news/audio/2026-12-18-k1.mp3"
+  },
+  {
+   "en": "in a row",
+   "ko": "연속으로",
+   "pos": "구",
+   "easy": "one after another without a break",
+   "ex": "We met our target three months in a row.",
+   "ex_ko": "3개월 연속 목표를 달성했어요.",
+   "cat": "m",
+   "ipa": "/ˌɪnə ˈroʊ/",
+   "aud": "news/audio/2026-12-18-w2.mp3",
+   "wa": "news/audio/2026-12-18-k2.mp3"
+  },
+  {
+   "en": "shipments",
+   "ko": "출하, 선적",
+   "pos": "명",
+   "base": "shipment",
+   "easy": "goods sent at one time",
+   "ex": "Our shipments to Japan doubled.",
+   "ex_ko": "일본 출하량이 두 배가 됐어요.",
+   "cat": "t",
+   "ipa": "/ˈʃɪpmənts/",
+   "aud": "news/audio/2026-12-18-w3.mp3",
+   "wa": "news/audio/2026-12-18-k3.mp3"
+  },
+  {
+   "en": "compete",
+   "ko": "경쟁하다",
+   "pos": "동",
+   "easy": "try to do better than others",
+   "ex": "We compete with Japanese suppliers.",
+   "ex_ko": "우리는 일본 공급업체들과 경쟁해요.",
+   "cat": "m",
+   "ipa": "/kəmˈpiːt/",
+   "aud": "news/audio/2026-12-18-w4.mp3",
+   "wa": "news/audio/2026-12-18-k4.mp3"
+  }
+ ]
+}

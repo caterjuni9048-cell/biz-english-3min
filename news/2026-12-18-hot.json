@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-18",
+ "kind": "hot",
+ "title": "A Tiny Electric SUV That Can Change Its Body",
+ "title_ko": "차체를 바꿔 끼우는 초소형 전기 SUV",
+ "paras": [
+  "Imagine buying one small car and changing its shape whenever you like. Micro, the Swiss company that makes the Microlino bubble car, has shown a new concept called the Microverdi, a tiny electric SUV with swappable bodies.",
+  "The car is built on one platform with four different bodies: a hard top, a soft top, a pickup and a buggy. Owners can buy the extra parts as accessories and change them later. The basic model seats two people and is only about 2.9 meters long, and the company also plans a longer version.",
+  "Micro hopes the cheapest version will cost less than 15,000 euros, with first deliveries in early 2028. Because it is still a concept, these numbers are only targets and may change. Small, flexible cars like this could be popular in crowded cities. Which body would you choose?"
+ ],
+ "paras_ko": [
+  "작은 차 한 대를 사서 원할 때마다 모양을 바꾼다고 상상해 보세요. 버블카 '마이크로리노'를 만드는 스위스 회사 마이크로가 차체를 바꿔 끼울 수 있는 초소형 전기 SUV 콘셉트 '마이크로베르디'를 공개했습니다.",
+  "이 차는 하나의 플랫폼에 하드톱, 소프트톱, 픽업, 버기 등 네 가지 차체를 얹을 수 있습니다. 차주는 추가 부품을 액세서리로 사서 나중에 바꿀 수 있습니다. 기본 모델은 2인승이고 길이가 약 2.9미터에 불과하며, 회사는 더 긴 버전도 계획하고 있습니다.",
+  "마이크로는 가장 싼 버전을 1만 5,000유로 미만에 팔고, 2028년 초에 첫 인도를 하는 것을 목표로 합니다. 아직 콘셉트 단계라 이 숫자들은 목표일 뿐이며 바뀔 수 있습니다. 이런 작고 유연한 차는 붐비는 도시에서 인기를 끌 수 있습니다. 어떤 차체를 고르시겠어요?"
+ ],
+ "sources": [
+  {
+   "name": "New Atlas",
+   "url": "https://newatlas.com/automotive/microverdi-electric-micro-suv-swappable-bodies/"
+  },
+  {
+   "name": "CarExpert",
+   "url": "https://www.carexpert.com.au/car-news/micro-microverdi-revealed-as-tiny-suv-ute-buggy-or-convertible-ev"
+  },
+  {
+   "name": "Autonext",
+   "url": "https://www.autonext.co/news/microverdi-electric-micro-suv-microlino-price"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is special about the Microverdi?",
+   "q_ko": "마이크로베르디의 특별한 점은 무엇인가요?",
+   "opts": [
+    "It can fly",
+    "Its body can be swapped",
+    "It has ten seats"
+   ],
+   "opts_ko": [
+    "날 수 있다",
+    "차체를 바꿔 끼울 수 있다",
+    "10인승이다"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 차체를 바꿔 끼울 수 있습니다."
+  },
+  {
+   "q": "How many different bodies are there?",
+   "q_ko": "차체는 몇 가지인가요?",
+   "opts": [
+    "Four",
+    "Two",
+    "Fifteen"
+   ],
+   "opts_ko": [
+    "네 가지",
+    "두 가지",
+    "열다섯 가지"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 네 가지입니다."
+  },
+  {
+   "q": "Why may the price and dates change?",
+   "q_ko": "가격과 일정이 바뀔 수 있는 이유는 무엇인가요?",
+   "opts": [
+    "The company is closing",
+    "The car is already sold out",
+    "It is still a concept"
+   ],
+   "opts_ko": [
+    "회사가 문을 닫아서",
+    "이미 매진돼서",
+    "아직 콘셉트 단계라서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 아직 콘셉트라 목표일 뿐입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "concept",
+   "ko": "콘셉트, 개념",
+   "pos": "명",
+   "easy": "an early idea or model of a product",
+   "ex": "They showed a concept of the new phone.",
+   "ex_ko": "새 휴대폰의 콘셉트를 공개했어요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːnsɛpt/",
+   "aud": "news/audio/2026-12-18-hot-w0.mp3",
+   "wa": "news/audio/2026-12-18-hot-k0.mp3"
+  },
+  {
+   "en": "swappable",
+   "ko": "교체 가능한",
+   "pos": "형",
+   "easy": "able to be changed for another",
+   "ex": "The battery is swappable.",
+   "ex_ko": "배터리는 교체할 수 있어요.",
+   "cat": "t",
+   "ipa": "/ˈswɑːpəbəl/",
+   "aud": "news/audio/2026-12-18-hot-w1.mp3",
+   "wa": "news/audio/2026-12-18-hot-k1.mp3"
+  },
+  {
+   "en": "accessories",
+   "ko": "액세서리, 부속품",
+   "pos": "명",
+   "base": "accessory",
+   "easy": "extra items you add to a product",
+   "ex": "We also sell phone accessories.",
+   "ex_ko": "휴대폰 액세서리도 팔아요.",
+   "cat": "m",
+   "ipa": "/əkˈsɛsəriz/",
+   "aud": "news/audio/2026-12-18-hot-w2.mp3",
+   "wa": "news/audio/2026-12-18-hot-k2.mp3"
+  },
+  {
+   "en": "deliveries",
+   "ko": "인도, 배송",
+   "pos": "명",
+   "base": "delivery",
+   "easy": "bringing goods to customers",
+   "ex": "Deliveries start next Monday.",
+   "ex_ko": "배송은 다음 주 월요일부터 시작해요.",
+   "cat": "t",
+   "ipa": "/dɪˈlɪvəriz/",
+   "aud": "news/audio/2026-12-18-hot-w3.mp3",
+   "wa": "news/audio/2026-12-18-hot-k3.mp3"
+  },
+  {
+   "en": "crowded",
+   "ko": "붐비는",
+   "pos": "형",
+   "easy": "full of people",
+   "ex": "The port is crowded this week.",
+   "ex_ko": "이번 주 항구가 붐벼요.",
+   "cat": "t",
+   "ipa": "/ˈkraʊdɪd/",
+   "aud": "news/audio/2026-12-18-hot-w4.mp3",
+   "wa": "news/audio/2026-12-18-hot-k4.mp3"
+  }
+ ]
+}

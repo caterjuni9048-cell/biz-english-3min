@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-18",
+ "kind": "kc",
+ "title": "ENHYPEN Enter the Billboard Hot 100 for the First Time",
+ "title_ko": "엔하이픈, 데뷔 6년 만에 빌보드 핫100 첫 진입",
+ "paras": [
+  "K-pop group ENHYPEN has reached a new milestone in the United States. Their song \"I Want You\" debuted at No. 93 on the Billboard Hot 100 chart dated December 19. It is the group's first-ever entry on the main US singles chart.",
+  "\"I Want You\" is the lead track from their special single The Sin: Parallel World. With this, ENHYPEN became the fourth K-pop boy group to appear on the Hot 100, after BTS, Stray Kids and ATEEZ.",
+  "The group has already done well on Billboard's albums chart. Their EP The Sin: Bliss reached No. 1 on the Billboard 200 in September. Getting on the Hot 100 is harder for K-pop acts, because the chart depends heavily on US radio and streaming. A simple question for overseas partners: \"Do you listen to any K-pop groups?\""
+ ],
+ "paras_ko": [
+  "케이팝 그룹 엔하이픈이 미국에서 새 이정표를 세웠습니다. 노래 'I Want You'가 12월 19일 자 빌보드 핫100 차트에 93위로 진입했습니다. 미국 메인 싱글 차트에 처음 오른 것입니다.",
+  "'I Want You'는 스페셜 싱글 'The Sin: Parallel World'의 타이틀곡입니다. 이로써 엔하이픈은 BTS, 스트레이 키즈, 에이티즈에 이어 핫100에 오른 네 번째 케이팝 보이그룹이 됐습니다.",
+  "엔하이픈은 이미 빌보드 앨범 차트에서 좋은 성적을 거뒀습니다. 미니앨범 'The Sin: Bliss'는 9월 빌보드 200 1위에 올랐습니다. 핫100은 미국 라디오와 스트리밍 비중이 커서 케이팝 가수에게 더 어려운 차트입니다. 해외 거래처에게 할 수 있는 쉬운 질문입니다. \"좋아하는 케이팝 그룹 있어요?\""
+ ],
+ "sources": [
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10970992"
+  },
+  {
+   "name": "Soompi",
+   "url": "https://www.soompi.com/article/1897580wpp/enhypen-enters-billboard-hot-100-for-1st-time-with-i-want-you"
+  },
+  {
+   "name": "allkpop",
+   "url": "https://www.allkpop.com/article/2026/12/enhypen-land-their-first-billboard-hot-100-entry-with-i-want-you-after-6-years"
+  }
+ ],
+ "qs": [
+  {
+   "q": "At what position did \"I Want You\" debut?",
+   "q_ko": "'I Want You'는 몇 위로 진입했나요?",
+   "opts": [
+    "No. 1",
+    "No. 93",
+    "No. 19"
+   ],
+   "opts_ko": [
+    "1위",
+    "93위",
+    "19위"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 93위입니다."
+  },
+  {
+   "q": "Which number K-pop boy group on the Hot 100 is ENHYPEN?",
+   "q_ko": "엔하이픈은 핫100에 오른 몇 번째 케이팝 보이그룹인가요?",
+   "opts": [
+    "The fourth",
+    "The first",
+    "The tenth"
+   ],
+   "opts_ko": [
+    "네 번째",
+    "첫 번째",
+    "열 번째"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 네 번째입니다."
+  },
+  {
+   "q": "Why is the Hot 100 harder for K-pop acts?",
+   "q_ko": "핫100이 케이팝 가수에게 더 어려운 이유는 무엇인가요?",
+   "opts": [
+    "It only counts CD sales in Korea",
+    "It is only for solo singers",
+    "It depends heavily on US radio and streaming"
+   ],
+   "opts_ko": [
+    "한국 CD 판매만 집계해서",
+    "솔로 가수만 대상이라서",
+    "미국 라디오와 스트리밍 비중이 커서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 미국 라디오와 스트리밍 비중이 큽니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "milestone",
+   "ko": "이정표, 중요한 단계",
+   "pos": "명",
+   "easy": "an important point in progress",
+   "ex": "Reaching 1,000 customers was a milestone.",
+   "ex_ko": "고객 1,000명 달성은 중요한 이정표였어요.",
+   "cat": "m",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "aud": "news/audio/2026-12-18-kc-w0.mp3",
+   "wa": "news/audio/2026-12-18-kc-k0.mp3"
+  },
+  {
+   "en": "debuted",
+   "ko": "처음 등장했다",
+   "pos": "동",
+   "base": "debut",
+   "easy": "appeared for the first time",
+   "ex": "The product debuted at the trade show.",
+   "ex_ko": "그 제품은 무역 박람회에서 처음 선보였어요.",
+   "cat": "m",
+   "ipa": "/deɪˈbjuːd/",
+   "aud": "news/audio/2026-12-18-kc-w1.mp3",
+   "wa": "news/audio/2026-12-18-kc-k1.mp3"
+  },
+  {
+   "en": "chart",
+   "ko": "차트, 순위표",
+   "pos": "명",
+   "easy": "a list that ranks songs or products",
+   "ex": "Our product is on the best-seller chart.",
+   "ex_ko": "우리 제품이 베스트셀러 순위에 있어요.",
+   "cat": "m",
+   "ipa": "/tʃɑːrt/",
+   "aud": "news/audio/2026-12-18-kc-w2.mp3",
+   "wa": "news/audio/2026-12-18-kc-k2.mp3"
+  },
+  {
+   "en": "track",
+   "ko": "곡, 트랙",
+   "pos": "명",
+   "easy": "one song on an album",
+   "ex": "The first track is my favorite.",
+   "ex_ko": "첫 번째 곡이 제일 좋아요.",
+   "cat": "p",
+   "ipa": "/træk/",
+   "aud": "news/audio/2026-12-18-kc-w3.mp3",
+   "wa": "news/audio/2026-12-18-kc-k3.mp3"
+  },
+  {
+   "en": "depends",
+   "ko": "~에 달려 있다",
+   "pos": "동",
+   "base": "depend",
+   "easy": "is decided by something else",
+   "ex": "The price depends on the order size.",
+   "ex_ko": "가격은 주문량에 따라 달라요.",
+   "cat": "m",
+   "ipa": "/dɪˈpɛndz/",
+   "aud": "news/audio/2026-12-18-kc-w4.mp3",
+   "wa": "news/audio/2026-12-18-kc-k4.mp3"
+  }
+ ]
+}

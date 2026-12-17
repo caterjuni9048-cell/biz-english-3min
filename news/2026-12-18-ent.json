@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-18",
+ "kind": "ent",
+ "title": "Luka Doncic Scores a Record 31 Points in One Quarter",
+ "title_ko": "루카 돈치치, 한 쿼터 31점 레이커스 신기록",
+ "paras": [
+  "Luka Doncic had an amazing start. On Wednesday, December 16, he scored 31 points in the first quarter as the Los Angeles Lakers beat the Minnesota Timberwolves 121-118 in Minneapolis.",
+  "That set a new Lakers record for points in one quarter. The old record of 30 points belonged to Kobe Bryant and was set in 2005. In the first quarter alone, Doncic made 11 of his 15 shots, including seven three-pointers, and he scored more points than the whole Minnesota team.",
+  "He cooled down later in the game but still finished with 42 points. The Lakers almost lost a big early lead, but they held on for their 20th win of the season. It was his first game since December 6. Records like this are a fun topic for small talk: \"Did you hear about Luka's first quarter?\""
+ ],
+ "paras_ko": [
+  "루카 돈치치가 놀라운 출발을 했습니다. 12월 16일 수요일, 그는 1쿼터에만 31점을 넣었고 LA 레이커스는 미니애폴리스 원정에서 미네소타 팀버울브스를 121-118로 이겼습니다.",
+  "한 쿼터 득점 레이커스 신기록입니다. 이전 기록 30점은 코비 브라이언트가 2005년에 세웠습니다. 1쿼터에만 돈치치는 슛 15개 중 11개를 넣었고 그중 3점슛이 7개였으며, 미네소타 팀 전체보다 많은 점수를 올렸습니다.",
+  "경기 후반에는 슛 감각이 식었지만 그래도 42점으로 경기를 마쳤습니다. 레이커스는 초반의 큰 점수 차를 거의 다 내줬지만 버텨 내 시즌 20승째를 거뒀습니다. 그에게는 12월 6일 이후 첫 경기였습니다. 이런 기록은 가벼운 대화 주제로 좋습니다. \"루카의 1쿼터 소식 들으셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://africa.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
+  },
+  {
+   "name": "ABC News (AP)",
+   "url": "https://abcnews.com/Sports/wireStory/luka-doncic-returns-lakers-injury-record-31-point-138994212"
+  },
+  {
+   "name": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/article/luka-doncic-breaks-kobe-bryants-lakers-record-with-31-point-first-quarter-finishes-with-42-in-win-052120250.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Doncic score in the first quarter?",
+   "q_ko": "돈치치는 1쿼터에 몇 점을 넣었나요?",
+   "opts": [
+    "31",
+    "42",
+    "30"
+   ],
+   "opts_ko": [
+    "31점",
+    "42점",
+    "30점"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 1쿼터에 31점입니다."
+  },
+  {
+   "q": "Whose record did he break?",
+   "q_ko": "그는 누구의 기록을 깼나요?",
+   "opts": [
+    "Michael Jordan",
+    "LeBron James",
+    "Kobe Bryant"
+   ],
+   "opts_ko": [
+    "마이클 조던",
+    "르브론 제임스",
+    "코비 브라이언트"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 코비 브라이언트의 30점 기록입니다."
+  },
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Lakers 121, Timberwolves 118",
+    "Timberwolves 121, Lakers 118",
+    "Lakers 42, Timberwolves 31"
+   ],
+   "opts_ko": [
+    "레이커스 121, 팀버울브스 118",
+    "팀버울브스 121, 레이커스 118",
+    "레이커스 42, 팀버울브스 31"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 121-118입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "amazing",
+   "ko": "놀라운",
+   "pos": "형",
+   "easy": "very surprising and good",
+   "ex": "The new design looks amazing.",
+   "ex_ko": "새 디자인이 놀라워 보여요.",
+   "cat": "p",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "aud": "news/audio/2026-12-18-ent-w0.mp3",
+   "wa": "news/audio/2026-12-18-ent-k0.mp3"
+  },
+  {
+   "en": "quarter",
+   "ko": "쿼터, 4분의 1",
+   "pos": "명",
+   "easy": "one of four parts of a game or year",
+   "ex": "Sales were high in the first quarter.",
+   "ex_ko": "1분기 매출이 높았어요.",
+   "cat": "m",
+   "ipa": "/ˈkwɔːrtər/",
+   "aud": "news/audio/2026-12-18-ent-w1.mp3",
+   "wa": "news/audio/2026-12-18-ent-k1.mp3"
+  },
+  {
+   "en": "alone",
+   "ko": "~만으로",
+   "pos": "부",
+   "easy": "with nothing else added",
+   "ex": "This order alone is worth $10,000.",
+   "ex_ko": "이 주문만으로 1만 달러예요.",
+   "cat": "m",
+   "ipa": "/əˈloʊn/",
+   "aud": "news/audio/2026-12-18-ent-w2.mp3",
+   "wa": "news/audio/2026-12-18-ent-k2.mp3"
+  },
+  {
+   "en": "cooled down",
+   "ko": "식었다, 진정됐다",
+   "pos": "구",
+   "base": "cool down",
+   "easy": "became less hot or active",
+   "ex": "The market cooled down after the holiday.",
+   "ex_ko": "연휴 뒤 시장이 진정됐어요.",
+   "cat": "m",
+   "ipa": "/ˈkuːld ˈdaʊn/",
+   "aud": "news/audio/2026-12-18-ent-w3.mp3",
+   "wa": "news/audio/2026-12-18-ent-k3.mp3"
+  },
+  {
+   "en": "lead",
+   "ko": "앞선 점수, 우위",
+   "pos": "명",
+   "easy": "the amount you are ahead by",
+   "ex": "We have a small lead over our competitors.",
+   "ex_ko": "경쟁사보다 조금 앞서 있어요.",
+   "cat": "m",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2026-12-18-ent-w4.mp3",
+   "wa": "news/audio/2026-12-18-ent-k4.mp3"
+  }
+ ]
+}
