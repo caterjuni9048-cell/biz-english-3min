@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-19",
+ "kind": "biz",
+ "title": "Bank of Japan Raises Rates to a 31-Year High",
+ "title_ko": "일본은행, 금리 31년 만의 최고 수준으로 인상",
+ "paras": [
+  "Japan's central bank has raised interest rates again. On December 18, the Bank of Japan lifted its policy rate by 0.25 percentage points to 1.5%, the highest level since 1995. Markets around the world watched the decision closely.",
+  "The decision was expected. Prices in Japan keep rising, and core inflation reached 2.6% in November, partly because of high oil prices. The vote was 7 to 2, with two board members wanting to keep rates the same.",
+  "Governor Kazuo Ueda said the bank will keep raising rates if wages and the economy stay on track, and some economists expect more hikes in 2027. Higher Japanese rates can change the value of the yen, which matters for Korean companies that buy from or sell to Japan. It is a good time to check prices in yen contracts."
+ ],
+ "paras_ko": [
+  "일본 중앙은행이 또 금리를 올렸습니다. 12월 18일 일본은행은 정책금리를 0.25%포인트 올려 1.5%로 정했습니다. 1995년 이후 가장 높은 수준입니다. 전 세계 시장이 이 결정을 주의 깊게 지켜봤습니다.",
+  "이번 결정은 예상된 것이었습니다. 일본 물가는 계속 오르고 있고, 11월 근원물가는 높은 유가 등의 영향으로 2.6%에 이르렀습니다. 표결은 7대 2였고, 위원 두 명은 금리 동결을 원했습니다.",
+  "우에다 가즈오 총재는 임금과 경제가 예상대로 가면 계속 금리를 올리겠다고 말했고, 일부 경제학자는 2027년 추가 인상을 예상합니다. 일본 금리가 오르면 엔화 가치가 바뀔 수 있어, 일본과 거래하는 한국 기업에 중요합니다. 엔화 계약 가격을 점검해 볼 좋은 때입니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "published": "2026-12-18"
+  },
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes",
+   "published": "2026-12-18"
+  },
+  {
+   "name": "RTÉ",
+   "url": "https://www.rte.ie/news/business/2026/1218/1603328-japanese-interest-rates/",
+   "published": "2026-12-18"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is the Bank of Japan's new policy rate?",
+   "q_ko": "일본은행의 새 정책금리는 얼마인가요?",
+   "opts": [
+    "1.5%",
+    "2.6%",
+    "0.25%"
+   ],
+   "opts_ko": [
+    "1.5%",
+    "2.6%",
+    "0.25%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 1.5%입니다."
+  },
+  {
+   "q": "How did the board vote?",
+   "q_ko": "위원회 표결은 어땠나요?",
+   "opts": [
+    "9 to 0",
+    "7 to 2",
+    "5 to 4"
+   ],
+   "opts_ko": [
+    "9대 0",
+    "7대 2",
+    "5대 4"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 7대 2였습니다."
+  },
+  {
+   "q": "Why does this matter for Korean companies?",
+   "q_ko": "이것이 한국 기업에 왜 중요한가요?",
+   "opts": [
+    "Japan will stop all imports",
+    "Korea must raise taxes",
+    "It can change the value of the yen"
+   ],
+   "opts_ko": [
+    "일본이 모든 수입을 멈춰서",
+    "한국이 세금을 올려야 해서",
+    "엔화 가치가 바뀔 수 있어서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 엔화 가치가 바뀔 수 있습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "policy rate",
+   "ko": "정책금리, 기준금리",
+   "pos": "구",
+   "easy": "the main interest rate set by a central bank",
+   "ex": "The policy rate affects bank loans.",
+   "ex_ko": "기준금리는 은행 대출에 영향을 줘요.",
+   "cat": "m",
+   "ipa": "/ˈpɑːlɪsi ˈreɪt/",
+   "aud": "news/audio/2026-12-19-w0.mp3",
+   "wa": "news/audio/2026-12-19-k0.mp3"
+  },
+  {
+   "en": "expected",
+   "ko": "예상된",
+   "pos": "형",
+   "base": "expect",
+   "easy": "thought likely to happen",
+   "ex": "The price rise was expected.",
+   "ex_ko": "가격 인상은 예상된 일이었어요.",
+   "cat": "m",
+   "ipa": "/ɛkˈspɛktɪd/",
+   "aud": "news/audio/2026-12-19-w1.mp3",
+   "wa": "news/audio/2026-12-19-k1.mp3"
+  },
+  {
+   "en": "wages",
+   "ko": "임금",
+   "pos": "명",
+   "base": "wage",
+   "easy": "money paid for work",
+   "ex": "Wages went up 3% this year.",
+   "ex_ko": "올해 임금이 3% 올랐어요.",
+   "cat": "m",
+   "ipa": "/ˈweɪdʒɪz/",
+   "aud": "news/audio/2026-12-19-w2.mp3",
+   "wa": "news/audio/2026-12-19-k2.mp3"
+  },
+  {
+   "en": "on track",
+   "ko": "예정대로 진행 중인",
+   "pos": "구",
+   "easy": "going as planned",
+   "ex": "The shipment is on track for Friday.",
+   "ex_ko": "화물은 금요일 도착 예정대로예요.",
+   "cat": "t",
+   "ipa": "/ˌɔn ˈtræk/",
+   "aud": "news/audio/2026-12-19-w3.mp3",
+   "wa": "news/audio/2026-12-19-k3.mp3"
+  },
+  {
+   "en": "contracts",
+   "ko": "계약",
+   "pos": "명",
+   "base": "contract",
+   "easy": "written business agreements",
+   "ex": "We signed two new contracts this month.",
+   "ex_ko": "이번 달 새 계약 두 건에 서명했어요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːntrækts/",
+   "aud": "news/audio/2026-12-19-w4.mp3",
+   "wa": "news/audio/2026-12-19-k4.mp3"
+  }
+ ]
+}

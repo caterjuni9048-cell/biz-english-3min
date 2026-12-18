@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-19",
+ "kind": "ent",
+ "title": "49ers Beat the Chargers to Improve to 13-1",
+ "title_ko": "49ers, 차저스 꺾고 13승 1패",
+ "paras": [
+  "The San Francisco 49ers keep winning. On Thursday, December 17, they beat the Los Angeles Chargers 31-21 on Thursday Night Football at SoFi Stadium, the Chargers' home field.",
+  "Quarterback Brock Purdy led the way with 327 passing yards. Running back Christian McCaffrey was also a big part of the passing game, with 113 receiving yards. The win was part of Week 15 of the NFL season.",
+  "With this result, San Francisco improved to 13 wins and only one loss, one of the best records in the league. Many fans are now asking whether the 49ers can go all the way to the Super Bowl. American football is a common topic in US offices in December, so a simple question works well: \"Are you watching the NFL this season?\""
+ ],
+ "paras_ko": [
+  "샌프란시스코 49ers가 계속 이기고 있습니다. 12월 17일 목요일, 49ers는 차저스의 홈구장인 소파이 스타디움에서 열린 '목요일 밤 풋볼' 경기에서 LA 차저스를 31-21로 꺾었습니다.",
+  "쿼터백 브록 퍼디가 패스 327야드로 팀을 이끌었습니다. 러닝백 크리스천 매캐프리도 리시브 113야드로 패스 공격에서 큰 몫을 했습니다. 이번 승리는 NFL 시즌 15주 차 경기였습니다.",
+  "이 결과로 샌프란시스코는 13승 1패가 됐으며, 리그 최고 수준의 성적입니다. 많은 팬이 이제 49ers가 슈퍼볼까지 갈 수 있을지 묻고 있습니다. 미식축구는 12월 미국 사무실에서 흔한 대화 주제라 간단한 질문이 잘 통합니다. \"이번 시즌 NFL 보고 계세요?\""
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nfl/schedule"
+  },
+  {
+   "name": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/schedule/"
+  },
+  {
+   "name": "The Sports Cast",
+   "url": "https://thesportscast.net/2026/12/18/nfl-scores-yesterday-december-17-2026/",
+   "published": "2026-12-18"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "49ers 31, Chargers 21",
+    "Chargers 31, 49ers 21",
+    "49ers 13, Chargers 1"
+   ],
+   "opts_ko": [
+    "49ers 31, 차저스 21",
+    "차저스 31, 49ers 21",
+    "49ers 13, 차저스 1"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 31-21로 이겼습니다."
+  },
+  {
+   "q": "How many passing yards did Brock Purdy have?",
+   "q_ko": "브록 퍼디의 패스 야드는 얼마였나요?",
+   "opts": [
+    "113",
+    "327",
+    "15"
+   ],
+   "opts_ko": [
+    "113야드",
+    "327야드",
+    "15야드"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 327야드입니다."
+  },
+  {
+   "q": "What is San Francisco's record now?",
+   "q_ko": "샌프란시스코의 현재 성적은 어떤가요?",
+   "opts": [
+    "1-13",
+    "10-4",
+    "13-1"
+   ],
+   "opts_ko": [
+    "1승 13패",
+    "10승 4패",
+    "13승 1패"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 13승 1패입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "quarterback",
+   "ko": "쿼터백",
+   "pos": "명",
+   "easy": "the player who throws the ball in American football",
+   "ex": "The quarterback threw three touchdowns.",
+   "ex_ko": "쿼터백이 터치다운 패스를 세 번 던졌어요.",
+   "cat": "p",
+   "ipa": "/ˈkwɔːrtərˌbæk/",
+   "aud": "news/audio/2026-12-19-ent-w0.mp3",
+   "wa": "news/audio/2026-12-19-ent-k0.mp3"
+  },
+  {
+   "en": "led the way",
+   "ko": "앞장섰다",
+   "pos": "구",
+   "base": "lead the way",
+   "easy": "was the main leader",
+   "ex": "Our sales team led the way this year.",
+   "ex_ko": "올해는 영업팀이 앞장섰어요.",
+   "cat": "m",
+   "ipa": "/ˈlɛd ðə ˈweɪ/",
+   "aud": "news/audio/2026-12-19-ent-w1.mp3",
+   "wa": "news/audio/2026-12-19-ent-k1.mp3"
+  },
+  {
+   "en": "result",
+   "ko": "결과",
+   "pos": "명",
+   "easy": "what happens at the end",
+   "ex": "We are happy with the result.",
+   "ex_ko": "결과에 만족해요.",
+   "cat": "m",
+   "ipa": "/rɪˈzʌlt/",
+   "aud": "news/audio/2026-12-19-ent-w2.mp3",
+   "wa": "news/audio/2026-12-19-ent-k2.mp3"
+  },
+  {
+   "en": "record",
+   "ko": "성적, 기록",
+   "pos": "명",
+   "easy": "the number of wins and losses",
+   "ex": "The team has a great record this year.",
+   "ex_ko": "그 팀은 올해 성적이 아주 좋아요.",
+   "cat": "p",
+   "ipa": "/ˈrɛkərd/",
+   "aud": "news/audio/2026-12-19-ent-w3.mp3",
+   "wa": "news/audio/2026-12-19-ent-k3.mp3"
+  },
+  {
+   "en": "common",
+   "ko": "흔한",
+   "pos": "형",
+   "easy": "happening often",
+   "ex": "This is a common question from buyers.",
+   "ex_ko": "바이어들이 흔히 하는 질문이에요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːmən/",
+   "aud": "news/audio/2026-12-19-ent-w4.mp3",
+   "wa": "news/audio/2026-12-19-ent-k4.mp3"
+  }
+ ]
+}

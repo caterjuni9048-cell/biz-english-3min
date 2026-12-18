@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-19",
+ "kind": "kc",
+ "title": "CORTIS's 'GREENGREEN' Named Best K-Pop Album of 2026 by Complex",
+ "title_ko": "코르티스 'GREENGREEN', 美 컴플렉스 선정 올해의 K팝 앨범 1위",
+ "paras": [
+  "A young K-pop group is getting attention from American music writers. On December 17, the US magazine Complex published its list of the 20 best K-pop albums of 2026, and CORTIS's EP GREENGREEN took the top spot.",
+  "GREENGREEN came out on May 4 and was the group's second EP. Complex praised the album and noted that the members themselves helped write the lyrics, compose the music and create the dances. The EP also entered the Billboard 200 albums chart at No. 3 when it was released.",
+  "Year-end lists from US and UK media are an important way for K-pop acts to reach new listeners abroad. When respected critics choose a Korean album as the year's best, it can introduce the group to many people who do not usually follow K-pop. A good question for overseas partners: \"Have you heard of CORTIS?\""
+ ],
+ "paras_ko": [
+  "젊은 K팝 그룹이 미국 음악 평론가들의 주목을 받고 있습니다. 12월 17일 미국 매체 컴플렉스가 2026년 최고의 K팝 앨범 20장을 발표했고, 코르티스의 미니앨범 'GREENGREEN'이 1위에 올랐습니다.",
+  "'GREENGREEN'은 5월 4일 발매된 그룹의 두 번째 미니앨범입니다. 컴플렉스는 앨범을 호평하면서, 멤버들이 직접 작사, 작곡, 안무 제작에 참여했다는 점에 주목했습니다. 이 앨범은 발매 당시 빌보드 200 앨범 차트에 3위로 진입하기도 했습니다.",
+  "미국과 영국 매체의 연말 결산 목록은 K팝 가수가 해외 새 청취자를 만나는 중요한 통로입니다. 존경받는 평론가가 한국 앨범을 올해 최고로 꼽으면, 평소 K팝을 듣지 않던 많은 사람에게 그 그룹을 알릴 수 있습니다. 해외 거래처에게 좋은 질문입니다. \"코르티스 들어 보셨어요?\""
+ ],
+ "sources": [
+  {
+   "name": "allkpop",
+   "url": "https://www.allkpop.com/article/2026/12/cortis-greengreen-tops-complexs-list-of-20-best-k-pop-albums-of-2026"
+  },
+  {
+   "name": "Star News Korea",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/18/2026121808235365490",
+   "published": "2026-12-18"
+  },
+  {
+   "name": "Korea Daily",
+   "url": "https://en.koreadaily.com/cortis-best-k-pop-album-complex/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which magazine named GREENGREEN the best K-pop album of 2026?",
+   "q_ko": "'GREENGREEN'을 2026년 최고의 K팝 앨범으로 꼽은 매체는 어디인가요?",
+   "opts": [
+    "Complex",
+    "Billboard",
+    "Rolling Stone"
+   ],
+   "opts_ko": [
+    "컴플렉스",
+    "빌보드",
+    "롤링스톤"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 미국 매체 컴플렉스입니다."
+  },
+  {
+   "q": "What did the members do themselves?",
+   "q_ko": "멤버들은 직접 무엇을 했나요?",
+   "opts": [
+    "Built the stage",
+    "Helped write the lyrics, compose the music and create the dances",
+    "Sold the tickets"
+   ],
+   "opts_ko": [
+    "무대를 지었다",
+    "작사, 작곡, 안무 제작에 참여했다",
+    "표를 팔았다"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 작사, 작곡, 안무 제작에 참여했습니다."
+  },
+  {
+   "q": "Where did the EP enter the Billboard 200?",
+   "q_ko": "이 미니앨범은 빌보드 200에 몇 위로 진입했나요?",
+   "opts": [
+    "No. 20",
+    "No. 1",
+    "No. 3"
+   ],
+   "opts_ko": [
+    "20위",
+    "1위",
+    "3위"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 3위로 진입했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "attention",
+   "ko": "관심, 주목",
+   "pos": "명",
+   "easy": "interest from people",
+   "ex": "Our new product got a lot of attention.",
+   "ex_ko": "신제품이 많은 관심을 받았어요.",
+   "cat": "m",
+   "ipa": "/əˈtɛnʃən/",
+   "aud": "news/audio/2026-12-19-kc-w0.mp3",
+   "wa": "news/audio/2026-12-19-kc-k0.mp3"
+  },
+  {
+   "en": "praised",
+   "ko": "칭찬했다",
+   "pos": "동",
+   "base": "praise",
+   "easy": "said good things about",
+   "ex": "The client praised our quick delivery.",
+   "ex_ko": "고객이 빠른 배송을 칭찬했어요.",
+   "cat": "p",
+   "ipa": "/preɪzd/",
+   "aud": "news/audio/2026-12-19-kc-w1.mp3",
+   "wa": "news/audio/2026-12-19-kc-k1.mp3"
+  },
+  {
+   "en": "compose",
+   "ko": "작곡하다",
+   "pos": "동",
+   "easy": "write music",
+   "ex": "He likes to compose songs at night.",
+   "ex_ko": "그는 밤에 곡 쓰는 걸 좋아해요.",
+   "cat": "p",
+   "ipa": "/kəmˈpoʊz/",
+   "aud": "news/audio/2026-12-19-kc-w2.mp3",
+   "wa": "news/audio/2026-12-19-kc-k2.mp3"
+  },
+  {
+   "en": "critics",
+   "ko": "평론가",
+   "pos": "명",
+   "base": "critic",
+   "easy": "people who judge art, films or music",
+   "ex": "The critics loved the new film.",
+   "ex_ko": "평론가들이 새 영화를 극찬했어요.",
+   "cat": "p",
+   "ipa": "/ˈkrɪtɪks/",
+   "aud": "news/audio/2026-12-19-kc-w3.mp3",
+   "wa": "news/audio/2026-12-19-kc-k3.mp3"
+  },
+  {
+   "en": "introduce",
+   "ko": "소개하다",
+   "pos": "동",
+   "easy": "present someone or something to others",
+   "ex": "Let me introduce our new manager.",
+   "ex_ko": "새 매니저를 소개할게요.",
+   "cat": "p",
+   "ipa": "/ˌɪntrəˈduːs/",
+   "aud": "news/audio/2026-12-19-kc-w4.mp3",
+   "wa": "news/audio/2026-12-19-kc-k4.mp3"
+  }
+ ]
+}
