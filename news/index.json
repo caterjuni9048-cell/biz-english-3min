@@ -866,5 +866,33 @@
 "kind": "kc",
 "title": "CORTIS's 'GREENGREEN' Named Best K-Pop Album of 2026 by Complex",
 "title_ko": "코르티스 'GREENGREEN', 美 컴플렉스 선정 올해의 K팝 앨범 1위"
+},
+{
+"id": "2026-12-20",
+"date": "2026-12-20",
+"kind": "biz",
+"title": "Nike Sales Fall 11% as China Business Drops Sharply",
+"title_ko": "나이키 분기 매출 11% 감소…중화권은 29% 급감"
+},
+{
+"id": "2026-12-20-hot",
+"date": "2026-12-20",
+"kind": "hot",
+"title": "SpaceX Plans Starship Flight 16 with a Double Catch Attempt",
+"title_ko": "스페이스X, 스타십 16차 시험비행서 '두 단 모두 회수' 도전"
+},
+{
+"id": "2026-12-20-ent",
+"date": "2026-12-20",
+"kind": "ent",
+"title": "Newcastle Beat 10-Man Brentford 4-1 as Harvey Barnes Scores Twice",
+"title_ko": "뉴캐슬, 10명 싸운 브렌트퍼드에 4-1 역전승…반스 2골"
+},
+{
+"id": "2026-12-20-kc",
+"date": "2026-12-20",
+"kind": "kc",
+"title": "BTS Plays Four Stadium Nights in Singapore",
+"title_ko": "BTS, 싱가포르 국립경기장서 나흘 공연"
 }
 ]

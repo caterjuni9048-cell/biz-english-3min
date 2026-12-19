@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-20",
+ "kind": "hot",
+ "title": "SpaceX Plans Starship Flight 16 with a Double Catch Attempt",
+ "title_ko": "스페이스X, 스타십 16차 시험비행서 '두 단 모두 회수' 도전",
+ "paras": [
+  "SpaceX plans to launch the 16th test flight of Starship, its giant rocket, on Sunday, December 20. The launch is planned from Starbase, the company's base in Texas.",
+  "Starship has two parts: a huge booster called Super Heavy at the bottom and a spaceship on top. On this flight, SpaceX will make an attempt to catch both parts back at the launch site. If it works, it will be the first time both parts are caught on the same flight. The upper stage is also expected to release Starlink internet satellites.",
+  "Catching rockets is important because a rocket that comes back can fly again. Using the same rocket many times can make space travel much cheaper. Many space fans will be watching the flight online to see if the plan works."
+ ],
+ "paras_ko": [
+  "스페이스X는 거대 로켓 스타십의 16번째 시험비행을 12월 20일 일요일에 발사할 계획입니다. 발사는 회사의 텍사스 기지인 스타베이스에서 할 예정입니다.",
+  "스타십은 두 부분으로 되어 있습니다. 아래쪽의 거대한 부스터 '슈퍼 헤비'와 위쪽의 우주선입니다. 이번 비행에서 스페이스X는 두 부분을 모두 발사장으로 되돌려 붙잡는 시도를 합니다. 성공하면 한 번의 비행에서 두 부분을 모두 회수하는 첫 사례가 됩니다. 위쪽 단은 스타링크 인터넷 위성도 내보낼 예정입니다.",
+  "로켓을 붙잡아 회수하는 것이 중요한 이유는 돌아온 로켓이 다시 날 수 있기 때문입니다. 같은 로켓을 여러 번 쓰면 우주여행 비용이 훨씬 싸질 수 있습니다. 많은 우주 팬들이 계획이 성공하는지 보려고 온라인으로 비행을 지켜볼 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+  },
+  {
+   "name": "SpaceX",
+   "url": "https://www.spacex.com/launches/starship-flight-16"
+  },
+  {
+   "name": "Teslarati",
+   "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "When is Starship Flight 16 planned to launch?",
+   "q_ko": "스타십 16차 비행은 언제 발사될 예정인가요?",
+   "opts": [
+    "Friday, December 18",
+    "Sunday, December 20",
+    "Tuesday, December 22"
+   ],
+   "opts_ko": [
+    "12월 18일 금요일",
+    "12월 20일 일요일",
+    "12월 22일 화요일"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 12월 20일 일요일입니다."
+  },
+  {
+   "q": "What will SpaceX try to catch on this flight?",
+   "q_ko": "이번 비행에서 스페이스X는 무엇을 붙잡으려 하나요?",
+   "opts": [
+    "Only the booster",
+    "Only the spaceship",
+    "Both parts"
+   ],
+   "opts_ko": [
+    "부스터만",
+    "우주선만",
+    "두 부분 모두"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 부스터와 우주선 두 부분을 모두 붙잡으려 합니다."
+  },
+  {
+   "q": "Why is catching rockets important?",
+   "q_ko": "로켓을 붙잡아 회수하는 것이 왜 중요한가요?",
+   "opts": [
+    "The rocket can fly again",
+    "The rocket becomes bigger",
+    "The rocket needs no fuel"
+   ],
+   "opts_ko": [
+    "로켓을 다시 쓸 수 있다",
+    "로켓이 더 커진다",
+    "로켓에 연료가 필요 없다"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 돌아온 로켓은 다시 날 수 있어 비용이 줄어듭니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "launch",
+   "ko": "발사하다",
+   "pos": "동",
+   "easy": "send a rocket into the sky",
+   "ex": "They will launch the rocket tomorrow.",
+   "ex_ko": "내일 로켓을 발사할 거예요.",
+   "cat": "t",
+   "ipa": "/lɑːntʃ/",
+   "aud": "news/audio/2026-12-20-hot-w0.mp3",
+   "wa": "news/audio/2026-12-20-hot-k0.mp3"
+  },
+  {
+   "en": "booster",
+   "ko": "부스터(추진 로켓)",
+   "pos": "명",
+   "easy": "the big lower part of a rocket",
+   "ex": "The booster came back safely.",
+   "ex_ko": "부스터가 안전하게 돌아왔어요.",
+   "cat": "t",
+   "ipa": "/ˈbuːstər/",
+   "aud": "news/audio/2026-12-20-hot-w1.mp3",
+   "wa": "news/audio/2026-12-20-hot-k1.mp3"
+  },
+  {
+   "en": "attempt",
+   "ko": "시도",
+   "pos": "명",
+   "easy": "a try to do something",
+   "ex": "This is our second attempt.",
+   "ex_ko": "이번이 우리의 두 번째 시도예요.",
+   "cat": "m",
+   "ipa": "/əˈtɛmpt/",
+   "aud": "news/audio/2026-12-20-hot-w2.mp3",
+   "wa": "news/audio/2026-12-20-hot-k2.mp3"
+  },
+  {
+   "en": "satellites",
+   "ko": "인공위성",
+   "pos": "명",
+   "base": "satellite",
+   "easy": "machines that go around the Earth",
+   "ex": "Many satellites help our phones find maps.",
+   "ex_ko": "인공위성은 휴대폰이 지도를 찾도록 도와요.",
+   "cat": "t",
+   "ipa": "/ˈsætəˌlaɪts/",
+   "aud": "news/audio/2026-12-20-hot-w3.mp3",
+   "wa": "news/audio/2026-12-20-hot-k3.mp3"
+  },
+  {
+   "en": "cheaper",
+   "ko": "더 싼",
+   "pos": "형",
+   "base": "cheap",
+   "easy": "costing less money",
+   "ex": "Train tickets are cheaper on weekdays.",
+   "ex_ko": "평일에는 기차표가 더 싸요.",
+   "cat": "p",
+   "ipa": "/ˈtʃiːpər/",
+   "aud": "news/audio/2026-12-20-hot-w4.mp3",
+   "wa": "news/audio/2026-12-20-hot-k4.mp3"
+  }
+ ]
+}

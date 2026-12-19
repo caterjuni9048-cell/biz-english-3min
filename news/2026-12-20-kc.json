@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-20",
+ "kind": "kc",
+ "title": "BTS Plays Four Stadium Nights in Singapore",
+ "title_ko": "BTS, 싱가포르 국립경기장서 나흘 공연",
+ "paras": [
+  "BTS is holding four concerts at the National Stadium in Singapore this month. The shows are on December 17, 19, 20 and 22, and each one starts at 7 p.m. The concerts are part of the group's world tour called ARIRANG.",
+  "Playing four nights in the same stadium is not common, even for big international stars. It shows how many people in Southeast Asia want to see the Korean group. Fans from Singapore and nearby countries plan their trips, buy tickets early and often arrive hours before the show begins.",
+  "The tour name may sound familiar to many Koreans. Arirang is also the name of a well-known Korean folk song that people have sung for a very long time. For many fans abroad, a concert like this is a fun way to learn a little more about Korean culture."
+ ],
+ "paras_ko": [
+  "BTS가 이번 달 싱가포르 국립경기장에서 네 번의 콘서트를 열고 있습니다. 공연은 12월 17일, 19일, 20일, 22일이며 모두 저녁 7시에 시작합니다. 이 콘서트는 'ARIRANG'이라는 그룹의 월드 투어의 일부입니다.",
+  "같은 경기장에서 나흘 밤 공연하는 것은 세계적인 스타에게도 흔한 일이 아닙니다. 이는 동남아시아에서 얼마나 많은 사람이 이 한국 그룹을 보고 싶어 하는지 보여 줍니다. 싱가포르와 주변 나라 팬들은 여행을 계획하고, 표를 일찍 사고, 공연 시작 몇 시간 전에 도착하는 경우가 많습니다.",
+  "투어 이름은 많은 한국인에게 익숙하게 들릴 수 있습니다. 아리랑은 사람들이 아주 오랫동안 불러 온 잘 알려진 한국 민요의 이름이기도 합니다. 해외의 많은 팬에게 이런 콘서트는 한국 문화를 조금 더 알게 되는 즐거운 방법입니다."
+ ],
+ "sources": [
+  {
+   "name": "Danamic",
+   "url": "https://danamic.org/2026/12/05/bts-in-singapore-four-stadium-nights-1500-drones-and-your-december-army-plan/",
+   "published": "2026-12-05"
+  },
+  {
+   "name": "ONZ",
+   "url": "https://onz.sg/articles/bts-arirang-singapore-ticket-holder-guide"
+  },
+  {
+   "name": "Songkick",
+   "url": "https://www.songkick.com/concerts/43029461-bts-at-national-stadium"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many concerts is BTS holding in Singapore?",
+   "q_ko": "BTS는 싱가포르에서 콘서트를 몇 번 여나요?",
+   "opts": [
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "opts_ko": [
+    "두 번",
+    "세 번",
+    "네 번"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 국립경기장에서 네 번 공연합니다."
+  },
+  {
+   "q": "What time does each show start?",
+   "q_ko": "각 공연은 몇 시에 시작하나요?",
+   "opts": [
+    "7 p.m.",
+    "5 p.m.",
+    "9 p.m."
+   ],
+   "opts_ko": [
+    "저녁 7시",
+    "오후 5시",
+    "밤 9시"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 모두 저녁 7시에 시작합니다."
+  },
+  {
+   "q": "What is Arirang, besides the tour name?",
+   "q_ko": "투어 이름 말고 아리랑은 무엇인가요?",
+   "opts": [
+    "A city in Korea",
+    "A Korean folk song",
+    "A Korean food"
+   ],
+   "opts_ko": [
+    "한국의 도시",
+    "한국 민요",
+    "한국 음식"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 잘 알려진 한국 민요의 이름이기도 합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "holding",
+   "ko": "(행사를) 열다",
+   "pos": "동",
+   "base": "hold",
+   "easy": "having an event",
+   "ex": "The company is holding a meeting today.",
+   "ex_ko": "회사가 오늘 회의를 열어요.",
+   "cat": "m",
+   "ipa": "/ˈhoʊldɪŋ/",
+   "aud": "news/audio/2026-12-20-kc-w0.mp3",
+   "wa": "news/audio/2026-12-20-kc-k0.mp3"
+  },
+  {
+   "en": "common",
+   "ko": "흔한",
+   "pos": "형",
+   "easy": "happening often",
+   "ex": "Rain is common in summer.",
+   "ex_ko": "여름에는 비가 흔해요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːmən/",
+   "aud": "news/audio/2026-12-20-kc-w1.mp3",
+   "wa": "news/audio/2026-12-20-kc-k1.mp3"
+  },
+  {
+   "en": "international",
+   "ko": "국제적인",
+   "pos": "형",
+   "easy": "between or among countries",
+   "ex": "She works for an international company.",
+   "ex_ko": "그녀는 국제적인 회사에서 일해요.",
+   "cat": "m",
+   "ipa": "/ˌɪntərˈnæʃənəl/",
+   "aud": "news/audio/2026-12-20-kc-w2.mp3",
+   "wa": "news/audio/2026-12-20-kc-k2.mp3"
+  },
+  {
+   "en": "familiar",
+   "ko": "익숙한",
+   "pos": "형",
+   "easy": "known to you",
+   "ex": "This song sounds familiar.",
+   "ex_ko": "이 노래 익숙하게 들려요.",
+   "cat": "p",
+   "ipa": "/fəˈmɪlɪr/",
+   "aud": "news/audio/2026-12-20-kc-w3.mp3",
+   "wa": "news/audio/2026-12-20-kc-k3.mp3"
+  },
+  {
+   "en": "abroad",
+   "ko": "해외에(서)",
+   "pos": "부",
+   "easy": "in another country",
+   "ex": "He wants to study abroad.",
+   "ex_ko": "그는 해외에서 공부하고 싶어 해요.",
+   "cat": "t",
+   "ipa": "/əˈbrɔːd/",
+   "aud": "news/audio/2026-12-20-kc-w4.mp3",
+   "wa": "news/audio/2026-12-20-kc-k4.mp3"
+  }
+ ]
+}

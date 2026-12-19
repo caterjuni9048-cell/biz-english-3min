@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-20",
+ "kind": "ent",
+ "title": "Newcastle Beat 10-Man Brentford 4-1 as Harvey Barnes Scores Twice",
+ "title_ko": "뉴캐슬, 10명 싸운 브렌트퍼드에 4-1 역전승…반스 2골",
+ "paras": [
+  "Newcastle United won 4-1 away at Brentford in the Premier League on Saturday, December 19. Harvey Barnes was the star of the game and scored two goals for the visitors at the Gtech Community Stadium.",
+  "The match started well for Brentford, who took an early lead. But their goalkeeper, Caoimhin Kelleher, was sent off early in the game. That meant the home team had to play with only ten players for a long time. Newcastle used the extra player well and came back to win easily.",
+  "A red card can change a whole match, and losing a goalkeeper is especially hard. The team must bring on another keeper and take an outfield player off. For Newcastle, the big away win gives the team a boost before the busy holiday games."
+ ],
+ "paras_ko": [
+  "뉴캐슬 유나이티드는 12월 19일 토요일 프리미어리그 원정 경기에서 브렌트퍼드를 4-1로 이겼습니다. 하비 반스가 경기의 주인공으로, 지테크 커뮤니티 스타디움에서 원정팀을 위해 두 골을 넣었습니다.",
+  "경기 초반은 브렌트퍼드에 좋았고, 브렌트퍼드가 일찍 앞서 나갔습니다. 하지만 브렌트퍼드 골키퍼 커민 켈러허가 경기 초반에 퇴장당했습니다. 그래서 홈팀은 오랜 시간 10명으로만 뛰어야 했습니다. 뉴캐슬은 수적 우위를 잘 활용해 역전승을 쉽게 거뒀습니다.",
+  "레드카드 한 장은 경기 전체를 바꿀 수 있고, 골키퍼를 잃는 것은 특히 힘듭니다. 팀은 다른 골키퍼를 투입하고 필드 선수 한 명을 빼야 합니다. 뉴캐슬에게 이번 원정 대승은 바쁜 연말 경기 일정을 앞두고 힘이 됩니다."
+ ],
+ "sources": [
+  {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+   "published": "2026-12-19"
+  },
+  {
+   "name": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/brentford-newcastle-united_mtc21883003/live-commentary.shtml"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford",
+   "published": "2026-12-19"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Brentford 4-1 Newcastle",
+    "Brentford 1-4 Newcastle",
+    "Brentford 1-1 Newcastle"
+   ],
+   "opts_ko": [
+    "브렌트퍼드 4-1 뉴캐슬",
+    "브렌트퍼드 1-4 뉴캐슬",
+    "브렌트퍼드 1-1 뉴캐슬"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 뉴캐슬이 원정에서 4-1로 이겼습니다."
+  },
+  {
+   "q": "How many goals did Harvey Barnes score?",
+   "q_ko": "하비 반스는 몇 골을 넣었나요?",
+   "opts": [
+    "Two",
+    "One",
+    "Three"
+   ],
+   "opts_ko": [
+    "두 골",
+    "한 골",
+    "세 골"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 반스가 두 골을 넣었습니다."
+  },
+  {
+   "q": "Which Brentford player was sent off?",
+   "q_ko": "브렌트퍼드에서 퇴장당한 선수는 누구인가요?",
+   "opts": [
+    "A striker",
+    "A defender",
+    "The goalkeeper"
+   ],
+   "opts_ko": [
+    "공격수",
+    "수비수",
+    "골키퍼"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 골키퍼 커민 켈러허가 퇴장당했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "lead",
+   "ko": "리드, 앞섬",
+   "pos": "명",
+   "easy": "being ahead in a game",
+   "ex": "Our team had a two-goal lead.",
+   "ex_ko": "우리 팀이 두 골 앞서 있었어요.",
+   "cat": "p",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2026-12-20-ent-w0.mp3",
+   "wa": "news/audio/2026-12-20-ent-k0.mp3"
+  },
+  {
+   "en": "goalkeeper",
+   "ko": "골키퍼",
+   "pos": "명",
+   "easy": "the player who stops the ball near the goal",
+   "ex": "The goalkeeper caught the ball.",
+   "ex_ko": "골키퍼가 공을 잡았어요.",
+   "cat": "p",
+   "ipa": "/ˈɡoʊlkiːpər/",
+   "aud": "news/audio/2026-12-20-ent-w1.mp3",
+   "wa": "news/audio/2026-12-20-ent-k1.mp3"
+  },
+  {
+   "en": "sent off",
+   "ko": "퇴장당하다",
+   "pos": "구",
+   "easy": "told to leave the game by the referee",
+   "ex": "He was sent off for a bad foul.",
+   "ex_ko": "그는 심한 반칙으로 퇴장당했어요.",
+   "cat": "p",
+   "ipa": "/ˈsɛntˈ ɔf/",
+   "aud": "news/audio/2026-12-20-ent-w2.mp3",
+   "wa": "news/audio/2026-12-20-ent-k2.mp3"
+  },
+  {
+   "en": "extra",
+   "ko": "추가의, 여분의",
+   "pos": "형",
+   "easy": "more than usual",
+   "ex": "We need an extra chair.",
+   "ex_ko": "의자가 하나 더 필요해요.",
+   "cat": "m",
+   "ipa": "/ˈɛkstrə/",
+   "aud": "news/audio/2026-12-20-ent-w3.mp3",
+   "wa": "news/audio/2026-12-20-ent-k3.mp3"
+  },
+  {
+   "en": "boost",
+   "ko": "힘, 활력",
+   "pos": "명",
+   "easy": "something that helps or improves",
+   "ex": "The good news was a boost for the team.",
+   "ex_ko": "그 좋은 소식은 팀에 힘이 됐어요.",
+   "cat": "m",
+   "ipa": "/buːst/",
+   "aud": "news/audio/2026-12-20-ent-w4.mp3",
+   "wa": "news/audio/2026-12-20-ent-k4.mp3"
+  }
+ ]
+}

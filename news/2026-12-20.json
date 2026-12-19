@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-20",
+ "kind": "biz",
+ "title": "Nike Sales Fall 11% as China Business Drops Sharply",
+ "title_ko": "나이키 분기 매출 11% 감소…중화권은 29% 급감",
+ "paras": [
+  "Nike, the world's biggest sportswear company, said its sales fell 11% to about $11 billion in the three months that ended on November 30. The result was a little lower than analysts had expected. Profit per share also went down, to 37 cents.",
+  "Sales dropped in all of Nike's main regions. The biggest fall was in Greater China, where revenue went down 29% to about $1 billion. In North America, the company's largest market, sales fell 8%.",
+  "Chief executive Elliott Hill said Nike is focusing on the quality of its sales, not only the amount. The company wants to give fewer discounts and sell more products at full price. This kind of change can lower sales for a while, but it can help a brand earn more on each product later."
+ ],
+ "paras_ko": [
+  "세계 최대 스포츠웨어 회사 나이키는 11월 30일에 끝난 3개월 동안 매출이 11% 줄어 약 110억 달러였다고 밝혔습니다. 이 결과는 분석가들의 예상보다 조금 낮았습니다. 주당 이익도 37센트로 줄었습니다.",
+  "나이키의 주요 지역 모두에서 매출이 줄었습니다. 가장 크게 줄어든 곳은 중화권으로, 매출이 29% 감소해 약 10억 달러였습니다. 회사의 가장 큰 시장인 북미에서는 매출이 8% 줄었습니다.",
+  "엘리엇 힐 최고경영자는 나이키가 매출의 양뿐 아니라 질에 집중하고 있다고 말했습니다. 회사는 할인을 줄이고 더 많은 제품을 정가에 팔려고 합니다. 이런 변화는 한동안 매출을 낮출 수 있지만, 나중에는 브랜드가 제품 하나당 더 많이 벌도록 도울 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "published": "2026-12-17"
+  },
+  {
+   "name": "Nike, Inc.",
+   "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+   "published": "2026-12-17"
+  },
+  {
+   "name": "Quartz",
+   "url": "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Nike's sales fall in the quarter?",
+   "q_ko": "이번 분기 나이키 매출은 얼마나 줄었나요?",
+   "opts": [
+    "8%",
+    "11%",
+    "29%"
+   ],
+   "opts_ko": [
+    "8%",
+    "11%",
+    "29%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 매출이 11% 줄었습니다."
+  },
+  {
+   "q": "Where did Nike's sales fall the most?",
+   "q_ko": "나이키 매출이 가장 많이 줄어든 곳은 어디인가요?",
+   "opts": [
+    "Greater China",
+    "North America",
+    "Europe"
+   ],
+   "opts_ko": [
+    "중화권",
+    "북미",
+    "유럽"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 중화권 매출이 29% 줄어 가장 크게 떨어졌습니다."
+  },
+  {
+   "q": "What does Nike want to do with discounts?",
+   "q_ko": "나이키는 할인을 어떻게 하려고 하나요?",
+   "opts": [
+    "Give more discounts",
+    "Keep them the same",
+    "Give fewer discounts"
+   ],
+   "opts_ko": [
+    "할인을 늘린다",
+    "그대로 둔다",
+    "할인을 줄인다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 할인을 줄이고 정가 판매를 늘리려 합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "expected",
+   "ko": "예상하다",
+   "pos": "동",
+   "base": "expect",
+   "easy": "think something will happen",
+   "ex": "We expected more customers today.",
+   "ex_ko": "오늘 손님이 더 올 거라고 예상했어요.",
+   "cat": "m",
+   "ipa": "/ɛkˈspɛktɪd/",
+   "aud": "news/audio/2026-12-20-w0.mp3",
+   "wa": "news/audio/2026-12-20-k0.mp3"
+  },
+  {
+   "en": "regions",
+   "ko": "지역",
+   "pos": "명",
+   "base": "region",
+   "easy": "areas of a country or the world",
+   "ex": "Our products sell well in many regions.",
+   "ex_ko": "우리 제품은 여러 지역에서 잘 팔려요.",
+   "cat": "m",
+   "ipa": "/ˈriːdʒənz/",
+   "aud": "news/audio/2026-12-20-w1.mp3",
+   "wa": "news/audio/2026-12-20-k1.mp3"
+  },
+  {
+   "en": "revenue",
+   "ko": "매출, 수입",
+   "pos": "명",
+   "easy": "money a company gets from sales",
+   "ex": "Our revenue grew this year.",
+   "ex_ko": "올해 우리 매출이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛvəˌnuː/",
+   "aud": "news/audio/2026-12-20-w2.mp3",
+   "wa": "news/audio/2026-12-20-k2.mp3"
+  },
+  {
+   "en": "focusing",
+   "ko": "집중하다",
+   "pos": "동",
+   "base": "focus",
+   "easy": "giving most attention to one thing",
+   "ex": "We are focusing on new customers.",
+   "ex_ko": "우리는 신규 고객에 집중하고 있어요.",
+   "cat": "p",
+   "ipa": "/ˈfoʊkəsɪŋ/",
+   "aud": "news/audio/2026-12-20-w3.mp3",
+   "wa": "news/audio/2026-12-20-k3.mp3"
+  },
+  {
+   "en": "discounts",
+   "ko": "할인",
+   "pos": "명",
+   "base": "discount",
+   "easy": "lower prices than usual",
+   "ex": "The shop gives discounts in December.",
+   "ex_ko": "그 가게는 12월에 할인을 해요.",
+   "cat": "t",
+   "ipa": "/ˈdɪskaʊnts/",
+   "aud": "news/audio/2026-12-20-w4.mp3",
+   "wa": "news/audio/2026-12-20-k4.mp3"
+  }
+ ]
+}
