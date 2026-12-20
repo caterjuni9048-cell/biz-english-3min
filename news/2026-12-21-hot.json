@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-21",
+ "kind": "hot",
+ "title": "The Winter Solstice Brings the Shortest Day of the Year",
+ "title_ko": "동지, 북반구에서 낮이 가장 짧은 날",
+ "paras": [
+  "The winter solstice arrives on Monday, December 21, at 3:50 p.m. Eastern Time in the US. In Korea, that moment is at 5:50 a.m. on Tuesday, December 22. For people north of the equator, the solstice brings the shortest day and the longest night of the year.",
+  "The solstice happens because the Earth is tilted. At this time of year, the northern half of the planet leans farthest away from the sun. The exact length of the day depends on where you live. Places farther north get even fewer hours of daylight.",
+  "After the solstice, days slowly start to get longer again. In the southern half of the world, it is the opposite: the solstice brings the longest day of the year. In Korea, many families eat red bean porridge on this day, which is called dongji."
+ ],
+ "paras_ko": [
+  "동지가 미국 동부 시간으로 12월 21일 월요일 오후 3시 50분에 찾아옵니다. 한국 시간으로는 12월 22일 화요일 오전 5시 50분입니다. 적도 북쪽에 사는 사람들에게 동지는 1년 중 낮이 가장 짧고 밤이 가장 긴 날입니다.",
+  "동지는 지구가 기울어져 있기 때문에 생깁니다. 이맘때 지구의 북쪽 절반은 태양에서 가장 멀리 기울어집니다. 정확한 낮의 길이는 사는 곳에 따라 다릅니다. 더 북쪽에 있는 곳일수록 햇빛이 드는 시간이 더 짧습니다.",
+  "동지가 지나면 낮이 다시 천천히 길어지기 시작합니다. 세계의 남쪽 절반에서는 반대로, 이날이 1년 중 낮이 가장 긴 날입니다. 한국에서는 많은 가정이 '동지'라고 부르는 이날 팥죽을 먹습니다."
+ ],
+ "sources": [
+  {
+   "name": "Farmers' Almanac",
+   "url": "https://www.farmersalmanac.com/winter-solstice-first-day-winter"
+  },
+  {
+   "name": "LiveNOW from FOX",
+   "url": "https://www.livenowfox.com/news/winter-solstice-2026-what-know-about-shortest-day-year"
+  },
+  {
+   "name": "The Old Farmer's Almanac",
+   "url": "https://www.almanac.com/content/first-day-winter-winter-solstice"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What time is the solstice in Korea?",
+   "q_ko": "한국 시간으로 동지는 언제인가요?",
+   "opts": [
+    "5:50 a.m. on December 22",
+    "3:50 p.m. on December 21",
+    "Midnight on December 21"
+   ],
+   "opts_ko": [
+    "12월 22일 오전 5시 50분",
+    "12월 21일 오후 3시 50분",
+    "12월 21일 자정"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 한국에서는 12월 22일 오전 5시 50분입니다."
+  },
+  {
+   "q": "Why does the solstice happen?",
+   "q_ko": "동지는 왜 생기나요?",
+   "opts": [
+    "The moon covers the sun",
+    "The Earth is tilted",
+    "The sun gets smaller"
+   ],
+   "opts_ko": [
+    "달이 해를 가려서",
+    "지구가 기울어져 있어서",
+    "해가 작아져서"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 지구가 기울어져 있기 때문입니다."
+  },
+  {
+   "q": "What happens to the days after the solstice?",
+   "q_ko": "동지가 지나면 낮은 어떻게 되나요?",
+   "opts": [
+    "They get shorter",
+    "They stay the same",
+    "They get longer"
+   ],
+   "opts_ko": [
+    "더 짧아진다",
+    "그대로다",
+    "더 길어진다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 낮이 다시 천천히 길어집니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "shortest",
+   "ko": "가장 짧은",
+   "pos": "형",
+   "base": "short",
+   "easy": "less long than all others",
+   "ex": "Today is the shortest meeting of the week.",
+   "ex_ko": "오늘이 이번 주 가장 짧은 회의예요.",
+   "cat": "m",
+   "ipa": "/ˈʃɔːrtɪst/",
+   "aud": "news/audio/2026-12-21-hot-w0.mp3",
+   "wa": "news/audio/2026-12-21-hot-k0.mp3"
+  },
+  {
+   "en": "equator",
+   "ko": "적도",
+   "pos": "명",
+   "easy": "the line around the middle of the Earth",
+   "ex": "It is hot near the equator.",
+   "ex_ko": "적도 근처는 더워요.",
+   "cat": "t",
+   "ipa": "/ɪˈkweɪtər/",
+   "aud": "news/audio/2026-12-21-hot-w1.mp3",
+   "wa": "news/audio/2026-12-21-hot-k1.mp3"
+  },
+  {
+   "en": "tilted",
+   "ko": "기울어진",
+   "pos": "형",
+   "base": "tilt",
+   "easy": "leaning to one side",
+   "ex": "The picture on the wall is tilted.",
+   "ex_ko": "벽에 걸린 그림이 기울어져 있어요.",
+   "cat": "p",
+   "ipa": "/ˈtɪltɪd/",
+   "aud": "news/audio/2026-12-21-hot-w2.mp3",
+   "wa": "news/audio/2026-12-21-hot-k2.mp3"
+  },
+  {
+   "en": "daylight",
+   "ko": "햇빛, 낮",
+   "pos": "명",
+   "easy": "natural light during the day",
+   "ex": "We have more daylight in summer.",
+   "ex_ko": "여름에는 햇빛이 드는 시간이 더 길어요.",
+   "cat": "p",
+   "ipa": "/ˈdeɪlaɪt/",
+   "aud": "news/audio/2026-12-21-hot-w3.mp3",
+   "wa": "news/audio/2026-12-21-hot-k3.mp3"
+  },
+  {
+   "en": "opposite",
+   "ko": "반대",
+   "pos": "명",
+   "easy": "completely different",
+   "ex": "My brother likes the opposite of what I like.",
+   "ex_ko": "남동생은 나와 반대인 걸 좋아해요.",
+   "cat": "m",
+   "ipa": "/ˈɑːpəˌzɪt/",
+   "aud": "news/audio/2026-12-21-hot-w4.mp3",
+   "wa": "news/audio/2026-12-21-hot-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-21",
+ "kind": "kc",
+ "title": "Jun Ji-hyun's Fox Fantasy Leads JTBC's 2027 Dramas and Will Stream Worldwide",
+ "title_ko": "전지현 주연 '인간X구미호', JTBC 2027 라인업 공개…전 세계 프라임 비디오 공개",
+ "paras": [
+  "The Korean TV channel JTBC has shown its drama lineup for 2027. On December 18, the channel revealed that stars Kim Hee-ae, Jun Ji-hyun and Kim So-yeon will lead its new dramas next year.",
+  "One of the most talked-about shows is Human X Gumiho, a fantasy romantic comedy. Jun Ji-hyun plays a 2,000-year-old gumiho, a nine-tailed fox from Korean folk tales, who is also a top actress. Ji Chang-wook plays a gifted shaman who runs a museum, and the fox's charms do not work on him. The drama is planned for the first half of 2027, and it will be available to viewers around the world on Amazon Prime Video.",
+  "Stories based on old Korean folk tales have become popular with fans abroad, and a global streaming service helps them reach many countries at the same time."
+ ],
+ "paras_ko": [
+  "한국 방송사 JTBC가 2027년 드라마 라인업을 공개했습니다. 12월 18일 JTBC는 김희애, 전지현, 김소연이 내년 새 드라마들의 주연을 맡는다고 밝혔습니다.",
+  "가장 화제가 되는 작품 중 하나는 판타지 로맨틱 코미디 '인간X구미호'입니다. 전지현은 한국 옛이야기에 나오는 꼬리 아홉 달린 여우, 2000살 구미호이자 톱 배우를 연기합니다. 지창욱은 박물관을 운영하는 재능 있는 무당을 맡는데, 구미호의 매력이 그에게는 통하지 않습니다. 이 드라마는 2027년 상반기 방송 예정이며, 아마존 프라임 비디오를 통해 전 세계 시청자가 볼 수 있습니다.",
+  "한국 옛이야기를 바탕으로 한 작품은 해외 팬들 사이에서 인기를 얻어 왔고, 글로벌 스트리밍 서비스는 이런 작품이 여러 나라에 동시에 닿도록 돕습니다."
+ ],
+ "sources": [
+  {
+   "name": "Soompi",
+   "url": "https://www.soompi.com/article/1898407wpp/jtbc-teases-star-studded-2027-drama-lineup"
+  },
+  {
+   "name": "Pirates & Princesses",
+   "url": "https://piratesandprincesses.net/jtbc-teases-a-star-packed-2027-k-drama-lineup-led-by-jun-ji-hyun/"
+  },
+  {
+   "name": "Fannstar",
+   "url": "https://en.fannstar.tf.co.kr/fnnews/read/298940?c=4"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What is a gumiho?",
+   "q_ko": "구미호는 무엇인가요?",
+   "opts": [
+    "A Korean king",
+    "A nine-tailed fox from folk tales",
+    "A kind of museum"
+   ],
+   "opts_ko": [
+    "한국의 왕",
+    "옛이야기 속 꼬리 아홉 달린 여우",
+    "박물관의 한 종류"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 한국 옛이야기에 나오는 꼬리 아홉 달린 여우입니다."
+  },
+  {
+   "q": "What is Ji Chang-wook's role?",
+   "q_ko": "지창욱의 역할은 무엇인가요?",
+   "opts": [
+    "A shaman who runs a museum",
+    "A top actress",
+    "A TV channel boss"
+   ],
+   "opts_ko": [
+    "박물관을 운영하는 무당",
+    "톱 배우",
+    "방송사 사장"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 박물관을 운영하는 무당을 연기합니다."
+  },
+  {
+   "q": "Where can viewers around the world watch the drama?",
+   "q_ko": "전 세계 시청자는 이 드라마를 어디서 볼 수 있나요?",
+   "opts": [
+    "Netflix",
+    "YouTube",
+    "Amazon Prime Video"
+   ],
+   "opts_ko": [
+    "넷플릭스",
+    "유튜브",
+    "아마존 프라임 비디오"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 아마존 프라임 비디오로 볼 수 있습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "lineup",
+   "ko": "라인업, 편성 목록",
+   "pos": "명",
+   "easy": "a list of shows or people planned",
+   "ex": "The festival has a great lineup this year.",
+   "ex_ko": "올해 축제 라인업이 훌륭해요.",
+   "cat": "m",
+   "ipa": "/ˈlaɪnʌp/",
+   "aud": "news/audio/2026-12-21-kc-w0.mp3",
+   "wa": "news/audio/2026-12-21-kc-k0.mp3"
+  },
+  {
+   "en": "revealed",
+   "ko": "공개하다, 밝히다",
+   "pos": "동",
+   "base": "reveal",
+   "easy": "showed or told something new",
+   "ex": "The company revealed its new phone.",
+   "ex_ko": "그 회사가 새 휴대폰을 공개했어요.",
+   "cat": "m",
+   "ipa": "/rɪˈviːld/",
+   "aud": "news/audio/2026-12-21-kc-w1.mp3",
+   "wa": "news/audio/2026-12-21-kc-k1.mp3"
+  },
+  {
+   "en": "gifted",
+   "ko": "재능 있는",
+   "pos": "형",
+   "easy": "naturally very good at something",
+   "ex": "She is a gifted singer.",
+   "ex_ko": "그녀는 재능 있는 가수예요.",
+   "cat": "p",
+   "ipa": "/ˈɡɪftɪd/",
+   "aud": "news/audio/2026-12-21-kc-w2.mp3",
+   "wa": "news/audio/2026-12-21-kc-k2.mp3"
+  },
+  {
+   "en": "charms",
+   "ko": "매력",
+   "pos": "명",
+   "base": "charm",
+   "easy": "qualities that make people like you",
+   "ex": "His charms worked on everyone at the party.",
+   "ex_ko": "그의 매력은 파티의 모두에게 통했어요.",
+   "cat": "p",
+   "ipa": "/tʃɑːrmz/",
+   "aud": "news/audio/2026-12-21-kc-w3.mp3",
+   "wa": "news/audio/2026-12-21-kc-k3.mp3"
+  },
+  {
+   "en": "available",
+   "ko": "이용할 수 있는",
+   "pos": "형",
+   "easy": "able to be used or bought",
+   "ex": "The new menu is available from Monday.",
+   "ex_ko": "새 메뉴는 월요일부터 이용할 수 있어요.",
+   "cat": "m",
+   "ipa": "/əˈveɪləbəl/",
+   "aud": "news/audio/2026-12-21-kc-w4.mp3",
+   "wa": "news/audio/2026-12-21-kc-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-21",
+ "kind": "biz",
+ "title": "New York Governor Vetoes Ban on 'Surveillance Pricing'",
+ "title_ko": "뉴욕 주지사, '감시 가격(개인정보 맞춤 가격)' 금지법에 거부권",
+ "paras": [
+  "New York Governor Kathy Hochul has vetoed a bill that would have banned 'surveillance pricing' across the state. Surveillance pricing means a company uses personal data, such as your shopping history, to show different prices to different customers.",
+  "The bill, called the One Fair Price Act, was passed by state lawmakers in June. Hochul had asked for changes to the bill before she decided to veto it. Because of the veto, the statewide ban will not become law for now.",
+  "However, New York City has its own ban on surveillance pricing. That city law is not expected to be enforced until December 2027. Many shoppers worry about this kind of pricing because it is hard to know whether the price you see is the same price other people see."
+ ],
+ "paras_ko": [
+  "캐시 호컬 뉴욕 주지사가 주 전체에서 '감시 가격'을 금지하려던 법안에 거부권을 행사했습니다. 감시 가격이란 회사가 쇼핑 기록 같은 개인 정보를 이용해 고객마다 다른 가격을 보여 주는 것을 말합니다.",
+  "'원 페어 프라이스 법'이라는 이 법안은 6월에 주 의회를 통과했습니다. 호컬 주지사는 거부권을 행사하기 전에 법안 수정을 요구했었습니다. 거부권 때문에 주 전체 금지는 당분간 법이 되지 못합니다.",
+  "하지만 뉴욕시에는 감시 가격을 금지하는 시 자체 법이 있습니다. 이 시 법은 2027년 12월에야 시행될 예정입니다. 많은 소비자가 이런 가격 방식을 걱정하는데, 내가 보는 가격이 다른 사람이 보는 가격과 같은지 알기 어렵기 때문입니다."
+ ],
+ "sources": [
+  {
+   "name": "Gothamist",
+   "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "published": "2026-12-19"
+  },
+  {
+   "name": "The American Prospect",
+   "url": "https://prospect.org/2026/12/16/hochul-poised-to-gut-state-surveillance-pricing-bill",
+   "published": "2026-12-16"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What does 'surveillance pricing' mean?",
+   "q_ko": "'감시 가격'은 무슨 뜻인가요?",
+   "opts": [
+    "Using personal data to show different prices",
+    "Selling things at the same price everywhere",
+    "Watching shops with cameras"
+   ],
+   "opts_ko": [
+    "개인 정보로 사람마다 다른 가격을 보여 주는 것",
+    "어디서나 같은 가격에 파는 것",
+    "카메라로 가게를 감시하는 것"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 개인 정보를 이용해 고객마다 다른 가격을 보여 주는 것입니다."
+  },
+  {
+   "q": "When did state lawmakers pass the bill?",
+   "q_ko": "주 의회는 언제 이 법안을 통과시켰나요?",
+   "opts": [
+    "In March",
+    "In June",
+    "In December"
+   ],
+   "opts_ko": [
+    "3월",
+    "6월",
+    "12월"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 6월에 통과됐습니다."
+  },
+  {
+   "q": "When is New York City's own ban expected to be enforced?",
+   "q_ko": "뉴욕시 자체 금지법은 언제 시행될 예정인가요?",
+   "opts": [
+    "January 2027",
+    "June 2027",
+    "December 2027"
+   ],
+   "opts_ko": [
+    "2027년 1월",
+    "2027년 6월",
+    "2027년 12월"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 2027년 12월부터 시행될 예정입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "vetoed",
+   "ko": "거부권을 행사하다",
+   "pos": "동",
+   "base": "veto",
+   "easy": "officially said no to a new law",
+   "ex": "The president vetoed the plan.",
+   "ex_ko": "대통령이 그 계획에 거부권을 행사했어요.",
+   "cat": "t",
+   "ipa": "/ˈviːtoʊd/",
+   "aud": "news/audio/2026-12-21-w0.mp3",
+   "wa": "news/audio/2026-12-21-k0.mp3"
+  },
+  {
+   "en": "banned",
+   "ko": "금지하다",
+   "pos": "동",
+   "base": "ban",
+   "easy": "not allowed by a rule",
+   "ex": "Smoking is banned in this building.",
+   "ex_ko": "이 건물에서는 흡연이 금지돼요.",
+   "cat": "m",
+   "ipa": "/bænd/",
+   "aud": "news/audio/2026-12-21-w1.mp3",
+   "wa": "news/audio/2026-12-21-k1.mp3"
+  },
+  {
+   "en": "personal data",
+   "ko": "개인 정보",
+   "pos": "구",
+   "easy": "information about a person",
+   "ex": "Please keep your personal data safe.",
+   "ex_ko": "개인 정보를 안전하게 지키세요.",
+   "cat": "t",
+   "ipa": "/ˈpɜːrsənəl ˈdeɪtə/",
+   "aud": "news/audio/2026-12-21-w2.mp3",
+   "wa": "news/audio/2026-12-21-k2.mp3"
+  },
+  {
+   "en": "customers",
+   "ko": "고객",
+   "pos": "명",
+   "base": "customer",
+   "easy": "people who buy things",
+   "ex": "Our customers like the new menu.",
+   "ex_ko": "우리 고객들은 새 메뉴를 좋아해요.",
+   "cat": "m",
+   "ipa": "/ˈkʌstəmərz/",
+   "aud": "news/audio/2026-12-21-w3.mp3",
+   "wa": "news/audio/2026-12-21-k3.mp3"
+  },
+  {
+   "en": "enforced",
+   "ko": "시행하다, 집행하다",
+   "pos": "동",
+   "base": "enforce",
+   "easy": "made sure people follow a rule",
+   "ex": "The new rule will be enforced next month.",
+   "ex_ko": "새 규칙은 다음 달부터 시행돼요.",
+   "cat": "t",
+   "ipa": "/ɛnˈfɔːrst/",
+   "aud": "news/audio/2026-12-21-w4.mp3",
+   "wa": "news/audio/2026-12-21-k4.mp3"
+  }
+ ]
+}
