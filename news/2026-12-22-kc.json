@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-22",
+ "kind": "kc",
+ "title": "Over 80% of Korean Exporters Say K-Content Helps Them Sell Abroad",
+ "title_ko": "수출기업 81% \"한류 콘텐츠가 해외 진출에 도움\"",
+ "paras": [
+  "Korean pop culture is helping more than just singers and actors. In a new survey of 100 Korean exporters, 81% said the popularity of K-pop, K-dramas and other Korean content helps them enter overseas markets. The survey was done by the Korea Culture and Tourism Institute.",
+  "The companies in the survey sell cosmetics and beauty products, food, and fashion items. Only 3% said Korean content gave them little help. However, just 6% of the companies had used government programs that link Korean content with export marketing, such as product placement in shows.",
+  "When people abroad watch a Korean drama, they often see the food the characters eat and the products they use. This can make viewers curious and lead them to buy those products. In the survey, only about a third of the companies said it was easy to find information about these support programs."
+ ],
+ "paras_ko": [
+  "한국 대중문화는 가수와 배우만 돕는 것이 아닙니다. 한국 수출기업 100곳을 대상으로 한 새 조사에서 81%가 K팝, K드라마 등 한국 콘텐츠의 인기가 해외 시장 진출에 도움이 된다고 답했습니다. 이 조사는 한국문화관광연구원이 했습니다.",
+  "조사 대상 기업들은 화장품·뷰티 제품, 식품, 패션 제품을 팝니다. 한국 콘텐츠가 별 도움이 안 된다고 답한 곳은 3%뿐이었습니다. 하지만 드라마 속 간접광고처럼 한국 콘텐츠와 수출 마케팅을 연결하는 정부 지원 사업을 이용한 기업은 6%에 그쳤습니다.",
+  "해외 사람들이 한국 드라마를 보면 등장인물이 먹는 음식과 쓰는 제품을 자주 보게 됩니다. 이것이 시청자의 호기심을 일으켜 그 제품을 사게 만들 수 있습니다. 조사에서 이런 지원 사업 정보를 찾기 쉽다고 답한 기업은 약 3분의 1에 그쳤습니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/others/20261220/k-content-helps-exporters-break-in-yet-costs-stall-growth",
+   "published": "2026-12-20"
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/over-80-of-korean-exporters-say-that-korean-wave-has-helped-overseas-expansion-efforts/13031932"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902335",
+   "published": "2026-12-21"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What percentage of exporters said Korean content helps them?",
+   "q_ko": "한국 콘텐츠가 도움이 된다고 답한 수출기업은 몇 %인가요?",
+   "opts": [
+    "6%",
+    "81%",
+    "3%"
+   ],
+   "opts_ko": [
+    "6%",
+    "81%",
+    "3%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 81%가 도움이 된다고 답했습니다."
+  },
+  {
+   "q": "Which kind of company was NOT in the survey groups?",
+   "q_ko": "조사 대상 업종에 들지 않은 것은 무엇인가요?",
+   "opts": [
+    "Car makers",
+    "Food companies",
+    "Cosmetics companies"
+   ],
+   "opts_ko": [
+    "자동차 회사",
+    "식품 회사",
+    "화장품 회사"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 화장품, 식품, 패션 기업이 대상이었습니다."
+  },
+  {
+   "q": "How many companies used government programs linking content and exports?",
+   "q_ko": "콘텐츠와 수출을 연결한 정부 지원 사업을 이용한 기업은 몇 %인가요?",
+   "opts": [
+    "81%",
+    "45%",
+    "6%"
+   ],
+   "opts_ko": [
+    "81%",
+    "45%",
+    "6%"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 6%에 그쳤습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "survey",
+   "ko": "설문 조사",
+   "pos": "명",
+   "easy": "a set of questions asked to many people",
+   "ex": "We did a survey of our customers.",
+   "ex_ko": "고객 대상 설문 조사를 했어요.",
+   "cat": "m",
+   "ipa": "/ˈsɜːrveɪ/",
+   "aud": "news/audio/2026-12-22-kc-w0.mp3",
+   "wa": "news/audio/2026-12-22-kc-k0.mp3"
+  },
+  {
+   "en": "exporters",
+   "ko": "수출업체",
+   "pos": "명",
+   "base": "exporter",
+   "easy": "companies that sell goods to other countries",
+   "ex": "Many exporters had a good year.",
+   "ex_ko": "많은 수출업체가 좋은 한 해를 보냈어요.",
+   "cat": "t",
+   "ipa": "/ɛkˈspɔːrtərz/",
+   "aud": "news/audio/2026-12-22-kc-w1.mp3",
+   "wa": "news/audio/2026-12-22-kc-k1.mp3"
+  },
+  {
+   "en": "overseas",
+   "ko": "해외의",
+   "pos": "형",
+   "easy": "in or to other countries",
+   "ex": "We want to open an overseas office.",
+   "ex_ko": "해외 사무소를 열고 싶어요.",
+   "cat": "m",
+   "ipa": "/ˌoʊvərˈsiːz/",
+   "aud": "news/audio/2026-12-22-kc-w2.mp3",
+   "wa": "news/audio/2026-12-22-kc-k2.mp3"
+  },
+  {
+   "en": "cosmetics",
+   "ko": "화장품",
+   "pos": "명",
+   "easy": "products like makeup and skin cream",
+   "ex": "She sells cosmetics online.",
+   "ex_ko": "그녀는 온라인으로 화장품을 팔아요.",
+   "cat": "t",
+   "ipa": "/kɑːzˈmɛtɪks/",
+   "aud": "news/audio/2026-12-22-kc-w3.mp3",
+   "wa": "news/audio/2026-12-22-kc-k3.mp3"
+  },
+  {
+   "en": "curious",
+   "ko": "궁금한, 호기심 있는",
+   "pos": "형",
+   "easy": "wanting to know more",
+   "ex": "The kids were curious about the new toy.",
+   "ex_ko": "아이들은 새 장난감을 궁금해했어요.",
+   "cat": "p",
+   "ipa": "/ˈkjʊrriəs/",
+   "aud": "news/audio/2026-12-22-kc-w4.mp3",
+   "wa": "news/audio/2026-12-22-kc-k4.mp3"
+  }
+ ]
+}

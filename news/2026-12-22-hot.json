@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-22",
+ "kind": "hot",
+ "title": "The Ursid Meteor Shower Peaks Just Before Christmas",
+ "title_ko": "성탄 직전 '작은곰자리 유성우' 절정",
+ "paras": [
+  "The Ursid meteor shower reaches its peak around December 22 this year. It is the last meteor shower of the year before Christmas, and it is active from about December 17 to December 26.",
+  "The Ursids are not a big show. At the peak, sky watchers can expect only about five to ten meteors per hour. This year, a bright moon will also make it harder to see them, so many people may only spot the brightest ones. Experts say the hours before dawn are a good time to look.",
+  "Meteors are small pieces of dust and rock that burn up when they hit the air around the Earth. The Ursids come from the dust left behind by a comet called 8P/Tuttle. To see more meteors, find a dark place away from city lights and give your eyes time to get used to the dark."
+ ],
+ "paras_ko": [
+  "작은곰자리 유성우가 올해 12월 22일 무렵 절정을 맞습니다. 크리스마스 전 올해 마지막 유성우로, 대략 12월 17일부터 26일까지 활동합니다.",
+  "작은곰자리 유성우는 큰 볼거리는 아닙니다. 절정 때도 시간당 약 5~10개의 유성만 볼 수 있습니다. 올해는 밝은 달 때문에 보기가 더 어려워, 많은 사람이 가장 밝은 유성만 보게 될 수 있습니다. 전문가들은 새벽 전 시간이 보기 좋은 때라고 말합니다.",
+  "유성은 지구를 둘러싼 공기에 부딪히며 타 버리는 작은 먼지와 암석 조각입니다. 작은곰자리 유성우는 '8P/터틀'이라는 혜성이 남긴 먼지에서 생깁니다. 유성을 더 많이 보려면 도시 불빛에서 먼 어두운 곳을 찾고, 눈이 어둠에 익숙해질 시간을 주세요."
+ ],
+ "sources": [
+  {
+   "name": "Space.com",
+   "url": "https://www.space.com/ursid-meteor-shower-guide"
+  },
+  {
+   "name": "EarthSky",
+   "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+  },
+  {
+   "name": "Space & Telescope",
+   "url": "https://spaceandtelescope.com/ursid-meteor-shower-2026/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many meteors per hour can people expect at the peak?",
+   "q_ko": "절정 때 시간당 몇 개의 유성을 볼 수 있나요?",
+   "opts": [
+    "About 5 to 10",
+    "About 50",
+    "About 100"
+   ],
+   "opts_ko": [
+    "약 5~10개",
+    "약 50개",
+    "약 100개"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 시간당 약 5~10개입니다."
+  },
+  {
+   "q": "What will make the meteors harder to see this year?",
+   "q_ko": "올해 유성을 보기 어렵게 만드는 것은 무엇인가요?",
+   "opts": [
+    "Heavy snow",
+    "A bright moon",
+    "Strong wind"
+   ],
+   "opts_ko": [
+    "폭설",
+    "밝은 달",
+    "강풍"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 밝은 달 때문에 보기가 더 어렵습니다."
+  },
+  {
+   "q": "Where do the Ursids come from?",
+   "q_ko": "작은곰자리 유성우는 어디서 생기나요?",
+   "opts": [
+    "A broken satellite",
+    "The sun",
+    "Dust from a comet"
+   ],
+   "opts_ko": [
+    "부서진 인공위성",
+    "태양",
+    "혜성의 먼지"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 8P/터틀 혜성이 남긴 먼지에서 생깁니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "peak",
+   "ko": "절정, 정점",
+   "pos": "명",
+   "easy": "the highest or strongest point",
+   "ex": "Traffic is at its peak at 6 p.m.",
+   "ex_ko": "교통량은 오후 6시에 정점이에요.",
+   "cat": "m",
+   "ipa": "/piːk/",
+   "aud": "news/audio/2026-12-22-hot-w0.mp3",
+   "wa": "news/audio/2026-12-22-hot-k0.mp3"
+  },
+  {
+   "en": "expect",
+   "ko": "예상하다, 기대하다",
+   "pos": "동",
+   "easy": "think something will happen",
+   "ex": "We expect more visitors this weekend.",
+   "ex_ko": "이번 주말에 방문객이 더 올 거라고 예상해요.",
+   "cat": "m",
+   "ipa": "/ɛkˈspɛkt/",
+   "aud": "news/audio/2026-12-22-hot-w1.mp3",
+   "wa": "news/audio/2026-12-22-hot-k1.mp3"
+  },
+  {
+   "en": "spot",
+   "ko": "발견하다",
+   "pos": "동",
+   "easy": "see or notice something",
+   "ex": "Can you spot the mistake in this report?",
+   "ex_ko": "이 보고서에서 실수를 찾을 수 있나요?",
+   "cat": "p",
+   "ipa": "/spɑːt/",
+   "aud": "news/audio/2026-12-22-hot-w2.mp3",
+   "wa": "news/audio/2026-12-22-hot-k2.mp3"
+  },
+  {
+   "en": "dawn",
+   "ko": "새벽",
+   "pos": "명",
+   "easy": "the time when the sun comes up",
+   "ex": "The farmer starts work at dawn.",
+   "ex_ko": "농부는 새벽에 일을 시작해요.",
+   "cat": "p",
+   "ipa": "/dɔːn/",
+   "aud": "news/audio/2026-12-22-hot-w3.mp3",
+   "wa": "news/audio/2026-12-22-hot-k3.mp3"
+  },
+  {
+   "en": "comet",
+   "ko": "혜성",
+   "pos": "명",
+   "easy": "a ball of ice and dust that moves around the sun",
+   "ex": "We saw a comet in the night sky.",
+   "ex_ko": "밤하늘에서 혜성을 봤어요.",
+   "cat": "t",
+   "ipa": "/ˈkɑːmɪt/",
+   "aud": "news/audio/2026-12-22-hot-w4.mp3",
+   "wa": "news/audio/2026-12-22-hot-k4.mp3"
+  }
+ ]
+}

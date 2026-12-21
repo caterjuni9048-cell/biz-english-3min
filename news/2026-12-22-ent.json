@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-22",
+ "kind": "ent",
+ "title": "Jayson Tatum Scores 35 as Celtics Win Ninth Straight",
+ "title_ko": "테이텀 35점…보스턴, 피스턴스 꺾고 9연승",
+ "paras": [
+  "The Boston Celtics beat the Detroit Pistons 118-115 on Sunday, December 20, at TD Garden in Boston. Jayson Tatum scored 35 points, and Paul George added 30. The win was Boston's ninth in a row.",
+  "The game was close for a long time, but Tatum took over at the end. He made important three-point shots late in the fourth quarter to help Boston pull ahead. Detroit played without two of its key players, Cade Cunningham and Jalen Duren, but still pushed the Celtics until the final seconds.",
+  "A nine-game winning streak shows that a team is playing with confidence. For Boston, the next goal is to keep this good form through the busy holiday schedule, when teams play many games in a short time."
+ ],
+ "paras_ko": [
+  "보스턴 셀틱스가 12월 20일 일요일 보스턴 TD 가든에서 디트로이트 피스턴스를 118-115로 이겼습니다. 제이슨 테이텀이 35점을 넣었고, 폴 조지가 30점을 보탰습니다. 이 승리로 보스턴은 9연승을 기록했습니다.",
+  "경기는 오랫동안 접전이었지만, 마지막에 테이텀이 경기를 주도했습니다. 그는 4쿼터 막판 중요한 3점슛을 넣어 보스턴이 앞서 나가도록 도왔습니다. 디트로이트는 핵심 선수 케이드 커닝햄과 제일런 듀런 없이 뛰었지만, 마지막 몇 초까지 셀틱스를 몰아붙였습니다.",
+  "9연승은 팀이 자신감 있게 경기하고 있다는 뜻입니다. 보스턴의 다음 목표는 짧은 시간에 많은 경기를 치르는 바쁜 연말 일정 동안 이 좋은 흐름을 유지하는 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "The Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/12/20/sports/celtics-pistons/",
+   "published": "2026-12-20"
+  },
+  {
+   "name": "NBC Sports Boston",
+   "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-pistons-highlights-score-news/820819/"
+  },
+  {
+   "name": "NBA.com",
+   "url": "https://www.nba.com/pistons/news/late-tatum-3s-finish-off-a-short-handed-pistons-team-in-boston"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Jayson Tatum score?",
+   "q_ko": "제이슨 테이텀은 몇 점을 넣었나요?",
+   "opts": [
+    "30",
+    "35",
+    "118"
+   ],
+   "opts_ko": [
+    "30점",
+    "35점",
+    "118점"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 테이텀이 35점을 넣었습니다."
+  },
+  {
+   "q": "How many games in a row has Boston won?",
+   "q_ko": "보스턴은 몇 경기 연속 이겼나요?",
+   "opts": [
+    "Nine",
+    "Five",
+    "Twelve"
+   ],
+   "opts_ko": [
+    "9경기",
+    "5경기",
+    "12경기"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 9연승입니다."
+  },
+  {
+   "q": "What was special about Detroit's team in this game?",
+   "q_ko": "이 경기에서 디트로이트 팀의 특별한 점은 무엇이었나요?",
+   "opts": [
+    "They had a new coach",
+    "They played at home",
+    "Two key players were missing"
+   ],
+   "opts_ko": [
+    "새 감독이 있었다",
+    "홈에서 경기했다",
+    "핵심 선수 두 명이 빠졌다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 커닝햄과 듀런 없이 뛰었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "in a row",
+   "ko": "연속으로",
+   "pos": "구",
+   "easy": "one after another without a break",
+   "ex": "It rained five days in a row.",
+   "ex_ko": "5일 연속으로 비가 왔어요.",
+   "cat": "m",
+   "ipa": "/ˌɪnə ˈroʊ/",
+   "aud": "news/audio/2026-12-22-ent-w0.mp3",
+   "wa": "news/audio/2026-12-22-ent-k0.mp3"
+  },
+  {
+   "en": "took over",
+   "ko": "주도하다, 장악하다",
+   "pos": "구",
+   "base": "take over",
+   "easy": "started to control something",
+   "ex": "She took over the meeting and solved the problem.",
+   "ex_ko": "그녀가 회의를 주도해 문제를 해결했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʊkˈ oʊvər/",
+   "aud": "news/audio/2026-12-22-ent-w1.mp3",
+   "wa": "news/audio/2026-12-22-ent-k1.mp3"
+  },
+  {
+   "en": "quarter",
+   "ko": "쿼터(경기의 4분의 1)",
+   "pos": "명",
+   "easy": "one of four parts of a game",
+   "ex": "We scored ten points in the first quarter.",
+   "ex_ko": "1쿼터에 10점을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈkwɔːrtər/",
+   "aud": "news/audio/2026-12-22-ent-w2.mp3",
+   "wa": "news/audio/2026-12-22-ent-k2.mp3"
+  },
+  {
+   "en": "key",
+   "ko": "핵심의, 중요한",
+   "pos": "형",
+   "easy": "very important",
+   "ex": "He is a key member of our team.",
+   "ex_ko": "그는 우리 팀의 핵심 멤버예요.",
+   "cat": "m",
+   "ipa": "/kiː/",
+   "aud": "news/audio/2026-12-22-ent-w3.mp3",
+   "wa": "news/audio/2026-12-22-ent-k3.mp3"
+  },
+  {
+   "en": "streak",
+   "ko": "연속 기록",
+   "pos": "명",
+   "easy": "a series of wins or losses in a row",
+   "ex": "Our team is on a winning streak.",
+   "ex_ko": "우리 팀은 연승 중이에요.",
+   "cat": "p",
+   "ipa": "/striːk/",
+   "aud": "news/audio/2026-12-22-ent-w4.mp3",
+   "wa": "news/audio/2026-12-22-ent-k4.mp3"
+  }
+ ]
+}

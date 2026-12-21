@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-22",
+ "kind": "biz",
+ "title": "Korea's Exports Jump 83.5% in Early December on Chip Demand",
+ "title_ko": "12월 1~20일 수출 83.5% 급증…반도체가 이끌어",
+ "paras": [
+  "South Korea's exports rose 83.5% from a year earlier in the first 20 days of December, according to customs data released on Monday. Exports reached about $78.9 billion, a record for this period.",
+  "Semiconductors led the rise. Chip exports more than tripled, jumping 237.3% to about $39.3 billion. Chips made up almost half of all exports in the period. Sales to China rose 129%, and exports to the United States more than doubled, climbing 109%.",
+  "The strong numbers came even though there was one fewer working day than in the same period last year. Many companies around the world are buying more memory chips for AI data centers, and this has helped Korean chipmakers. Early figures like these give a hint about how the full month may look."
+ ],
+ "paras_ko": [
+  "한국의 12월 1~20일 수출이 1년 전보다 83.5% 늘었다고 월요일 발표된 관세 자료가 밝혔습니다. 수출액은 약 789억 달러로 이 기간 기준 최고 기록입니다.",
+  "반도체가 증가를 이끌었습니다. 반도체 수출은 237.3% 뛰어 약 393억 달러로 세 배 넘게 늘었습니다. 반도체는 이 기간 전체 수출의 거의 절반을 차지했습니다. 중국으로의 수출은 129% 늘었고, 미국으로의 수출은 109% 늘어 두 배가 넘었습니다.",
+  "이런 강한 수치는 작년 같은 기간보다 일하는 날이 하루 적었는데도 나왔습니다. 세계의 많은 회사가 AI 데이터센터용 메모리 반도체를 더 많이 사고 있고, 이것이 한국 반도체 회사들에 도움이 됐습니다. 이런 초기 수치는 한 달 전체가 어떨지 짐작하게 해 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10975513",
+   "published": "2026-12-21"
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-record-december-exports/13032805"
+  },
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+   "published": "2026-12-21"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did exports rise in the first 20 days of December?",
+   "q_ko": "12월 1~20일 수출은 얼마나 늘었나요?",
+   "opts": [
+    "49.8%",
+    "83.5%",
+    "237.3%"
+   ],
+   "opts_ko": [
+    "49.8%",
+    "83.5%",
+    "237.3%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 1년 전보다 83.5% 늘었습니다."
+  },
+  {
+   "q": "Which product led the rise?",
+   "q_ko": "증가를 이끈 품목은 무엇인가요?",
+   "opts": [
+    "Cars",
+    "Ships",
+    "Semiconductors"
+   ],
+   "opts_ko": [
+    "자동차",
+    "선박",
+    "반도체"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 반도체가 증가를 이끌었습니다."
+  },
+  {
+   "q": "How many working days did this period have compared with last year?",
+   "q_ko": "작년과 비교해 이 기간 일하는 날은 어땠나요?",
+   "opts": [
+    "One fewer day",
+    "One more day",
+    "The same"
+   ],
+   "opts_ko": [
+    "하루 적었다",
+    "하루 많았다",
+    "같았다"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 작년 같은 기간보다 하루 적었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "customs",
+   "ko": "세관",
+   "pos": "명",
+   "easy": "the office that checks goods coming into or leaving a country",
+   "ex": "The package is still at customs.",
+   "ex_ko": "소포가 아직 세관에 있어요.",
+   "cat": "t",
+   "ipa": "/ˈkʌstəmz/",
+   "aud": "news/audio/2026-12-22-w0.mp3",
+   "wa": "news/audio/2026-12-22-k0.mp3"
+  },
+  {
+   "en": "record",
+   "ko": "최고 기록",
+   "pos": "명",
+   "easy": "the best or highest result ever",
+   "ex": "Sales hit a record this month.",
+   "ex_ko": "이번 달 매출이 최고 기록을 세웠어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛkərd/",
+   "aud": "news/audio/2026-12-22-w1.mp3",
+   "wa": "news/audio/2026-12-22-k1.mp3"
+  },
+  {
+   "en": "semiconductors",
+   "ko": "반도체",
+   "pos": "명",
+   "base": "semiconductor",
+   "easy": "small parts that run computers and phones",
+   "ex": "Korea makes many semiconductors.",
+   "ex_ko": "한국은 반도체를 많이 만들어요.",
+   "cat": "t",
+   "ipa": "/ˌsɛmɪkənˈdʌktərz/",
+   "aud": "news/audio/2026-12-22-w2.mp3",
+   "wa": "news/audio/2026-12-22-k2.mp3"
+  },
+  {
+   "en": "tripled",
+   "ko": "세 배가 되다",
+   "pos": "동",
+   "base": "triple",
+   "easy": "became three times as big",
+   "ex": "Our orders tripled this year.",
+   "ex_ko": "올해 우리 주문이 세 배가 됐어요.",
+   "cat": "m",
+   "ipa": "/ˈtrɪpəld/",
+   "aud": "news/audio/2026-12-22-w3.mp3",
+   "wa": "news/audio/2026-12-22-k3.mp3"
+  },
+  {
+   "en": "figures",
+   "ko": "수치",
+   "pos": "명",
+   "base": "figure",
+   "easy": "numbers that show an amount",
+   "ex": "Please check the sales figures again.",
+   "ex_ko": "판매 수치를 다시 확인해 주세요.",
+   "cat": "m",
+   "ipa": "/ˈfɪɡjərz/",
+   "aud": "news/audio/2026-12-22-w4.mp3",
+   "wa": "news/audio/2026-12-22-k4.mp3"
+  }
+ ]
+}
