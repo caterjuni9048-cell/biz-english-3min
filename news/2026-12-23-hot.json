@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-23",
+ "kind": "hot",
+ "title": "Big Storm Threatens Christmas Travel in the US",
+ "title_ko": "미국, 크리스마스 앞두고 대형 폭풍…항공사들 변경 수수료 면제",
+ "paras": [
+  "A large winter storm is moving across the United States just before Christmas, during one of the busiest travel weeks of the year. Weather experts say it could bring snow, heavy rain and strong storms to many states, and flight delays are possible.",
+  "The US Federal Aviation Administration expects more than 305,000 flights during the holiday week, with nearly 50,000 on Wednesday, December 23. Because of the storm, several major airlines, including Delta, American, Southwest and JetBlue, are letting passengers change some flights without paying a fee.",
+  "If you are travelling this week, it is a good idea to check your flight status often and leave extra time to get to the airport. Travellers can also check their airline's website or app to see if their trip can be moved to another day."
+ ],
+ "paras_ko": [
+  "크리스마스 직전, 1년 중 가장 바쁜 여행 주간에 대형 겨울 폭풍이 미국을 가로지르고 있습니다. 기상 전문가들은 폭풍이 여러 주에 눈, 폭우, 강한 뇌우를 가져올 수 있고 항공편 지연이 생길 수 있다고 말합니다.",
+  "미국 연방항공청(FAA)은 연휴 주간에 30만 5천 편이 넘는 항공편을 예상하며, 12월 23일 수요일에는 약 5만 편이 운항할 것으로 봅니다. 폭풍 때문에 델타, 아메리칸, 사우스웨스트, 제트블루 등 여러 주요 항공사가 일부 항공편을 수수료 없이 바꿀 수 있게 해 주고 있습니다.",
+  "이번 주에 여행한다면 항공편 상태를 자주 확인하고 공항에 갈 시간을 넉넉히 두는 것이 좋습니다. 여행객은 항공사 웹사이트나 앱에서 여행을 다른 날로 옮길 수 있는지도 확인할 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+  },
+  {
+   "name": "Fox Weather",
+   "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding"
+  },
+  {
+   "name": "The Contrail",
+   "url": "https://www.thecontrail.org/four-big-airlines-waive-change-fees-ahead-of-christmas-storm/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many flights does the FAA expect during the holiday week?",
+   "q_ko": "FAA는 연휴 주간에 몇 편의 항공편을 예상하나요?",
+   "opts": [
+    "About 50,000",
+    "More than 305,000",
+    "About 5,000"
+   ],
+   "opts_ko": [
+    "약 5만 편",
+    "30만 5천 편 이상",
+    "약 5천 편"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 30만 5천 편이 넘습니다."
+  },
+  {
+   "q": "What are some airlines letting passengers do?",
+   "q_ko": "일부 항공사는 승객에게 무엇을 허용하나요?",
+   "opts": [
+    "Change flights without a fee",
+    "Fly for free",
+    "Bring more bags"
+   ],
+   "opts_ko": [
+    "수수료 없이 항공편 변경",
+    "무료 탑승",
+    "짐 추가"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 수수료 없이 일부 항공편을 바꿀 수 있습니다."
+  },
+  {
+   "q": "What is a good idea for travellers this week?",
+   "q_ko": "이번 주 여행객에게 좋은 방법은 무엇인가요?",
+   "opts": [
+    "Arrive at the last minute",
+    "Turn off their phones",
+    "Check flight status often"
+   ],
+   "opts_ko": [
+    "마지막 순간에 도착하기",
+    "휴대폰 끄기",
+    "항공편 상태 자주 확인하기"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 항공편 상태를 자주 확인하라고 합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "storm",
+   "ko": "폭풍",
+   "pos": "명",
+   "easy": "very bad weather with wind and rain or snow",
+   "ex": "The storm closed many roads.",
+   "ex_ko": "폭풍으로 많은 도로가 막혔어요.",
+   "cat": "m",
+   "ipa": "/stɔːrm/",
+   "aud": "news/audio/2026-12-23-hot-w0.mp3",
+   "wa": "news/audio/2026-12-23-hot-k0.mp3"
+  },
+  {
+   "en": "delays",
+   "ko": "지연",
+   "pos": "명",
+   "base": "delay",
+   "easy": "times when something happens later than planned",
+   "ex": "There were long delays at the airport.",
+   "ex_ko": "공항에서 오랜 지연이 있었어요.",
+   "cat": "t",
+   "ipa": "/dɪˈleɪz/",
+   "aud": "news/audio/2026-12-23-hot-w1.mp3",
+   "wa": "news/audio/2026-12-23-hot-k1.mp3"
+  },
+  {
+   "en": "passengers",
+   "ko": "승객",
+   "pos": "명",
+   "base": "passenger",
+   "easy": "people who travel in a plane, bus or train",
+   "ex": "The passengers waited at the gate.",
+   "ex_ko": "승객들이 탑승구에서 기다렸어요.",
+   "cat": "t",
+   "ipa": "/ˈpæsɪndʒərz/",
+   "aud": "news/audio/2026-12-23-hot-w2.mp3",
+   "wa": "news/audio/2026-12-23-hot-k2.mp3"
+  },
+  {
+   "en": "fee",
+   "ko": "수수료, 요금",
+   "pos": "명",
+   "easy": "money you pay for a service",
+   "ex": "There is no fee for this card.",
+   "ex_ko": "이 카드는 수수료가 없어요.",
+   "cat": "m",
+   "ipa": "/fiː/",
+   "aud": "news/audio/2026-12-23-hot-w3.mp3",
+   "wa": "news/audio/2026-12-23-hot-k3.mp3"
+  },
+  {
+   "en": "status",
+   "ko": "상태, 현황",
+   "pos": "명",
+   "easy": "the current situation of something",
+   "ex": "Please check the status of your order.",
+   "ex_ko": "주문 상태를 확인해 주세요.",
+   "cat": "m",
+   "ipa": "/ˈstætəs/",
+   "aud": "news/audio/2026-12-23-hot-w4.mp3",
+   "wa": "news/audio/2026-12-23-hot-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-23",
+ "kind": "ent",
+ "title": "Heat Hold Off Bulls for 13th Straight Home Win as Klay Thompson Hits 3,000th Three",
+ "title_ko": "마이애미, 시카고 꺾고 홈 13연승…톰프슨 통산 3점슛 3000개",
+ "paras": [
+  "The Miami Heat beat the Chicago Bulls 128-122 at home on Monday, December 21. It was Miami's 13th home win in a row. Bam Adebayo and Giannis Antetokounmpo each scored 24 points for the Heat.",
+  "The game also gave Klay Thompson a special moment. Late in the game, he made the 3,000th three-pointer of his career. Chicago's Norman Powell played very well and scored 40 points, but it was not enough to win.",
+  "A long winning streak at home shows that a team feels comfortable in front of its own fans. For Thompson, the milestone is another sign of how long he has been one of the league's best shooters. Fans in Miami will hope the team can keep winning through the holidays."
+ ],
+ "paras_ko": [
+  "마이애미 히트가 12월 21일 월요일 홈에서 시카고 불스를 128-122로 이겼습니다. 마이애미의 홈 13연승입니다. 뱀 아데바요와 야니스 아데토쿤보가 각각 24점을 넣었습니다.",
+  "이 경기는 클레이 톰프슨에게도 특별한 순간이었습니다. 경기 막판 그는 개인 통산 3,000번째 3점슛을 넣었습니다. 시카고의 노먼 파월은 40점을 넣으며 아주 잘했지만 승리하기에는 부족했습니다.",
+  "홈에서의 긴 연승은 팀이 자기 팬들 앞에서 편안하게 경기하고 있다는 뜻입니다. 톰프슨에게 이번 기록은 그가 얼마나 오랫동안 리그 최고의 슈터 중 한 명이었는지 보여 주는 또 하나의 증거입니다. 마이애미 팬들은 팀이 연말 내내 계속 이기기를 바랄 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "CBS Miami",
+   "url": "https://www.cbsnews.com/miami/news/adebayo-antetokounmpo-each-score-24-thompson-makes-milestone-3-and-heat-hold-off-bulls-128-122/"
+  },
+  {
+   "name": "WGN-TV",
+   "url": "https://wgntv.com/sports/bulls/norman-powells-40-points-not-enough-for-bulls-as-trio-of-stars-lead-heat-to-13th-straight-home-victory/"
+  },
+  {
+   "name": "NBA.com",
+   "url": "https://www.nba.com/watch/video/game-recap-heat-128-bulls-122-dec-21",
+   "published": "2026-12-21"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many home games in a row has Miami won?",
+   "q_ko": "마이애미는 홈에서 몇 경기 연속 이겼나요?",
+   "opts": [
+    "13",
+    "24",
+    "40"
+   ],
+   "opts_ko": [
+    "13경기",
+    "24경기",
+    "40경기"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 홈 13연승입니다."
+  },
+  {
+   "q": "What milestone did Klay Thompson reach?",
+   "q_ko": "클레이 톰프슨은 어떤 기록에 도달했나요?",
+   "opts": [
+    "His 1,000th game",
+    "His 3,000th three-pointer",
+    "His 40th birthday"
+   ],
+   "opts_ko": [
+    "1,000번째 경기",
+    "3,000번째 3점슛",
+    "40번째 생일"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 통산 3,000번째 3점슛을 넣었습니다."
+  },
+  {
+   "q": "How many points did Norman Powell score?",
+   "q_ko": "노먼 파월은 몇 점을 넣었나요?",
+   "opts": [
+    "24",
+    "128",
+    "40"
+   ],
+   "opts_ko": [
+    "24점",
+    "128점",
+    "40점"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 파월이 40점을 넣었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "career",
+   "ko": "경력, 선수 생활",
+   "pos": "명",
+   "easy": "all the years of a person's work",
+   "ex": "She had a long career as a teacher.",
+   "ex_ko": "그녀는 교사로 오랜 경력을 쌓았어요.",
+   "cat": "m",
+   "ipa": "/kəˈrɪr/",
+   "aud": "news/audio/2026-12-23-ent-w0.mp3",
+   "wa": "news/audio/2026-12-23-ent-k0.mp3"
+  },
+  {
+   "en": "enough",
+   "ko": "충분한",
+   "pos": "형",
+   "easy": "as much as you need",
+   "ex": "We do not have enough time today.",
+   "ex_ko": "오늘은 시간이 충분하지 않아요.",
+   "cat": "m",
+   "ipa": "/ɪˈnʌf/",
+   "aud": "news/audio/2026-12-23-ent-w1.mp3",
+   "wa": "news/audio/2026-12-23-ent-k1.mp3"
+  },
+  {
+   "en": "comfortable",
+   "ko": "편안한",
+   "pos": "형",
+   "easy": "relaxed and at ease",
+   "ex": "I feel comfortable in this office.",
+   "ex_ko": "이 사무실에서는 편안해요.",
+   "cat": "m",
+   "ipa": "/ˈkʌmftəbəl/",
+   "aud": "news/audio/2026-12-23-ent-w2.mp3",
+   "wa": "news/audio/2026-12-23-ent-k2.mp3"
+  },
+  {
+   "en": "milestone",
+   "ko": "중요한 기록, 이정표",
+   "pos": "명",
+   "easy": "an important point in progress",
+   "ex": "Our company reached a big milestone this year.",
+   "ex_ko": "우리 회사는 올해 큰 이정표에 도달했어요.",
+   "cat": "m",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "aud": "news/audio/2026-12-23-ent-w3.mp3",
+   "wa": "news/audio/2026-12-23-ent-k3.mp3"
+  },
+  {
+   "en": "shooters",
+   "ko": "슈터",
+   "pos": "명",
+   "base": "shooter",
+   "easy": "players who are good at scoring with shots",
+   "ex": "He is one of the best shooters on the team.",
+   "ex_ko": "그는 팀 최고의 슈터 중 한 명이에요.",
+   "cat": "p",
+   "ipa": "/ˈʃuːtərz/",
+   "aud": "news/audio/2026-12-23-ent-w4.mp3",
+   "wa": "news/audio/2026-12-23-ent-k4.mp3"
+  }
+ ]
+}

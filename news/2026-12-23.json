@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-23",
+ "kind": "biz",
+ "title": "US Holiday Sales Rise 5.7%, Led by Tech and Online Shopping",
+ "title_ko": "미국 연말 소매판매 5.7% 증가…전자제품·온라인이 견인",
+ "paras": [
+  "Holiday shopping in the United States was strong this year. According to early data from Mastercard SpendingPulse, retail sales from November 1 to December 20 rose 5.7% compared with the same period last year. The figure does not include cars or gas, and it is not adjusted for inflation.",
+  "Electronics and software were the fastest-growing group, with sales up 18.4%. Online shopping grew much faster than shopping in stores. E-commerce sales jumped 13.7%, while in-store sales rose only 2.9%. It was the strongest holiday growth since 2022.",
+  "These numbers are still preliminary, because the shopping season is not over yet. Many people buy last-minute gifts in the final days before Christmas. For stores, strong holiday sales are important, because this season brings in a big part of their yearly income."
+ ],
+ "paras_ko": [
+  "올해 미국의 연말 쇼핑은 강했습니다. 마스터카드 스펜딩펄스의 초기 자료에 따르면 11월 1일부터 12월 20일까지 소매판매가 작년 같은 기간보다 5.7% 늘었습니다. 이 수치는 자동차와 휘발유를 빼고, 물가 상승을 반영하지 않은 것입니다.",
+  "전자제품과 소프트웨어가 가장 빠르게 성장한 분야로, 판매가 18.4% 늘었습니다. 온라인 쇼핑이 매장 쇼핑보다 훨씬 빠르게 성장했습니다. 전자상거래 판매는 13.7% 뛰었고, 매장 판매는 2.9% 늘어나는 데 그쳤습니다. 2022년 이후 가장 강한 연말 성장세입니다.",
+  "쇼핑 시즌이 아직 끝나지 않아 이 수치는 잠정치입니다. 많은 사람이 크리스마스 직전 마지막 며칠에 막바지 선물을 삽니다. 가게들에게 연말 판매는 중요한데, 이 시즌이 1년 수입의 큰 부분을 차지하기 때문입니다."
+ ],
+ "sources": [
+  {
+   "name": "Business Wire (Mastercard)",
+   "url": "https://www.businesswire.com/news/home/20261222042301/en/Mastercard-SpendingPulse-U.S.-Holiday-Retail-Sales-Rise-5.7-Fueled-by-Strong-Tech-Spending",
+   "published": "2026-12-22"
+  },
+  {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/us-holiday-retail-sales-rise-57-with-electronics-leading-gains-93CH-5100249"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did US holiday retail sales rise?",
+   "q_ko": "미국 연말 소매판매는 얼마나 늘었나요?",
+   "opts": [
+    "2.9%",
+    "13.7%",
+    "5.7%"
+   ],
+   "opts_ko": [
+    "2.9%",
+    "13.7%",
+    "5.7%"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 5.7% 늘었습니다."
+  },
+  {
+   "q": "Which group of products grew the fastest?",
+   "q_ko": "가장 빠르게 성장한 품목은 무엇인가요?",
+   "opts": [
+    "Electronics and software",
+    "Clothes",
+    "Toys"
+   ],
+   "opts_ko": [
+    "전자제품과 소프트웨어",
+    "옷",
+    "장난감"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 전자제품·소프트웨어가 18.4% 늘었습니다."
+  },
+  {
+   "q": "Why are the numbers called preliminary?",
+   "q_ko": "왜 이 수치를 잠정치라고 하나요?",
+   "opts": [
+    "They include cars",
+    "The season is not over yet",
+    "They come from one store"
+   ],
+   "opts_ko": [
+    "자동차가 포함돼서",
+    "시즌이 아직 끝나지 않아서",
+    "한 가게 자료라서"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 쇼핑 시즌이 아직 끝나지 않았기 때문입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "retail",
+   "ko": "소매",
+   "pos": "명",
+   "easy": "selling goods to the public",
+   "ex": "She has worked in retail for ten years.",
+   "ex_ko": "그녀는 10년 동안 소매업에서 일했어요.",
+   "cat": "m",
+   "ipa": "/ˈriːteɪl/",
+   "aud": "news/audio/2026-12-23-w0.mp3",
+   "wa": "news/audio/2026-12-23-k0.mp3"
+  },
+  {
+   "en": "adjusted",
+   "ko": "조정하다, 반영하다",
+   "pos": "동",
+   "base": "adjust",
+   "easy": "changed a little to be correct",
+   "ex": "The price was adjusted for tax.",
+   "ex_ko": "가격이 세금을 반영해 조정됐어요.",
+   "cat": "m",
+   "ipa": "/əˈdʒʌstɪd/",
+   "aud": "news/audio/2026-12-23-w1.mp3",
+   "wa": "news/audio/2026-12-23-k1.mp3"
+  },
+  {
+   "en": "inflation",
+   "ko": "물가 상승, 인플레이션",
+   "pos": "명",
+   "easy": "a rise in prices over time",
+   "ex": "Inflation makes food more expensive.",
+   "ex_ko": "물가 상승으로 음식값이 비싸져요.",
+   "cat": "t",
+   "ipa": "/ɪnˈfleɪʃən/",
+   "aud": "news/audio/2026-12-23-w2.mp3",
+   "wa": "news/audio/2026-12-23-k2.mp3"
+  },
+  {
+   "en": "preliminary",
+   "ko": "잠정적인, 예비의",
+   "pos": "형",
+   "easy": "early and not final",
+   "ex": "These are preliminary results.",
+   "ex_ko": "이건 잠정 결과예요.",
+   "cat": "t",
+   "ipa": "/prɪˈlɪmɪˌnɛri/",
+   "aud": "news/audio/2026-12-23-w3.mp3",
+   "wa": "news/audio/2026-12-23-k3.mp3"
+  },
+  {
+   "en": "last-minute",
+   "ko": "막바지의, 마지막 순간의",
+   "pos": "형",
+   "easy": "done just before it is too late",
+   "ex": "I made a last-minute change to the plan.",
+   "ex_ko": "계획을 막판에 바꿨어요.",
+   "cat": "p",
+   "ipa": "/ˈlæstˈmɪnɪt/",
+   "aud": "news/audio/2026-12-23-w4.mp3",
+   "wa": "news/audio/2026-12-23-k4.mp3"
+  }
+ ]
+}
