@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-24",
+ "kind": "ent",
+ "title": "Cooper Flagg Scores 29 as Mavericks Beat Warriors",
+ "title_ko": "쿠퍼 플래그 29점…댈러스, 골든스테이트 원정 승리",
+ "paras": [
+  "The Dallas Mavericks beat the Golden State Warriors 128-118 on Tuesday, December 22, in San Francisco. Young star Cooper Flagg led Dallas with 29 points, and he also had seven assists. Flagg had turned 20 just one day before the game.",
+  "Golden State played without several key players, including Stephen Curry and Draymond Green. The Warriors still fought back late in the game and cut the lead to eight points, but Flagg helped Dallas close out the win. Max Christie added 22 points, and Zaccharie Risacher scored 20 for the Mavericks.",
+  "Flagg is in only his second NBA season, but he is already one of the most exciting young players in the league. Games like this show that he can lead his team in big moments, even on the road."
+ ],
+ "paras_ko": [
+  "댈러스 매버릭스가 12월 22일 화요일 샌프란시스코에서 골든스테이트 워리어스를 128-118로 이겼습니다. 젊은 스타 쿠퍼 플래그가 29점으로 댈러스를 이끌었고, 어시스트도 7개 기록했습니다. 플래그는 경기 바로 전날 스무 살이 됐습니다.",
+  "골든스테이트는 스테픈 커리와 드레이먼드 그린 등 여러 핵심 선수 없이 뛰었습니다. 워리어스는 경기 막판 추격해 점수 차를 8점까지 줄였지만, 플래그가 댈러스의 승리를 마무리하는 데 힘을 보탰습니다. 매버릭스에서는 맥스 크리스티가 22점, 자카리 리사셰가 20점을 넣었습니다.",
+  "플래그는 아직 NBA 두 번째 시즌이지만, 이미 리그에서 가장 흥미로운 젊은 선수 중 한 명입니다. 이런 경기는 그가 원정에서도 중요한 순간에 팀을 이끌 수 있다는 것을 보여 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors",
+   "published": "2026-12-22"
+  },
+  {
+   "name": "Mavs Moneyball",
+   "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64801/mavericks-vs-warriors-recap-dallas-pulls-out-128-118-win-at-golden-state-cooper-flagg-zaccharie-risacher-max-christie"
+  },
+  {
+   "name": "NBA.com",
+   "url": "https://www.nba.com/game/dal-vs-gsw-0022600422"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Cooper Flagg score?",
+   "q_ko": "쿠퍼 플래그는 몇 점을 넣었나요?",
+   "opts": [
+    "20",
+    "22",
+    "29"
+   ],
+   "opts_ko": [
+    "20점",
+    "22점",
+    "29점"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 플래그가 29점을 넣었습니다."
+  },
+  {
+   "q": "Which Golden State star did NOT play?",
+   "q_ko": "출전하지 않은 골든스테이트 스타는 누구인가요?",
+   "opts": [
+    "Stephen Curry",
+    "Max Christie",
+    "Cooper Flagg"
+   ],
+   "opts_ko": [
+    "스테픈 커리",
+    "맥스 크리스티",
+    "쿠퍼 플래그"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 커리와 그린 등이 빠졌습니다."
+  },
+  {
+   "q": "How old did Flagg turn the day before the game?",
+   "q_ko": "플래그는 경기 전날 몇 살이 됐나요?",
+   "opts": [
+    "19",
+    "20",
+    "21"
+   ],
+   "opts_ko": [
+    "19살",
+    "20살",
+    "21살"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 경기 전날 스무 살이 됐습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "assists",
+   "ko": "어시스트",
+   "pos": "명",
+   "base": "assist",
+   "easy": "passes that help a teammate score",
+   "ex": "He had ten assists in the game.",
+   "ex_ko": "그는 경기에서 어시스트 10개를 기록했어요.",
+   "cat": "p",
+   "ipa": "/əˈsɪsts/",
+   "aud": "news/audio/2026-12-24-ent-w0.mp3",
+   "wa": "news/audio/2026-12-24-ent-k0.mp3"
+  },
+  {
+   "en": "several",
+   "ko": "몇몇의, 여러",
+   "pos": "형",
+   "easy": "more than two but not many",
+   "ex": "I have several meetings today.",
+   "ex_ko": "오늘 회의가 여러 개 있어요.",
+   "cat": "m",
+   "ipa": "/ˈsɛvrəl/",
+   "aud": "news/audio/2026-12-24-ent-w1.mp3",
+   "wa": "news/audio/2026-12-24-ent-k1.mp3"
+  },
+  {
+   "en": "fought back",
+   "ko": "반격하다, 추격하다",
+   "pos": "구",
+   "base": "fight back",
+   "easy": "tried hard to come back after losing",
+   "ex": "Our team fought back in the second half.",
+   "ex_ko": "우리 팀은 후반에 반격했어요.",
+   "cat": "p",
+   "ipa": "/ˈfɔːt ˈbæk/",
+   "aud": "news/audio/2026-12-24-ent-w2.mp3",
+   "wa": "news/audio/2026-12-24-ent-k2.mp3"
+  },
+  {
+   "en": "exciting",
+   "ko": "흥미진진한",
+   "pos": "형",
+   "easy": "making you feel happy and interested",
+   "ex": "It was an exciting game.",
+   "ex_ko": "흥미진진한 경기였어요.",
+   "cat": "m",
+   "ipa": "/ɛkˈsaɪtɪŋ/",
+   "aud": "news/audio/2026-12-24-ent-w3.mp3",
+   "wa": "news/audio/2026-12-24-ent-k3.mp3"
+  },
+  {
+   "en": "on the road",
+   "ko": "원정에서",
+   "pos": "구",
+   "easy": "playing away from home",
+   "ex": "The team won two games on the road.",
+   "ex_ko": "그 팀은 원정에서 두 경기를 이겼어요.",
+   "cat": "p",
+   "ipa": "/ɔnðə ˈroʊd/",
+   "aud": "news/audio/2026-12-24-ent-w4.mp3",
+   "wa": "news/audio/2026-12-24-ent-k4.mp3"
+  }
+ ]
+}

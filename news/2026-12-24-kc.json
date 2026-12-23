@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-24",
+ "kind": "kc",
+ "title": "BTS's 'ARIRANG' Spends 39 Weeks on the Billboard 200",
+ "title_ko": "BTS 'ARIRANG', 빌보드 200 39주 연속 차트인",
+ "paras": [
+  "BTS's album ARIRANG is still on the Billboard 200, the main US album chart. On the chart dated December 26, the album ranked No. 81. It was the album's 39th week in a row on the chart.",
+  "ARIRANG came out on March 20. It started at No. 1 on the Billboard 200 chart dated April 4 and stayed at the top for three weeks in a row. Its lead single, SWIM, is also still popular around the world. This week, the song ranked No. 65 on Billboard's Global 200 chart.",
+  "Staying on a major chart for so long is difficult, because many new albums come out every week. A long run like this shows that fans in the US and other countries keep listening to the album months after its release, not only in its first weeks."
+ ],
+ "paras_ko": [
+  "BTS의 앨범 'ARIRANG'이 미국의 대표 앨범 차트인 빌보드 200에 여전히 올라 있습니다. 12월 26일 자 차트에서 이 앨범은 81위를 기록했습니다. 39주 연속 차트에 든 것입니다.",
+  "'ARIRANG'은 3월 20일에 나왔습니다. 4월 4일 자 빌보드 200에서 1위로 시작해 3주 연속 정상을 지켰습니다. 타이틀곡 'SWIM'도 여전히 세계적으로 인기가 있습니다. 이번 주 이 곡은 빌보드 글로벌 200 차트에서 65위를 기록했습니다.",
+  "주요 차트에 이렇게 오래 머무는 것은 어렵습니다. 매주 많은 새 앨범이 나오기 때문입니다. 이런 긴 차트 기록은 미국과 다른 나라 팬들이 발매 첫 몇 주뿐 아니라 몇 달이 지나서도 이 앨범을 계속 듣고 있다는 뜻입니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261223/bts-extends-billboard-200-run-to-39-weeks-with-arirang",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "Star News Korea",
+   "url": "https://www.starnewskorea.com/en/star/2026/12/23/2026122307224783446",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "allkpop",
+   "url": "https://www.allkpop.com/article/2026/12/btss-arirang-hits-39-straight-weeks-on-billboard-200-after-no-1-debut"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many weeks in a row has ARIRANG been on the Billboard 200?",
+   "q_ko": "'ARIRANG'은 빌보드 200에 몇 주 연속 올랐나요?",
+   "opts": [
+    "39",
+    "81",
+    "3"
+   ],
+   "opts_ko": [
+    "39주",
+    "81주",
+    "3주"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 39주 연속입니다."
+  },
+  {
+   "q": "Where did ARIRANG rank on the chart dated December 26?",
+   "q_ko": "12월 26일 자 차트에서 'ARIRANG'은 몇 위였나요?",
+   "opts": [
+    "No. 1",
+    "No. 65",
+    "No. 81"
+   ],
+   "opts_ko": [
+    "1위",
+    "65위",
+    "81위"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 81위였습니다."
+  },
+  {
+   "q": "How long did ARIRANG stay at No. 1?",
+   "q_ko": "'ARIRANG'은 1위를 얼마나 지켰나요?",
+   "opts": [
+    "One week",
+    "Three weeks",
+    "Ten weeks"
+   ],
+   "opts_ko": [
+    "1주",
+    "3주",
+    "10주"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 3주 연속 1위였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "album",
+   "ko": "앨범",
+   "pos": "명",
+   "easy": "a collection of songs released together",
+   "ex": "She bought the new album yesterday.",
+   "ex_ko": "그녀는 어제 새 앨범을 샀어요.",
+   "cat": "m",
+   "ipa": "/ˈælbəm/",
+   "aud": "news/audio/2026-12-24-kc-w0.mp3",
+   "wa": "news/audio/2026-12-24-kc-k0.mp3"
+  },
+  {
+   "en": "chart",
+   "ko": "차트, 순위표",
+   "pos": "명",
+   "easy": "a list that shows what is most popular",
+   "ex": "The song is number one on the chart.",
+   "ex_ko": "그 노래가 차트 1위예요.",
+   "cat": "m",
+   "ipa": "/tʃɑːrt/",
+   "aud": "news/audio/2026-12-24-kc-w1.mp3",
+   "wa": "news/audio/2026-12-24-kc-k1.mp3"
+  },
+  {
+   "en": "single",
+   "ko": "싱글곡",
+   "pos": "명",
+   "easy": "one song released on its own",
+   "ex": "Their new single comes out on Friday.",
+   "ex_ko": "그들의 새 싱글이 금요일에 나와요.",
+   "cat": "p",
+   "ipa": "/ˈsɪŋɡəl/",
+   "aud": "news/audio/2026-12-24-kc-w2.mp3",
+   "wa": "news/audio/2026-12-24-kc-k2.mp3"
+  },
+  {
+   "en": "difficult",
+   "ko": "어려운",
+   "pos": "형",
+   "easy": "not easy",
+   "ex": "This task is difficult for beginners.",
+   "ex_ko": "이 일은 초보자에게 어려워요.",
+   "cat": "m",
+   "ipa": "/ˈdɪfɪkəlt/",
+   "aud": "news/audio/2026-12-24-kc-w3.mp3",
+   "wa": "news/audio/2026-12-24-kc-k3.mp3"
+  },
+  {
+   "en": "release",
+   "ko": "발매, 출시",
+   "pos": "명",
+   "easy": "the time when something comes out",
+   "ex": "The game sold well after its release.",
+   "ex_ko": "그 게임은 출시 후 잘 팔렸어요.",
+   "cat": "m",
+   "ipa": "/rɪˈliːs/",
+   "aud": "news/audio/2026-12-24-kc-w4.mp3",
+   "wa": "news/audio/2026-12-24-kc-k4.mp3"
+  }
+ ]
+}

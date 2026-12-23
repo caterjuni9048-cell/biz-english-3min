@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-24",
+ "kind": "hot",
+ "title": "NORAD Tracks Santa Again on Christmas Eve",
+ "title_ko": "북미항공우주방위사령부, 올해도 크리스마스이브 '산타 추적'",
+ "paras": [
+  "On Christmas Eve, children around the world can follow Santa Claus with help from NORAD, the military group that watches the skies over the United States and Canada. The tradition has continued for more than 70 years.",
+  "Families can track Santa's trip on the website noradsanta.org and on the NORAD Tracks Santa app. Children can also call 1-877-HI-NORAD to ask where Santa is. More than 1,000 volunteers at Peterson Space Force Base in Colorado Springs will answer the phones on December 24.",
+  "The tradition started in 1955 because of a mistake. A child called a military operations center by accident and asked to speak to Santa. The officer who answered played along, and the idea grew into a much-loved holiday event that many families now enjoy every year."
+ ],
+ "paras_ko": [
+  "크리스마스이브에 전 세계 어린이들은 미국과 캐나다의 하늘을 감시하는 군 조직인 북미항공우주방위사령부(NORAD)의 도움으로 산타클로스를 따라갈 수 있습니다. 이 전통은 70년 넘게 이어져 왔습니다.",
+  "가족들은 noradsanta.org 웹사이트와 'NORAD 산타 추적' 앱에서 산타의 여정을 볼 수 있습니다. 어린이들은 1-877-HI-NORAD로 전화해 산타가 어디 있는지 물어볼 수도 있습니다. 콜로라도스프링스의 피터슨 우주군 기지에서 1,000명이 넘는 자원봉사자가 12월 24일에 전화를 받습니다.",
+  "이 전통은 1955년 한 실수에서 시작됐습니다. 한 아이가 실수로 군 작전 센터에 전화를 걸어 산타와 통화하고 싶다고 했습니다. 전화를 받은 장교가 장단을 맞춰 주었고, 이 일이 지금은 많은 가족이 매년 즐기는 사랑받는 연말 행사로 자랐습니다."
+ ],
+ "sources": [
+  {
+   "name": "Stars and Stripes",
+   "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html",
+   "published": "2026-12-01"
+  },
+  {
+   "name": "FOX 5 New York",
+   "url": "https://www.fox5ny.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind"
+  },
+  {
+   "name": "WCAX (AP)",
+   "url": "https://www.wcax.com/2026/12/21/where-world-is-santa-claus-heres-how-track-him-christmas-eve/?outputType=amp",
+   "published": "2026-12-21"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How did the NORAD Santa tradition start?",
+   "q_ko": "NORAD 산타 추적 전통은 어떻게 시작됐나요?",
+   "opts": [
+    "A child called the wrong number",
+    "A movie made it popular",
+    "A company paid for it"
+   ],
+   "opts_ko": [
+    "아이가 잘못 전화를 걸어서",
+    "영화 때문에 유명해져서",
+    "한 회사가 돈을 대서"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 1955년 아이가 실수로 군 작전 센터에 전화했습니다."
+  },
+  {
+   "q": "How many volunteers will answer the phones?",
+   "q_ko": "전화를 받는 자원봉사자는 몇 명인가요?",
+   "opts": [
+    "About 100",
+    "More than 1,000",
+    "About 70"
+   ],
+   "opts_ko": [
+    "약 100명",
+    "1,000명 넘게",
+    "약 70명"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 1,000명이 넘는 자원봉사자가 전화를 받습니다."
+  },
+  {
+   "q": "Which two countries' skies does NORAD watch?",
+   "q_ko": "NORAD는 어느 두 나라의 하늘을 감시하나요?",
+   "opts": [
+    "Mexico and Canada",
+    "The US and Mexico",
+    "The US and Canada"
+   ],
+   "opts_ko": [
+    "멕시코와 캐나다",
+    "미국과 멕시코",
+    "미국과 캐나다"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 미국과 캐나다의 하늘을 감시합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "tradition",
+   "ko": "전통",
+   "pos": "명",
+   "easy": "something people have done for a long time",
+   "ex": "Eating rice cake soup on New Year's Day is a tradition.",
+   "ex_ko": "설날에 떡국을 먹는 것은 전통이에요.",
+   "cat": "m",
+   "ipa": "/trəˈdɪʃən/",
+   "aud": "news/audio/2026-12-24-hot-w0.mp3",
+   "wa": "news/audio/2026-12-24-hot-k0.mp3"
+  },
+  {
+   "en": "track",
+   "ko": "추적하다",
+   "pos": "동",
+   "easy": "follow where something goes",
+   "ex": "You can track your package online.",
+   "ex_ko": "택배를 온라인으로 추적할 수 있어요.",
+   "cat": "m",
+   "ipa": "/træk/",
+   "aud": "news/audio/2026-12-24-hot-w1.mp3",
+   "wa": "news/audio/2026-12-24-hot-k1.mp3"
+  },
+  {
+   "en": "volunteers",
+   "ko": "자원봉사자",
+   "pos": "명",
+   "base": "volunteer",
+   "easy": "people who work for free to help",
+   "ex": "Many volunteers cleaned the beach.",
+   "ex_ko": "많은 자원봉사자가 해변을 청소했어요.",
+   "cat": "m",
+   "ipa": "/ˌvɑːlənˈtɪrz/",
+   "aud": "news/audio/2026-12-24-hot-w2.mp3",
+   "wa": "news/audio/2026-12-24-hot-k2.mp3"
+  },
+  {
+   "en": "by accident",
+   "ko": "실수로, 우연히",
+   "pos": "구",
+   "easy": "not on purpose",
+   "ex": "I deleted the file by accident.",
+   "ex_ko": "실수로 파일을 지웠어요.",
+   "cat": "m",
+   "ipa": "/baɪˈ æksɪdənt/",
+   "aud": "news/audio/2026-12-24-hot-w3.mp3",
+   "wa": "news/audio/2026-12-24-hot-k3.mp3"
+  },
+  {
+   "en": "played along",
+   "ko": "장단을 맞추다",
+   "pos": "구",
+   "base": "play along",
+   "easy": "acted as if a joke or game were real",
+   "ex": "My dad played along with my joke.",
+   "ex_ko": "아빠가 내 농담에 장단을 맞춰 줬어요.",
+   "cat": "p",
+   "ipa": "/ˈpleɪd əˈlɔŋ/",
+   "aud": "news/audio/2026-12-24-hot-w4.mp3",
+   "wa": "news/audio/2026-12-24-hot-k4.mp3"
+  }
+ ]
+}

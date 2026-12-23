@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-24",
+ "kind": "biz",
+ "title": "US Economy Grew 4.3% in the Third Quarter, Fastest Since 2023",
+ "title_ko": "미국 3분기 성장률 4.3% 확정…2023년 이후 최고",
+ "paras": [
+  "The US economy grew at an annual rate of 4.3% in the third quarter of 2026, according to the government's final estimate released on Wednesday, December 23. The number was the same as the previous estimate, and it was the fastest growth since 2023.",
+  "Consumer spending, which makes up more than two-thirds of the US economy, was revised down slightly to a growth rate of 3.9%, from 4.2% before. Business investment, however, rose strongly. The first estimate of growth for the quarter had been 3.4%, so the economy turned out much stronger than first thought.",
+  "GDP measures the total value of goods and services a country produces. Strong growth is usually good news for jobs and companies. But economists will watch whether this fast pace can continue in the last three months of the year."
+ ],
+ "paras_ko": [
+  "미국 경제가 2026년 3분기에 연율 4.3% 성장했다고 12월 23일 수요일 발표된 정부의 최종 추정치가 밝혔습니다. 이 수치는 이전 추정치와 같았고, 2023년 이후 가장 빠른 성장입니다.",
+  "미국 경제의 3분의 2 이상을 차지하는 소비 지출은 이전 4.2%에서 3.9% 성장으로 조금 하향 수정됐습니다. 하지만 기업 투자는 크게 늘었습니다. 이 분기 성장률의 첫 추정치는 3.4%였기 때문에, 경제는 처음 생각보다 훨씬 강했던 것으로 드러났습니다.",
+  "GDP(국내총생산)는 한 나라가 만드는 상품과 서비스의 전체 가치를 재는 지표입니다. 강한 성장은 보통 일자리와 기업에 좋은 소식입니다. 하지만 경제학자들은 이 빠른 속도가 올해 마지막 3개월에도 이어질지 지켜볼 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "U.S. News & World Report",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-23/us-third-quarter-gdp-growth-unrevised-at-4-3",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "Quartz",
+   "url": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How fast did the US economy grow in the third quarter?",
+   "q_ko": "미국 경제는 3분기에 얼마나 성장했나요?",
+   "opts": [
+    "3.4%",
+    "4.3%",
+    "3.9%"
+   ],
+   "opts_ko": [
+    "3.4%",
+    "4.3%",
+    "3.9%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 연율 4.3% 성장했습니다."
+  },
+  {
+   "q": "What happened to the consumer spending number?",
+   "q_ko": "소비 지출 수치는 어떻게 됐나요?",
+   "opts": [
+    "It was revised down",
+    "It was revised up",
+    "It was not reported"
+   ],
+   "opts_ko": [
+    "하향 수정됐다",
+    "상향 수정됐다",
+    "발표되지 않았다"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 4.2%에서 3.9%로 하향 수정됐습니다."
+  },
+  {
+   "q": "What was the first estimate of growth for the quarter?",
+   "q_ko": "이 분기 성장률의 첫 추정치는 얼마였나요?",
+   "opts": [
+    "4.3%",
+    "4.2%",
+    "3.4%"
+   ],
+   "opts_ko": [
+    "4.3%",
+    "4.2%",
+    "3.4%"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 첫 추정치는 3.4%였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "annual",
+   "ko": "연간의, 연율의",
+   "pos": "형",
+   "easy": "for one year",
+   "ex": "Our annual sales grew this year.",
+   "ex_ko": "올해 우리 연간 매출이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈænjuːəl/",
+   "aud": "news/audio/2026-12-24-w0.mp3",
+   "wa": "news/audio/2026-12-24-k0.mp3"
+  },
+  {
+   "en": "estimate",
+   "ko": "추정치",
+   "pos": "명",
+   "easy": "a number that is close to the real one",
+   "ex": "This is only an estimate, not the final price.",
+   "ex_ko": "이건 최종 가격이 아니라 추정치일 뿐이에요.",
+   "cat": "m",
+   "ipa": "/ˈɛstɪmət/",
+   "aud": "news/audio/2026-12-24-w1.mp3",
+   "wa": "news/audio/2026-12-24-k1.mp3"
+  },
+  {
+   "en": "revised",
+   "ko": "수정하다",
+   "pos": "동",
+   "base": "revise",
+   "easy": "changed after checking again",
+   "ex": "We revised the plan after the meeting.",
+   "ex_ko": "회의 후 계획을 수정했어요.",
+   "cat": "m",
+   "ipa": "/rɪˈvaɪzd/",
+   "aud": "news/audio/2026-12-24-w2.mp3",
+   "wa": "news/audio/2026-12-24-k2.mp3"
+  },
+  {
+   "en": "investment",
+   "ko": "투자",
+   "pos": "명",
+   "easy": "money spent to make more money later",
+   "ex": "The factory needs a big investment.",
+   "ex_ko": "그 공장은 큰 투자가 필요해요.",
+   "cat": "m",
+   "ipa": "/ɪnˈvɛstmənt/",
+   "aud": "news/audio/2026-12-24-w3.mp3",
+   "wa": "news/audio/2026-12-24-k3.mp3"
+  },
+  {
+   "en": "economists",
+   "ko": "경제학자",
+   "pos": "명",
+   "base": "economist",
+   "easy": "experts who study money and business",
+   "ex": "Economists expect prices to rise.",
+   "ex_ko": "경제학자들은 물가가 오를 거라고 예상해요.",
+   "cat": "t",
+   "ipa": "/ɪˈkɑːnəˌmɪsts/",
+   "aud": "news/audio/2026-12-24-w4.mp3",
+   "wa": "news/audio/2026-12-24-k4.mp3"
+  }
+ ]
+}
