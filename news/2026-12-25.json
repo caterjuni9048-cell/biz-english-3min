@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-25",
+ "kind": "biz",
+ "title": "US and China Extend Their Trade Truce by Six Months",
+ "title_ko": "미·중, 무역 휴전 6개월 연장…2027년 7월 10일까지",
+ "paras": [
+  "The United States and China have agreed to extend their trade truce by six months. US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the decision in a joint statement on December 23. The truce will now last until July 10, 2027.",
+  "The truce began in 2025. Under the deal, both sides agreed to stop some steps that could hurt the other country's trade. For example, the US agreed not to add new technology trade limits on China, and China agreed not to block exports of rare earth elements, which are used in phones, cars and many other products.",
+  "Stock markets rose after the news. Many companies around the world depend on trade between the two biggest economies, so a longer truce gives businesses more time to plan. However, the two countries still have many problems to solve in future talks."
+ ],
+ "paras_ko": [
+  "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했습니다. 스콧 베선트 미국 재무장관과 제이미슨 그리어 미국 무역대표부 대표가 12월 23일 공동 성명으로 이 결정을 발표했습니다. 휴전은 이제 2027년 7월 10일까지 이어집니다.",
+  "이 휴전은 2025년에 시작됐습니다. 합의에 따라 양측은 상대국 무역에 피해를 줄 수 있는 일부 조치를 멈추기로 했습니다. 예를 들어 미국은 중국에 새로운 기술 무역 제한을 더하지 않기로 했고, 중국은 휴대폰, 자동차 등 많은 제품에 쓰이는 희토류의 수출을 막지 않기로 했습니다.",
+  "이 소식 뒤 주식시장이 올랐습니다. 세계의 많은 회사가 두 최대 경제국 사이의 무역에 의존하기 때문에, 휴전이 길어지면 기업들이 계획을 세울 시간이 늘어납니다. 하지만 두 나라는 앞으로의 협상에서 풀어야 할 문제가 여전히 많습니다."
+ ],
+ "sources": [
+  {
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/12/23/china-agree-to-extend-trade-truce/2741798064945",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How long was the trade truce extended?",
+   "q_ko": "무역 휴전은 얼마나 연장됐나요?",
+   "opts": [
+    "Six months",
+    "Two months",
+    "One year"
+   ],
+   "opts_ko": [
+    "6개월",
+    "2개월",
+    "1년"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 6개월 연장됐습니다."
+  },
+  {
+   "q": "Until when will the truce last?",
+   "q_ko": "휴전은 언제까지 이어지나요?",
+   "opts": [
+    "January 10, 2027",
+    "July 10, 2027",
+    "December 23, 2027"
+   ],
+   "opts_ko": [
+    "2027년 1월 10일",
+    "2027년 7월 10일",
+    "2027년 12월 23일"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 2027년 7월 10일까지입니다."
+  },
+  {
+   "q": "What did China agree not to block?",
+   "q_ko": "중국은 무엇을 막지 않기로 했나요?",
+   "opts": [
+    "Car imports",
+    "Tourists",
+    "Exports of rare earth elements"
+   ],
+   "opts_ko": [
+    "자동차 수입",
+    "관광객",
+    "희토류 수출"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 희토류 수출을 막지 않기로 했습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "truce",
+   "ko": "휴전",
+   "pos": "명",
+   "easy": "an agreement to stop fighting for a time",
+   "ex": "The two companies made a truce.",
+   "ex_ko": "두 회사가 휴전에 합의했어요.",
+   "cat": "t",
+   "ipa": "/truːs/",
+   "aud": "news/audio/2026-12-25-w0.mp3",
+   "wa": "news/audio/2026-12-25-k0.mp3"
+  },
+  {
+   "en": "extend",
+   "ko": "연장하다",
+   "pos": "동",
+   "easy": "make something last longer",
+   "ex": "Can we extend the deadline by one week?",
+   "ex_ko": "마감을 일주일 연장할 수 있을까요?",
+   "cat": "m",
+   "ipa": "/ɛkˈstɛnd/",
+   "aud": "news/audio/2026-12-25-w1.mp3",
+   "wa": "news/audio/2026-12-25-k1.mp3"
+  },
+  {
+   "en": "joint",
+   "ko": "공동의",
+   "pos": "형",
+   "easy": "done by two or more people together",
+   "ex": "We wrote a joint report.",
+   "ex_ko": "우리는 공동 보고서를 썼어요.",
+   "cat": "m",
+   "ipa": "/dʒɔɪnt/",
+   "aud": "news/audio/2026-12-25-w2.mp3",
+   "wa": "news/audio/2026-12-25-k2.mp3"
+  },
+  {
+   "en": "rare earth elements",
+   "ko": "희토류",
+   "pos": "구",
+   "easy": "special metals used in electronics",
+   "ex": "Phones need rare earth elements.",
+   "ex_ko": "휴대폰에는 희토류가 필요해요.",
+   "cat": "t",
+   "ipa": "/ˈrɛrˈ ɜːrθˈ ɛlɪmənts/",
+   "aud": "news/audio/2026-12-25-w3.mp3",
+   "wa": "news/audio/2026-12-25-k3.mp3"
+  },
+  {
+   "en": "depend",
+   "ko": "의존하다",
+   "pos": "동",
+   "easy": "need something to work or live",
+   "ex": "Our shop depends on online orders.",
+   "ex_ko": "우리 가게는 온라인 주문에 의존해요.",
+   "cat": "m",
+   "ipa": "/dɪˈpɛnd/",
+   "aud": "news/audio/2026-12-25-w4.mp3",
+   "wa": "news/audio/2026-12-25-k4.mp3"
+  }
+ ]
+}

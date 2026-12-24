@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-25",
+ "kind": "ent",
+ "title": "Jamal Murray Scores 39 as Nuggets Rout the Lakers",
+ "title_ko": "머리 39점…덴버, 레이커스 132-110 대파",
+ "paras": [
+  "The Denver Nuggets beat the Los Angeles Lakers 132-110 in Los Angeles on Wednesday, December 23. Jamal Murray led all players with 39 points, and Denver made 22 three-point shots, its best number of the season.",
+  "Nikola Jokic did not need to score a lot in this game. He finished with 14 points and 10 assists and did not play in the fourth quarter, because Denver already had a big lead. The loss ended the Lakers' five-game winning streak.",
+  "Three-point shooting can change a game very quickly. When a team makes so many long shots, the other team has to spread out its defense, which opens more space for everyone. For Denver, a big road win against a strong team is a confident way to start the Christmas week."
+ ],
+ "paras_ko": [
+  "덴버 너기츠가 12월 23일 수요일 로스앤젤레스에서 LA 레이커스를 132-110으로 이겼습니다. 저말 머리가 양 팀 최다인 39점을 넣었고, 덴버는 시즌 최다인 3점슛 22개를 성공했습니다.",
+  "니콜라 요키치는 이 경기에서 많은 득점이 필요하지 않았습니다. 그는 14점 10어시스트를 기록했고, 덴버가 이미 크게 앞서 있어서 4쿼터에는 뛰지 않았습니다. 이 패배로 레이커스의 5연승이 끝났습니다.",
+  "3점슛은 경기를 아주 빠르게 바꿀 수 있습니다. 한 팀이 먼 거리 슛을 이렇게 많이 넣으면 상대 팀은 수비를 넓게 벌려야 하고, 그러면 모두에게 더 많은 공간이 생깁니다. 덴버에게 강팀을 상대로 한 원정 대승은 크리스마스 주간을 자신 있게 시작하는 방법입니다."
+ ],
+ "sources": [
+  {
+   "name": "NBA.com (Nuggets)",
+   "url": "https://www.nba.com/nuggets/news/nuggets-blow-lakers-out-on-thursday"
+  },
+  {
+   "name": "NerdSports",
+   "url": "https://nerdsports.com/2026/12/23/nuggets-lakers-murray-39-game-recap/",
+   "published": "2026-12-23"
+  },
+  {
+   "name": "Archynewsy",
+   "url": "https://www.archynewsy.com/jamal-murray-scores-39-points-nuggets-beat-lakers-132-110/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Jamal Murray score?",
+   "q_ko": "저말 머리는 몇 점을 넣었나요?",
+   "opts": [
+    "39",
+    "22",
+    "14"
+   ],
+   "opts_ko": [
+    "39점",
+    "22점",
+    "14점"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 머리가 39점을 넣었습니다."
+  },
+  {
+   "q": "How many three-pointers did Denver make?",
+   "q_ko": "덴버는 3점슛을 몇 개 넣었나요?",
+   "opts": [
+    "14",
+    "22",
+    "39"
+   ],
+   "opts_ko": [
+    "14개",
+    "22개",
+    "39개"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 3점슛 22개를 넣었습니다."
+  },
+  {
+   "q": "What did the loss end for the Lakers?",
+   "q_ko": "이 패배로 레이커스는 무엇이 끝났나요?",
+   "opts": [
+    "Their season",
+    "Their coach's job",
+    "A five-game winning streak"
+   ],
+   "opts_ko": [
+    "시즌",
+    "감독의 임기",
+    "5연승"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 레이커스의 5연승이 끝났습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "spread out",
+   "ko": "넓게 펼치다, 흩어지다",
+   "pos": "구",
+   "easy": "move apart to cover a bigger area",
+   "ex": "The kids spread out across the park.",
+   "ex_ko": "아이들이 공원 곳곳으로 흩어졌어요.",
+   "cat": "m",
+   "ipa": "/ˈsprɛdˈ aʊt/",
+   "aud": "news/audio/2026-12-25-ent-w0.mp3",
+   "wa": "news/audio/2026-12-25-ent-k0.mp3"
+  },
+  {
+   "en": "season",
+   "ko": "시즌",
+   "pos": "명",
+   "easy": "the part of the year when games are played",
+   "ex": "The new season starts in October.",
+   "ex_ko": "새 시즌은 10월에 시작해요.",
+   "cat": "p",
+   "ipa": "/ˈsiːzən/",
+   "aud": "news/audio/2026-12-25-ent-w1.mp3",
+   "wa": "news/audio/2026-12-25-ent-k1.mp3"
+  },
+  {
+   "en": "lead",
+   "ko": "리드, 앞섬",
+   "pos": "명",
+   "easy": "the amount by which a team is ahead",
+   "ex": "They had a 20-point lead.",
+   "ex_ko": "그들은 20점 앞서 있었어요.",
+   "cat": "p",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2026-12-25-ent-w2.mp3",
+   "wa": "news/audio/2026-12-25-ent-k2.mp3"
+  },
+  {
+   "en": "defense",
+   "ko": "수비",
+   "pos": "명",
+   "easy": "the players who try to stop the other team",
+   "ex": "Our defense played very well.",
+   "ex_ko": "우리 수비가 아주 잘했어요.",
+   "cat": "p",
+   "ipa": "/dɪˈfɛns/",
+   "aud": "news/audio/2026-12-25-ent-w3.mp3",
+   "wa": "news/audio/2026-12-25-ent-k3.mp3"
+  },
+  {
+   "en": "confident",
+   "ko": "자신감 있는",
+   "pos": "형",
+   "easy": "sure that you can do well",
+   "ex": "She felt confident before the test.",
+   "ex_ko": "그녀는 시험 전에 자신감이 있었어요.",
+   "cat": "m",
+   "ipa": "/ˈkɑːnfɪdənt/",
+   "aud": "news/audio/2026-12-25-ent-w4.mp3",
+   "wa": "news/audio/2026-12-25-ent-k4.mp3"
+  }
+ ]
+}
