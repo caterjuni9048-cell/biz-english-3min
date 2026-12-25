@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "kind": "ent",
+ "title": "Wembanyama Scores 41 as Spurs Beat Knicks in Christmas Finals Rematch",
+ "title_ko": "웸반야마 41점…샌안토니오, 크리스마스 '챔프전 리턴매치'서 뉴욕 제압",
+ "paras": [
+  "The San Antonio Spurs beat the New York Knicks 93-91 on Christmas Day at Madison Square Garden. The game was a rematch of last season's NBA Finals, which the Knicks won against the Spurs. Victor Wembanyama led San Antonio with 41 points and 13 rebounds.",
+  "The Spurs led by 16 points, but the Knicks came back and tied the game at 79-79 with less than three minutes left. Wembanyama then took control. He scored 18 of his points in the fourth quarter, including a big three-pointer, and later made two free throws that helped seal the win.",
+  "Christmas Day games are some of the most watched games of the NBA season. For the Spurs, beating the champions on such a big stage was a strong message. The win also kept them at the top of the league standings."
+ ],
+ "paras_ko": [
+  "샌안토니오 스퍼스가 크리스마스에 매디슨 스퀘어 가든에서 뉴욕 닉스를 93-91로 이겼습니다. 이 경기는 닉스가 스퍼스를 꺾고 우승한 지난 시즌 NBA 파이널의 재대결이었습니다. 빅토르 웸반야마가 41점 13리바운드로 샌안토니오를 이끌었습니다.",
+  "스퍼스는 16점 앞서 있었지만, 닉스가 추격해 경기 종료 3분도 안 남기고 79-79 동점을 만들었습니다. 그러자 웸반야마가 경기를 장악했습니다. 그는 4쿼터에만 18점을 넣었고, 그중에는 중요한 3점슛도 있었으며, 이후 자유투 두 개를 넣어 승리를 굳히는 데 힘을 보탰습니다.",
+  "크리스마스 경기는 NBA 시즌에서 가장 많이 시청되는 경기들입니다. 스퍼스에게 이렇게 큰 무대에서 챔피언을 꺾은 것은 강한 메시지였습니다. 이 승리로 스퍼스는 리그 순위 맨 위를 지켰습니다."
+ ],
+ "sources": [
+  {
+   "name": "KSAT (AP)",
+   "url": "https://www.ksat.com/sports/2026/12/25/wembanyama-has-41-points-and-13-rebounds-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch/",
+   "published": "2026-12-25"
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+   "published": "2026-12-25"
+  },
+  {
+   "name": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/nba-christmas-winners-losers-wembanyama-211613582.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Spurs 93, Knicks 91",
+    "Knicks 93, Spurs 91",
+    "Spurs 79, Knicks 79"
+   ],
+   "opts_ko": [
+    "스퍼스 93, 닉스 91",
+    "닉스 93, 스퍼스 91",
+    "스퍼스 79, 닉스 79"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 스퍼스가 93-91로 이겼습니다."
+  },
+  {
+   "q": "Who won last season's NBA Finals?",
+   "q_ko": "지난 시즌 NBA 파이널 우승팀은 어디인가요?",
+   "opts": [
+    "The Spurs",
+    "The Lakers",
+    "The Knicks"
+   ],
+   "opts_ko": [
+    "스퍼스",
+    "레이커스",
+    "닉스"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 닉스가 파이널에서 스퍼스를 꺾었습니다."
+  },
+  {
+   "q": "How many points did Wembanyama score in the fourth quarter?",
+   "q_ko": "웸반야마는 4쿼터에 몇 점을 넣었나요?",
+   "opts": [
+    "41",
+    "18",
+    "13"
+   ],
+   "opts_ko": [
+    "41점",
+    "18점",
+    "13점"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 4쿼터에만 18점을 넣었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "rematch",
+   "ko": "재대결",
+   "pos": "명",
+   "easy": "a second game between the same teams",
+   "ex": "Everyone is excited about the rematch.",
+   "ex_ko": "모두가 재대결에 들떠 있어요.",
+   "cat": "p",
+   "ipa": "/rɪˈmætʃ/",
+   "aud": "news/audio/2026-12-26-ent-w0.mp3",
+   "wa": "news/audio/2026-12-26-ent-k0.mp3"
+  },
+  {
+   "en": "rebounds",
+   "ko": "리바운드",
+   "pos": "명",
+   "base": "rebound",
+   "easy": "catching the ball after a missed shot",
+   "ex": "He grabbed ten rebounds.",
+   "ex_ko": "그는 리바운드 10개를 잡았어요.",
+   "cat": "p",
+   "ipa": "/rɪˈbaʊndz/",
+   "aud": "news/audio/2026-12-26-ent-w1.mp3",
+   "wa": "news/audio/2026-12-26-ent-k1.mp3"
+  },
+  {
+   "en": "tied",
+   "ko": "동점을 만들다",
+   "pos": "동",
+   "base": "tie",
+   "easy": "made the score equal",
+   "ex": "They tied the game in the last minute.",
+   "ex_ko": "그들은 마지막 1분에 동점을 만들었어요.",
+   "cat": "p",
+   "ipa": "/taɪd/",
+   "aud": "news/audio/2026-12-26-ent-w2.mp3",
+   "wa": "news/audio/2026-12-26-ent-k2.mp3"
+  },
+  {
+   "en": "seal",
+   "ko": "확정 짓다, 굳히다",
+   "pos": "동",
+   "easy": "make something certain",
+   "ex": "One more goal will seal the win.",
+   "ex_ko": "한 골만 더 넣으면 승리가 확정돼요.",
+   "cat": "p",
+   "ipa": "/siːl/",
+   "aud": "news/audio/2026-12-26-ent-w3.mp3",
+   "wa": "news/audio/2026-12-26-ent-k3.mp3"
+  },
+  {
+   "en": "standings",
+   "ko": "순위표",
+   "pos": "명",
+   "easy": "a list showing the position of each team",
+   "ex": "Our team is third in the standings.",
+   "ex_ko": "우리 팀은 순위표 3위예요.",
+   "cat": "p",
+   "ipa": "/ˈstændɪŋz/",
+   "aud": "news/audio/2026-12-26-ent-w4.mp3",
+   "wa": "news/audio/2026-12-26-ent-k4.mp3"
+  }
+ ]
+}

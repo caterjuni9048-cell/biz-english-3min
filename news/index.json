@@ -1020,5 +1020,26 @@
 "kind": "ent",
 "title": "Jamal Murray Scores 39 as Nuggets Rout the Lakers",
 "title_ko": "머리 39점…덴버, 레이커스 132-110 대파"
+},
+{
+"id": "2026-12-26",
+"date": "2026-12-26",
+"kind": "biz",
+"title": "Korean Consumer Sentiment Falls for a Third Month",
+"title_ko": "소비자심리 3개월 연속 하락…8개월 만에 최저"
+},
+{
+"id": "2026-12-26-hot",
+"date": "2026-12-26",
+"kind": "hot",
+"title": "A Christmas Eve Supermoon Lights Up the Sky",
+"title_ko": "크리스마스이브 밤하늘 밝힌 올해 마지막 슈퍼문"
+},
+{
+"id": "2026-12-26-ent",
+"date": "2026-12-26",
+"kind": "ent",
+"title": "Wembanyama Scores 41 as Spurs Beat Knicks in Christmas Finals Rematch",
+"title_ko": "웸반야마 41점…샌안토니오, 크리스마스 '챔프전 리턴매치'서 뉴욕 제압"
 }
 ]

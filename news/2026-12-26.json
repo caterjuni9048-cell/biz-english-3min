@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "kind": "biz",
+ "title": "Korean Consumer Sentiment Falls for a Third Month",
+ "title_ko": "소비자심리 3개월 연속 하락…8개월 만에 최저",
+ "paras": [
+  "Korean consumers are feeling less positive about the economy. The Bank of Korea said on December 24 that its consumer sentiment index fell 1.1 points to 102.0 in December. It was the third monthly drop in a row and the lowest level since April.",
+  "The central bank said falling stock markets at home and abroad, and worries about the semiconductor industry, had a big effect. Higher interest rates on loans also played a part. People's outlook for house prices dropped sharply, by 12 points to 106, and the index for job prospects fell 3 points to 80.",
+  "An index above 100 means consumers are more hopeful than the long-term average, so the mood is still slightly positive. However, when people feel less sure about the future, they often spend less money, which can slow down shops and other businesses."
+ ],
+ "paras_ko": [
+  "한국 소비자들의 경제에 대한 기분이 덜 긍정적으로 바뀌고 있습니다. 한국은행은 12월 24일 12월 소비자심리지수가 1.1포인트 내린 102.0이라고 밝혔습니다. 3개월 연속 하락이며, 4월 이후 가장 낮은 수준입니다.",
+  "한국은행은 국내외 주식시장 하락과 반도체 산업에 대한 걱정이 큰 영향을 줬다고 말했습니다. 대출 금리 상승도 한몫했습니다. 집값 전망은 12포인트 급락한 106이었고, 취업기회 전망 지수는 3포인트 내린 80이었습니다.",
+  "지수가 100보다 높으면 소비자들이 장기 평균보다 낙관적이라는 뜻이라, 분위기는 아직 조금 긍정적입니다. 하지만 사람들이 미래를 덜 확신하면 돈을 덜 쓰는 경우가 많고, 이는 가게와 다른 사업을 느려지게 할 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/economy/2026/12/24/consumer-sentiment-hits-8-month-low-as-stock-markets-correct",
+   "published": "2026-12-24"
+  },
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261224/consumer-sentiment-falls-for-3rd-month-in-nov-on-sluggish-stock-market-ai-woes",
+   "published": "2026-12-24"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908021"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the consumer sentiment index in December?",
+   "q_ko": "12월 소비자심리지수는 얼마였나요?",
+   "opts": [
+    "102.0",
+    "106",
+    "80"
+   ],
+   "opts_ko": [
+    "102.0",
+    "106",
+    "80"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 102.0이었습니다."
+  },
+  {
+   "q": "How many months in a row has the index fallen?",
+   "q_ko": "지수는 몇 달 연속 떨어졌나요?",
+   "opts": [
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "opts_ko": [
+    "2개월",
+    "3개월",
+    "4개월"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 3개월 연속 하락입니다."
+  },
+  {
+   "q": "Which outlook dropped by 12 points?",
+   "q_ko": "12포인트 떨어진 전망은 무엇인가요?",
+   "opts": [
+    "Job prospects",
+    "Prices",
+    "House prices"
+   ],
+   "opts_ko": [
+    "취업기회",
+    "물가",
+    "집값"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 집값 전망이 12포인트 떨어졌습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "consumers",
+   "ko": "소비자",
+   "pos": "명",
+   "base": "consumer",
+   "easy": "people who buy goods and services",
+   "ex": "Consumers want lower prices.",
+   "ex_ko": "소비자들은 더 낮은 가격을 원해요.",
+   "cat": "m",
+   "ipa": "/kənˈsuːmərz/",
+   "aud": "news/audio/2026-12-26-w0.mp3",
+   "wa": "news/audio/2026-12-26-k0.mp3"
+  },
+  {
+   "en": "sentiment",
+   "ko": "심리, 정서",
+   "pos": "명",
+   "easy": "how people feel about something",
+   "ex": "Market sentiment is weak this week.",
+   "ex_ko": "이번 주 시장 심리가 약해요.",
+   "cat": "t",
+   "ipa": "/ˈsɛntɪmənt/",
+   "aud": "news/audio/2026-12-26-w1.mp3",
+   "wa": "news/audio/2026-12-26-k1.mp3"
+  },
+  {
+   "en": "index",
+   "ko": "지수",
+   "pos": "명",
+   "easy": "a number that shows a level or change",
+   "ex": "The price index rose last month.",
+   "ex_ko": "지난달 물가 지수가 올랐어요.",
+   "cat": "t",
+   "ipa": "/ˈɪndɛks/",
+   "aud": "news/audio/2026-12-26-w2.mp3",
+   "wa": "news/audio/2026-12-26-k2.mp3"
+  },
+  {
+   "en": "outlook",
+   "ko": "전망",
+   "pos": "명",
+   "easy": "what people think will happen in the future",
+   "ex": "The sales outlook for next year is good.",
+   "ex_ko": "내년 판매 전망은 좋아요.",
+   "cat": "m",
+   "ipa": "/ˈaʊtlʊk/",
+   "aud": "news/audio/2026-12-26-w3.mp3",
+   "wa": "news/audio/2026-12-26-k3.mp3"
+  },
+  {
+   "en": "prospects",
+   "ko": "전망, 가능성",
+   "pos": "명",
+   "base": "prospect",
+   "easy": "chances of success in the future",
+   "ex": "Her job prospects are very good.",
+   "ex_ko": "그녀의 취업 전망은 아주 좋아요.",
+   "cat": "m",
+   "ipa": "/ˈprɑːspɛkts/",
+   "aud": "news/audio/2026-12-26-w4.mp3",
+   "wa": "news/audio/2026-12-26-k4.mp3"
+  }
+ ]
+}

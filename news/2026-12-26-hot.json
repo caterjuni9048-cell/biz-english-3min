@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-26",
+ "kind": "hot",
+ "title": "A Christmas Eve Supermoon Lights Up the Sky",
+ "title_ko": "크리스마스이브 밤하늘 밝힌 올해 마지막 슈퍼문",
+ "paras": [
+  "People around the world looked up at a special full moon around Christmas Eve. It was a supermoon, and the last one of 2026. The moon reached its full phase at 01:28 UTC on December 24, which was 10:28 a.m. in Korea, so it looked full on both the night before and the night of Christmas Eve.",
+  "A supermoon happens when a full moon comes when the moon is near its closest point to the Earth. Because of this, it looks a little bigger and brighter than usual. Several sources said this was the closest full moon to Earth since early 2018.",
+  "December's full moon is often called the Cold Moon, because it rises at the start of winter in the northern half of the world. To enjoy a supermoon, experts suggest watching it soon after it rises, when it looks large near the horizon."
+ ],
+ "paras_ko": [
+  "크리스마스이브 무렵 전 세계 사람들이 특별한 보름달을 올려다봤습니다. 슈퍼문이었고, 2026년의 마지막 슈퍼문이었습니다. 달은 12월 24일 01시 28분(UTC), 한국 시간으로 오전 10시 28분에 가장 둥글어졌기 때문에, 크리스마스이브 전날 밤과 당일 밤 모두 보름달처럼 보였습니다.",
+  "슈퍼문은 달이 지구에 가장 가까운 지점 근처에 있을 때 보름달이 뜨면 생깁니다. 그래서 평소보다 조금 더 크고 밝게 보입니다. 여러 매체는 이번이 2018년 초 이후 지구에 가장 가까운 보름달이라고 전했습니다.",
+  "12월 보름달은 북반구에서 겨울이 시작될 때 뜨기 때문에 흔히 '콜드 문(Cold Moon)'이라고 부릅니다. 슈퍼문을 즐기려면 달이 뜬 직후, 지평선 가까이에서 크게 보일 때 보라고 전문가들은 권합니다."
+ ],
+ "sources": [
+  {
+   "name": "Space.com",
+   "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect"
+  },
+  {
+   "name": "Forbes",
+   "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/24/in-photos-2026s-biggest-best-and-final-supermoon---a-239-year-event/",
+   "published": "2026-12-24"
+  },
+  {
+   "name": "Gizmodo",
+   "url": "https://gizmodo.com/the-biggest-supermoon-in-nearly-9-years-will-light-up-the-night-before-christmas-2000854801"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which supermoon of 2026 was this?",
+   "q_ko": "이번은 2026년의 몇 번째 슈퍼문이었나요?",
+   "opts": [
+    "The first",
+    "The last",
+    "The only"
+   ],
+   "opts_ko": [
+    "첫 번째",
+    "마지막",
+    "유일한"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 2026년의 마지막 슈퍼문이었습니다."
+  },
+  {
+   "q": "What makes a supermoon look bigger?",
+   "q_ko": "슈퍼문은 왜 더 크게 보이나요?",
+   "opts": [
+    "The moon is near its closest point to Earth",
+    "The sun is closer",
+    "There are no clouds"
+   ],
+   "opts_ko": [
+    "달이 지구에 가장 가까운 지점 근처에 있어서",
+    "태양이 더 가까워서",
+    "구름이 없어서"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 달이 지구에 가장 가까운 지점 근처에 있기 때문입니다."
+  },
+  {
+   "q": "What is December's full moon often called?",
+   "q_ko": "12월 보름달은 흔히 무엇이라고 부르나요?",
+   "opts": [
+    "The Snow Moon",
+    "The Harvest Moon",
+    "The Cold Moon"
+   ],
+   "opts_ko": [
+    "스노 문",
+    "하베스트 문",
+    "콜드 문"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 콜드 문이라고 부릅니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "full moon",
+   "ko": "보름달",
+   "pos": "구",
+   "easy": "the moon when it looks like a complete circle",
+   "ex": "We watched the full moon from the roof.",
+   "ex_ko": "옥상에서 보름달을 봤어요.",
+   "cat": "m",
+   "ipa": "/ˈfʊl ˈmuːn/",
+   "aud": "news/audio/2026-12-26-hot-w0.mp3",
+   "wa": "news/audio/2026-12-26-hot-k0.mp3"
+  },
+  {
+   "en": "phase",
+   "ko": "단계, (달의) 위상",
+   "pos": "명",
+   "easy": "one stage in a series of changes",
+   "ex": "The project is in its final phase.",
+   "ex_ko": "프로젝트가 마지막 단계에 있어요.",
+   "cat": "m",
+   "ipa": "/feɪz/",
+   "aud": "news/audio/2026-12-26-hot-w1.mp3",
+   "wa": "news/audio/2026-12-26-hot-k1.mp3"
+  },
+  {
+   "en": "brighter",
+   "ko": "더 밝은",
+   "pos": "형",
+   "base": "bright",
+   "easy": "giving more light",
+   "ex": "This lamp is brighter than the old one.",
+   "ex_ko": "이 램프가 예전 것보다 더 밝아요.",
+   "cat": "m",
+   "ipa": "/ˈbraɪtər/",
+   "aud": "news/audio/2026-12-26-hot-w2.mp3",
+   "wa": "news/audio/2026-12-26-hot-k2.mp3"
+  },
+  {
+   "en": "suggest",
+   "ko": "제안하다, 권하다",
+   "pos": "동",
+   "easy": "give an idea about what to do",
+   "ex": "I suggest leaving early.",
+   "ex_ko": "일찍 출발하는 걸 제안해요.",
+   "cat": "m",
+   "ipa": "/səˈdʒɛst/",
+   "aud": "news/audio/2026-12-26-hot-w3.mp3",
+   "wa": "news/audio/2026-12-26-hot-k3.mp3"
+  },
+  {
+   "en": "horizon",
+   "ko": "지평선, 수평선",
+   "pos": "명",
+   "easy": "the line where the sky seems to meet the land or sea",
+   "ex": "The sun went down below the horizon.",
+   "ex_ko": "해가 지평선 아래로 졌어요.",
+   "cat": "p",
+   "ipa": "/həˈraɪzən/",
+   "aud": "news/audio/2026-12-26-hot-w4.mp3",
+   "wa": "news/audio/2026-12-26-hot-k4.mp3"
+  }
+ ]
+}
