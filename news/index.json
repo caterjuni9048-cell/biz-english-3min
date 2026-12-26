@@ -1041,5 +1041,26 @@
 "kind": "ent",
 "title": "Wembanyama Scores 41 as Spurs Beat Knicks in Christmas Finals Rematch",
 "title_ko": "웸반야마 41점…샌안토니오, 크리스마스 '챔프전 리턴매치'서 뉴욕 제압"
+},
+{
+"id": "2026-12-27",
+"date": "2026-12-27",
+"kind": "biz",
+"title": "Tokyo Prices Rise 3.1% as Energy Bills Climb",
+"title_ko": "도쿄 12월 근원물가 3.1% 상승…전기·가스요금이 끌어올려"
+},
+{
+"id": "2026-12-27-hot",
+"date": "2026-12-27",
+"kind": "hot",
+"title": "UK Boxing Day Sales Get Off to a Steady Start",
+"title_ko": "영국 박싱데이 세일, 차분한 출발…쇼핑객 소폭 감소"
+},
+{
+"id": "2026-12-27-ent",
+"date": "2026-12-27",
+"kind": "ent",
+"title": "Liverpool Held to 1-1 Draw at Hull on Boxing Day",
+"title_ko": "리버풀, 박싱데이에 헐 시티와 1-1 무승부"
 }
 ]

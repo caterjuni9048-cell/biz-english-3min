@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-27",
+ "kind": "biz",
+ "title": "Tokyo Prices Rise 3.1% as Energy Bills Climb",
+ "title_ko": "도쿄 12월 근원물가 3.1% 상승…전기·가스요금이 끌어올려",
+ "paras": [
+  "Prices in Tokyo rose faster in December. Core consumer prices, which do not include fresh food, went up 3.1% from a year earlier, according to data released on December 25. It was the fastest rise since June 2025, but slightly lower than the 3.2% that economists had expected.",
+  "Energy was the main reason. City gas prices jumped 18.5%, and electricity rose 11.6%. Another measure that leaves out both fresh food and energy rose 2.6%, a little higher than in November.",
+  "Tokyo's numbers come out before the national figures, so they give an early signal about prices across Japan. The Bank of Japan raised its interest rate to 1.5% on December 18. Higher prices may lead the central bank to think about another rate rise next year, while families feel the pressure of bigger bills."
+ ],
+ "paras_ko": [
+  "도쿄의 물가가 12월에 더 빠르게 올랐습니다. 12월 25일 발표된 자료에 따르면 신선식품을 뺀 근원 소비자물가가 1년 전보다 3.1% 올랐습니다. 2025년 6월 이후 가장 빠른 상승이지만, 경제학자들이 예상한 3.2%보다는 조금 낮았습니다.",
+  "에너지가 주된 이유였습니다. 도시가스 요금은 18.5%, 전기요금은 11.6% 뛰었습니다. 신선식품과 에너지를 모두 뺀 다른 지표는 2.6% 올라 11월보다 조금 높았습니다.",
+  "도쿄 수치는 전국 수치보다 먼저 나오기 때문에 일본 전체 물가의 초기 신호가 됩니다. 일본은행은 12월 18일 금리를 1.5%로 올렸습니다. 물가가 더 오르면 중앙은행이 내년에 또 한 번 금리 인상을 고민할 수 있고, 가정은 늘어난 요금에 부담을 느끼게 됩니다."
+ ],
+ "sources": [
+  {
+   "name": "Jiji Press",
+   "url": "https://jen.jiji.com/business/economy/2026122500393/",
+   "published": "2026-12-25"
+  },
+  {
+   "name": "Trading Economics",
+   "url": "https://tradingeconomics.com/japan/tokyo-core-cpi/news/512496"
+  },
+  {
+   "name": "Longbridge",
+   "url": "https://longbridge.com/en/news/309731348"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Tokyo's core prices rise in December?",
+   "q_ko": "도쿄 12월 근원물가는 얼마나 올랐나요?",
+   "opts": [
+    "2.6%",
+    "3.1%",
+    "3.2%"
+   ],
+   "opts_ko": [
+    "2.6%",
+    "3.1%",
+    "3.2%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 3.1% 올랐습니다."
+  },
+  {
+   "q": "What was the main reason for the rise?",
+   "q_ko": "상승의 주된 이유는 무엇이었나요?",
+   "opts": [
+    "Energy",
+    "Fresh food",
+    "Clothes"
+   ],
+   "opts_ko": [
+    "에너지",
+    "신선식품",
+    "옷"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 에너지가 주된 이유였습니다."
+  },
+  {
+   "q": "Why are Tokyo's numbers important?",
+   "q_ko": "도쿄 수치가 중요한 이유는 무엇인가요?",
+   "opts": [
+    "Tokyo has the lowest prices",
+    "They are the final national data",
+    "They come out before the national figures"
+   ],
+   "opts_ko": [
+    "도쿄 물가가 가장 낮아서",
+    "전국 최종 자료라서",
+    "전국 수치보다 먼저 나와서"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 전국 수치보다 먼저 나와 초기 신호가 됩니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "core",
+   "ko": "근원의, 핵심의",
+   "pos": "형",
+   "easy": "main, without the parts that change a lot",
+   "ex": "Core inflation leaves out food prices.",
+   "ex_ko": "근원 물가는 식품 가격을 빼요.",
+   "cat": "t",
+   "ipa": "/kɔːr/",
+   "aud": "news/audio/2026-12-27-w0.mp3",
+   "wa": "news/audio/2026-12-27-k0.mp3"
+  },
+  {
+   "en": "energy",
+   "ko": "에너지",
+   "pos": "명",
+   "easy": "power from electricity, gas or oil",
+   "ex": "Energy costs are high this winter.",
+   "ex_ko": "이번 겨울 에너지 비용이 높아요.",
+   "cat": "m",
+   "ipa": "/ˈɛnərdʒi/",
+   "aud": "news/audio/2026-12-27-w1.mp3",
+   "wa": "news/audio/2026-12-27-k1.mp3"
+  },
+  {
+   "en": "measure",
+   "ko": "지표, 척도",
+   "pos": "명",
+   "easy": "a way to check the size or amount of something",
+   "ex": "Sales are one measure of success.",
+   "ex_ko": "매출은 성공의 한 가지 척도예요.",
+   "cat": "m",
+   "ipa": "/ˈmɛʒər/",
+   "aud": "news/audio/2026-12-27-w2.mp3",
+   "wa": "news/audio/2026-12-27-k2.mp3"
+  },
+  {
+   "en": "signal",
+   "ko": "신호",
+   "pos": "명",
+   "easy": "a sign that shows something",
+   "ex": "Rising orders are a good signal.",
+   "ex_ko": "주문 증가는 좋은 신호예요.",
+   "cat": "m",
+   "ipa": "/ˈsɪɡnəl/",
+   "aud": "news/audio/2026-12-27-w3.mp3",
+   "wa": "news/audio/2026-12-27-k3.mp3"
+  },
+  {
+   "en": "pressure",
+   "ko": "부담, 압박",
+   "pos": "명",
+   "easy": "a feeling of stress from a problem",
+   "ex": "Rising rent puts pressure on small shops.",
+   "ex_ko": "오르는 임대료가 작은 가게에 부담을 줘요.",
+   "cat": "m",
+   "ipa": "/ˈprɛʃər/",
+   "aud": "news/audio/2026-12-27-w4.mp3",
+   "wa": "news/audio/2026-12-27-k4.mp3"
+  }
+ ]
+}

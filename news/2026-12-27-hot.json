@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-27",
+ "kind": "hot",
+ "title": "UK Boxing Day Sales Get Off to a Steady Start",
+ "title_ko": "영국 박싱데이 세일, 차분한 출발…쇼핑객 소폭 감소",
+ "paras": [
+  "Boxing Day, the day after Christmas, is one of the biggest shopping days of the year in the United Kingdom. This year, the sales got off to a steady start. Data from MRI Software showed that the number of shoppers at UK stores by midday was only 0.2% lower than last year.",
+  "However, reports said the number of shoppers fell more later in the day. Some big retailers, such as John Lewis, Marks and Spencer and Next, kept most of their stores closed on Boxing Day. Barclays expected people to spend about 3 billion pounds on the day, down from 3.6 billion pounds last year.",
+  "Boxing Day sales are a tradition in the UK, and many people go shopping for discounts after Christmas. But more and more shoppers now buy online from home, so the crowds in shopping streets are not always as big as they used to be."
+ ],
+ "paras_ko": [
+  "크리스마스 다음 날인 박싱데이는 영국에서 1년 중 가장 큰 쇼핑일 중 하나입니다. 올해 세일은 차분하게 출발했습니다. MRI 소프트웨어 자료에 따르면 정오까지 영국 매장 방문객 수는 작년보다 0.2% 적었을 뿐입니다.",
+  "하지만 보도에 따르면 오후 늦게는 방문객이 더 많이 줄었습니다. 존 루이스, 막스 앤드 스펜서, 넥스트 같은 일부 대형 소매업체는 박싱데이에 대부분 매장 문을 닫았습니다. 바클레이스는 이날 소비가 작년 36억 파운드에서 줄어든 약 30억 파운드일 것으로 예상했습니다.",
+  "박싱데이 세일은 영국의 전통이고, 많은 사람이 크리스마스 뒤 할인을 찾아 쇼핑하러 갑니다. 하지만 요즘은 집에서 온라인으로 사는 사람이 점점 늘어, 쇼핑가의 인파가 예전만큼 크지 않을 때가 많습니다."
+ ],
+ "sources": [
+  {
+   "name": "Yahoo News UK (PA)",
+   "url": "https://uk.news.yahoo.com/boxing-day-sales-off-steady-140411663.html",
+   "published": "2026-12-26"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/article/035e830cba914a2b9cd8ca47375d836d-5HjdpwZ_2/"
+  },
+  {
+   "name": "UK Pulse",
+   "url": "https://ukpulse.co.uk/news/boxing-day-sales-off-to-steady-start-with-02-footfall-dip"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much lower was the number of shoppers by midday?",
+   "q_ko": "정오까지 쇼핑객 수는 얼마나 적었나요?",
+   "opts": [
+    "0.2%",
+    "11%",
+    "3%"
+   ],
+   "opts_ko": [
+    "0.2%",
+    "11%",
+    "3%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 작년보다 0.2% 적었습니다."
+  },
+  {
+   "q": "How much did Barclays expect people to spend?",
+   "q_ko": "바클레이스는 소비액을 얼마로 예상했나요?",
+   "opts": [
+    "About 3.6 billion pounds",
+    "About 3 billion pounds",
+    "About 1 billion pounds"
+   ],
+   "opts_ko": [
+    "약 36억 파운드",
+    "약 30억 파운드",
+    "약 10억 파운드"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 약 30억 파운드로 예상했습니다."
+  },
+  {
+   "q": "What did some big retailers do on Boxing Day?",
+   "q_ko": "일부 대형 소매업체는 박싱데이에 무엇을 했나요?",
+   "opts": [
+    "They doubled their discounts",
+    "They opened all night",
+    "They kept most stores closed"
+   ],
+   "opts_ko": [
+    "할인을 두 배로 했다",
+    "밤새 문을 열었다",
+    "대부분 매장 문을 닫았다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 대부분 매장 문을 닫았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "steady",
+   "ko": "꾸준한, 안정된",
+   "pos": "형",
+   "easy": "not changing much",
+   "ex": "Our sales were steady this month.",
+   "ex_ko": "이번 달 매출은 안정적이었어요.",
+   "cat": "m",
+   "ipa": "/ˈstɛdi/",
+   "aud": "news/audio/2026-12-27-hot-w0.mp3",
+   "wa": "news/audio/2026-12-27-hot-k0.mp3"
+  },
+  {
+   "en": "midday",
+   "ko": "정오",
+   "pos": "명",
+   "easy": "12 o'clock in the daytime",
+   "ex": "Let's meet at midday.",
+   "ex_ko": "정오에 만나요.",
+   "cat": "m",
+   "ipa": "/ˌmɪdˈdeɪ/",
+   "aud": "news/audio/2026-12-27-hot-w1.mp3",
+   "wa": "news/audio/2026-12-27-hot-k1.mp3"
+  },
+  {
+   "en": "retailers",
+   "ko": "소매업체",
+   "pos": "명",
+   "base": "retailer",
+   "easy": "companies that sell goods to the public",
+   "ex": "Many retailers offer free delivery.",
+   "ex_ko": "많은 소매업체가 무료 배송을 해요.",
+   "cat": "m",
+   "ipa": "/ˈriːteɪlərz/",
+   "aud": "news/audio/2026-12-27-hot-w2.mp3",
+   "wa": "news/audio/2026-12-27-hot-k2.mp3"
+  },
+  {
+   "en": "discounts",
+   "ko": "할인",
+   "pos": "명",
+   "base": "discount",
+   "easy": "lower prices than usual",
+   "ex": "The store has big discounts today.",
+   "ex_ko": "그 가게는 오늘 할인을 크게 해요.",
+   "cat": "m",
+   "ipa": "/ˈdɪskaʊnts/",
+   "aud": "news/audio/2026-12-27-hot-w3.mp3",
+   "wa": "news/audio/2026-12-27-hot-k3.mp3"
+  },
+  {
+   "en": "crowds",
+   "ko": "인파, 군중",
+   "pos": "명",
+   "base": "crowd",
+   "easy": "large groups of people",
+   "ex": "There were big crowds at the station.",
+   "ex_ko": "역에 인파가 많았어요.",
+   "cat": "m",
+   "ipa": "/kraʊdz/",
+   "aud": "news/audio/2026-12-27-hot-w4.mp3",
+   "wa": "news/audio/2026-12-27-hot-k4.mp3"
+  }
+ ]
+}

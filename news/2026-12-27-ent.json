@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-27",
+ "kind": "ent",
+ "title": "Liverpool Held to 1-1 Draw at Hull on Boxing Day",
+ "title_ko": "리버풀, 박싱데이에 헐 시티와 1-1 무승부",
+ "paras": [
+  "Liverpool drew 1-1 away at Hull City in the Premier League on Boxing Day, December 26. Alexis Mac Allister gave Liverpool the lead with a header just before half-time, but Hull defender John Egan scored the equalizer around the hour mark.",
+  "Liverpool had more good chances, but they could not score a second goal. Late in the game, Alexander Isak headed a chance over the bar. After the match, Liverpool stayed in fourth place in the table.",
+  "The Boxing Day games are a big tradition in English football, and fans across the country fill the stadiums on December 26. For Hull, holding a top team to a draw at home was a proud result. For Liverpool, it was a chance to win that slipped away."
+ ],
+ "paras_ko": [
+  "리버풀이 12월 26일 박싱데이 프리미어리그 원정 경기에서 헐 시티와 1-1로 비겼습니다. 알렉시스 맥 알리스테르가 전반 종료 직전 헤더로 리버풀에 리드를 안겼지만, 헐 수비수 존 이건이 후반 한 시간쯤 동점골을 넣었습니다.",
+  "리버풀은 좋은 기회가 더 많았지만 두 번째 골을 넣지 못했습니다. 경기 막판 알렉산데르 이사크의 헤더는 크로스바를 넘어갔습니다. 경기 후 리버풀은 리그 4위를 유지했습니다.",
+  "박싱데이 경기는 잉글랜드 축구의 큰 전통이고, 12월 26일에는 전국의 팬들이 경기장을 가득 채웁니다. 헐에게 홈에서 강팀과 비긴 것은 자랑스러운 결과였습니다. 리버풀에게는 놓친 승리의 기회였습니다."
+ ],
+ "sources": [
+  {
+   "name": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
+   "published": "2026-12-26"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401878733",
+   "published": "2026-12-26"
+  },
+  {
+   "name": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/match-report-liverpool-held-hull-194300600.html"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who scored Liverpool's goal?",
+   "q_ko": "리버풀의 골을 넣은 선수는 누구인가요?",
+   "opts": [
+    "John Egan",
+    "Alexander Isak",
+    "Alexis Mac Allister"
+   ],
+   "opts_ko": [
+    "존 이건",
+    "알렉산데르 이사크",
+    "알렉시스 맥 알리스테르"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 맥 알리스테르가 헤더로 넣었습니다."
+  },
+  {
+   "q": "Where is Liverpool in the table after the match?",
+   "q_ko": "경기 후 리버풀은 몇 위인가요?",
+   "opts": [
+    "Fourth",
+    "First",
+    "Tenth"
+   ],
+   "opts_ko": [
+    "4위",
+    "1위",
+    "10위"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 4위를 유지했습니다."
+  },
+  {
+   "q": "On what date are Boxing Day games played?",
+   "q_ko": "박싱데이 경기는 며칠에 열리나요?",
+   "opts": [
+    "December 24",
+    "December 26",
+    "January 1"
+   ],
+   "opts_ko": [
+    "12월 24일",
+    "12월 26일",
+    "1월 1일"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 12월 26일입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "drew",
+   "ko": "비기다",
+   "pos": "동",
+   "base": "draw",
+   "easy": "finished a game with the same score",
+   "ex": "The two teams drew 2-2.",
+   "ex_ko": "두 팀은 2-2로 비겼어요.",
+   "cat": "p",
+   "ipa": "/druː/",
+   "aud": "news/audio/2026-12-27-ent-w0.mp3",
+   "wa": "news/audio/2026-12-27-ent-k0.mp3"
+  },
+  {
+   "en": "header",
+   "ko": "헤더",
+   "pos": "명",
+   "easy": "hitting the ball with your head",
+   "ex": "He scored with a header.",
+   "ex_ko": "그는 헤더로 골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈhɛdər/",
+   "aud": "news/audio/2026-12-27-ent-w1.mp3",
+   "wa": "news/audio/2026-12-27-ent-k1.mp3"
+  },
+  {
+   "en": "equalizer",
+   "ko": "동점골",
+   "pos": "명",
+   "easy": "a goal that makes the score equal",
+   "ex": "They scored the equalizer in the last minute.",
+   "ex_ko": "그들은 마지막 1분에 동점골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈiːkwəˌlaɪzər/",
+   "aud": "news/audio/2026-12-27-ent-w2.mp3",
+   "wa": "news/audio/2026-12-27-ent-k2.mp3"
+  },
+  {
+   "en": "chances",
+   "ko": "기회",
+   "pos": "명",
+   "base": "chance",
+   "easy": "times when something good could happen",
+   "ex": "We had many chances to win.",
+   "ex_ko": "우리는 이길 기회가 많았어요.",
+   "cat": "m",
+   "ipa": "/ˈtʃænsɪz/",
+   "aud": "news/audio/2026-12-27-ent-w3.mp3",
+   "wa": "news/audio/2026-12-27-ent-k3.mp3"
+  },
+  {
+   "en": "proud",
+   "ko": "자랑스러운",
+   "pos": "형",
+   "easy": "feeling happy about something good you did",
+   "ex": "I am proud of my team.",
+   "ex_ko": "우리 팀이 자랑스러워요.",
+   "cat": "m",
+   "ipa": "/praʊd/",
+   "aud": "news/audio/2026-12-27-ent-w4.mp3",
+   "wa": "news/audio/2026-12-27-ent-k4.mp3"
+  }
+ ]
+}
