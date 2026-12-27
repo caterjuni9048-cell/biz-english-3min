@@ -660,7 +660,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v53",APP_DATE="2026-12-15";
+var APP_VER="v54",APP_DATE="2026-12-27";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2112,9 +2112,10 @@ function nwLinkAud(){
   nwFetch("news/ex-audio.json").then(function(m){var ch=false;(S.custom||[]).forEach(function(c){if(!c.aud&&m&&m[c.en]){c.aud=m[c.en];ch=true;}});if(ch){buildItems();save();if(view!=="session")render();}},function(){});
 }
 function nwInit(){
-  if((NW.idx&&!NW.err)||NW.loading)return;NW.loading=true;nwLinkAud();
+  /* 실패한 뒤에는 바로 다시 부르지 않는다(실패→render→다시 부름 무한 반복 방지). Claude 링크는 접속 자체가 막혀 재시도 없음 */
+  if(NW.loading||(NW.idx&&(!NW.err||NW.err==="claude"||Date.now()-NW.errT<60000)))return;NW.loading=true;nwLinkAud();
   nwFetch("news/index.json").then(function(x){NW.loading=false;NW.idx=(Array.isArray(x)?x:[]).map(nwNorm);NW.err="";if(view==="home"||view==="news")render();},
-    function(){NW.loading=false;NW.idx=[];NW.err=C?"claude":"net";if(view==="home"||view==="news")render();});
+    function(){NW.loading=false;NW.idx=[];NW.errT=Date.now();NW.err=C?"claude":"net";if(view==="home"||view==="news")render();});
 }
 function nwDone(id){return (S.news||[]).filter(function(r){return r.site==="today"&&r.date===id;})[0];}
 function nwRow(x,showDate){var dn=nwDone(x.id);return '<button class="li btnli" data-act="nwopen" data-d="'+x.id+'"><div><b lang="en">'+esc(x.title)+"</b><span>"+NKIND[x.kind]+" · "+(showDate?x.date.slice(5).replace("-","/")+" · ":"")+esc(x.title_ko||"")+"</span></div>"+(dn?'<span class="badge">'+dn.ok+"/"+dn.n+"</span>":'<span class="go">읽기 →</span>')+"</button>";}
