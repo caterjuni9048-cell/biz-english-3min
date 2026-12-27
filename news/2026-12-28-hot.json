@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-28",
+ "kind": "hot",
+ "title": "Movies Pack Theaters on a Near-Record Christmas Weekend",
+ "title_ko": "크리스마스 주말 북미 극장가 '역대급' 흥행…'어벤져스: 둠스데이' 1위",
+ "paras": [
+  "Movie theaters in North America had one of their busiest Christmas weekends ever. Avengers: Doomsday was the top film again in its second weekend, according to early estimates reported on December 27.",
+  "A new family adventure, Jumanji: Open World, also had a strong start. It earned about 25.8 million dollars on Christmas Day alone, a record for a film opening on that holiday. Dune: Part Three, which came out the week before, also stayed among the top films.",
+  "Before the weekend, some experts thought ticket sales could beat the Christmas weekend record from 2015, when Star Wars: The Force Awakens was in theaters. Early numbers suggest the total came close but fell a little short. Final figures will come out in the next few days. Holiday weekends are important for cinemas, because many families go to the movies together during the break."
+ ],
+ "paras_ko": [
+  "북미 극장가가 역대 가장 바쁜 크리스마스 주말 중 하나를 보냈습니다. 12월 27일 나온 초기 추정치에 따르면 '어벤져스: 둠스데이'가 개봉 2주 차 주말에도 1위를 지켰습니다.",
+  "새 가족 모험 영화 '쥬만지: 오픈 월드'도 강하게 출발했습니다. 크리스마스 당일에만 약 2,580만 달러를 벌어, 그날 개봉한 영화 중 최고 기록을 세웠습니다. 일주일 전 개봉한 '듄: 파트 3'도 상위권을 지켰습니다.",
+  "주말 전 일부 전문가들은 '스타워즈: 깨어난 포스'가 상영되던 2015년의 크리스마스 주말 기록을 넘을 수 있다고 봤습니다. 초기 수치로는 기록에 가까웠지만 조금 못 미친 것으로 보입니다. 최종 수치는 며칠 안에 나옵니다. 연휴 주말은 많은 가족이 함께 영화를 보러 가기 때문에 극장에 중요합니다."
+ ],
+ "sources": [
+  {
+   "name": "Deadline",
+   "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+   "published": "2026-12-27"
+  },
+  {
+   "name": "Forbes",
+   "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/avengers-doomsday-leads-one-of-best-christmas-days-at-box-office-ever/",
+   "published": "2026-12-26"
+  },
+  {
+   "name": "Daily Geek Report",
+   "url": "https://dailygeekreport.com/2026/12/26/box-office-doomsday-leads-near-record-christmas-weekend/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which film was number one over the Christmas weekend?",
+   "q_ko": "크리스마스 주말 1위 영화는 무엇인가요?",
+   "opts": [
+    "Jumanji: Open World",
+    "Avengers: Doomsday",
+    "Dune: Part Three"
+   ],
+   "opts_ko": [
+    "쥬만지: 오픈 월드",
+    "어벤져스: 둠스데이",
+    "듄: 파트 3"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 어벤져스: 둠스데이가 1위였습니다."
+  },
+  {
+   "q": "What record did Jumanji: Open World set?",
+   "q_ko": "쥬만지: 오픈 월드는 어떤 기록을 세웠나요?",
+   "opts": [
+    "Best Christmas Day opening",
+    "Longest movie ever",
+    "Most tickets in one year"
+   ],
+   "opts_ko": [
+    "크리스마스 당일 개봉 최고 수익",
+    "역대 가장 긴 영화",
+    "1년 최다 관객"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 크리스마스 당일 개봉 영화 최고 기록입니다."
+  },
+  {
+   "q": "Did the weekend beat the 2015 record?",
+   "q_ko": "이번 주말이 2015년 기록을 넘었나요?",
+   "opts": [
+    "Yes, easily",
+    "Yes, by a little",
+    "Early numbers say it fell a little short"
+   ],
+   "opts_ko": [
+    "네, 쉽게 넘었다",
+    "네, 조금 넘었다",
+    "초기 수치로는 조금 못 미쳤다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 기록에 가까웠지만 조금 못 미친 것으로 보입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "estimates",
+   "ko": "추정치",
+   "pos": "명",
+   "base": "estimate",
+   "easy": "numbers that are close guesses",
+   "ex": "Early estimates show strong sales.",
+   "ex_ko": "초기 추정치로는 판매가 강해요.",
+   "cat": "m",
+   "ipa": "/ˈɛstɪməts/",
+   "aud": "news/audio/2026-12-28-hot-w0.mp3",
+   "wa": "news/audio/2026-12-28-hot-k0.mp3"
+  },
+  {
+   "en": "adventure",
+   "ko": "모험",
+   "pos": "명",
+   "easy": "an exciting and unusual experience",
+   "ex": "The movie is a big adventure story.",
+   "ex_ko": "그 영화는 큰 모험 이야기예요.",
+   "cat": "p",
+   "ipa": "/ədˈvɛntʃər/",
+   "aud": "news/audio/2026-12-28-hot-w1.mp3",
+   "wa": "news/audio/2026-12-28-hot-k1.mp3"
+  },
+  {
+   "en": "earned",
+   "ko": "벌다",
+   "pos": "동",
+   "base": "earn",
+   "easy": "got money for work or sales",
+   "ex": "The film earned a lot on its first day.",
+   "ex_ko": "그 영화는 첫날 많이 벌었어요.",
+   "cat": "m",
+   "ipa": "/ɜːrnd/",
+   "aud": "news/audio/2026-12-28-hot-w2.mp3",
+   "wa": "news/audio/2026-12-28-hot-k2.mp3"
+  },
+  {
+   "en": "total",
+   "ko": "총계, 합계",
+   "pos": "명",
+   "easy": "the whole amount",
+   "ex": "The total was more than we expected.",
+   "ex_ko": "합계가 예상보다 많았어요.",
+   "cat": "m",
+   "ipa": "/ˈtoʊtəl/",
+   "aud": "news/audio/2026-12-28-hot-w3.mp3",
+   "wa": "news/audio/2026-12-28-hot-k3.mp3"
+  },
+  {
+   "en": "short",
+   "ko": "부족한, 못 미치는",
+   "pos": "형",
+   "easy": "not reaching a goal",
+   "ex": "We were ten dollars short.",
+   "ex_ko": "10달러가 모자랐어요.",
+   "cat": "m",
+   "ipa": "/ʃɔːrt/",
+   "aud": "news/audio/2026-12-28-hot-w4.mp3",
+   "wa": "news/audio/2026-12-28-hot-k4.mp3"
+  }
+ ]
+}

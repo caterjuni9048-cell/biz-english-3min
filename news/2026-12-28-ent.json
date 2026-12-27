@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-28",
+ "kind": "ent",
+ "title": "Arsenal Held 1-1 at Crystal Palace After Late Disasi Header",
+ "title_ko": "아스널, 팰리스 원정 1-1…디사시 막판 헤더에 승점 2 놓쳐",
+ "paras": [
+  "Arsenal drew 1-1 away at Crystal Palace in the Premier League on Sunday, December 27. Kai Havertz gave the league leaders the lead in the 71st minute after a pass from Martin Odegaard.",
+  "But Palace fought back. In the 80th minute, defender Axel Disasi scored with a header from a Daichi Kamada free kick. Arsenal could not find a winner after that. It was the ninth game in a row in which Arsenal let in at least one goal.",
+  "Even with the draw, Arsenal stayed at the top of the table. Still, dropping points in games like this can matter a lot at the end of the season. The busy holiday schedule gives players little time to rest, so every point is valuable."
+ ],
+ "paras_ko": [
+  "아스널이 12월 27일 일요일 프리미어리그 원정 경기에서 크리스털 팰리스와 1-1로 비겼습니다. 카이 하베르츠가 마르틴 외데고르의 패스를 받아 71분에 리그 선두 아스널에 리드를 안겼습니다.",
+  "하지만 팰리스가 반격했습니다. 80분, 수비수 악셀 디사시가 가마다 다이치의 프리킥을 헤더로 넣었습니다. 아스널은 그 뒤 결승골을 넣지 못했습니다. 아스널은 9경기 연속 실점을 기록했습니다.",
+  "무승부에도 아스널은 리그 1위를 지켰습니다. 그래도 이런 경기에서 승점을 잃는 것은 시즌 막바지에 크게 중요할 수 있습니다. 바쁜 연말 일정으로 선수들이 쉴 시간이 거의 없어, 승점 하나하나가 소중합니다."
+ ],
+ "sources": [
+  {
+   "name": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/crystal-palace-arsenal_mtc21882996/live-commentary.shtml"
+  },
+  {
+   "name": "NBC Sports",
+   "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27",
+   "published": "2026-12-27"
+  },
+  {
+   "name": "VAVEL",
+   "url": "https://www.vavel.com/en-us/soccer/2026/12/27/1285200-crystal-palace-vs-arsenal-live-score-premier-league.html",
+   "published": "2026-12-27"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who scored Arsenal's goal?",
+   "q_ko": "아스널의 골을 넣은 선수는 누구인가요?",
+   "opts": [
+    "Martin Odegaard",
+    "Kai Havertz",
+    "Axel Disasi"
+   ],
+   "opts_ko": [
+    "마르틴 외데고르",
+    "카이 하베르츠",
+    "악셀 디사시"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 하베르츠가 71분에 넣었습니다."
+  },
+  {
+   "q": "How did Disasi score?",
+   "q_ko": "디사시는 어떻게 골을 넣었나요?",
+   "opts": [
+    "With a penalty",
+    "With a long shot",
+    "With a header from a free kick"
+   ],
+   "opts_ko": [
+    "페널티킥으로",
+    "중거리 슛으로",
+    "프리킥을 헤더로"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 가마다의 프리킥을 헤더로 넣었습니다."
+  },
+  {
+   "q": "Where is Arsenal in the table after the draw?",
+   "q_ko": "무승부 후 아스널은 몇 위인가요?",
+   "opts": [
+    "At the top",
+    "Fourth",
+    "Near the bottom"
+   ],
+   "opts_ko": [
+    "1위",
+    "4위",
+    "하위권"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 리그 1위를 지켰습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "leaders",
+   "ko": "선두",
+   "pos": "명",
+   "base": "leader",
+   "easy": "the team in first place",
+   "ex": "The leaders lost their first game.",
+   "ex_ko": "선두 팀이 첫 패배를 당했어요.",
+   "cat": "p",
+   "ipa": "/ˈliːdərz/",
+   "aud": "news/audio/2026-12-28-ent-w0.mp3",
+   "wa": "news/audio/2026-12-28-ent-k0.mp3"
+  },
+  {
+   "en": "free kick",
+   "ko": "프리킥",
+   "pos": "구",
+   "easy": "a kick given after a foul",
+   "ex": "He scored from a free kick.",
+   "ex_ko": "그는 프리킥으로 골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈfriː ˈkɪk/",
+   "aud": "news/audio/2026-12-28-ent-w1.mp3",
+   "wa": "news/audio/2026-12-28-ent-k1.mp3"
+  },
+  {
+   "en": "winner",
+   "ko": "결승골",
+   "pos": "명",
+   "easy": "the goal that wins the game",
+   "ex": "She scored the winner in the last minute.",
+   "ex_ko": "그녀가 마지막 1분에 결승골을 넣었어요.",
+   "cat": "p",
+   "ipa": "/ˈwɪnər/",
+   "aud": "news/audio/2026-12-28-ent-w2.mp3",
+   "wa": "news/audio/2026-12-28-ent-k2.mp3"
+  },
+  {
+   "en": "dropping",
+   "ko": "잃다, 놓치다",
+   "pos": "동",
+   "base": "drop",
+   "easy": "losing something you had",
+   "ex": "Dropping points at home is bad news.",
+   "ex_ko": "홈에서 승점을 잃는 건 나쁜 소식이에요.",
+   "cat": "p",
+   "ipa": "/ˈdrɑːpɪŋ/",
+   "aud": "news/audio/2026-12-28-ent-w3.mp3",
+   "wa": "news/audio/2026-12-28-ent-k3.mp3"
+  },
+  {
+   "en": "valuable",
+   "ko": "소중한, 가치 있는",
+   "pos": "형",
+   "easy": "very useful or important",
+   "ex": "Your advice is very valuable.",
+   "ex_ko": "당신의 조언은 아주 소중해요.",
+   "cat": "m",
+   "ipa": "/ˈvæljuːəbəl/",
+   "aud": "news/audio/2026-12-28-ent-w4.mp3",
+   "wa": "news/audio/2026-12-28-ent-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-28",
+ "kind": "biz",
+ "title": "China's Industrial Profit Growth Slows Sharply in November",
+ "title_ko": "中 11월 공업이익 증가율 4.9%로 둔화…전자는 호조, 자동차는 부진",
+ "paras": [
+  "Profits at Chinese industrial companies rose 4.9% in November from a year earlier, according to data released by China's statistics bureau on December 27. That was a sharp slowdown from a gain of 20.1% in October, and the weakest growth in three months.",
+  "For the first eleven months of the year, profits rose 14.8% to about 7.45 trillion yuan. Electronics makers were the biggest reason for the increase, as demand for products linked to AI stayed strong. Other industries had a harder time. Profits at carmakers fell 28.5% in the period, as demand at home weakened.",
+  "Industrial profits show how much money factories and other big producers are making. When profits grow slowly, companies may spend less on new workers and machines. Many economists will watch whether China's economy picks up again in the new year."
+ ],
+ "paras_ko": [
+  "중국 통계국이 12월 27일 발표한 자료에 따르면 11월 중국 공업기업 이익이 1년 전보다 4.9% 늘었습니다. 10월의 20.1% 증가에서 크게 둔화한 것으로, 석 달 만에 가장 약한 증가세입니다.",
+  "올해 첫 11개월 동안 이익은 14.8% 늘어 약 7조 4500억 위안이었습니다. AI 관련 제품 수요가 강하게 이어지면서 전자제품 제조업체가 증가의 가장 큰 이유였습니다. 다른 산업은 더 어려웠습니다. 국내 수요가 약해지면서 같은 기간 자동차 업체의 이익은 28.5% 줄었습니다.",
+  "공업 이익은 공장과 다른 대형 생산업체가 돈을 얼마나 버는지 보여 줍니다. 이익이 느리게 늘면 회사들은 새 직원과 기계에 돈을 덜 쓸 수 있습니다. 많은 경제학자가 새해에 중국 경제가 다시 살아날지 지켜볼 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "New Straits Times (Reuters)",
+   "url": "https://www.nst.com.my/business/economy/2026/12/1607138/chinas-industrial-profit-growth-slows-three-month-low-november"
+  },
+  {
+   "name": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html",
+   "published": "2026-12-27"
+  },
+  {
+   "name": "WHBL (Reuters)",
+   "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did industrial profits rise in November?",
+   "q_ko": "11월 공업 이익은 얼마나 늘었나요?",
+   "opts": [
+    "20.1%",
+    "14.8%",
+    "4.9%"
+   ],
+   "opts_ko": [
+    "20.1%",
+    "14.8%",
+    "4.9%"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 4.9% 늘었습니다."
+  },
+  {
+   "q": "Which industry was the biggest reason for the increase?",
+   "q_ko": "증가의 가장 큰 이유는 어떤 산업이었나요?",
+   "opts": [
+    "Electronics",
+    "Cars",
+    "Electricity"
+   ],
+   "opts_ko": [
+    "전자",
+    "자동차",
+    "전력"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 전자제품 제조업체였습니다."
+  },
+  {
+   "q": "What happened to carmakers' profits?",
+   "q_ko": "자동차 업체의 이익은 어떻게 됐나요?",
+   "opts": [
+    "They doubled",
+    "They fell 28.5%",
+    "They stayed the same"
+   ],
+   "opts_ko": [
+    "두 배가 됐다",
+    "28.5% 줄었다",
+    "그대로였다"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 28.5% 줄었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "profits",
+   "ko": "이익",
+   "pos": "명",
+   "base": "profit",
+   "easy": "money a company keeps after costs",
+   "ex": "Our profits grew this year.",
+   "ex_ko": "올해 우리 이익이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈprɑːfɪts/",
+   "aud": "news/audio/2026-12-28-w0.mp3",
+   "wa": "news/audio/2026-12-28-k0.mp3"
+  },
+  {
+   "en": "slowdown",
+   "ko": "둔화",
+   "pos": "명",
+   "easy": "a time when something becomes slower",
+   "ex": "There is a slowdown in sales.",
+   "ex_ko": "판매가 둔화되고 있어요.",
+   "cat": "m",
+   "ipa": "/ˈsloʊdaʊn/",
+   "aud": "news/audio/2026-12-28-w1.mp3",
+   "wa": "news/audio/2026-12-28-k1.mp3"
+  },
+  {
+   "en": "trillion",
+   "ko": "조(1,000,000,000,000)",
+   "pos": "명",
+   "easy": "a million million",
+   "ex": "The company is worth over one trillion won.",
+   "ex_ko": "그 회사는 가치가 1조 원이 넘어요.",
+   "cat": "t",
+   "ipa": "/ˈtrɪliən/",
+   "aud": "news/audio/2026-12-28-w2.mp3",
+   "wa": "news/audio/2026-12-28-k2.mp3"
+  },
+  {
+   "en": "demand",
+   "ko": "수요",
+   "pos": "명",
+   "easy": "how much people want to buy something",
+   "ex": "Demand for umbrellas is high in summer.",
+   "ex_ko": "여름에는 우산 수요가 높아요.",
+   "cat": "m",
+   "ipa": "/dɪˈmænd/",
+   "aud": "news/audio/2026-12-28-w3.mp3",
+   "wa": "news/audio/2026-12-28-k3.mp3"
+  },
+  {
+   "en": "producers",
+   "ko": "생산자, 생산업체",
+   "pos": "명",
+   "base": "producer",
+   "easy": "companies that make goods",
+   "ex": "Many producers raised their prices.",
+   "ex_ko": "많은 생산업체가 가격을 올렸어요.",
+   "cat": "m",
+   "ipa": "/prəˈduːsərz/",
+   "aud": "news/audio/2026-12-28-w4.mp3",
+   "wa": "news/audio/2026-12-28-k4.mp3"
+  }
+ ]
+}

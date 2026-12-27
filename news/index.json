@@ -1062,5 +1062,26 @@
 "kind": "ent",
 "title": "Liverpool Held to 1-1 Draw at Hull on Boxing Day",
 "title_ko": "리버풀, 박싱데이에 헐 시티와 1-1 무승부"
+},
+{
+"id": "2026-12-28",
+"date": "2026-12-28",
+"kind": "biz",
+"title": "China's Industrial Profit Growth Slows Sharply in November",
+"title_ko": "中 11월 공업이익 증가율 4.9%로 둔화…전자는 호조, 자동차는 부진"
+},
+{
+"id": "2026-12-28-hot",
+"date": "2026-12-28",
+"kind": "hot",
+"title": "Movies Pack Theaters on a Near-Record Christmas Weekend",
+"title_ko": "크리스마스 주말 북미 극장가 '역대급' 흥행…'어벤져스: 둠스데이' 1위"
+},
+{
+"id": "2026-12-28-ent",
+"date": "2026-12-28",
+"kind": "ent",
+"title": "Arsenal Held 1-1 at Crystal Palace After Late Disasi Header",
+"title_ko": "아스널, 팰리스 원정 1-1…디사시 막판 헤더에 승점 2 놓쳐"
 }
 ]
