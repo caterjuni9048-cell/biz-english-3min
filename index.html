@@ -660,7 +660,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v54",APP_DATE="2026-12-27";
+var APP_VER="v55",APP_DATE="2026-12-27";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2981,8 +2981,14 @@ function callCue(){try{if(navigator.vibrate)navigator.vibrate(70);}catch(x){}}
 /* 들은 말 처리(일반·핸즈프리 공통) */
 function callGot(tx){clearInterval(CALL.poll);if(CALL.phase!=="listen")return;
   if(!tx){if(!CALL.miss){CALL.miss=1;return callSay([{en:pick(["Sorry, I didn't catch that. Could you say it again?","Sorry, one more time?"])}],function(){callListen();});}CALL.miss=0;CALL.phase="tap";callCue();render();return;}
-  CALL.miss=0;CALL.turns.push({who:"me",en:tx});CALL.heard="";var f=CALL.onHeard;if(f)f(tx);}
-function callEndLim(cur,settled){var open=/\b(and|but|so|or|because|the|a|an|to|my|your|our|um|uh|uhm|like)$/i.test(cur);return open?3500:settled?1300:2200;}
+  CALL.miss=0;clog("들음("+((Date.now()-CALL.lastT)/1000).toFixed(1)+"초 조용): "+tx.slice(0,60));CALL.turns.push({who:"me",en:tx});CALL.heard="";var f=CALL.onHeard;if(f)f(tx);}
+/* 말 끝 판단(영어를 천천히 말하며 중간에 생각하는 학습자 기준). S.callWait: 없음=길게, "short"=짧게, "tap"=버튼을 눌러야 끝(30초 조용하면 끝) */
+function callEndLim(cur,settled){
+  if(S.callWait==="tap")return 30000;
+  var open=/\b(and|but|so|or|because|the|a|an|to|my|your|our|um|uh|uhm|like)$/i.test(cur);
+  if(S.callWait==="short")return open?3500:settled?1500:2500;
+  return open?6000:settled?3500:4500;
+}
 function callListen(onHeard,tap){
   if(CALL.tapNow)tap=true;
   if(onHeard)CALL.onHeard=onHeard;
@@ -3001,7 +3007,7 @@ function callListen(onHeard,tap){
     if(OVR.state!=="listening"){CALL.lastT=Date.now();return;}
     var quiet=Date.now()-CALL.lastT;
     if(cur&&quiet>callEndLim(cur,!OVR.partial&&!!OVR.text)){clearInterval(CALL.poll);stopDict();}
-    else if(!cur&&quiet>10000){clearInterval(CALL.poll);stopDict();}},150);
+    else if(!cur&&quiet>15000){clearInterval(CALL.poll);stopDict();}},150);
   var myO=OVR;clog(tap?"마이크 켜기(탭)":armed?"마이크 켜기(미리 탭)":"마이크 자동 켜기");
   DICT.start({language:"en"}).catch(function(e){var c=e&&e.code;clog("마이크 실패: "+c);if(c==="no_gesture")CALL.noAuto=true;if(OVR!==myO||CALL.phase!=="listen")return;clearInterval(CALL.poll);OVR=null;CALL.phase="tap";callCue();render();});
 }
@@ -3207,6 +3213,8 @@ function callHTML(){
     if(!src)h+='<p class="note">연습할 표현이 없습니다. 오늘 세 판을 하거나 폰 앱의 복습 코드를 붙여 넣으세요.</p>';
     }
     h+='<p class="lbl">Alex 목소리 (누르면 들어 봄)</p><div class="chips">'+CALLVOICES.map(function(v){return '<button class="chip" data-act="callvoice" data-v="'+v[0]+'" aria-pressed="'+(callVoice()===v[0])+'">'+v[1]+"</button>";}).join("")+'</div>';
+    var W=S.callWait||"long";
+    h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히 (3.5초 조용하면)"],["short","빠르게 (1.5초)"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
     h+='<div class="chips"><button class="chip" data-act="callko" aria-pressed="'+(CALL.koVoice===true)+'">한국어 자막도 소리로 읽기</button><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능)</button></div>';
     if(S.callHF)h+='<p class="note">핸즈프리: 통화 시작 때 한 번만 마이크를 켜고, 그 뒤로는 버튼 없이 주고받습니다. Alex는 폰의 영어 목소리로 말합니다(Claude 목소리는 마이크가 켜져 있으면 말하지 않음). 스피커 소리가 다시 들어가지 않게 <b>이어폰</b>을 쓰세요. 마이크가 꺼지면 자동으로 탭 방식으로 바뀝니다.</p>';
     h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>📞 통화 시작</button>';
@@ -3245,7 +3253,7 @@ function callHTML(){
   else h+='<div class="callprog">'+CALL.targets.map(function(id){var s=CALL.stat[id];return '<span class="'+(!s||s.rp===null?"":s.sent&&s.rp==="good"?"ok":"no")+'" title="'+esc(BYID[id].en)+'"></span>';}).join("")+"</div>";
   h+='<button class="orb orb-'+ph+'" data-act="callorb" aria-label="'+(ph==="ai"?"끊고 말하기":ph==="listen"?"다 말했어요":ph==="tap"?"말하기":"통화 상태")+'"><i></i></button><p class="callstat" id="callstat">'+lab+"</p>";
   h+='<div class="callnow"><p class="cnow" id="callnow" lang="en">'+((CALL.now||[]).map(function(l){return '<span data-l="'+l.id+'"'+(l.id===CALL.nowCur?' class="cur"':"")+">"+esc(l.en)+"</span>";}).join(" ")||"…")+"</p>"+(ko?'<p class="cko">'+esc(ko)+"</p>":"")+"</div>";
-  if(ph==="listen")h+='<p class="callheard" id="callheard" lang="en">'+esc(CALL.heard||"…")+'</p><p class="note" style="text-align:center">다 말했으면 공을 탭하세요</p>';
+  if(ph==="listen")h+='<p class="callheard" id="callheard" lang="en">'+esc(CALL.heard||"…")+'</p><p class="note" style="text-align:center">바로 넘기려면 ✓ 다 말했어요를 누르세요</p>';
   else if(mine)h+='<p class="callmine" lang="en">나: '+esc(mine)+"</p>";
   if(ph==="ai"||ph==="think")h+='<p class="note" style="text-align:center">'+(CALL.hfOn?"🎧 핸즈프리: Alex 말이 끝나면 바로 말하세요":CALL.armed?"✓ Alex 말이 끝나면 바로 마이크를 켤게요":"화면을 탭해 두면 Alex 말이 끝나고 바로 마이크가 켜져요 · 공을 탭하면 끊고 말하기")+"</p>";
   if(CALL.err)h+='<p class="fb no">'+esc(CALL.err)+'</p><button class="cta alt" data-act="callretry">다시 시도</button>';
@@ -3364,6 +3372,7 @@ app.addEventListener("click",function(e){
   else if(a==="callstart"){RV.code=(document.getElementById("rvcode")||{}).value||RV.code;callStart();}
   else if(a==="callvoice"){S.callVoice=b.getAttribute("data-v");save();render();if(TTS){try{TTS.speak("Hi Jun! This is Alex. How are you today?",{voice:S.callVoice,language:"en"}).catch(function(){});}catch(x){}}}
   else if(a==="callhf"){S.callHF=!S.callHF;save();render();}
+  else if(a==="callwait"){var wv=b.getAttribute("data-v");if(wv==="long")delete S.callWait;else S.callWait=wv;save();render();}
   else if(a==="callko"){CALL.koVoice=CALL.koVoice!==true;render();}
   else if(a==="callcc"){CALL.cc=!CALL.cc;render();callScroll();}
   else if(a==="calltalk"){CALL.err="";callListen(null,true);}
@@ -3371,7 +3380,6 @@ app.addEventListener("click",function(e){
   else if(a==="calldone"){clearInterval(CALL.poll);stopDict();}
   else if(a==="callorb"){if(CALL.phase==="ai"){CALL.tok++;CALL.waitP=null;stopVoice();clog("탭으로 끊기");var nx=CALL.sayNext;CALL.sayNext=null;CALL.tapNow=true;try{if(nx)nx();}finally{CALL.tapNow=false;}}else if(CALL.phase==="listen"){if(CALL.hfOn&&OVR&&OVR.hf)hfFinish();else{clearInterval(CALL.poll);stopDict();}}else if(CALL.phase==="tap"&&!CALL.err&&dictOK()){callListen(null,true);}}
   else if(a==="callarea"){if(CALL.phase==="ai"||CALL.phase==="think"){if(!CALL.hfOn&&!CALL.armed){CALL.armed=true;clog("미리 탭");var sl=document.getElementById("callstat");if(sl)sl.textContent="✓ Alex 말이 끝나면 바로 마이크를 켤게요";}}
-    else if(CALL.phase==="listen"){if(CALL.hfOn&&OVR&&OVR.hf)hfFinish();else{clearInterval(CALL.poll);stopDict();}}
     else if(CALL.phase==="tap"&&!CALL.err&&dictOK()){callListen(null,true);}}
   else if(a==="callskip"){CALL.tok++;stopVoice();try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}callListen();}
   else if(a==="callretry"){CALL.err="";if(CALL.retry){var rf=CALL.retry;CALL.retry=null;rf();}}
