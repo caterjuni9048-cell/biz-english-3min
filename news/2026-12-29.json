@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-29",
+ "kind": "biz",
+ "title": "Japan's Factory Output and Retail Sales Miss Forecasts in November",
+ "title_ko": "日 11월 광공업생산·소매판매 모두 예상 밑돌아",
+ "paras": [
+  "Japan's economy showed some weak spots in November. Factory output rose only 0.2% from October, according to early government data released on December 28. Economists had expected a rise of about 1.2%, and output had fallen 1.4% in October.",
+  "Shopping was also slower than expected. Retail sales grew 2.2% from a year earlier, below forecasts of about 2.7% and down from 3.7% in October. Compared with the month before, retail sales fell 0.9%.",
+  "Factory output shows how much companies are producing, and retail sales show how much people are buying in shops. When both numbers are weaker than expected, it can be a sign that the economy is losing some speed. The Bank of Japan raised interest rates this month, so many people will watch how companies and shoppers react in the new year."
+ ],
+ "paras_ko": [
+  "일본 경제가 11월에 약한 모습을 보였습니다. 12월 28일 발표된 정부 초기 자료에 따르면 공장 생산은 10월보다 0.2% 늘어나는 데 그쳤습니다. 경제학자들은 약 1.2% 증가를 예상했고, 10월 생산은 1.4% 줄었었습니다.",
+  "소비도 예상보다 느렸습니다. 소매판매는 1년 전보다 2.2% 늘어, 예상치 약 2.7%를 밑돌았고 10월의 3.7%에서 둔화했습니다. 전달과 비교하면 소매판매는 0.9% 줄었습니다.",
+  "공장 생산은 회사들이 얼마나 많이 만드는지, 소매판매는 사람들이 가게에서 얼마나 사는지 보여 줍니다. 두 수치가 모두 예상보다 약하면 경제가 속도를 잃고 있다는 신호일 수 있습니다. 일본은행이 이번 달 금리를 올렸기 때문에, 많은 사람이 새해에 회사와 소비자가 어떻게 반응할지 지켜볼 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/economy/articles/japan-factory-output-retail-sales-005701687.html"
+  },
+  {
+   "name": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "Longbridge",
+   "url": "https://longbridge.com/en/news/309676134"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did factory output rise in November?",
+   "q_ko": "11월 공장 생산은 얼마나 늘었나요?",
+   "opts": [
+    "0.2%",
+    "1.2%",
+    "2.2%"
+   ],
+   "opts_ko": [
+    "0.2%",
+    "1.2%",
+    "2.2%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 0.2% 늘었습니다."
+  },
+  {
+   "q": "How did retail sales compare with forecasts?",
+   "q_ko": "소매판매는 예상과 비교해 어땠나요?",
+   "opts": [
+    "Much higher",
+    "Lower than forecasts",
+    "Exactly the same"
+   ],
+   "opts_ko": [
+    "훨씬 높았다",
+    "예상보다 낮았다",
+    "똑같았다"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 2.2%로 예상치 약 2.7%를 밑돌았습니다."
+  },
+  {
+   "q": "What can it mean when both numbers are weak?",
+   "q_ko": "두 수치가 모두 약하면 무슨 뜻일 수 있나요?",
+   "opts": [
+    "Prices will fall to zero",
+    "Factories will close",
+    "The economy is losing some speed"
+   ],
+   "opts_ko": [
+    "물가가 0이 된다",
+    "공장이 문을 닫는다",
+    "경제가 속도를 잃고 있다"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 경제가 속도를 잃는 신호일 수 있습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "output",
+   "ko": "생산량",
+   "pos": "명",
+   "easy": "the amount something produces",
+   "ex": "The factory's output grew this year.",
+   "ex_ko": "올해 그 공장의 생산량이 늘었어요.",
+   "cat": "m",
+   "ipa": "/ˈaʊtpʊt/",
+   "aud": "news/audio/2026-12-29-w0.mp3",
+   "wa": "news/audio/2026-12-29-k0.mp3"
+  },
+  {
+   "en": "forecasts",
+   "ko": "예측, 전망",
+   "pos": "명",
+   "base": "forecast",
+   "easy": "statements about what will happen",
+   "ex": "Sales beat our forecasts.",
+   "ex_ko": "판매가 우리 예측을 넘었어요.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrkæsts/",
+   "aud": "news/audio/2026-12-29-w1.mp3",
+   "wa": "news/audio/2026-12-29-k1.mp3"
+  },
+  {
+   "en": "compared",
+   "ko": "비교하다",
+   "pos": "동",
+   "base": "compare",
+   "easy": "looked at two things to see differences",
+   "ex": "Prices are high compared with last year.",
+   "ex_ko": "작년과 비교하면 가격이 높아요.",
+   "cat": "m",
+   "ipa": "/kəmˈpɛrd/",
+   "aud": "news/audio/2026-12-29-w2.mp3",
+   "wa": "news/audio/2026-12-29-k2.mp3"
+  },
+  {
+   "en": "producing",
+   "ko": "생산하다",
+   "pos": "동",
+   "base": "produce",
+   "easy": "making goods",
+   "ex": "The company is producing new cars.",
+   "ex_ko": "그 회사는 새 차를 생산하고 있어요.",
+   "cat": "m",
+   "ipa": "/prəˈduːsɪŋ/",
+   "aud": "news/audio/2026-12-29-w3.mp3",
+   "wa": "news/audio/2026-12-29-k3.mp3"
+  },
+  {
+   "en": "react",
+   "ko": "반응하다",
+   "pos": "동",
+   "easy": "act or feel because of something",
+   "ex": "How did the customers react?",
+   "ex_ko": "고객들은 어떻게 반응했나요?",
+   "cat": "m",
+   "ipa": "/rɪˈækt/",
+   "aud": "news/audio/2026-12-29-w4.mp3",
+   "wa": "news/audio/2026-12-29-k4.mp3"
+  }
+ ]
+}

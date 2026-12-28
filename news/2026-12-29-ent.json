@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-29",
+ "kind": "ent",
+ "title": "Chiefs' Defense Shuts Down 49ers in 20-9 Win",
+ "title_ko": "캔자스시티 수비 빛났다…49ers에 20-9 승리",
+ "paras": [
+  "The Kansas City Chiefs beat the San Francisco 49ers 20-9 at Arrowhead Stadium on Sunday, December 27. The Chiefs' defense was the star of the game. It forced three turnovers by 49ers quarterback Brock Purdy and did not allow a single touchdown.",
+  "Two goal-line stands were especially important. Twice, San Francisco got very close to the end zone, and twice the Kansas City defense stopped them. The 49ers had one of the best offenses in the league, so holding them to only nine points was a big achievement.",
+  "With the NFL playoffs coming soon, every win matters. Strong defense often becomes even more important late in the season, when the weather gets cold and games are harder to win with long passes. The Chiefs will hope to carry this energy into the final weeks."
+ ],
+ "paras_ko": [
+  "캔자스시티 치프스가 12월 27일 일요일 애로헤드 스타디움에서 샌프란시스코 49ers를 20-9로 이겼습니다. 치프스 수비가 경기의 주인공이었습니다. 수비진은 49ers 쿼터백 브록 퍼디에게서 턴오버 3개를 끌어냈고, 터치다운을 하나도 허용하지 않았습니다.",
+  "골라인 수비 두 번이 특히 중요했습니다. 샌프란시스코는 두 번이나 엔드존 바로 앞까지 갔지만, 두 번 모두 캔자스시티 수비가 막아 냈습니다. 49ers는 리그 최고 공격팀 중 하나였기 때문에, 9점으로 묶은 것은 큰 성과였습니다.",
+  "NFL 플레이오프가 곧 다가오면서 1승 1승이 중요합니다. 날씨가 추워지고 긴 패스로 이기기 어려워지는 시즌 막바지에는 강한 수비가 더 중요해지는 경우가 많습니다. 치프스는 이 기세를 마지막 몇 주까지 이어 가길 바랄 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "KMBC",
+   "url": "https://www.kmbc.com/article/kansas-city-chiefs-san-francisco-49ers-live-updates-2026/74797637"
+  },
+  {
+   "name": "KMPH (AP)",
+   "url": "https://kmph.com/sports/content/49ers-and-coach-kyle-shanahan-leave-kansas-city-with-a-familiar-result-against-the-chiefs-defeat"
+  },
+  {
+   "name": "Kicks and Grips",
+   "url": "https://kicksandgrips.com/news/chiefs-force-three-brock-purdy-turnovers-in-20-9-win-over-49ers"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many turnovers did the Chiefs force?",
+   "q_ko": "치프스는 턴오버를 몇 개 끌어냈나요?",
+   "opts": [
+    "One",
+    "Two",
+    "Three"
+   ],
+   "opts_ko": [
+    "1개",
+    "2개",
+    "3개"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 턴오버 3개를 끌어냈습니다."
+  },
+  {
+   "q": "How many touchdowns did the 49ers score?",
+   "q_ko": "49ers는 터치다운을 몇 개 했나요?",
+   "opts": [
+    "None",
+    "One",
+    "Three"
+   ],
+   "opts_ko": [
+    "0개",
+    "1개",
+    "3개"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 터치다운을 하나도 허용하지 않았습니다."
+  },
+  {
+   "q": "What happened twice near the end zone?",
+   "q_ko": "엔드존 근처에서 두 번 무슨 일이 있었나요?",
+   "opts": [
+    "The 49ers scored",
+    "The Kansas City defense stopped them",
+    "The game was paused"
+   ],
+   "opts_ko": [
+    "49ers가 득점했다",
+    "캔자스시티 수비가 막았다",
+    "경기가 중단됐다"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 두 번 모두 캔자스시티 수비가 막았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "defense",
+   "ko": "수비",
+   "pos": "명",
+   "easy": "the players who try to stop the other team",
+   "ex": "Their defense is very strong.",
+   "ex_ko": "그들의 수비는 아주 강해요.",
+   "cat": "p",
+   "ipa": "/dɪˈfɛns/",
+   "aud": "news/audio/2026-12-29-ent-w0.mp3",
+   "wa": "news/audio/2026-12-29-ent-k0.mp3"
+  },
+  {
+   "en": "turnovers",
+   "ko": "턴오버(공격권을 잃는 실수)",
+   "pos": "명",
+   "base": "turnover",
+   "easy": "losing the ball to the other team",
+   "ex": "Too many turnovers cost us the game.",
+   "ex_ko": "턴오버가 너무 많아 경기를 졌어요.",
+   "cat": "p",
+   "ipa": "/ˈtɜːrnoʊvərz/",
+   "aud": "news/audio/2026-12-29-ent-w1.mp3",
+   "wa": "news/audio/2026-12-29-ent-k1.mp3"
+  },
+  {
+   "en": "allow",
+   "ko": "허용하다",
+   "pos": "동",
+   "easy": "let something happen",
+   "ex": "The shop does not allow pets.",
+   "ex_ko": "그 가게는 반려동물을 허용하지 않아요.",
+   "cat": "m",
+   "ipa": "/əˈlaʊ/",
+   "aud": "news/audio/2026-12-29-ent-w2.mp3",
+   "wa": "news/audio/2026-12-29-ent-k2.mp3"
+  },
+  {
+   "en": "achievement",
+   "ko": "성과, 업적",
+   "pos": "명",
+   "easy": "something good you did with effort",
+   "ex": "Finishing the project was a big achievement.",
+   "ex_ko": "프로젝트를 끝낸 건 큰 성과였어요.",
+   "cat": "m",
+   "ipa": "/əˈtʃiːvmənt/",
+   "aud": "news/audio/2026-12-29-ent-w3.mp3",
+   "wa": "news/audio/2026-12-29-ent-k3.mp3"
+  },
+  {
+   "en": "playoffs",
+   "ko": "플레이오프",
+   "pos": "명",
+   "easy": "games at the end of a season to choose the champion",
+   "ex": "The team made the playoffs this year.",
+   "ex_ko": "그 팀은 올해 플레이오프에 진출했어요.",
+   "cat": "p",
+   "ipa": "/pleɪɔfs/",
+   "aud": "news/audio/2026-12-29-ent-w4.mp3",
+   "wa": "news/audio/2026-12-29-ent-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-29",
+ "kind": "hot",
+ "title": "NASA Rolls Out Artemis III Rocket for a Fueling Test",
+ "title_ko": "NASA, 아르테미스 3호 로켓 발사대로 이동…연료 주입 시험 준비",
+ "paras": [
+  "NASA moved part of its giant Space Launch System rocket for the Artemis III mission to Launch Pad 39B at Kennedy Space Center in Florida on December 28. The rocket was a 'short stack', which means it had its core stage and side boosters but not the top stage.",
+  "At the pad, NASA plans a tanking test. Workers will fill the core stage with very cold liquid hydrogen and liquid oxygen, and the team will practice the countdown. The main goal is to check new connection parts that were redesigned after hydrogen leaks during earlier Artemis launch attempts. Reports say the test is expected in early January.",
+  "Artemis is NASA's program to send astronauts back to the moon. Tests like this help engineers find problems on the ground, where they are much easier and safer to fix than during a real launch."
+ ],
+ "paras_ko": [
+  "NASA가 12월 28일 아르테미스 3호 임무에 쓸 거대 로켓 SLS의 일부를 플로리다 케네디 우주센터 39B 발사대로 옮겼습니다. 이 로켓은 '쇼트 스택'으로, 코어 단과 측면 부스터는 있지만 맨 위 단은 없는 상태입니다.",
+  "발사대에서 NASA는 연료 주입 시험을 할 계획입니다. 작업자들이 코어 단에 아주 차가운 액체 수소와 액체 산소를 채우고, 팀은 카운트다운을 연습합니다. 주된 목적은 이전 아르테미스 발사 시도 때 수소가 샌 뒤 새로 설계한 연결 부품을 점검하는 것입니다. 보도에 따르면 시험은 1월 초에 있을 예정입니다.",
+  "아르테미스는 우주비행사를 다시 달에 보내는 NASA의 계획입니다. 이런 시험은 실제 발사 때보다 훨씬 쉽고 안전하게 고칠 수 있는 지상에서 기술자들이 문제를 찾도록 도와줍니다."
+ ],
+ "sources": [
+  {
+   "name": "Space.com",
+   "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "Space Coast Daily",
+   "url": "https://spacecoastdaily.com/2026/12/nasa-targets-monday-morning-rollout-of-artemis-iii-rocket-to-launch-pad-39b-at-kennedy-space-center/"
+  },
+  {
+   "name": "AirPro News",
+   "url": "https://airpronews.com/2026/12/23/nasa-sets-artemis-iii-sls-rollout-to-pad-39b-for-tanking-test/",
+   "published": "2026-12-23"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where did NASA move the rocket?",
+   "q_ko": "NASA는 로켓을 어디로 옮겼나요?",
+   "opts": [
+    "Launch Pad 39B in Florida",
+    "A factory in Texas",
+    "The International Space Station"
+   ],
+   "opts_ko": [
+    "플로리다 39B 발사대",
+    "텍사스의 공장",
+    "국제우주정거장"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 플로리다 케네디 우주센터 39B 발사대입니다."
+  },
+  {
+   "q": "What is missing from a 'short stack'?",
+   "q_ko": "'쇼트 스택'에는 무엇이 없나요?",
+   "opts": [
+    "The side boosters",
+    "The top stage",
+    "The core stage"
+   ],
+   "opts_ko": [
+    "측면 부스터",
+    "맨 위 단",
+    "코어 단"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 맨 위 단이 없습니다."
+  },
+  {
+   "q": "What is the main goal of the tanking test?",
+   "q_ko": "연료 주입 시험의 주된 목적은 무엇인가요?",
+   "opts": [
+    "To send astronauts to the moon",
+    "To test a new engine",
+    "To check redesigned connection parts"
+   ],
+   "opts_ko": [
+    "우주비행사를 달에 보내기",
+    "새 엔진 시험",
+    "새로 설계한 연결 부품 점검"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 새로 설계한 연결 부품을 점검하는 것입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "mission",
+   "ko": "임무",
+   "pos": "명",
+   "easy": "an important job or trip",
+   "ex": "The mission will last ten days.",
+   "ex_ko": "그 임무는 열흘 동안 이어져요.",
+   "cat": "m",
+   "ipa": "/ˈmɪʃən/",
+   "aud": "news/audio/2026-12-29-hot-w0.mp3",
+   "wa": "news/audio/2026-12-29-hot-k0.mp3"
+  },
+  {
+   "en": "liquid",
+   "ko": "액체의",
+   "pos": "형",
+   "easy": "in a form that flows, like water",
+   "ex": "Liquid soap is easy to use.",
+   "ex_ko": "액체 비누는 쓰기 편해요.",
+   "cat": "m",
+   "ipa": "/ˈlɪkwɪd/",
+   "aud": "news/audio/2026-12-29-hot-w1.mp3",
+   "wa": "news/audio/2026-12-29-hot-k1.mp3"
+  },
+  {
+   "en": "redesigned",
+   "ko": "다시 설계하다",
+   "pos": "동",
+   "base": "redesign",
+   "easy": "planned and made in a new way",
+   "ex": "They redesigned the website this year.",
+   "ex_ko": "올해 웹사이트를 다시 설계했어요.",
+   "cat": "m",
+   "ipa": "/ˌriːdɪˈzaɪnd/",
+   "aud": "news/audio/2026-12-29-hot-w2.mp3",
+   "wa": "news/audio/2026-12-29-hot-k2.mp3"
+  },
+  {
+   "en": "leaks",
+   "ko": "누출",
+   "pos": "명",
+   "base": "leak",
+   "easy": "holes or problems that let liquid or gas escape",
+   "ex": "The plumber fixed the leaks.",
+   "ex_ko": "배관공이 누출을 고쳤어요.",
+   "cat": "m",
+   "ipa": "/liːks/",
+   "aud": "news/audio/2026-12-29-hot-w3.mp3",
+   "wa": "news/audio/2026-12-29-hot-k3.mp3"
+  },
+  {
+   "en": "engineers",
+   "ko": "기술자, 엔지니어",
+   "pos": "명",
+   "base": "engineer",
+   "easy": "people who design and build machines",
+   "ex": "Our engineers tested the new system.",
+   "ex_ko": "우리 엔지니어들이 새 시스템을 시험했어요.",
+   "cat": "t",
+   "ipa": "/ˌɛndʒɪˈnɪrz/",
+   "aud": "news/audio/2026-12-29-hot-w4.mp3",
+   "wa": "news/audio/2026-12-29-hot-k4.mp3"
+  }
+ ]
+}

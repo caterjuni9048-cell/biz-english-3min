@@ -1083,5 +1083,33 @@
 "kind": "ent",
 "title": "Arsenal Held 1-1 at Crystal Palace After Late Disasi Header",
 "title_ko": "아스널, 팰리스 원정 1-1…디사시 막판 헤더에 승점 2 놓쳐"
+},
+{
+"id": "2026-12-29",
+"date": "2026-12-29",
+"kind": "biz",
+"title": "Japan's Factory Output and Retail Sales Miss Forecasts in November",
+"title_ko": "日 11월 광공업생산·소매판매 모두 예상 밑돌아"
+},
+{
+"id": "2026-12-29-hot",
+"date": "2026-12-29",
+"kind": "hot",
+"title": "NASA Rolls Out Artemis III Rocket for a Fueling Test",
+"title_ko": "NASA, 아르테미스 3호 로켓 발사대로 이동…연료 주입 시험 준비"
+},
+{
+"id": "2026-12-29-ent",
+"date": "2026-12-29",
+"kind": "ent",
+"title": "Chiefs' Defense Shuts Down 49ers in 20-9 Win",
+"title_ko": "캔자스시티 수비 빛났다…49ers에 20-9 승리"
+},
+{
+"id": "2026-12-29-kc",
+"date": "2026-12-29",
+"kind": "kc",
+"title": "Netflix Confirms New Korean Film 'Follow the Light'",
+"title_ko": "넷플릭스, 한국 영화 '팔로우 더 라이트' 제작 확정"
 }
 ]

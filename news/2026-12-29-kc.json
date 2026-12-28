@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-29",
+ "kind": "kc",
+ "title": "Netflix Confirms New Korean Film 'Follow the Light'",
+ "title_ko": "넷플릭스, 한국 영화 '팔로우 더 라이트' 제작 확정",
+ "paras": [
+  "Netflix has confirmed a new Korean film called Follow the Light. The story follows three friends on a road trip in the United States who are suddenly mistaken for K-pop idols, and their trip quickly turns into a wild adventure.",
+  "The film stars Hong Kyung, Choi Hyun-wook and Baek Seung-hwan. Hong Kyung and Choi Hyun-wook worked together before on the series Weak Hero Class 1. The director also made the 2023 Korean film Sleep. Netflix has not announced a release date yet, but the film will stream only on Netflix.",
+  "The idea shows how famous K-pop has become around the world. A story where ordinary Korean travelers are taken for idols in America would hardly have made sense twenty years ago. Today, it feels like a fun and believable idea for viewers in many countries."
+ ],
+ "paras_ko": [
+  "넷플릭스가 새 한국 영화 '팔로우 더 라이트(Follow the Light)' 제작을 확정했습니다. 이야기는 미국으로 자동차 여행을 떠난 세 친구가 갑자기 K팝 아이돌로 오해받으면서, 여행이 순식간에 엉뚱한 모험으로 바뀌는 내용입니다.",
+  "영화에는 홍경, 최현욱, 백승환이 출연합니다. 홍경과 최현욱은 앞서 시리즈 '약한영웅 Class 1'에서 함께했습니다. 감독은 2023년 한국 영화 '잠'을 만들었습니다. 넷플릭스는 아직 공개일을 발표하지 않았지만, 영화는 넷플릭스에서만 공개됩니다.",
+  "이 아이디어는 K팝이 세계적으로 얼마나 유명해졌는지 보여 줍니다. 평범한 한국인 여행객이 미국에서 아이돌로 오해받는다는 이야기는 20년 전이라면 말이 안 됐을 것입니다. 오늘날에는 여러 나라 시청자에게 재미있고 그럴듯한 설정으로 느껴집니다."
+ ],
+ "sources": [
+  {
+   "name": "Cineplay",
+   "url": "https://www.cineplay.co.kr/en-us/articles/31530"
+  },
+  {
+   "name": "ZAPZEE",
+   "url": "https://zapzee.net/2026/12/28/netflix-confirms-following-the-light-with-star-cas/",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "PPC Land",
+   "url": "https://ppc.land/wrong-idols-netflixs-new-korean-film-kidnaps-three-friends-on-a-road-trip/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What happens to the three friends in the story?",
+   "q_ko": "이야기 속 세 친구에게 무슨 일이 생기나요?",
+   "opts": [
+    "They win a contest",
+    "They are mistaken for K-pop idols",
+    "They start a band"
+   ],
+   "opts_ko": [
+    "대회에서 우승한다",
+    "K팝 아이돌로 오해받는다",
+    "밴드를 만든다"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: K팝 아이돌로 오해받습니다."
+  },
+  {
+   "q": "Which earlier work did the director make?",
+   "q_ko": "감독이 이전에 만든 작품은 무엇인가요?",
+   "opts": [
+    "Sleep",
+    "Weak Hero Class 1",
+    "Tantara"
+   ],
+   "opts_ko": [
+    "잠",
+    "약한영웅 Class 1",
+    "탄타라"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 2023년 영화 '잠'입니다."
+  },
+  {
+   "q": "When will the film be released?",
+   "q_ko": "영화는 언제 공개되나요?",
+   "opts": [
+    "Next week",
+    "In March 2027",
+    "No date has been announced"
+   ],
+   "opts_ko": [
+    "다음 주",
+    "2027년 3월",
+    "아직 발표되지 않았다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 공개일은 아직 발표되지 않았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "confirmed",
+   "ko": "확정하다, 확인하다",
+   "pos": "동",
+   "base": "confirm",
+   "easy": "said officially that something is true",
+   "ex": "The company confirmed the new plan.",
+   "ex_ko": "회사가 새 계획을 확정했어요.",
+   "cat": "m",
+   "ipa": "/kənˈfɜːrmd/",
+   "aud": "news/audio/2026-12-29-kc-w0.mp3",
+   "wa": "news/audio/2026-12-29-kc-k0.mp3"
+  },
+  {
+   "en": "mistaken",
+   "ko": "오해받은, 잘못 안",
+   "pos": "형",
+   "easy": "thought to be someone else",
+   "ex": "She was mistaken for a famous singer.",
+   "ex_ko": "그녀는 유명 가수로 오해받았어요.",
+   "cat": "m",
+   "ipa": "/mɪˈsteɪkən/",
+   "aud": "news/audio/2026-12-29-kc-w1.mp3",
+   "wa": "news/audio/2026-12-29-kc-k1.mp3"
+  },
+  {
+   "en": "road trip",
+   "ko": "자동차 여행",
+   "pos": "구",
+   "easy": "a long trip by car",
+   "ex": "We went on a road trip last summer.",
+   "ex_ko": "작년 여름 자동차 여행을 갔어요.",
+   "cat": "p",
+   "ipa": "/ˈroʊd ˈtrɪp/",
+   "aud": "news/audio/2026-12-29-kc-w2.mp3",
+   "wa": "news/audio/2026-12-29-kc-k2.mp3"
+  },
+  {
+   "en": "ordinary",
+   "ko": "평범한",
+   "pos": "형",
+   "easy": "normal, not special",
+   "ex": "He lives an ordinary life.",
+   "ex_ko": "그는 평범한 삶을 살아요.",
+   "cat": "m",
+   "ipa": "/ˈɔːrdɪˌnɛri/",
+   "aud": "news/audio/2026-12-29-kc-w3.mp3",
+   "wa": "news/audio/2026-12-29-kc-k3.mp3"
+  },
+  {
+   "en": "believable",
+   "ko": "그럴듯한, 믿을 만한",
+   "pos": "형",
+   "easy": "easy to believe",
+   "ex": "Her excuse was not believable.",
+   "ex_ko": "그녀의 변명은 믿기 어려웠어요.",
+   "cat": "m",
+   "ipa": "/bɪˈliːvəbəl/",
+   "aud": "news/audio/2026-12-29-kc-w4.mp3",
+   "wa": "news/audio/2026-12-29-kc-k4.mp3"
+  }
+ ]
+}
