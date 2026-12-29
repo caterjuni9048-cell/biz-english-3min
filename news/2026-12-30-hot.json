@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-30",
+ "kind": "hot",
+ "title": "Dubai Plans 42 Fireworks Shows and a Drone Ban for New Year",
+ "title_ko": "두바이, 새해맞이 불꽃놀이 42회…취미용 드론은 사흘간 금지",
+ "paras": [
+  "Dubai is getting ready for a big New Year celebration. The city plans 42 fireworks displays at 33 locations to welcome 2027, including famous places such as the Burj Khalifa, Palm Jumeirah and Global Village.",
+  "To keep the skies safe, the Dubai Civil Aviation Authority has banned recreational drone flights from December 31 to January 2. The ban is only for drones flown for fun. Official drone shows planned as part of the celebrations can still go ahead. Some public parks will also stay open later than usual on New Year's Eve.",
+  "Dubai's New Year fireworks are watched by many people around the world, both in the city and online. With so many shows in different places, visitors can choose a spot near their hotel or home instead of all going to one crowded area."
+ ],
+ "paras_ko": [
+  "두바이가 성대한 새해맞이 행사를 준비하고 있습니다. 시는 2027년을 맞아 부르즈 할리파, 팜 주메이라, 글로벌 빌리지 같은 유명 장소를 포함해 33곳에서 42회의 불꽃놀이를 열 계획입니다.",
+  "하늘을 안전하게 지키기 위해 두바이 민간항공청은 12월 31일부터 1월 2일까지 취미용 드론 비행을 금지했습니다. 금지는 재미로 띄우는 드론에만 해당합니다. 행사의 일부로 계획된 공식 드론 쇼는 그대로 진행할 수 있습니다. 일부 공원도 새해 전날 평소보다 늦게까지 문을 엽니다.",
+  "두바이의 새해 불꽃놀이는 현지와 온라인에서 전 세계 많은 사람이 지켜봅니다. 여러 곳에서 행사가 열리기 때문에, 방문객은 모두 한 곳의 붐비는 장소로 가는 대신 호텔이나 집 근처 장소를 고를 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/uae/dubai-announces-three-day-recreational-drone-flight-ban-for-new-year-1.500798826"
+  },
+  {
+   "name": "What's On Dubai",
+   "url": "https://whatson.ae/2026/12/dubai-bans-recreational-drones-for-three-days-over-new-year/"
+  },
+  {
+   "name": "Economy Middle East",
+   "url": "https://economymiddleeast.com/news/where-to-watch-dubais-new-year-2027-fireworks-key-locations-revealed/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many fireworks displays does Dubai plan?",
+   "q_ko": "두바이는 불꽃놀이를 몇 회 계획하나요?",
+   "opts": [
+    "33",
+    "42",
+    "2027"
+   ],
+   "opts_ko": [
+    "33회",
+    "42회",
+    "2027회"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 33곳에서 42회입니다."
+  },
+  {
+   "q": "Which drones are banned?",
+   "q_ko": "어떤 드론이 금지되나요?",
+   "opts": [
+    "Recreational drones flown for fun",
+    "Official drone shows",
+    "Delivery drones only"
+   ],
+   "opts_ko": [
+    "재미로 띄우는 취미용 드론",
+    "공식 드론 쇼",
+    "배달 드론만"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 취미용 드론만 금지됩니다."
+  },
+  {
+   "q": "How long does the drone ban last?",
+   "q_ko": "드론 금지는 얼마나 이어지나요?",
+   "opts": [
+    "One night",
+    "One week",
+    "From December 31 to January 2"
+   ],
+   "opts_ko": [
+    "하룻밤",
+    "일주일",
+    "12월 31일부터 1월 2일까지"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 12월 31일부터 1월 2일까지입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "celebration",
+   "ko": "축하 행사",
+   "pos": "명",
+   "easy": "a special event for a happy occasion",
+   "ex": "We had a small celebration for her birthday.",
+   "ex_ko": "그녀 생일에 작은 축하 행사를 했어요.",
+   "cat": "m",
+   "ipa": "/ˌsɛləˈbreɪʃən/",
+   "aud": "news/audio/2026-12-30-hot-w0.mp3",
+   "wa": "news/audio/2026-12-30-hot-k0.mp3"
+  },
+  {
+   "en": "displays",
+   "ko": "전시, 공연",
+   "pos": "명",
+   "base": "display",
+   "easy": "shows for people to watch",
+   "ex": "The fireworks displays were amazing.",
+   "ex_ko": "불꽃놀이 공연이 멋졌어요.",
+   "cat": "m",
+   "ipa": "/dɪsˈpleɪz/",
+   "aud": "news/audio/2026-12-30-hot-w1.mp3",
+   "wa": "news/audio/2026-12-30-hot-k1.mp3"
+  },
+  {
+   "en": "banned",
+   "ko": "금지하다",
+   "pos": "동",
+   "base": "ban",
+   "easy": "not allowed by an official rule",
+   "ex": "Smoking is banned here.",
+   "ex_ko": "여기서는 흡연이 금지돼요.",
+   "cat": "m",
+   "ipa": "/bænd/",
+   "aud": "news/audio/2026-12-30-hot-w2.mp3",
+   "wa": "news/audio/2026-12-30-hot-k2.mp3"
+  },
+  {
+   "en": "recreational",
+   "ko": "취미의, 여가용의",
+   "pos": "형",
+   "easy": "done for fun, not for work",
+   "ex": "He plays recreational football on Sundays.",
+   "ex_ko": "그는 일요일마다 취미로 축구를 해요.",
+   "cat": "p",
+   "ipa": "/ˌrɛkriːˈeɪʃənəl/",
+   "aud": "news/audio/2026-12-30-hot-w3.mp3",
+   "wa": "news/audio/2026-12-30-hot-k3.mp3"
+  },
+  {
+   "en": "crowded",
+   "ko": "붐비는",
+   "pos": "형",
+   "easy": "full of people",
+   "ex": "The train was very crowded this morning.",
+   "ex_ko": "오늘 아침 기차가 아주 붐볐어요.",
+   "cat": "m",
+   "ipa": "/ˈkraʊdɪd/",
+   "aud": "news/audio/2026-12-30-hot-w4.mp3",
+   "wa": "news/audio/2026-12-30-hot-k4.mp3"
+  }
+ ]
+}

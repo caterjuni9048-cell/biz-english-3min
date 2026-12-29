@@ -1111,5 +1111,33 @@
 "kind": "kc",
 "title": "Netflix Confirms New Korean Film 'Follow the Light'",
 "title_ko": "넷플릭스, 한국 영화 '팔로우 더 라이트' 제작 확정"
+},
+{
+"id": "2026-12-30",
+"date": "2026-12-30",
+"kind": "biz",
+"title": "KOSPI Bounces Back Above 5,200 a Day After a Big Drop",
+"title_ko": "코스피, 하루 만에 반등해 5,200선 회복"
+},
+{
+"id": "2026-12-30-hot",
+"date": "2026-12-30",
+"kind": "hot",
+"title": "Dubai Plans 42 Fireworks Shows and a Drone Ban for New Year",
+"title_ko": "두바이, 새해맞이 불꽃놀이 42회…취미용 드론은 사흘간 금지"
+},
+{
+"id": "2026-12-30-ent",
+"date": "2026-12-30",
+"kind": "ent",
+"title": "Pritchard Hits Seven Threes as Celtics Win 12th Straight",
+"title_ko": "프리처드 3점슛 7개…보스턴, 12연승 질주"
+},
+{
+"id": "2026-12-30-kc",
+"date": "2026-12-30",
+"kind": "kc",
+"title": "BIGBANG Draws 485,000 Fans on Japan Dome Tour",
+"title_ko": "빅뱅, 일본 4대 돔 투어 48만 5천 명 동원"
 }
 ]

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-30",
+ "kind": "kc",
+ "title": "BIGBANG Draws 485,000 Fans on Japan Dome Tour",
+ "title_ko": "빅뱅, 일본 4대 돔 투어 48만 5천 명 동원",
+ "paras": [
+  "K-pop group BIGBANG has finished a big concert tour in Japan. According to the group's agency, YG Entertainment, about 485,000 fans came to its 10 shows at four dome stadiums. The tour ended with two concerts at Mizuho PayPay Dome Fukuoka on December 26 and 27.",
+  "The Japan shows were part of BIGBANG's 20th-anniversary world tour. The group also performed at domes in Osaka, Nagoya and Tokyo. It was BIGBANG's first time playing in Japanese dome stadiums in about nine years. The tour will continue in Malaysia in January.",
+  "Dome stadiums in Japan are among the largest concert places in the country, so filling them many times is a sign of great popularity. For a group that began 20 years ago, drawing such large crowds shows that its fans have stayed loyal for a very long time."
+ ],
+ "paras_ko": [
+  "K팝 그룹 빅뱅이 일본에서 대규모 콘서트 투어를 마쳤습니다. 소속사 YG엔터테인먼트에 따르면 4곳의 돔 경기장에서 열린 10회 공연에 약 48만 5천 명의 팬이 모였습니다. 투어는 12월 26일과 27일 후쿠오카 미즈호 페이페이 돔에서 열린 두 번의 공연으로 막을 내렸습니다.",
+  "일본 공연은 빅뱅의 20주년 월드 투어의 일부였습니다. 빅뱅은 오사카, 나고야, 도쿄의 돔에서도 공연했습니다. 빅뱅이 일본 돔 경기장에서 공연한 것은 약 9년 만이었습니다. 투어는 1월 말레이시아에서 이어집니다.",
+  "일본의 돔 경기장은 그 나라에서 가장 큰 공연장 중 하나라, 여러 번 가득 채운다는 것은 큰 인기를 뜻합니다. 20년 전에 시작한 그룹이 이렇게 많은 관객을 모은다는 것은 팬들이 아주 오랫동안 변함없이 응원해 왔다는 것을 보여 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261228/bigbang-draws-485000-fans-on-four-dome-tour-in-japan",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008912927"
+  },
+  {
+   "name": "allkpop",
+   "url": "https://www.allkpop.com/article/2026/12/bigbang-wrap-up-sold-out-japan-dome-tour-in-fukuoka-with-485000-fans-across-10-shows"
+  }
+ ],
+ "qs": [
+  {
+   "q": "About how many fans came to the Japan shows?",
+   "q_ko": "일본 공연에 약 몇 명의 팬이 왔나요?",
+   "opts": [
+    "48,500",
+    "485,000",
+    "4,850,000"
+   ],
+   "opts_ko": [
+    "4만 8,500명",
+    "48만 5,000명",
+    "485만 명"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 약 48만 5천 명입니다."
+  },
+  {
+   "q": "Where did the Japan tour end?",
+   "q_ko": "일본 투어는 어디서 끝났나요?",
+   "opts": [
+    "Tokyo",
+    "Osaka",
+    "Fukuoka"
+   ],
+   "opts_ko": [
+    "도쿄",
+    "오사카",
+    "후쿠오카"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 후쿠오카 미즈호 페이페이 돔입니다."
+  },
+  {
+   "q": "Where will the tour go next?",
+   "q_ko": "투어는 다음에 어디로 가나요?",
+   "opts": [
+    "Malaysia",
+    "The United States",
+    "Korea"
+   ],
+   "opts_ko": [
+    "말레이시아",
+    "미국",
+    "한국"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 1월 말레이시아로 이어집니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "agency",
+   "ko": "소속사, 기획사",
+   "pos": "명",
+   "easy": "a company that manages artists",
+   "ex": "Her agency announced the news.",
+   "ex_ko": "그녀의 소속사가 소식을 발표했어요.",
+   "cat": "t",
+   "ipa": "/ˈeɪdʒənsi/",
+   "aud": "news/audio/2026-12-30-kc-w0.mp3",
+   "wa": "news/audio/2026-12-30-kc-k0.mp3"
+  },
+  {
+   "en": "anniversary",
+   "ko": "기념일, 주년",
+   "pos": "명",
+   "easy": "the same date as an event in an earlier year",
+   "ex": "It is our tenth wedding anniversary.",
+   "ex_ko": "결혼 10주년이에요.",
+   "cat": "m",
+   "ipa": "/ˌænɪˈvɜːrsəri/",
+   "aud": "news/audio/2026-12-30-kc-w1.mp3",
+   "wa": "news/audio/2026-12-30-kc-k1.mp3"
+  },
+  {
+   "en": "performed",
+   "ko": "공연하다",
+   "pos": "동",
+   "base": "perform",
+   "easy": "sang, danced or acted for an audience",
+   "ex": "The band performed in five cities.",
+   "ex_ko": "그 밴드는 다섯 도시에서 공연했어요.",
+   "cat": "m",
+   "ipa": "/pərˈfɔːrmd/",
+   "aud": "news/audio/2026-12-30-kc-w2.mp3",
+   "wa": "news/audio/2026-12-30-kc-k2.mp3"
+  },
+  {
+   "en": "popularity",
+   "ko": "인기",
+   "pos": "명",
+   "easy": "being liked by many people",
+   "ex": "The app's popularity is growing fast.",
+   "ex_ko": "그 앱의 인기가 빠르게 늘고 있어요.",
+   "cat": "m",
+   "ipa": "/ˌpɑːpjʊˈlærɪti/",
+   "aud": "news/audio/2026-12-30-kc-w3.mp3",
+   "wa": "news/audio/2026-12-30-kc-k3.mp3"
+  },
+  {
+   "en": "loyal",
+   "ko": "충성스러운, 변함없는",
+   "pos": "형",
+   "easy": "always supporting someone",
+   "ex": "She is a loyal customer of our shop.",
+   "ex_ko": "그녀는 우리 가게의 단골 고객이에요.",
+   "cat": "m",
+   "ipa": "/lɔɪəl/",
+   "aud": "news/audio/2026-12-30-kc-w4.mp3",
+   "wa": "news/audio/2026-12-30-kc-k4.mp3"
+  }
+ ]
+}

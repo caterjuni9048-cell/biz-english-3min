@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-30",
+ "kind": "ent",
+ "title": "Pritchard Hits Seven Threes as Celtics Win 12th Straight",
+ "title_ko": "프리처드 3점슛 7개…보스턴, 12연승 질주",
+ "paras": [
+  "The Boston Celtics beat the Cleveland Cavaliers 134-120 at TD Garden on Monday, December 28, for their 12th win in a row. Payton Pritchard led the way with 28 points, including seven three-pointers. Jayson Tatum added 22 points and seven assists.",
+  "Cleveland played well for a long time and led 89-82 late in the third quarter. Then Boston went on a huge 36-11 run over about seven minutes. In a short time, a seven-point deficit became an 18-point lead, and the Celtics did not look back.",
+  "A 12-game winning streak is not easy in the NBA, where teams play almost every other day. When different players step up on different nights, like Pritchard did here, a team becomes much harder to beat. Boston will try to carry this streak into the new year."
+ ],
+ "paras_ko": [
+  "보스턴 셀틱스가 12월 28일 월요일 TD 가든에서 클리블랜드 캐벌리어스를 134-120으로 이기며 12연승을 달렸습니다. 페이턴 프리처드가 3점슛 7개를 포함해 28점으로 팀을 이끌었습니다. 제이슨 테이텀은 22점 7어시스트를 보탰습니다.",
+  "클리블랜드는 오랫동안 잘 싸웠고 3쿼터 막판 89-82로 앞섰습니다. 그러자 보스턴이 약 7분 동안 36-11의 엄청난 득점 행진을 벌였습니다. 짧은 시간에 7점 뒤지던 경기가 18점 리드로 바뀌었고, 셀틱스는 뒤돌아보지 않았습니다.",
+  "거의 이틀에 한 번 경기하는 NBA에서 12연승은 쉽지 않습니다. 이번 프리처드처럼 날마다 다른 선수가 활약하면 팀은 훨씬 이기기 어려운 상대가 됩니다. 보스턴은 이 연승을 새해까지 이어 가려 할 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "NBA.com (Celtics)",
+   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "The Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/12/28/sports/nba-game-score-celtics-cavaliers-td-garden/",
+   "published": "2026-12-28"
+  },
+  {
+   "name": "WKBN (AP)",
+   "url": "https://www.wkbn.com/sports/celtics-win-12th-straight-with-134-120-win-over-cavaliers/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many three-pointers did Pritchard make?",
+   "q_ko": "프리처드는 3점슛을 몇 개 넣었나요?",
+   "opts": [
+    "Seven",
+    "Twelve",
+    "Four"
+   ],
+   "opts_ko": [
+    "7개",
+    "12개",
+    "4개"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 3점슛 7개를 넣었습니다."
+  },
+  {
+   "q": "What was the score late in the third quarter?",
+   "q_ko": "3쿼터 막판 점수는 어땠나요?",
+   "opts": [
+    "Boston led 89-82",
+    "Cleveland led 89-82",
+    "It was tied"
+   ],
+   "opts_ko": [
+    "보스턴이 89-82로 앞섬",
+    "클리블랜드가 89-82로 앞섬",
+    "동점"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 클리블랜드가 89-82로 앞섰습니다."
+  },
+  {
+   "q": "How big was Boston's run?",
+   "q_ko": "보스턴의 득점 행진은 얼마였나요?",
+   "opts": [
+    "12-0",
+    "18-7",
+    "36-11"
+   ],
+   "opts_ko": [
+    "12-0",
+    "18-7",
+    "36-11"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 36-11이었습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "in a row",
+   "ko": "연속으로",
+   "pos": "구",
+   "easy": "one after another",
+   "ex": "She won three games in a row.",
+   "ex_ko": "그녀는 3경기 연속 이겼어요.",
+   "cat": "m",
+   "ipa": "/ˌɪnə ˈroʊ/",
+   "aud": "news/audio/2026-12-30-ent-w0.mp3",
+   "wa": "news/audio/2026-12-30-ent-k0.mp3"
+  },
+  {
+   "en": "run",
+   "ko": "(연속) 득점 행진",
+   "pos": "명",
+   "easy": "a period when one team scores many points",
+   "ex": "The team went on a 10-0 run.",
+   "ex_ko": "그 팀은 10-0 득점 행진을 벌였어요.",
+   "cat": "p",
+   "ipa": "/rʌn/",
+   "aud": "news/audio/2026-12-30-ent-w1.mp3",
+   "wa": "news/audio/2026-12-30-ent-k1.mp3"
+  },
+  {
+   "en": "deficit",
+   "ko": "뒤진 점수, 적자",
+   "pos": "명",
+   "easy": "the amount by which a team is behind",
+   "ex": "They came back from a ten-point deficit.",
+   "ex_ko": "그들은 10점 차 열세를 뒤집었어요.",
+   "cat": "m",
+   "ipa": "/ˈdɛfɪˌsɪt/",
+   "aud": "news/audio/2026-12-30-ent-w2.mp3",
+   "wa": "news/audio/2026-12-30-ent-k2.mp3"
+  },
+  {
+   "en": "streak",
+   "ko": "연속 기록",
+   "pos": "명",
+   "easy": "a series of wins in a row",
+   "ex": "Our winning streak ended yesterday.",
+   "ex_ko": "우리 연승 기록이 어제 끝났어요.",
+   "cat": "p",
+   "ipa": "/striːk/",
+   "aud": "news/audio/2026-12-30-ent-w3.mp3",
+   "wa": "news/audio/2026-12-30-ent-k3.mp3"
+  },
+  {
+   "en": "step up",
+   "ko": "나서다, 활약하다",
+   "pos": "구",
+   "easy": "do more when it is needed",
+   "ex": "Young players need to step up this season.",
+   "ex_ko": "이번 시즌엔 젊은 선수들이 나서야 해요.",
+   "cat": "m",
+   "ipa": "/ˈstɛpˈ ʌp/",
+   "aud": "news/audio/2026-12-30-ent-w4.mp3",
+   "wa": "news/audio/2026-12-30-ent-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-30",
+ "kind": "biz",
+ "title": "KOSPI Bounces Back Above 5,200 a Day After a Big Drop",
+ "title_ko": "코스피, 하루 만에 반등해 5,200선 회복",
+ "paras": [
+  "South Korea's main stock index, the KOSPI, had a bumpy end to the year. On December 28, it fell 2.05% to 5,139.09, as shares of chipmakers Samsung Electronics and SK hynix dropped. Investors were worried about a new US law that limits sales of AI chips to China.",
+  "The next day, the market bounced back. On December 29, the KOSPI rose 1.93% to close at 5,238.44, getting back above the 5,200 level. Chip stocks led the recovery. Individual investors were the main buyers, while foreign and institutional investors sold more shares than they bought.",
+  "Big swings like this are common when news about trade rules comes out. Chips are Korea's most important export, so changes in chip demand or trade limits can move the whole market. Many investors will watch the final trading days of the year closely."
+ ],
+ "paras_ko": [
+  "한국의 대표 주가지수 코스피가 연말에 크게 출렁였습니다. 12월 28일 코스피는 반도체 회사 삼성전자와 SK하이닉스 주가가 떨어지면서 2.05% 내린 5,139.09를 기록했습니다. 투자자들은 중국으로의 AI 반도체 판매를 제한하는 미국의 새 법을 걱정했습니다.",
+  "다음 날 시장은 반등했습니다. 12월 29일 코스피는 1.93% 올라 5,238.44로 마감하며 5,200선을 되찾았습니다. 반도체 주식이 회복을 이끌었습니다. 개인 투자자가 주된 매수자였고, 외국인과 기관 투자자는 산 것보다 판 주식이 더 많았습니다.",
+  "무역 규칙에 관한 소식이 나올 때는 이렇게 크게 출렁이는 일이 흔합니다. 반도체는 한국의 가장 중요한 수출품이라, 반도체 수요나 무역 제한의 변화가 시장 전체를 움직일 수 있습니다. 많은 투자자가 올해 마지막 거래일들을 주의 깊게 지켜볼 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844",
+   "published": "2026-12-29"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915137"
+  },
+  {
+   "name": "QNC News",
+   "url": "https://qncnews.com/2026/12/29/kospi-falls-2-05-per-cent-to-5139-09-as-chip-shares-slide-after-trump-export-bill-remarks/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did the KOSPI fall on December 28?",
+   "q_ko": "12월 28일 코스피는 얼마나 떨어졌나요?",
+   "opts": [
+    "1.93%",
+    "2.05%",
+    "5.2%"
+   ],
+   "opts_ko": [
+    "1.93%",
+    "2.05%",
+    "5.2%"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 2.05% 떨어졌습니다."
+  },
+  {
+   "q": "What worried investors?",
+   "q_ko": "투자자들은 무엇을 걱정했나요?",
+   "opts": [
+    "A US law limiting AI chip sales to China",
+    "A new Korean tax",
+    "Bad weather"
+   ],
+   "opts_ko": [
+    "중국에 AI 반도체 판매를 제한하는 미국 법",
+    "새 한국 세금",
+    "나쁜 날씨"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 미국의 AI 반도체 판매 제한 법이었습니다."
+  },
+  {
+   "q": "Who were the main buyers on December 29?",
+   "q_ko": "12월 29일 주된 매수자는 누구였나요?",
+   "opts": [
+    "Foreign investors",
+    "Institutional investors",
+    "Individual investors"
+   ],
+   "opts_ko": [
+    "외국인 투자자",
+    "기관 투자자",
+    "개인 투자자"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 개인 투자자가 주된 매수자였습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "index",
+   "ko": "지수",
+   "pos": "명",
+   "easy": "a number that shows the level of a market",
+   "ex": "The stock index rose today.",
+   "ex_ko": "오늘 주가지수가 올랐어요.",
+   "cat": "t",
+   "ipa": "/ˈɪndɛks/",
+   "aud": "news/audio/2026-12-30-w0.mp3",
+   "wa": "news/audio/2026-12-30-k0.mp3"
+  },
+  {
+   "en": "shares",
+   "ko": "주식",
+   "pos": "명",
+   "base": "share",
+   "easy": "small parts of a company that people can buy",
+   "ex": "He bought shares in a tech company.",
+   "ex_ko": "그는 기술 회사 주식을 샀어요.",
+   "cat": "t",
+   "ipa": "/ʃɛrz/",
+   "aud": "news/audio/2026-12-30-w1.mp3",
+   "wa": "news/audio/2026-12-30-k1.mp3"
+  },
+  {
+   "en": "bounced back",
+   "ko": "반등하다, 회복하다",
+   "pos": "구",
+   "base": "bounce back",
+   "easy": "returned to a good level quickly",
+   "ex": "Sales bounced back after the holiday.",
+   "ex_ko": "휴가 후 판매가 반등했어요.",
+   "cat": "m",
+   "ipa": "/ˈbaʊnst ˈbæk/",
+   "aud": "news/audio/2026-12-30-w2.mp3",
+   "wa": "news/audio/2026-12-30-k2.mp3"
+  },
+  {
+   "en": "recovery",
+   "ko": "회복",
+   "pos": "명",
+   "easy": "a return to a better state",
+   "ex": "The economy is in recovery.",
+   "ex_ko": "경제가 회복 중이에요.",
+   "cat": "m",
+   "ipa": "/rɪˈkʌvəri/",
+   "aud": "news/audio/2026-12-30-w3.mp3",
+   "wa": "news/audio/2026-12-30-k3.mp3"
+  },
+  {
+   "en": "swings",
+   "ko": "급등락, 변동",
+   "pos": "명",
+   "base": "swing",
+   "easy": "big quick changes up or down",
+   "ex": "Prices had big swings this week.",
+   "ex_ko": "이번 주 가격이 크게 출렁였어요.",
+   "cat": "t",
+   "ipa": "/swɪŋz/",
+   "aud": "news/audio/2026-12-30-w4.mp3",
+   "wa": "news/audio/2026-12-30-k4.mp3"
+  }
+ ]
+}
