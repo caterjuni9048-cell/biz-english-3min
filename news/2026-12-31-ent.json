@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-31",
+ "kind": "ent",
+ "title": "Cooper Flagg Scores 39 in a Triple-Double as Mavericks Beat Heat",
+ "title_ko": "플래그 39점 트리플더블…댈러스, 마이애미 꺾고 5연승",
+ "paras": [
+  "Cooper Flagg had another big night for the Dallas Mavericks. He scored 39 points with 11 rebounds and 10 assists as Dallas beat the Miami Heat 115-99 on Tuesday, December 29. It was the second triple-double of his NBA career.",
+  "Dallas built a 26-point lead in the second half, but Miami came back and made the game close. The Mavericks held on to win, and it was their fifth victory in a row. Bam Adebayo scored 17 points for the Heat, who lost for the fourth straight game.",
+  "A triple-double means a player reaches double figures in three different stats in one game, such as points, rebounds and assists. It shows that a player can help the team in many ways, not only by scoring."
+ ],
+ "paras_ko": [
+  "쿠퍼 플래그가 댈러스 매버릭스에서 또 한 번 큰 활약을 했습니다. 그는 12월 29일 화요일 댈러스가 마이애미 히트를 115-99로 이긴 경기에서 39점 11리바운드 10어시스트를 기록했습니다. 그의 NBA 경력 두 번째 트리플더블입니다.",
+  "댈러스는 후반에 26점 차까지 앞섰지만, 마이애미가 추격해 접전을 만들었습니다. 매버릭스는 승리를 지켜 5연승을 기록했습니다. 히트에서는 뱀 아데바요가 17점을 넣었고, 히트는 4연패에 빠졌습니다.",
+  "트리플더블은 한 선수가 한 경기에서 득점, 리바운드, 어시스트 같은 세 가지 기록에서 두 자릿수를 달성하는 것을 말합니다. 득점뿐 아니라 여러 방법으로 팀을 도울 수 있다는 것을 보여 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "CBS Texas",
+   "url": "https://www.cbsnews.com/texas/news/cooper-flagg-drops-39-point-triple-double-mavericks-beat-heat-115-99-12-29-26/",
+   "published": "2026-12-29"
+  },
+  {
+   "name": "U.S. News & World Report (AP)",
+   "url": "https://www.usnews.com/news/sports/articles/2026-12-29/cooper-flagg-scores-39-in-2nd-triple-double-as-mavs-beat-heat-115-99-after-nearly-losing-big-lead",
+   "published": "2026-12-29"
+  },
+  {
+   "name": "WFTV",
+   "url": "https://www.wftv.com/sports/cooper-flagg-scores/4YGGT4PUZI5HFBLJSIAYD6WTTE/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many points did Flagg score?",
+   "q_ko": "플래그는 몇 점을 넣었나요?",
+   "opts": [
+    "11",
+    "39",
+    "10"
+   ],
+   "opts_ko": [
+    "11점",
+    "39점",
+    "10점"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 39점을 넣었습니다."
+  },
+  {
+   "q": "How big was Dallas's lead in the second half?",
+   "q_ko": "후반 댈러스의 최대 리드는 몇 점이었나요?",
+   "opts": [
+    "26 points",
+    "16 points",
+    "6 points"
+   ],
+   "opts_ko": [
+    "26점",
+    "16점",
+    "6점"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 26점 차까지 앞섰습니다."
+  },
+  {
+   "q": "What does a triple-double mean?",
+   "q_ko": "트리플더블은 무슨 뜻인가요?",
+   "opts": [
+    "Scoring three three-pointers",
+    "Winning three games in a row",
+    "Double figures in three different stats"
+   ],
+   "opts_ko": [
+    "3점슛 세 개",
+    "3연승",
+    "세 가지 기록에서 두 자릿수"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 세 가지 기록에서 두 자릿수를 달성하는 것입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "triple-double",
+   "ko": "트리플더블",
+   "pos": "명",
+   "easy": "10 or more in three stats in one game",
+   "ex": "He made a triple-double last night.",
+   "ex_ko": "그는 어젯밤 트리플더블을 기록했어요.",
+   "cat": "p",
+   "ipa": "/ˈtrɪpəlˈdʌbəl/",
+   "aud": "news/audio/2026-12-31-ent-w0.mp3",
+   "wa": "news/audio/2026-12-31-ent-k0.mp3"
+  },
+  {
+   "en": "career",
+   "ko": "경력",
+   "pos": "명",
+   "easy": "all the years of someone's work",
+   "ex": "She had a long career in sales.",
+   "ex_ko": "그녀는 영업에서 오랜 경력을 쌓았어요.",
+   "cat": "m",
+   "ipa": "/kəˈrɪr/",
+   "aud": "news/audio/2026-12-31-ent-w1.mp3",
+   "wa": "news/audio/2026-12-31-ent-k1.mp3"
+  },
+  {
+   "en": "held on",
+   "ko": "지켜 내다, 버티다",
+   "pos": "구",
+   "base": "hold on",
+   "easy": "kept a lead until the end",
+   "ex": "We held on and finished the project on time.",
+   "ex_ko": "우리는 버텨서 프로젝트를 제때 끝냈어요.",
+   "cat": "p",
+   "ipa": "/ˈhɛldˈ ɔn/",
+   "aud": "news/audio/2026-12-31-ent-w2.mp3",
+   "wa": "news/audio/2026-12-31-ent-k2.mp3"
+  },
+  {
+   "en": "straight",
+   "ko": "연속의",
+   "pos": "형",
+   "easy": "one after another without a break",
+   "ex": "It rained for five straight days.",
+   "ex_ko": "5일 연속 비가 왔어요.",
+   "cat": "m",
+   "ipa": "/streɪt/",
+   "aud": "news/audio/2026-12-31-ent-w3.mp3",
+   "wa": "news/audio/2026-12-31-ent-k3.mp3"
+  },
+  {
+   "en": "stats",
+   "ko": "기록, 통계",
+   "pos": "명",
+   "base": "stat",
+   "easy": "numbers that show how a player did",
+   "ex": "His stats this season are great.",
+   "ex_ko": "이번 시즌 그의 기록은 훌륭해요.",
+   "cat": "p",
+   "ipa": "/stæts/",
+   "aud": "news/audio/2026-12-31-ent-w4.mp3",
+   "wa": "news/audio/2026-12-31-ent-k4.mp3"
+  }
+ ]
+}

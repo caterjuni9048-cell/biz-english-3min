@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-31",
+ "kind": "kc",
+ "title": "K-Pop Stars Join New Year's Countdown Shows Around the World",
+ "title_ko": "K팝 스타들, 세계 곳곳 새해 카운트다운 무대에",
+ "paras": [
+  "K-pop is becoming a regular part of New Year's Eve celebrations outside Korea. Stray Kids and (G)I-DLE are set to perform on CNN's New Year's Eve special in the United States, and ILLIT and &TEAM will appear on Japan's famous year-end music show, NHK's Kohaku Uta Gassen.",
+  "K-pop singers will also join countdown events in other parts of Asia. TREASURE will perform at a countdown event in Bangkok, Thailand. In Singapore, Taemin will headline a free beach event on Sentosa, and the group Highlight will lead a countdown at The Kallang. In Taiwan, YENA and Kyuhyun are among the singers booked for New Year events.",
+  "Countdown shows bring together big crowds and millions of TV viewers. When organizers in many countries invite Korean singers to these shows, it shows how many fans around the world want to welcome the new year with K-pop."
+ ],
+ "paras_ko": [
+  "K팝이 한국 밖의 새해 전야 행사에서 빠지지 않는 순서가 되고 있습니다. 스트레이 키즈와 (여자)아이들은 미국 CNN의 새해 전야 특집에 출연하고, 아일릿과 &TEAM은 일본의 유명한 연말 음악 프로그램인 NHK '홍백가합전'에 나옵니다.",
+  "K팝 가수들은 아시아 다른 지역의 카운트다운 행사에도 함께합니다. 트레저는 태국 방콕의 카운트다운 행사에서 공연합니다. 싱가포르에서는 태민이 센토사의 무료 해변 행사를 이끌고, 하이라이트가 더 칼랑에서 카운트다운 무대를 맡습니다. 대만에서는 최예나와 규현 등이 새해 행사에 섭니다.",
+  "카운트다운 공연은 많은 관객과 수백만 명의 TV 시청자를 모읍니다. 여러 나라 주최 측이 이런 무대에 한국 가수를 초대한다는 것은, 세계의 많은 팬이 K팝과 함께 새해를 맞고 싶어 한다는 것을 보여 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world",
+   "published": "2026-12-29"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909527"
+  },
+  {
+   "name": "Batam News Asia",
+   "url": "https://batamnewsasia.com/2026/12/30/singapore-new-year-countdown-k-pop-stars-highlight-and-taemin-lead-2027-celebrations/",
+   "published": "2026-12-30"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which groups will perform on CNN's New Year's Eve special?",
+   "q_ko": "CNN 새해 전야 특집에 출연하는 그룹은 누구인가요?",
+   "opts": [
+    "ILLIT and &TEAM",
+    "Stray Kids and (G)I-DLE",
+    "TREASURE and Highlight"
+   ],
+   "opts_ko": [
+    "아일릿과 &TEAM",
+    "스트레이 키즈와 (여자)아이들",
+    "트레저와 하이라이트"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 스트레이 키즈와 (여자)아이들입니다."
+  },
+  {
+   "q": "Where will TREASURE perform?",
+   "q_ko": "트레저는 어디서 공연하나요?",
+   "opts": [
+    "Bangkok, Thailand",
+    "Tokyo, Japan",
+    "Taipei, Taiwan"
+   ],
+   "opts_ko": [
+    "태국 방콕",
+    "일본 도쿄",
+    "대만 타이베이"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 태국 방콕입니다."
+  },
+  {
+   "q": "Who will headline a free beach event in Singapore?",
+   "q_ko": "싱가포르 무료 해변 행사를 이끄는 가수는 누구인가요?",
+   "opts": [
+    "Kyuhyun",
+    "YENA",
+    "Taemin"
+   ],
+   "opts_ko": [
+    "규현",
+    "최예나",
+    "태민"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 태민이 센토사 해변 행사를 이끕니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "regular",
+   "ko": "정기적인, 늘 있는",
+   "pos": "형",
+   "easy": "happening often or as usual",
+   "ex": "Coffee is a regular part of my morning.",
+   "ex_ko": "커피는 제 아침의 일상이에요.",
+   "cat": "m",
+   "ipa": "/ˈrɛɡjʊlər/",
+   "aud": "news/audio/2026-12-31-kc-w0.mp3",
+   "wa": "news/audio/2026-12-31-kc-k0.mp3"
+  },
+  {
+   "en": "perform",
+   "ko": "공연하다",
+   "pos": "동",
+   "easy": "sing, dance or act for an audience",
+   "ex": "The band will perform tonight.",
+   "ex_ko": "그 밴드는 오늘 밤 공연해요.",
+   "cat": "m",
+   "ipa": "/pərˈfɔːrm/",
+   "aud": "news/audio/2026-12-31-kc-w1.mp3",
+   "wa": "news/audio/2026-12-31-kc-k1.mp3"
+  },
+  {
+   "en": "countdown",
+   "ko": "카운트다운",
+   "pos": "명",
+   "easy": "counting numbers backward to zero",
+   "ex": "The countdown to the new year started.",
+   "ex_ko": "새해 카운트다운이 시작됐어요.",
+   "cat": "m",
+   "ipa": "/ˈkaʊntdaʊn/",
+   "aud": "news/audio/2026-12-31-kc-w2.mp3",
+   "wa": "news/audio/2026-12-31-kc-k2.mp3"
+  },
+  {
+   "en": "headline",
+   "ko": "(공연의) 주인공을 맡다",
+   "pos": "동",
+   "easy": "be the main performer at an event",
+   "ex": "A famous singer will headline the festival.",
+   "ex_ko": "유명 가수가 축제의 메인 무대를 맡아요.",
+   "cat": "p",
+   "ipa": "/ˈhɛdlaɪn/",
+   "aud": "news/audio/2026-12-31-kc-w3.mp3",
+   "wa": "news/audio/2026-12-31-kc-k3.mp3"
+  },
+  {
+   "en": "invite",
+   "ko": "초대하다",
+   "pos": "동",
+   "easy": "ask someone to come to an event",
+   "ex": "We invite all our customers to the party.",
+   "ex_ko": "모든 고객을 파티에 초대해요.",
+   "cat": "m",
+   "ipa": "/ɪnˈvaɪt/",
+   "aud": "news/audio/2026-12-31-kc-w4.mp3",
+   "wa": "news/audio/2026-12-31-kc-k4.mp3"
+  }
+ ]
+}

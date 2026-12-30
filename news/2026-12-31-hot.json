@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-31",
+ "kind": "hot",
+ "title": "Sydney Plans Its Biggest Fireworks Show Yet to Welcome 2027",
+ "title_ko": "시드니, 역대 최대 불꽃놀이로 2027년 맞는다",
+ "paras": [
+  "Sydney, one of the first big cities in the world to welcome each new year, is ready for its New Year's Eve celebration. Organizers say this year's midnight show will use more fireworks than any Sydney New Year's Eve before.",
+  "Fireworks will be launched from 270 firing positions on the Sydney Harbour Bridge, as well as from the Sydney Opera House, boats on the harbor and city buildings. There will be an earlier family show at 9 p.m. and the main show at midnight. Police expect around one million people to gather around Sydney Harbour to watch.",
+  "Sydney's midnight in Australia is 10 p.m. in Korea, so people in Korea can watch the show live before their own countdown begins. Big fireworks shows like this are also a way for cities to attract tourists and show their famous landmarks to the world."
+ ],
+ "paras_ko": [
+  "매년 세계에서 가장 먼저 새해를 맞는 대도시 중 하나인 시드니가 새해 전야 축제 준비를 마쳤습니다. 주최 측은 올해 자정 불꽃놀이에 역대 시드니 새해 전야 행사 중 가장 많은 불꽃이 쓰인다고 밝혔습니다.",
+  "불꽃은 시드니 하버 브리지의 270개 발사 지점과 오페라 하우스, 항구 위 배, 도심 건물에서 쏘아 올려집니다. 저녁 9시에 가족용 공연이 먼저 열리고, 자정에 본 공연이 열립니다. 경찰은 약 100만 명이 시드니 항구 주변에 모일 것으로 예상합니다.",
+  "호주 시드니의 자정은 한국 시간으로 밤 10시라, 한국 사람들은 자신의 카운트다운 전에 이 공연을 생중계로 볼 수 있습니다. 이런 큰 불꽃놀이는 도시가 관광객을 모으고 유명한 명소를 세계에 보여 주는 방법이기도 합니다."
+ ],
+ "sources": [
+  {
+   "name": "Sydney Times (City of Sydney)",
+   "url": "https://www.sydneytimes.net.au/city-of-sydney-news/ready-set-sydney-prepares-for-2027/"
+  },
+  {
+   "name": "Medianet Newshub",
+   "url": "https://newshub.medianet.com.au/2026/12/ready-set-sydney-prepares-for-2027/188133/"
+  },
+  {
+   "name": "SBS News",
+   "url": "https://www.sbs.com.au/news/podcast-episode/sydney-to-kick-off-nye-festivities-around-the-world/vhcq5lgxt"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many firing positions are on the Harbour Bridge?",
+   "q_ko": "하버 브리지에는 발사 지점이 몇 개 있나요?",
+   "opts": [
+    "27",
+    "270",
+    "2,700"
+   ],
+   "opts_ko": [
+    "27개",
+    "270개",
+    "2,700개"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 270개입니다."
+  },
+  {
+   "q": "How many people do police expect?",
+   "q_ko": "경찰은 몇 명이 모일 것으로 예상하나요?",
+   "opts": [
+    "About one million",
+    "About ten thousand",
+    "About ten million"
+   ],
+   "opts_ko": [
+    "약 100만 명",
+    "약 1만 명",
+    "약 1,000만 명"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 약 100만 명입니다."
+  },
+  {
+   "q": "What time is Sydney's midnight in Korea?",
+   "q_ko": "시드니의 자정은 한국 시간으로 몇 시인가요?",
+   "opts": [
+    "Midnight",
+    "2 a.m.",
+    "10 p.m."
+   ],
+   "opts_ko": [
+    "자정",
+    "새벽 2시",
+    "밤 10시"
+   ],
+   "a": 2,
+   "why_ko": "셋째 문단: 한국 시간 밤 10시입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "organizers",
+   "ko": "주최 측",
+   "pos": "명",
+   "base": "organizer",
+   "easy": "people who plan an event",
+   "ex": "The organizers thanked all the volunteers.",
+   "ex_ko": "주최 측이 모든 자원봉사자에게 감사했어요.",
+   "cat": "m",
+   "ipa": "/ˈɔːrɡəˌnaɪzərz/",
+   "aud": "news/audio/2026-12-31-hot-w0.mp3",
+   "wa": "news/audio/2026-12-31-hot-k0.mp3"
+  },
+  {
+   "en": "launched",
+   "ko": "발사하다, 쏘아 올리다",
+   "pos": "동",
+   "base": "launch",
+   "easy": "sent up into the air",
+   "ex": "The rocket was launched at noon.",
+   "ex_ko": "로켓이 정오에 발사됐어요.",
+   "cat": "m",
+   "ipa": "/lɑːntʃt/",
+   "aud": "news/audio/2026-12-31-hot-w1.mp3",
+   "wa": "news/audio/2026-12-31-hot-k1.mp3"
+  },
+  {
+   "en": "gather",
+   "ko": "모이다",
+   "pos": "동",
+   "easy": "come together in one place",
+   "ex": "Families gather for the holidays.",
+   "ex_ko": "가족들이 명절에 모여요.",
+   "cat": "m",
+   "ipa": "/ˈɡæðər/",
+   "aud": "news/audio/2026-12-31-hot-w2.mp3",
+   "wa": "news/audio/2026-12-31-hot-k2.mp3"
+  },
+  {
+   "en": "attract",
+   "ko": "끌어들이다",
+   "pos": "동",
+   "easy": "make people want to come",
+   "ex": "The festival attracts many visitors.",
+   "ex_ko": "그 축제는 많은 방문객을 끌어들여요.",
+   "cat": "m",
+   "ipa": "/əˈtrækt/",
+   "aud": "news/audio/2026-12-31-hot-w3.mp3",
+   "wa": "news/audio/2026-12-31-hot-k3.mp3"
+  },
+  {
+   "en": "landmarks",
+   "ko": "명소, 랜드마크",
+   "pos": "명",
+   "base": "landmark",
+   "easy": "famous buildings or places",
+   "ex": "Seoul has many famous landmarks.",
+   "ex_ko": "서울에는 유명한 명소가 많아요.",
+   "cat": "m",
+   "ipa": "/ˈlændmɑːrks/",
+   "aud": "news/audio/2026-12-31-hot-w4.mp3",
+   "wa": "news/audio/2026-12-31-hot-k4.mp3"
+  }
+ ]
+}
