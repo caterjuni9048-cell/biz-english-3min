@@ -1,0 +1,146 @@
+{
+ "date": "2027-01-01",
+ "kind": "biz",
+ "title": "KOSPI Ends 2026 Up About 23%, the Best Among G20 Markets",
+ "title_ko": "코스피 2026년 약 23% 상승 마감…G20 중 최고",
+ "paras": [
+  "South Korea's main stock index, the KOSPI, finished 2026 with a gain of about 23%. On December 30, the last trading day of the year, it closed at 5,177.80. That was down 1.16% for the day, as chipmakers Samsung Electronics and SK hynix fell.",
+  "It was a year of big ups and downs. The index roughly doubled in the first half and hit a record close of 9,114.55 on June 22. It then fell sharply in the second half and ended the year about 43% below that peak. Even so, according to the Korea Exchange, the KOSPI's yearly gain was the biggest among the main stock indexes of G20 countries, ahead of Japan.",
+  "A strong yearly gain does not mean every investor made money. People who bought near the peak in June may still have losses. For many investors, 2026 was a reminder that markets can move very fast in both directions."
+ ],
+ "paras_ko": [
+  "한국의 대표 주가지수 코스피가 2026년을 약 23% 상승으로 마쳤습니다. 올해 마지막 거래일인 12월 30일, 코스피는 5,177.80으로 마감했습니다. 반도체 회사 삼성전자와 SK하이닉스가 떨어지면서 이날은 1.16% 내렸습니다.",
+  "큰 오르내림이 있던 한 해였습니다. 지수는 상반기에 약 두 배로 올라 6월 22일 사상 최고 종가 9,114.55를 기록했습니다. 그 뒤 하반기에 크게 떨어져 최고점보다 약 43% 낮은 수준으로 한 해를 마쳤습니다. 그래도 한국거래소에 따르면 코스피의 연간 상승률은 G20 국가 대표 지수 중 가장 높았고, 일본보다 앞섰습니다.",
+  "연간 상승률이 높다고 모든 투자자가 돈을 번 것은 아닙니다. 6월 최고점 근처에서 산 사람은 아직 손실이 있을 수 있습니다. 많은 투자자에게 2026년은 시장이 양쪽 방향으로 아주 빠르게 움직일 수 있다는 것을 다시 알려 준 해였습니다."
+ ],
+ "sources": [
+  {
+   "name": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000",
+   "published": "2026-12-30"
+  },
+  {
+   "name": "The Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/en/article/202612301832047/",
+   "published": "2026-12-30"
+  },
+  {
+   "name": "Aju Press",
+   "url": "https://www.ajupress.com/view/20261230153343505",
+   "published": "2026-12-30"
+  }
+ ],
+ "qs": [
+  {
+   "q": "About how much did the KOSPI rise in 2026?",
+   "q_ko": "코스피는 2026년에 약 얼마나 올랐나요?",
+   "opts": [
+    "About 23%",
+    "About 43%",
+    "About 9%"
+   ],
+   "opts_ko": [
+    "약 23%",
+    "약 43%",
+    "약 9%"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 약 23% 올랐습니다."
+  },
+  {
+   "q": "When did the KOSPI hit its record close?",
+   "q_ko": "코스피는 언제 사상 최고 종가를 기록했나요?",
+   "opts": [
+    "December 30",
+    "June 22",
+    "January 1"
+   ],
+   "opts_ko": [
+    "12월 30일",
+    "6월 22일",
+    "1월 1일"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 6월 22일입니다."
+  },
+  {
+   "q": "How did the KOSPI's gain compare with other G20 markets?",
+   "q_ko": "코스피 상승률은 다른 G20 시장과 비교해 어땠나요?",
+   "opts": [
+    "It was the lowest",
+    "It was in the middle",
+    "It was the biggest"
+   ],
+   "opts_ko": [
+    "가장 낮았다",
+    "중간이었다",
+    "가장 높았다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: G20 대표 지수 중 가장 높았습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "trading",
+   "ko": "거래, 매매",
+   "pos": "명",
+   "easy": "buying and selling of shares",
+   "ex": "Trading was quiet before the holiday.",
+   "ex_ko": "연휴 전 거래가 한산했어요.",
+   "cat": "t",
+   "ipa": "/ˈtreɪdɪŋ/",
+   "aud": "news/audio/2027-01-01-w0.mp3",
+   "wa": "news/audio/2027-01-01-k0.mp3"
+  },
+  {
+   "en": "record",
+   "ko": "기록적인, 사상 최고의",
+   "pos": "형",
+   "easy": "the highest ever",
+   "ex": "Sales reached a record level.",
+   "ex_ko": "판매가 사상 최고 수준에 이르렀어요.",
+   "cat": "m",
+   "ipa": "/ˈrɛkərd/",
+   "aud": "news/audio/2027-01-01-w1.mp3",
+   "wa": "news/audio/2027-01-01-k1.mp3"
+  },
+  {
+   "en": "peak",
+   "ko": "최고점",
+   "pos": "명",
+   "easy": "the highest point",
+   "ex": "Prices fell after the summer peak.",
+   "ex_ko": "여름 최고점 이후 가격이 떨어졌어요.",
+   "cat": "m",
+   "ipa": "/piːk/",
+   "aud": "news/audio/2027-01-01-w2.mp3",
+   "wa": "news/audio/2027-01-01-k2.mp3"
+  },
+  {
+   "en": "losses",
+   "ko": "손실",
+   "pos": "명",
+   "base": "loss",
+   "easy": "money that you lose",
+   "ex": "The company reported big losses.",
+   "ex_ko": "그 회사는 큰 손실을 발표했어요.",
+   "cat": "m",
+   "ipa": "/ˈlɔsɪz/",
+   "aud": "news/audio/2027-01-01-w3.mp3",
+   "wa": "news/audio/2027-01-01-k3.mp3"
+  },
+  {
+   "en": "reminder",
+   "ko": "상기시키는 것",
+   "pos": "명",
+   "easy": "something that makes you remember",
+   "ex": "This note is a reminder about the meeting.",
+   "ex_ko": "이 메모는 회의를 잊지 말라는 거예요.",
+   "cat": "m",
+   "ipa": "/rɪˈmaɪndər/",
+   "aud": "news/audio/2027-01-01-w4.mp3",
+   "wa": "news/audio/2027-01-01-k4.mp3"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "date": "2027-01-01",
+ "kind": "hot",
+ "title": "The World Welcomes 2027 With Fireworks",
+ "title_ko": "세계 곳곳, 불꽃놀이로 2027년 맞이",
+ "paras": [
+  "People around the world welcomed 2027 with fireworks, music and big crowds. Some of the first places to start the new year were islands in the Pacific, including Kiritimati. Auckland in New Zealand was the first major city to celebrate, and Sydney followed soon after with its famous show over the harbor.",
+  "Then the new year moved west across Asia. Japan and South Korea welcomed 2027 at 3 p.m. GMT, which is midnight local time. In Tokyo, a temple bell was rung 108 times, a Buddhist New Year tradition. In Taipei, the Taipei 101 tower was again the center of a large fireworks display.",
+  "Because the Earth is divided into time zones, the new year arrives at different times in different places. The whole world takes about a full day to reach the first of January. While Koreans are already enjoying New Year's Day, people in New York are still waiting for midnight."
+ ],
+ "paras_ko": [
+  "전 세계 사람들이 불꽃놀이와 음악, 많은 인파 속에 2027년을 맞았습니다. 가장 먼저 새해를 시작한 곳 중에는 키리티마티 같은 태평양 섬들이 있었습니다. 뉴질랜드 오클랜드가 대도시 중 처음으로 새해를 축하했고, 곧이어 시드니가 항구 위 유명한 불꽃놀이로 뒤를 이었습니다.",
+  "이후 새해는 아시아를 가로질러 서쪽으로 이동했습니다. 일본과 한국은 그리니치 표준시 오후 3시, 현지 시간 자정에 2027년을 맞았습니다. 도쿄에서는 불교의 새해 전통에 따라 절의 종을 108번 쳤습니다. 타이베이에서는 타이베이 101 빌딩이 올해도 대규모 불꽃놀이의 중심이 됐습니다.",
+  "지구는 여러 시간대로 나뉘어 있어서, 새해는 장소마다 다른 시간에 찾아옵니다. 전 세계가 1월 1일에 이르는 데는 거의 하루가 걸립니다. 한국 사람들이 이미 새해 첫날을 즐기는 동안, 뉴욕 사람들은 아직 자정을 기다리고 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+   "published": "2027-01-01"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/article/new-year-countries-welcome-2027-world-celebrate-5Hjdq9B_2/"
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which was the first major city to celebrate 2027?",
+   "q_ko": "2027년을 처음으로 축하한 대도시는 어디인가요?",
+   "opts": [
+    "Sydney",
+    "Tokyo",
+    "Auckland"
+   ],
+   "opts_ko": [
+    "시드니",
+    "도쿄",
+    "오클랜드"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 오클랜드가 처음이었습니다."
+  },
+  {
+   "q": "How many times was the temple bell rung in Tokyo?",
+   "q_ko": "도쿄에서 절의 종을 몇 번 쳤나요?",
+   "opts": [
+    "108",
+    "12",
+    "2027"
+   ],
+   "opts_ko": [
+    "108번",
+    "12번",
+    "2027번"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 108번 쳤습니다."
+  },
+  {
+   "q": "Why does the new year arrive at different times?",
+   "q_ko": "새해가 장소마다 다른 시간에 오는 이유는 무엇인가요?",
+   "opts": [
+    "Because of the weather",
+    "Because of time zones",
+    "Because of the moon"
+   ],
+   "opts_ko": [
+    "날씨 때문에",
+    "시간대 때문에",
+    "달 때문에"
+   ],
+   "a": 1,
+   "why_ko": "셋째 문단: 지구가 여러 시간대로 나뉘어 있기 때문입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "crowds",
+   "ko": "인파",
+   "pos": "명",
+   "base": "crowd",
+   "easy": "large groups of people",
+   "ex": "Big crowds came to see the parade.",
+   "ex_ko": "많은 인파가 행진을 보러 왔어요.",
+   "cat": "m",
+   "ipa": "/kraʊdz/",
+   "aud": "news/audio/2027-01-01-hot-w0.mp3",
+   "wa": "news/audio/2027-01-01-hot-k0.mp3"
+  },
+  {
+   "en": "celebrate",
+   "ko": "축하하다",
+   "pos": "동",
+   "easy": "do something fun for a special day",
+   "ex": "We celebrate the new year with family.",
+   "ex_ko": "우리는 가족과 함께 새해를 축하해요.",
+   "cat": "m",
+   "ipa": "/ˈsɛləˌbreɪt/",
+   "aud": "news/audio/2027-01-01-hot-w1.mp3",
+   "wa": "news/audio/2027-01-01-hot-k1.mp3"
+  },
+  {
+   "en": "temple",
+   "ko": "절, 사원",
+   "pos": "명",
+   "easy": "a building for religious worship",
+   "ex": "We visited an old temple in Kyoto.",
+   "ex_ko": "교토의 오래된 절을 방문했어요.",
+   "cat": "p",
+   "ipa": "/ˈtɛmpəl/",
+   "aud": "news/audio/2027-01-01-hot-w2.mp3",
+   "wa": "news/audio/2027-01-01-hot-k2.mp3"
+  },
+  {
+   "en": "time zones",
+   "ko": "시간대",
+   "pos": "구",
+   "easy": "areas of the world that use the same time",
+   "ex": "The US has several time zones.",
+   "ex_ko": "미국에는 여러 시간대가 있어요.",
+   "cat": "t",
+   "ipa": "/ˈtaɪm ˈzoʊnz/",
+   "aud": "news/audio/2027-01-01-hot-w3.mp3",
+   "wa": "news/audio/2027-01-01-hot-k3.mp3"
+  },
+  {
+   "en": "divided",
+   "ko": "나누다",
+   "pos": "동",
+   "base": "divide",
+   "easy": "split into parts",
+   "ex": "The class was divided into three teams.",
+   "ex_ko": "반이 세 팀으로 나뉘었어요.",
+   "cat": "m",
+   "ipa": "/dɪˈvaɪdɪd/",
+   "aud": "news/audio/2027-01-01-hot-w4.mp3",
+   "wa": "news/audio/2027-01-01-hot-k4.mp3"
+  }
+ ]
+}

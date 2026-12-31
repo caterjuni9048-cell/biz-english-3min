@@ -1,0 +1,146 @@
+{
+ "date": "2027-01-01",
+ "kind": "ent",
+ "title": "Arsenal Come From Behind to Beat Fulham and End 2026 on Top",
+ "title_ko": "아스널, 풀럼에 2-1 역전승…선두로 2026년 마무리",
+ "paras": [
+  "Arsenal finished 2026 with a 2-1 win away at Fulham on Wednesday, December 30. Fulham took an early lead when Calvin Bassey scored in the 12th minute, but Arsenal answered quickly.",
+  "Piero Hincapie equalized in the 20th minute, and Christos Tzolis scored the winning goal just before half-time. The win moved Arsenal six points clear at the top of the Premier League going into 2027, while Fulham stayed near the bottom of the table.",
+  "Coming back after giving up the first goal is a sign of a strong team. Arsenal had drawn their previous league game, so this win was an important way to finish the year. The second half of the season will show whether they can keep their lead until May."
+ ],
+ "paras_ko": [
+  "아스널이 12월 30일 수요일 풀럼 원정에서 2-1로 이기며 2026년을 마무리했습니다. 풀럼은 12분 캘빈 배시의 골로 일찍 앞서갔지만, 아스널이 곧바로 반격했습니다.",
+  "피에로 인카피에가 20분에 동점골을 넣었고, 크리스토스 촐리스가 전반 종료 직전 결승골을 넣었습니다. 이 승리로 아스널은 프리미어리그 선두에서 6점 차로 앞선 채 2027년을 맞게 됐고, 풀럼은 순위표 하위권에 머물렀습니다.",
+  "먼저 골을 내준 뒤 역전하는 것은 강팀의 표시입니다. 아스널은 직전 리그 경기에서 비겼기 때문에, 이번 승리는 한 해를 마무리하는 중요한 결과였습니다. 시즌 후반기는 아스널이 5월까지 선두를 지킬 수 있을지 보여 줄 것입니다."
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879191",
+   "published": "2026-12-30"
+  },
+  {
+   "name": "VAVEL",
+   "url": "https://www.vavel.com/en/football/2026/12/30/premier-league/1285637-fulham-1-2-arsenal-gunners-come-back-to-end-year-victorious.html",
+   "published": "2026-12-30"
+  },
+  {
+   "name": "My Football Facts",
+   "url": "https://www.myfootballfacts.com/match/english-premier-league-2026-2027-fulham-vs-arsenal-2026-12-30/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Who scored first in the game?",
+   "q_ko": "경기에서 먼저 골을 넣은 선수는 누구인가요?",
+   "opts": [
+    "Calvin Bassey",
+    "Christos Tzolis",
+    "Piero Hincapie"
+   ],
+   "opts_ko": [
+    "캘빈 배시",
+    "크리스토스 촐리스",
+    "피에로 인카피에"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 풀럼의 배시가 12분에 넣었습니다."
+  },
+  {
+   "q": "Who scored Arsenal's winning goal?",
+   "q_ko": "아스널의 결승골을 넣은 선수는 누구인가요?",
+   "opts": [
+    "Piero Hincapie",
+    "Christos Tzolis",
+    "Calvin Bassey"
+   ],
+   "opts_ko": [
+    "피에로 인카피에",
+    "크리스토스 촐리스",
+    "캘빈 배시"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 촐리스가 전반 종료 직전 넣었습니다."
+  },
+  {
+   "q": "How many points clear is Arsenal at the top?",
+   "q_ko": "아스널은 선두에서 몇 점 앞서 있나요?",
+   "opts": [
+    "Two",
+    "Four",
+    "Six"
+   ],
+   "opts_ko": [
+    "2점",
+    "4점",
+    "6점"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 6점 차입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "lead",
+   "ko": "리드, 앞섬",
+   "pos": "명",
+   "easy": "being ahead in a game",
+   "ex": "Fulham took an early lead.",
+   "ex_ko": "풀럼이 일찍 앞서갔어요.",
+   "cat": "p",
+   "ipa": "/liːd/",
+   "aud": "news/audio/2027-01-01-ent-w0.mp3",
+   "wa": "news/audio/2027-01-01-ent-k0.mp3"
+  },
+  {
+   "en": "equalized",
+   "ko": "동점을 만들다",
+   "pos": "동",
+   "base": "equalize",
+   "easy": "scored to make the score equal",
+   "ex": "They equalized in the last minute.",
+   "ex_ko": "그들은 마지막 1분에 동점을 만들었어요.",
+   "cat": "p",
+   "ipa": "/ˈiːkwəˌlaɪzd/",
+   "aud": "news/audio/2027-01-01-ent-w1.mp3",
+   "wa": "news/audio/2027-01-01-ent-k1.mp3"
+  },
+  {
+   "en": "clear",
+   "ko": "(점수 차로) 앞선",
+   "pos": "형",
+   "easy": "ahead by a number of points",
+   "ex": "Our team is three points clear.",
+   "ex_ko": "우리 팀이 3점 앞서 있어요.",
+   "cat": "p",
+   "ipa": "/klɪr/",
+   "aud": "news/audio/2027-01-01-ent-w2.mp3",
+   "wa": "news/audio/2027-01-01-ent-k2.mp3"
+  },
+  {
+   "en": "previous",
+   "ko": "이전의",
+   "pos": "형",
+   "easy": "coming before",
+   "ex": "The previous meeting was very short.",
+   "ex_ko": "이전 회의는 아주 짧았어요.",
+   "cat": "m",
+   "ipa": "/ˈpriːviəs/",
+   "aud": "news/audio/2027-01-01-ent-w3.mp3",
+   "wa": "news/audio/2027-01-01-ent-k3.mp3"
+  },
+  {
+   "en": "answered",
+   "ko": "응수하다, 대답하다",
+   "pos": "동",
+   "base": "answer",
+   "easy": "replied or responded quickly",
+   "ex": "She answered the question quickly.",
+   "ex_ko": "그녀는 질문에 빠르게 대답했어요.",
+   "cat": "m",
+   "ipa": "/ˈænsərd/",
+   "aud": "news/audio/2027-01-01-ent-w4.mp3",
+   "wa": "news/audio/2027-01-01-ent-k4.mp3"
+  }
+ ]
+}

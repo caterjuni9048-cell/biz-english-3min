@@ -1,0 +1,144 @@
+{
+ "date": "2027-01-01",
+ "kind": "kc",
+ "title": "US Leads New Sign-Ups on K-Pop Platform Mnet Plus",
+ "title_ko": "K팝 플랫폼 엠넷플러스, 올해 신규 가입 미국이 1위",
+ "paras": [
+  "Mnet Plus, a global K-pop platform run by CJ ENM, has passed 50 million members in total. The company says the United States brought in more new sign-ups than any other country in 2026, moving up from fourth place the year before.",
+  "New sign-ups from the US more than doubled compared with last year, and sign-ups from Germany and France also more than doubled. From January to November, the platform had more than 8 million monthly active users on average. Fans use Mnet Plus to watch K-pop shows and vote for their favorite artists.",
+  "Most of the platform's users now live outside Korea. Strong growth in the US and Europe suggests that K-pop fans in the West are not only listening to songs, but also joining shows and fan events online."
+ ],
+ "paras_ko": [
+  "CJ ENM이 운영하는 글로벌 K팝 플랫폼 엠넷플러스의 누적 회원이 5천만 명을 넘었습니다. 회사는 2026년 신규 가입이 가장 많은 나라가 미국이었다고 밝혔습니다. 미국은 작년 4위에서 1위로 올라섰습니다.",
+  "미국의 신규 가입은 작년보다 두 배 넘게 늘었고, 독일과 프랑스의 신규 가입도 두 배 넘게 늘었습니다. 1월부터 11월까지 이 플랫폼의 월간 활성 이용자는 평균 800만 명이 넘었습니다. 팬들은 엠넷플러스에서 K팝 프로그램을 보고 좋아하는 아티스트에게 투표합니다.",
+  "이제 이 플랫폼 이용자 대부분은 한국 밖에 삽니다. 미국과 유럽에서의 강한 성장은 서구의 K팝 팬들이 노래를 듣는 데 그치지 않고, 온라인으로 프로그램과 팬 행사에도 참여하고 있다는 것을 보여 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/music/20261229/mnet-plus-tops-50-mil-members-as-us-leads-new-sign-ups",
+   "published": "2026-12-29"
+  },
+  {
+   "name": "HelloKpop",
+   "url": "https://www.hellokpop.com/news/mnet-plus-hits-50-million-members-with-us-leading-new-sign-ups/"
+  },
+  {
+   "name": "TopStarNews",
+   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16312455"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Which country had the most new sign-ups in 2026?",
+   "q_ko": "2026년 신규 가입이 가장 많은 나라는 어디인가요?",
+   "opts": [
+    "Germany",
+    "The United States",
+    "France"
+   ],
+   "opts_ko": [
+    "독일",
+    "미국",
+    "프랑스"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 미국입니다."
+  },
+  {
+   "q": "How many members does Mnet Plus have in total?",
+   "q_ko": "엠넷플러스의 누적 회원은 몇 명인가요?",
+   "opts": [
+    "More than 50 million",
+    "About 8 million",
+    "About 4 million"
+   ],
+   "opts_ko": [
+    "5천만 명 이상",
+    "약 800만 명",
+    "약 400만 명"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 5천만 명을 넘었습니다."
+  },
+  {
+   "q": "What can fans do on Mnet Plus?",
+   "q_ko": "팬들은 엠넷플러스에서 무엇을 할 수 있나요?",
+   "opts": [
+    "Buy concert stages",
+    "Make their own songs",
+    "Watch shows and vote for artists"
+   ],
+   "opts_ko": [
+    "공연장을 산다",
+    "자기 노래를 만든다",
+    "프로그램을 보고 아티스트에게 투표한다"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 프로그램을 보고 투표합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "platform",
+   "ko": "플랫폼",
+   "pos": "명",
+   "easy": "a website or app where people use services",
+   "ex": "The platform has millions of users.",
+   "ex_ko": "그 플랫폼은 이용자가 수백만 명이에요.",
+   "cat": "t",
+   "ipa": "/ˈplætfɔːrm/",
+   "aud": "news/audio/2027-01-01-kc-w0.mp3",
+   "wa": "news/audio/2027-01-01-kc-k0.mp3"
+  },
+  {
+   "en": "sign-ups",
+   "ko": "가입(자)",
+   "pos": "명",
+   "base": "sign-up",
+   "easy": "people who join a service",
+   "ex": "New sign-ups rose this month.",
+   "ex_ko": "이번 달 신규 가입이 늘었어요.",
+   "cat": "t",
+   "ipa": "/ˈsaɪˈnʌps/",
+   "aud": "news/audio/2027-01-01-kc-w1.mp3",
+   "wa": "news/audio/2027-01-01-kc-k1.mp3"
+  },
+  {
+   "en": "active",
+   "ko": "활동적인, 활성의",
+   "pos": "형",
+   "easy": "doing something regularly",
+   "ex": "The app has many active users.",
+   "ex_ko": "그 앱은 활성 이용자가 많아요.",
+   "cat": "m",
+   "ipa": "/ˈæktɪv/",
+   "aud": "news/audio/2027-01-01-kc-w2.mp3",
+   "wa": "news/audio/2027-01-01-kc-k2.mp3"
+  },
+  {
+   "en": "average",
+   "ko": "평균",
+   "pos": "명",
+   "easy": "the usual or middle amount",
+   "ex": "On average, we get ten calls a day.",
+   "ex_ko": "평균적으로 하루에 전화가 10통 와요.",
+   "cat": "m",
+   "ipa": "/ˈævrɪdʒ/",
+   "aud": "news/audio/2027-01-01-kc-w3.mp3",
+   "wa": "news/audio/2027-01-01-kc-k3.mp3"
+  },
+  {
+   "en": "vote",
+   "ko": "투표하다",
+   "pos": "동",
+   "easy": "choose someone or something officially",
+   "ex": "Fans can vote for their favorite singer.",
+   "ex_ko": "팬들은 좋아하는 가수에게 투표할 수 있어요.",
+   "cat": "m",
+   "ipa": "/voʊt/",
+   "aud": "news/audio/2027-01-01-kc-w4.mp3",
+   "wa": "news/audio/2027-01-01-kc-k4.mp3"
+  }
+ ]
+}
