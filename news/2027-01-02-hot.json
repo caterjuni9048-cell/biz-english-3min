@@ -1,0 +1,145 @@
+{
+ "date": "2027-01-02",
+ "kind": "hot",
+ "title": "Rose Parade Postponed Because of a Powerful Storm",
+ "title_ko": "美 로즈 퍼레이드, 폭풍으로 사상 첫 날씨 연기",
+ "paras": [
+  "The Rose Parade in Pasadena, California, is one of America's best-known New Year's Day traditions. This year, for the first time in its long history, it was postponed because of the weather. A powerful storm brought heavy rain to Southern California.",
+  "Organizers said it was not safe to hold the parade on Friday, January 1, after talking with city officials, the fire and police departments, and checking the latest weather forecasts. The parade, famous for its large floats covered in flowers, was moved to Saturday, January 2.",
+  "Big outdoor events take many months of planning, so moving one is not an easy decision. But organizers say the safety of people on the street always comes first. Many fans who could not attend in person can still watch the parade on TV or online."
+ ],
+ "paras_ko": [
+  "캘리포니아 패서디나의 로즈 퍼레이드는 미국에서 가장 잘 알려진 새해 첫날 전통 중 하나입니다. 올해는 긴 역사에서 처음으로 날씨 때문에 연기됐습니다. 강력한 폭풍이 남부 캘리포니아에 폭우를 몰고 왔습니다.",
+  "주최 측은 시 관계자, 소방서, 경찰서와 논의하고 최신 일기예보를 확인한 뒤 1월 1일 금요일에 퍼레이드를 여는 것이 안전하지 않다고 밝혔습니다. 꽃으로 뒤덮인 대형 꽃차로 유명한 퍼레이드는 1월 2일 토요일로 옮겨졌습니다.",
+  "큰 야외 행사는 몇 달에 걸쳐 준비하기 때문에 날짜를 옮기는 것은 쉬운 결정이 아닙니다. 하지만 주최 측은 거리의 사람들의 안전이 언제나 먼저라고 말합니다. 직접 가지 못한 많은 팬도 TV나 온라인으로 퍼레이드를 볼 수 있습니다."
+ ],
+ "sources": [
+  {
+   "name": "CBS Los Angeles",
+   "url": "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+  },
+  {
+   "name": "FOX 11 Los Angeles",
+   "url": "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
+  },
+  {
+   "name": "PIX11",
+   "url": "https://pix11.com/news/rose-parade-will-be-held-saturday-after-historic-postponement-due-to-storm/"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Why was the Rose Parade postponed?",
+   "q_ko": "로즈 퍼레이드는 왜 연기됐나요?",
+   "opts": [
+    "A powerful storm",
+    "A traffic problem",
+    "Not enough flowers"
+   ],
+   "opts_ko": [
+    "강력한 폭풍",
+    "교통 문제",
+    "꽃 부족"
+   ],
+   "a": 0,
+   "why_ko": "첫 문단: 강력한 폭풍 때문입니다."
+  },
+  {
+   "q": "When was the parade moved to?",
+   "q_ko": "퍼레이드는 언제로 옮겨졌나요?",
+   "opts": [
+    "January 3",
+    "December 31",
+    "January 2"
+   ],
+   "opts_ko": [
+    "1월 3일",
+    "12월 31일",
+    "1월 2일"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 1월 2일 토요일입니다."
+  },
+  {
+   "q": "What is the parade famous for?",
+   "q_ko": "퍼레이드는 무엇으로 유명한가요?",
+   "opts": [
+    "Fireworks",
+    "Floats covered in flowers",
+    "Car races"
+   ],
+   "opts_ko": [
+    "불꽃놀이",
+    "꽃으로 덮인 꽃차",
+    "자동차 경주"
+   ],
+   "a": 1,
+   "why_ko": "둘째 문단: 꽃으로 덮인 대형 꽃차로 유명합니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "postponed",
+   "ko": "연기하다",
+   "pos": "동",
+   "base": "postpone",
+   "easy": "moved to a later time",
+   "ex": "The meeting was postponed until Monday.",
+   "ex_ko": "회의가 월요일로 연기됐어요.",
+   "cat": "m",
+   "ipa": "/poʊstˈpoʊnd/",
+   "aud": "news/audio/2027-01-02-hot-w0.mp3",
+   "wa": "news/audio/2027-01-02-hot-k0.mp3"
+  },
+  {
+   "en": "tradition",
+   "ko": "전통",
+   "pos": "명",
+   "easy": "something people have done for a long time",
+   "ex": "Eating together is a family tradition.",
+   "ex_ko": "함께 식사하는 건 가족 전통이에요.",
+   "cat": "m",
+   "ipa": "/trəˈdɪʃən/",
+   "aud": "news/audio/2027-01-02-hot-w1.mp3",
+   "wa": "news/audio/2027-01-02-hot-k1.mp3"
+  },
+  {
+   "en": "forecasts",
+   "ko": "예보",
+   "pos": "명",
+   "base": "forecast",
+   "easy": "statements about future weather",
+   "ex": "The forecasts say it will rain tomorrow.",
+   "ex_ko": "예보에 따르면 내일 비가 와요.",
+   "cat": "m",
+   "ipa": "/ˈfɔːrkæsts/",
+   "aud": "news/audio/2027-01-02-hot-w2.mp3",
+   "wa": "news/audio/2027-01-02-hot-k2.mp3"
+  },
+  {
+   "en": "floats",
+   "ko": "꽃차, 퍼레이드 차",
+   "pos": "명",
+   "base": "float",
+   "easy": "decorated vehicles in a parade",
+   "ex": "The floats were full of colorful flowers.",
+   "ex_ko": "꽃차가 화려한 꽃으로 가득했어요.",
+   "cat": "p",
+   "ipa": "/floʊts/",
+   "aud": "news/audio/2027-01-02-hot-w3.mp3",
+   "wa": "news/audio/2027-01-02-hot-k3.mp3"
+  },
+  {
+   "en": "attend",
+   "ko": "참석하다",
+   "pos": "동",
+   "easy": "go to an event",
+   "ex": "Fifty people will attend the meeting.",
+   "ex_ko": "50명이 회의에 참석해요.",
+   "cat": "m",
+   "ipa": "/əˈtɛnd/",
+   "aud": "news/audio/2027-01-02-hot-w4.mp3",
+   "wa": "news/audio/2027-01-02-hot-k4.mp3"
+  }
+ ]
+}

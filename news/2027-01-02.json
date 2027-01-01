@@ -1,0 +1,145 @@
+{
+ "date": "2027-01-02",
+ "kind": "biz",
+ "title": "Korea's Exports Top 1 Trillion Dollars for the First Time",
+ "title_ko": "한국 수출, 사상 첫 연간 1조 달러 돌파…12월도 월간 최대",
+ "paras": [
+  "South Korea's exports passed 1 trillion dollars in a year for the first time. According to preliminary government data released on January 1, exports in 2026 rose 68.2% to about 1.19 trillion dollars. It was the biggest yearly increase since 1973.",
+  "December was also a record month. Exports more than doubled from a year earlier to 141.3 billion dollars, the highest monthly figure ever. Semiconductors led the way, with chip exports jumping 258.5% to about 74.5 billion dollars, as demand for AI equipment stayed very strong. The trade surplus for the full year reached about 405 billion dollars, far above the old record.",
+  "The trade ministry expects Korea to be the world's fourth-biggest exporter in 2026. However, it also warned that exporters may face challenges this year, such as more trade barriers in the United States and Europe."
+ ],
+ "paras_ko": [
+  "한국의 수출이 사상 처음으로 한 해 1조 달러를 넘었습니다. 1월 1일 발표된 정부 잠정 자료에 따르면 2026년 수출은 68.2% 늘어 약 1조 1,900억 달러였습니다. 1973년 이후 가장 큰 연간 증가입니다.",
+  "12월도 기록적인 달이었습니다. 수출은 1년 전보다 두 배 넘게 늘어 역대 월간 최고치인 1,413억 달러를 기록했습니다. AI 장비 수요가 매우 강하게 이어지면서 반도체가 앞장섰고, 반도체 수출은 258.5% 뛰어 약 745억 달러였습니다. 연간 무역흑자는 약 4,050억 달러로 이전 기록을 크게 넘었습니다.",
+  "무역 담당 부처는 한국이 2026년 세계 4위 수출국이 될 것으로 예상합니다. 하지만 올해는 미국과 유럽의 무역 장벽 증가 같은 어려움이 수출기업에 닥칠 수 있다고도 경고했습니다."
+ ],
+ "sources": [
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10985947",
+   "published": "2027-01-01"
+  },
+  {
+   "name": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+   "published": "2027-01-01"
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Korea export in 2026?",
+   "q_ko": "한국은 2026년에 얼마나 수출했나요?",
+   "opts": [
+    "About 141 billion dollars",
+    "About 1.19 trillion dollars",
+    "About 405 billion dollars"
+   ],
+   "opts_ko": [
+    "약 1,410억 달러",
+    "약 1조 1,900억 달러",
+    "약 4,050억 달러"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 약 1조 1,900억 달러입니다."
+  },
+  {
+   "q": "What led December's exports?",
+   "q_ko": "12월 수출을 이끈 것은 무엇인가요?",
+   "opts": [
+    "Cars",
+    "Ships",
+    "Semiconductors"
+   ],
+   "opts_ko": [
+    "자동차",
+    "선박",
+    "반도체"
+   ],
+   "a": 2,
+   "why_ko": "둘째 문단: 반도체가 앞장섰습니다."
+  },
+  {
+   "q": "What challenge did the ministry warn about?",
+   "q_ko": "정부는 어떤 어려움을 경고했나요?",
+   "opts": [
+    "More trade barriers in the US and Europe",
+    "Too few workers",
+    "Bad weather for ships"
+   ],
+   "opts_ko": [
+    "미국·유럽의 무역 장벽 증가",
+    "일손 부족",
+    "배를 위한 나쁜 날씨"
+   ],
+   "a": 0,
+   "why_ko": "셋째 문단: 미국과 유럽의 무역 장벽 증가입니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "preliminary",
+   "ko": "잠정적인",
+   "pos": "형",
+   "easy": "early and not final",
+   "ex": "These are preliminary numbers.",
+   "ex_ko": "이건 잠정 수치예요.",
+   "cat": "t",
+   "ipa": "/prɪˈlɪmɪˌnɛri/",
+   "aud": "news/audio/2027-01-02-w0.mp3",
+   "wa": "news/audio/2027-01-02-k0.mp3"
+  },
+  {
+   "en": "increase",
+   "ko": "증가",
+   "pos": "명",
+   "easy": "a rise in amount",
+   "ex": "There was a big increase in orders.",
+   "ex_ko": "주문이 크게 증가했어요.",
+   "cat": "m",
+   "ipa": "/ˈɪŋkriːs/",
+   "aud": "news/audio/2027-01-02-w1.mp3",
+   "wa": "news/audio/2027-01-02-k1.mp3"
+  },
+  {
+   "en": "surplus",
+   "ko": "흑자",
+   "pos": "명",
+   "easy": "more money coming in than going out",
+   "ex": "The company had a surplus this year.",
+   "ex_ko": "그 회사는 올해 흑자였어요.",
+   "cat": "t",
+   "ipa": "/ˈsɜːrplʌs/",
+   "aud": "news/audio/2027-01-02-w2.mp3",
+   "wa": "news/audio/2027-01-02-k2.mp3"
+  },
+  {
+   "en": "exporter",
+   "ko": "수출국, 수출업자",
+   "pos": "명",
+   "easy": "a country or company that sells goods abroad",
+   "ex": "Korea is a major exporter of chips.",
+   "ex_ko": "한국은 주요 반도체 수출국이에요.",
+   "cat": "t",
+   "ipa": "/ɛkˈspɔːrtər/",
+   "aud": "news/audio/2027-01-02-w3.mp3",
+   "wa": "news/audio/2027-01-02-k3.mp3"
+  },
+  {
+   "en": "barriers",
+   "ko": "장벽",
+   "pos": "명",
+   "base": "barrier",
+   "easy": "things that stop or limit something",
+   "ex": "Language barriers can make business hard.",
+   "ex_ko": "언어 장벽은 사업을 어렵게 할 수 있어요.",
+   "cat": "m",
+   "ipa": "/ˈbærɪrz/",
+   "aud": "news/audio/2027-01-02-w4.mp3",
+   "wa": "news/audio/2027-01-02-k4.mp3"
+  }
+ ]
+}

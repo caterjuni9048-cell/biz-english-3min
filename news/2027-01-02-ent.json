@@ -1,0 +1,146 @@
+{
+ "date": "2027-01-02",
+ "kind": "ent",
+ "title": "Notre Dame Holds Off Iowa to Reach the College Football Playoff Semifinals",
+ "title_ko": "노터데임, 아이오와 꺾고 대학풋볼 플레이오프 4강 진출",
+ "paras": [
+  "Notre Dame beat Iowa 34-21 in the Cotton Bowl on New Year's Day to move into the semifinals of the College Football Playoff. The game was played at AT&T Stadium in Arlington, Texas.",
+  "Quarterback CJ Carr threw for 311 yards and three touchdowns for Notre Dame. The Fighting Irish took a 14-0 lead, but Iowa fought back and tied the game 21-21 in the third quarter, partly thanks to an interception returned for a touchdown. Notre Dame then scored again and held on to win.",
+  "College football bowl games are a big part of New Year's Day in the United States. Millions of fans watch them on TV with family and friends. For Notre Dame, the win keeps alive the dream of winning a national championship."
+ ],
+ "paras_ko": [
+  "노터데임이 새해 첫날 코튼볼에서 아이오와를 34-21로 꺾고 대학풋볼 플레이오프 준결승에 올랐습니다. 경기는 텍사스주 알링턴의 AT&T 스타디움에서 열렸습니다.",
+  "노터데임 쿼터백 CJ 카는 311야드를 던지고 터치다운 패스 3개를 기록했습니다. 노터데임은 14-0으로 앞섰지만, 아이오와가 가로채기 후 터치다운 등에 힘입어 추격해 3쿼터에 21-21 동점을 만들었습니다. 이후 노터데임이 다시 득점해 승리를 지켰습니다.",
+  "대학풋볼 볼 게임은 미국 새해 첫날의 큰 부분입니다. 수백만 명의 팬이 가족, 친구와 함께 TV로 경기를 봅니다. 노터데임에게 이번 승리는 전국 우승의 꿈을 이어 가게 해 줍니다."
+ ],
+ "sources": [
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50940162/cj-carr-throws-3-tds-notre-dame-beats-iowa-cfp",
+   "published": "2027-01-01"
+  },
+  {
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/sports/college-football/notre-dame-beats-iowa-cotton-bowl-rcna617393",
+   "published": "2027-01-01"
+  },
+  {
+   "name": "KCCI (AP)",
+   "url": "https://www.kcci.com/article/iowa-football-notre-dame-beats-iowa-cotton-bowl-cfp/74827733"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the final score?",
+   "q_ko": "최종 점수는 어땠나요?",
+   "opts": [
+    "Notre Dame 21, Iowa 14",
+    "Iowa 34, Notre Dame 21",
+    "Notre Dame 34, Iowa 21"
+   ],
+   "opts_ko": [
+    "노터데임 21, 아이오와 14",
+    "아이오와 34, 노터데임 21",
+    "노터데임 34, 아이오와 21"
+   ],
+   "a": 2,
+   "why_ko": "첫 문단: 노터데임이 34-21로 이겼습니다."
+  },
+  {
+   "q": "How many touchdown passes did CJ Carr throw?",
+   "q_ko": "CJ 카는 터치다운 패스를 몇 개 던졌나요?",
+   "opts": [
+    "Three",
+    "One",
+    "Five"
+   ],
+   "opts_ko": [
+    "3개",
+    "1개",
+    "5개"
+   ],
+   "a": 0,
+   "why_ko": "둘째 문단: 3개입니다."
+  },
+  {
+   "q": "What round did Notre Dame reach?",
+   "q_ko": "노터데임은 어느 라운드에 올랐나요?",
+   "opts": [
+    "The final",
+    "The semifinals",
+    "The first round"
+   ],
+   "opts_ko": [
+    "결승",
+    "준결승",
+    "1라운드"
+   ],
+   "a": 1,
+   "why_ko": "첫 문단: 플레이오프 준결승에 올랐습니다."
+  }
+ ],
+ "words": [
+  {
+   "en": "semifinals",
+   "ko": "준결승",
+   "pos": "명",
+   "base": "semifinal",
+   "easy": "the games before the final",
+   "ex": "Our team reached the semifinals.",
+   "ex_ko": "우리 팀이 준결승에 올랐어요.",
+   "cat": "p",
+   "ipa": "/ˌsɛmɪˈfaɪnəlz/",
+   "aud": "news/audio/2027-01-02-ent-w0.mp3",
+   "wa": "news/audio/2027-01-02-ent-k0.mp3"
+  },
+  {
+   "en": "quarterback",
+   "ko": "쿼터백",
+   "pos": "명",
+   "easy": "the player who throws the ball in American football",
+   "ex": "The quarterback threw a long pass.",
+   "ex_ko": "쿼터백이 긴 패스를 던졌어요.",
+   "cat": "p",
+   "ipa": "/ˈkwɔːrtərˌbæk/",
+   "aud": "news/audio/2027-01-02-ent-w1.mp3",
+   "wa": "news/audio/2027-01-02-ent-k1.mp3"
+  },
+  {
+   "en": "interception",
+   "ko": "가로채기",
+   "pos": "명",
+   "easy": "catching a pass meant for the other team",
+   "ex": "The interception changed the game.",
+   "ex_ko": "가로채기가 경기 흐름을 바꿨어요.",
+   "cat": "p",
+   "ipa": "/ˌɪntərˈsɛpʃən/",
+   "aud": "news/audio/2027-01-02-ent-w2.mp3",
+   "wa": "news/audio/2027-01-02-ent-k2.mp3"
+  },
+  {
+   "en": "tied",
+   "ko": "동점을 만들다",
+   "pos": "동",
+   "base": "tie",
+   "easy": "made the score equal",
+   "ex": "They tied the game in the last minute.",
+   "ex_ko": "그들은 마지막 1분에 동점을 만들었어요.",
+   "cat": "p",
+   "ipa": "/taɪd/",
+   "aud": "news/audio/2027-01-02-ent-w3.mp3",
+   "wa": "news/audio/2027-01-02-ent-k3.mp3"
+  },
+  {
+   "en": "championship",
+   "ko": "우승, 선수권",
+   "pos": "명",
+   "easy": "the competition to find the best team",
+   "ex": "They won the championship last year.",
+   "ex_ko": "그들은 작년에 우승했어요.",
+   "cat": "p",
+   "ipa": "/ˈtʃæmpiənˌʃɪp/",
+   "aud": "news/audio/2027-01-02-ent-w4.mp3",
+   "wa": "news/audio/2027-01-02-ent-k4.mp3"
+  }
+ ]
+}
