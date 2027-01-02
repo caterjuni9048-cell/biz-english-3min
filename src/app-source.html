@@ -310,16 +310,25 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @keyframes orbbreath{0%,100%{transform:scale(.96)}50%{transform:scale(1.04)}}
 @media (prefers-reduced-motion: reduce){.orb{animation:none!important}}
 .callstat{text-align:center;font-weight:600}
-.callheard{text-align:center;font-size:18px;min-height:28px;color:var(--good)}
+.callheard{text-align:center;font-size:18px;min-height:28px;color:var(--ink);background:color-mix(in srgb,var(--meet) 14%,var(--surface));border:1.5px solid color-mix(in srgb,var(--meet) 55%,transparent);border-radius:14px;padding:10px 14px;margin:8px 0 0}
 .callprog{display:flex;gap:6px;justify-content:center}.callprog span{width:28px;height:6px;border-radius:3px;background:var(--line)}.callprog span.ok{background:var(--good)}.callprog span.no{background:var(--near)}
 .coach{align-self:center;max-width:94%;font-size:14px;color:var(--ink);background:var(--soft);border-radius:999px;padding:6px 14px;text-align:center}
 .callarea{min-height:70vh;cursor:pointer}
 .callnow{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;min-height:96px;display:flex;flex-direction:column;gap:6px;justify-content:center}
 .cnow{font-size:20px;font-weight:600;line-height:1.4;margin:0;text-align:center}
 .cko{font-size:15px;color:var(--muted);margin:0;text-align:center}
-.callmine{text-align:center;color:var(--muted);margin:0}
+.callmine{text-align:center;color:var(--ink);font-size:17px;margin:8px 0 0;background:color-mix(in srgb,var(--meet) 14%,var(--surface));border:1.5px solid color-mix(in srgb,var(--meet) 55%,transparent);border-radius:14px;padding:10px 14px}
 .callhead{align-items:center;gap:10px}.callhead span:first-child{flex:1}.callhead .callend{width:auto;flex:0 0 auto;padding:6px 14px}
 .cnow span{transition:color .2s}.cnow span.cur{color:var(--accent)}
+.tu .tustage{min-height:52vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:8px 0;text-align:center}
+.tucap{background:#fff;color:#14181c;border-radius:16px;padding:16px 18px;font-size:27px;font-weight:700;line-height:1.35;max-width:100%;box-shadow:0 2px 14px rgba(0,0,0,.14)}
+.tucap small{display:block;font-size:14px;font-weight:600;color:#5a636b;margin-bottom:4px}
+.tume{background:color-mix(in srgb,var(--meet) 80%,#2a1638);color:#fff;border-radius:16px;padding:12px 16px;font-size:22px;font-weight:600;line-height:1.35;margin:0;max-width:100%}
+.tuko{color:var(--muted);font-size:16px;margin:0}
+.tucheck{width:64px;height:64px;border-radius:50%;background:#1f9d55;color:#fff;font-size:36px;font-weight:700;display:flex;align-items:center;justify-content:center;visibility:hidden}
+.tucheck.on{visibility:visible;animation:tupop .35s ease-out}
+@keyframes tupop{from{transform:scale(.4)}60%{transform:scale(1.15)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.tucheck.on{animation:none}}
 .callcc{display:flex;flex-direction:column;gap:8px;max-height:260px;overflow-y:auto;padding:4px}
 .callbtns{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
 .callbtns .ghost.small{width:auto}
@@ -643,7 +652,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v54",APP_DATE="2026-12-27";
+var APP_VER="v56",APP_DATE="2027-01-02";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -1865,6 +1874,8 @@ function extraHTML(){
   h+='<button class="xbtn" data-act="xdlg"><b>대화 듣기</b><span>전화·회의 대화를 듣고 문제 풀기</span></button>';
   h+='<button class="xbtn" data-act="xdict"><b>받아쓰기</b><span>들은 문장을 영어로 쓰기</span></button>';
   h+='<button class="xbtn" data-act="xrp"><b>AI 역할극</b><span>AI 거래처와 영어로 대화하기'+(C?"":" · Claude 링크 전용")+'</span></button>';
+  h+='<button class="xbtn" data-act="xfree"><b>AI 영어 프리토킹</b><span>하루 이야기부터 자유 대화 · 끝에 피드백'+(C?"":" · Claude 링크에서")+'</span></button>';
+  h+='<button class="xbtn" data-act="xtutor"><b>AI 튜터 · 한 문장 대화</b><span>묻고 답하고 바로 고쳐 따라 말하기'+(C?"":" · Claude 링크에서")+'</span></button>';
   h+='<button class="xbtn" data-act="xai"><b>AI 영어 통화</b><span>AI 친구와 말로 대화하며 오늘 표현 연습'+(C?"":" · Claude 링크에서")+'</span></button>';
   h+='<button class="xbtn" data-act="xquiz"><b>단어 스피드 퀴즈</b><span>60초 타임어택 · 10문제 빠른 퀴즈</span></button>';
   h+='<button class="xbtn" data-act="xmatch"><b>단어 짝 맞추기</b><span>영어와 뜻 5쌍을 짝 지어 지우기</span></button>';
@@ -2843,7 +2854,7 @@ function rvAsk(){
     if(!r||!r.partner_en){RV.err="AI 질문을 만들지 못했습니다. 다시 눌러 주세요.";render();return;}RV.q=r;render();rvSpeak(r.partner_en);},
     function(e){if(RV.ctl!==ctl)return;RV.busy=false;RV.err=aiErr(e);render();});
 }
-function rvSpeak(t){if(TTS&&t){try{TTS.speak(String(t),{language:"en"}).catch(function(){});}catch(x){}}}
+function rvSpeak(t){if(!t)return;stopVoice();speakEn([{en:String(t)}]).catch(function(){});}
 function rvCheck(){
   RV.input=(document.getElementById("rvin")||{}).value||RV.input;var tx=RV.input.trim();if(!tx||RV.busy||!RV.q)return;
   var it=BYID[RV.items[RV.i]],q=RV.q;RV.busy=true;RV.err="";RV.tries++;render();
@@ -2912,7 +2923,7 @@ function rvHTML(){
 
 /* ---- AI 영어 통화 (Claude 링크): 음성 대화 앱처럼 AI 말하기 → 자동 듣기 → AI 대답 ----
    Alex(AI)가 "Hi Jun!" 스몰톡으로 시작 → 오늘 틀린/배운 표현을 대화 속 짧은 상황극으로 연습 → 틀리면 다시 말하게 → 마무리 요약 */
-var CALL={koVoice:false,phase:"start",turns:[],targets:[],stat:{},cc:true,err:"",ctl:null,t0:0,poll:0,last:"",lastT:0,heard:"",n:0,summary:null};
+var CALL={koVoice:false,ltext:{},phase:"start",turns:[],targets:[],stat:{},cc:true,err:"",ctl:null,t0:0,poll:0,last:"",lastT:0,heard:"",n:0,summary:null};
 function callTargets(){var src=rvSource();if(!src)return [];var w=src.wrong;return src.ids.slice().sort(function(a,b){return (w.indexOf(b)>=0)-(w.indexOf(a)>=0);}).slice(0,4);}
 /* ===== AI 영어 통화 엔진 (v28) =====
  - Alex의 한 번 말하기(여러 문장)를 음성 한 번으로 넘겨 끊김 없이 읽음. 말하는 중이면 뒤에 이어 붙임
@@ -2927,15 +2938,43 @@ function pick(a){return a[Math.floor(Math.random()*a.length)];}
 function clog(m){try{var t=CALL.t0?((Date.now()-CALL.t0)/1000).toFixed(1):"-";(CALL.log=CALL.log||[]).push(t+"s "+m);if(CALL.log.length>200)CALL.log.shift();}catch(x){}}
 window.addEventListener("error",function(e){if(view==="aireview")clog("JS오류: "+(e&&e.message));});
 window.addEventListener("unhandledrejection",function(e){if(view==="aireview"){var r=e&&e.reason;clog("거부: "+(r&&(r.code||r.message)||r));}});
-function stopVoice(){try{if(TTS)TTS.stop().catch(function(){});}catch(x){}try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}}
+function stopVoice(){VSEQ++;try{if(TTS)TTS.stop().catch(function(){});}catch(x){}try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}}
 function stopDictP(){if(CALL.hfOn)return Promise.resolve();try{if(DICT&&DICT.active())return DICT.stop().catch(function(){});}catch(x){}return Promise.resolve();}
-var CALLVOICES=[["buttery","부드러운"],["airy","가벼운"],["glassy","맑은"],["rounded","둥근"]];
-function callVoice(){return S.callVoice||"buttery";}
+var CALLVOICES=[["us","미국 여자 (폰 목소리)"],["buttery","Claude 부드러운"],["airy","Claude 가벼운"],["glassy","Claude 맑은"],["rounded","Claude 둥근"]];
+var VSEQ=0;
+function callVoice(){return S.voiceSel||"us";}
+/* 폰(브라우저) 목소리를 쓸 수 있는지: 목록이 아직 비어 있으면 en-US 지정으로 시도 */
+function ssOK(){try{if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return false;var vs=speechSynthesis.getVoices();return !vs.length||vs.some(function(v){return /^en/i.test(v.lang);});}catch(x){return false;}}
+/* 한 줄 읽기. 소리가 시작도 끝도 안 하면 reject → Claude 목소리로 대신 */
+function callCur(id){CALL.nowCur=id;var el=document.getElementById("callnow");if(el)Array.prototype.forEach.call(el.querySelectorAll("span"),function(sp){sp.className=sp.getAttribute("data-l")===id?"cur":"";});}
+function ssLine(l){return new Promise(function(res,rej){try{
+  var u=new SpeechSynthesisUtterance(l.en),ev=enVoice(),done=false,started=false,saw=false,n=0,iv,cap;
+  if(ev)u.voice=ev;u.lang=ev?ev.lang:"en-US";u.rate=l.slow?0.85:0.95;
+  function end(ok){if(done)return;done=true;clearInterval(iv);clearTimeout(cap);ok?res():rej({code:"ss"});}
+  u.onstart=function(){started=true;if(l.id)callCur(l.id);};
+  u.onend=function(){end(true);};
+  u.onerror=function(e){var c=e&&e.error;end(c==="interrupted"||c==="canceled");};
+  speechSynthesis.speak(u);
+  /* 4초 동안 소리가 전혀 없으면 실패. 앞 문장을 읽느라 기다리는 중이면 실패로 보지 않음 */
+  iv=setInterval(function(){if(started||done)return;var busy=speechSynthesis.speaking||speechSynthesis.pending;
+    if(busy&&++n<60){saw=saw||speechSynthesis.speaking;return;}
+    if(saw)return end(true);
+    if(busy||++n>=8){try{speechSynthesis.cancel();}catch(x){}end(false);}},500);
+  cap=setTimeout(function(){end(true);},30000+l.en.length*120);
+}catch(x){rej({code:"ss"});}});}
 /* 영어 여러 줄을 한 번에(줄 사이 끊김 최소). 말하는 중이면 뒤에 이어 붙임 */
 function speakEn(arr){
   if(!arr.length)return Promise.resolve();
-  if(!TTS||CALL.hfOn)return arr.reduce(function(p,l){return p.then(function(){return new Promise(function(res){try{var u=new SpeechSynthesisUtterance(l.en),ev=enVoice();if(ev)u.voice=ev;u.lang=ev?ev.lang:"en-US";u.rate=l.slow?0.85:0.95;u.onend=res;u.onerror=res;speechSynthesis.speak(u);setTimeout(res,1500+l.en.length*120);}catch(x){setTimeout(res,800+l.en.length*50);}});});},Promise.resolve());
-  var lines=arr.map(function(l){var id=l.id||callLid(l);CALL.ltext[id]=l.en;return {text:l.en,rate:l.slow?0.9:1,language:"en",voice:callVoice(),id:id};});
+  var useSS=CALL.hfOn||!TTS||(callVoice()==="us"&&!CALL.ssBad&&ssOK());
+  if(!useSS)return speakTTS(arr);
+  var seq=VSEQ;
+  return arr.reduce(function(p,l,i){return p.then(function(){if(VSEQ!==seq)return;
+    if(CALL.ssBad&&TTS&&!CALL.hfOn)return speakTTS([l]);
+    callLid(l);return ssLine(l).catch(function(){if(VSEQ!==seq)return;clog("폰 목소리가 안 나와 Claude 목소리로 바꿈");CALL.ssBad=true;if(TTS&&!CALL.hfOn)return speakTTS([l]);});});},Promise.resolve());
+}
+function speakTTS(arr){
+  var voice=callVoice()==="us"?"buttery":callVoice();
+  var lines=arr.map(function(l){var id=l.id||callLid(l);CALL.ltext[id]=l.en;return {text:l.en,rate:l.slow?0.9:1,language:"en",voice:voice,id:id};});
   var go=function(n){var pr;try{pr=TTS.add?TTS.add(lines):TTS.speak(lines);}catch(x){clog("목소리 오류: "+x.message);return Promise.resolve();}
     return pr.catch(function(e){if(e&&e.code==="busy"&&n<5)return new Promise(function(r){setTimeout(r,300);}).then(function(){return go(n+1);});clog("목소리 멈춤: "+(e&&(e.code+(e.reason?"/"+e.reason:""))));throw e;});};
   return go(0);
@@ -2964,8 +3003,14 @@ function callCue(){try{if(navigator.vibrate)navigator.vibrate(70);}catch(x){}}
 /* 들은 말 처리(일반·핸즈프리 공통) */
 function callGot(tx){clearInterval(CALL.poll);if(CALL.phase!=="listen")return;
   if(!tx){if(!CALL.miss){CALL.miss=1;return callSay([{en:pick(["Sorry, I didn't catch that. Could you say it again?","Sorry, one more time?"])}],function(){callListen();});}CALL.miss=0;CALL.phase="tap";callCue();render();return;}
-  CALL.miss=0;CALL.turns.push({who:"me",en:tx});CALL.heard="";var f=CALL.onHeard;if(f)f(tx);}
-function callEndLim(cur,settled){var open=/\b(and|but|so|or|because|the|a|an|to|my|your|our|um|uh|uhm|like)$/i.test(cur);return open?3500:settled?1300:2200;}
+  CALL.miss=0;clog("들음("+((Date.now()-CALL.lastT)/1000).toFixed(1)+"초 조용): "+tx.slice(0,60));CALL.turns.push({who:"me",en:tx});CALL.heard="";var f=CALL.onHeard;if(f)f(tx);}
+/* 말 끝 판단(영어를 천천히 말하며 중간에 생각하는 학습자 기준). S.callWait: 없음=길게, "short"=짧게, "tap"=버튼을 눌러야 끝(30초 조용하면 끝) */
+function callEndLim(cur,settled){
+  if(S.callWait==="tap")return 30000;
+  var open=/\b(and|but|so|or|because|the|a|an|to|my|your|our|um|uh|uhm|like)$/i.test(cur);
+  if(S.callWait==="short")return open?3500:settled?1500:2500;
+  return open?6000:settled?3500:4500;
+}
 function callListen(onHeard,tap){
   if(CALL.tapNow)tap=true;
   if(onHeard)CALL.onHeard=onHeard;
@@ -2984,7 +3029,7 @@ function callListen(onHeard,tap){
     if(OVR.state!=="listening"){CALL.lastT=Date.now();return;}
     var quiet=Date.now()-CALL.lastT;
     if(cur&&quiet>callEndLim(cur,!OVR.partial&&!!OVR.text)){clearInterval(CALL.poll);stopDict();}
-    else if(!cur&&quiet>10000){clearInterval(CALL.poll);stopDict();}},150);
+    else if(!cur&&quiet>15000){clearInterval(CALL.poll);stopDict();}},150);
   var myO=OVR;clog(tap?"마이크 켜기(탭)":armed?"마이크 켜기(미리 탭)":"마이크 자동 켜기");
   DICT.start({language:"en"}).catch(function(e){var c=e&&e.code;clog("마이크 실패: "+c);if(c==="no_gesture")CALL.noAuto=true;if(OVR!==myO||CALL.phase!=="listen")return;clearInterval(CALL.poll);OVR=null;CALL.phase="tap";callCue();render();});
 }
@@ -3020,7 +3065,11 @@ function hfListen(){
       else if(!cur&&quiet>15000)hfFinish();},150);},450);
 }
 function hfFinish(){clearInterval(CALL.poll);var t=hfCur();if(OVR&&OVR.hf){CALL.hfBase=OVR.text.length;CALL.hfSkipP=!!OVR.partial;}callGot(t);}
-function enVoice(){try{var vs=window.speechSynthesis?speechSynthesis.getVoices():[];return vs.filter(function(v){return /^en[-_]US/i.test(v.lang)&&/google/i.test(v.name);})[0]||vs.filter(function(v){return /^en[-_]US/i.test(v.lang);})[0]||vs.filter(function(v){return /^en/i.test(v.lang);})[0]||null;}catch(x){return null;}}
+function enVoice(){try{var vs=window.speechSynthesis?speechSynthesis.getVoices():[];
+  var us=vs.filter(function(v){return /^en[-_]US/i.test(v.lang);});
+  return us.filter(function(v){return /female|samantha|allison|\bava\b|susan|\baria\b|jenny|michelle|zira|google us english/i.test(v.name);})[0]
+    ||us.filter(function(v){return !/\b(male|david|mark|guy|fred|alex|tom|aaron|eric|christopher)\b/i.test(v.name);})[0]
+    ||us[0]||vs.filter(function(v){return /^en/i.test(v.lang);})[0]||null;}catch(x){return null;}}
 function callTargets(){var src=rvSource();if(!src)return [];return callTargetsPreview(src);}
 function callKey(it){var t=String(it.tip||""),m=/^\s*([A-Za-z][A-Za-z ,'~-]*?)\s*(?:\/[^=:]*)?[=:]/.exec(t);var k=m?m[1].replace(/~/g,"").trim().replace(/,$/,""):"";
   if(!k||k.split(" ").length>4){var hw=(it.en.match(/[A-Za-z]+/g)||[]).filter(function(w){return HARDIPA[w.toLowerCase()];})[0];k=hw||k||it.en.split(" ").slice(0,3).join(" ");}
@@ -3051,16 +3100,22 @@ function callAI(prompt,cb,filler){
     function(e){if(CALL.ctl!==ctl||CALL.phase==="end")return;clog("AI 오류: "+(e&&e.code));CALL.err=aiErr(e);CALL.phase="tap";CALL.retry=function(){callAI(prompt,cb);};render();});
 }
 function callStart(){
-  CALL.targets=callTargets();if(!CALL.targets.length||!SAMPLE)return;
+  CALL.ftN=0;CALL.ftKo="";CALL.ftFb=null;CALL.ftBusy=false;CALL.ftFbErr="";
+  CALL.mode=CALL.screen==="ft"?"ft":CALL.screen==="tu"?"tu":S.callMode==="sc"?"sc":"rv";CALL.tu=Math.max(0,Math.min(TUT.length-1,+S.callTu||0));CALL.tuDone=[];CALL.tuSay="";CALL.tuTip="";CALL.tuKo="";CALL.tuCheck=false;CALL.tuTarget="";CALL.sc=Math.max(0,Math.min(RPS.length-1,+S.callSc||0));
+  CALL.targets=CALL.mode!=="rv"?[]:callTargets();if((CALL.mode==="rv"&&!CALL.targets.length)||!SAMPLE)return;
   CALL.cid=(CALL.cid||0)+1;CALL.log=[];CALL.ctl=null;CALL.retry=null;CALL.turns=[];CALL.stat={};CALL.err="";CALL.si=0;CALL.carry=[];CALL.waitP=null;CALL.miss=0;CALL.now=[];CALL.nowCur="";CALL.ltext={};
-  CALL.steps=[{k:"chat",n:0}];CALL.targets.forEach(function(id){CALL.steps.push({k:"t",id:id,s:"intro",n:0});});CALL.steps.push({k:"wrap"});
+  CALL.fixes=[];CALL.scH=[];CALL.scDone=false;
+  if(CALL.mode==="sc")CALL.steps=[{k:"sc",s:"open",n:0}];
+  else if(CALL.mode==="tu")CALL.steps=[{k:"tu",s:"ask",i:0}];
+  else if(CALL.mode==="ft")CALL.steps=[{k:"ft"}];
+  else{CALL.steps=[{k:"chat",n:0}];CALL.targets.forEach(function(id){CALL.steps.push({k:"t",id:id,s:"intro",n:0});});CALL.steps.push({k:"wrap"});}
   try{if(!CALL.ac){var AC=window.AudioContext||window.webkitAudioContext;if(AC)CALL.ac=new AC();}if(CALL.ac&&CALL.ac.resume)CALL.ac.resume();}catch(x){}
-  if(TTS&&TTS.onLine&&!CALL.hooked){CALL.hooked=true;try{TTS.onLine(function(e){var id=e&&e.id;if(!id||!CALL.ltext[id]||view!=="aireview")return;CALL.nowCur=id;var el=document.getElementById("callnow");if(el)Array.prototype.forEach.call(el.querySelectorAll("span"),function(sp){sp.className=sp.getAttribute("data-l")===id?"cur":"";});});}catch(x){}}
+  if(TTS&&TTS.onLine&&!CALL.hooked){CALL.hooked=true;try{TTS.onLine(function(e){var id=e&&e.id;if(!id||!CALL.ltext[id]||view!=="aireview")return;callCur(id);});}catch(x){}}
   CALL.hfOn=false;CALL.armed=false;
   CALL.phase="think";CALL.t0=Date.now();markExtra();hfStart();render();window.scrollTo(0,0);
   clearInterval(CALL.tick);CALL.tick=setInterval(function(){var el=document.getElementById("calltime");if(el&&CALL.phase!=="end"){var s2=Math.floor((Date.now()-CALL.t0)/1000);el.textContent=Math.floor(s2/60)+":"+String(s2%60).padStart(2,"0");}},1000);
   try{if(window.speechSynthesis)speechSynthesis.getVoices();}catch(x){}
-  callScriptLoad();callStep();
+  if(CALL.mode==="rv")callScriptLoad();callStep();
 }
 function callNext(){CALL.si++;callStep();}
 function withScript(fn){if(CALL.script)return fn(CALL.script);var cid=CALL.cid;CALL.phase="think";render();CALL.scriptP.then(function(){if(CALL.cid!==cid||CALL.phase==="end")return;fn(CALL.script||callScriptFallback());});}
@@ -3068,6 +3123,9 @@ function callStep(){
   if(view!=="aireview"||CALL.phase==="end")return;
   var st=CALL.steps[CALL.si];if(!st){callEnd();return;}
   if(st.k==="chat")return callChat(st);
+  if(st.k==="sc")return callSc(st);
+  if(st.k==="tu")return tuAsk(st);
+  if(st.k==="ft")return ftOpen();
   withScript(function(sc){if(CALL.phase==="end")return;if(st.k==="t")return callT(st);
     var good=CALL.targets.filter(function(id){var s3=CALL.stat[id];return s3&&s3.sent&&s3.rp==="good";}).length;
     callSay([{en:sc.wrap_en},{ko:"오늘 연습한 표현 "+CALL.targets.length+"개 중 "+good+"개를 잘 말했어요."}],callEnd);});
@@ -3097,6 +3155,178 @@ function callT(st,tx){
   }
   if(st.s==="follow"){CALL.carry=[{en:x.close_en}];return callNext();}
 }
+/* 비즈니스 상황 대화(실시간): Alex가 상대역으로 대화를 이어 가고, 짧거나 어색한 대답은
+   바로 완전한 비즈니스 문장으로 바꿔 "Say this:"로 따라 말하게 한 뒤 대화를 계속한다. 고친 문장은 끝에 복습에 넣을 수 있다 */
+var SCMAX=8;
+function scPrompt(s,tx,n){
+  var H=CALL.scH.slice(-10).map(function(t){return (t.who==="p"?"Alex: ":"Jun: ")+t.en;}).join("\n");
+  return "You are Alex, playing "+s.partner+" in a business English role-play VOICE CALL with Jun, a Korean office worker in trade/logistics (English A2-B1).\n"+
+  "Scenario (Jun's task): "+s.goal+"\nConversation so far:\n"+H+"\n"+
+  "Jun just said (speech recognition: ignore missing punctuation, capital letters and tiny recognition errors): \""+tx+"\"\n"+
+  "Do two things.\n1) COACH. verdict \"good\" if Jun's reply is a complete, natural sentence a polite business person would say here. verdict \"fix\" if it is too short or a fragment (e.g. \"yes\", \"tomorrow\", \"okay I check\"), has a grammar mistake, sounds rude or unnatural, or if Jun says he does not know what to say (e.g. \"I don't know\", \"help\", \"what should I say\"). For fix, better_en = ONE complete, polite, natural sentence that keeps Jun's meaning (or a good model answer if he asked for help), fits this moment, max 16 words, A2-B1 words. tip_ko = very short Korean reason (max 25 Korean characters). For good, better_en and tip_ko are \"\".\n"+
+  "2) PARTNER. reply_en = your next line in your role, 1-2 short sentences of simple spoken English, reacting to what Jun meant and moving toward the goal. Do not invent prices, numbers or company names unless Jun mentioned them. reply_ko = natural Korean translation of reply_en.\n"+
+  "done = true if the scenario goal has been reached"+(n>=SCMAX-1?" (this is the last turn, so set done true)":"")+"; then reply_en should close the call naturally.\n"+
+  "Reply ONLY JSON: {\"verdict\":\"good|fix\",\"better_en\":\"\",\"tip_ko\":\"\",\"reply_en\":\"\",\"reply_ko\":\"\",\"done\":false}";
+}
+function callSc(st,tx){
+  var s=RPS[CALL.sc],hear=function(){callListen(function(t){callSc(st,t);});};
+  if(st.s==="open"){st.s="ans";CALL.scH=[{who:"p",en:s.open}];
+    return callSay([{ko:"상황: "+s.title+" — "+s.goal_ko+" Alex가 상대역입니다. 짧게 말하면 완전한 문장으로 고쳐 줄게요."},{en:s.open},{ko:s.open_ko||""}].filter(function(l){return l.en||l.ko;}),hear);}
+  if(st.s==="ans"){st.n++;CALL.scH.push({who:"me",en:tx});
+    return callAI(scPrompt(s,tx,st.n),function(j){
+      j.reply_en=String(j.reply_en||"").trim()||"I see. Could you tell me a little more?";j.reply_ko=String(j.reply_ko||"");
+      var better=String(j.better_en||"").replace(/^\s*say( this)?\s*:\s*/i,"").replace(/^["“]|["”]$/g,"").trim();
+      st.j=j;
+      if(j.verdict==="fix"&&better&&diff(better,tx).ratio<0.85){
+        st.fix={said:tx,better:better,tip:String(j.tip_ko||""),ok:false,cat:s.cat};CALL.fixes.push(st.fix);st.s="say";st.again=false;
+        return callSay([{en:pick(["Let's say that as a full sentence.","Try saying it like this.","Here's a more natural way."])+" Say this:"},{en:better,slow:true},{ko:"따라 말해 보세요"+(st.fix.tip?" · "+st.fix.tip:"")}],hear);}
+      if(Math.random()<0.5)CALL.carry=[{en:pick(["Good!","Nice.","Sounds good."])}];
+      scReply(st);
+    },"chat");}
+  if(st.s==="say"){var f=st.fix,r=diff(f.better,tx);
+    if(r.ratio>=0.7){f.ok=true;CALL.carry=[{en:pick(["Perfect!","Great, that's it!","Nice, much better!"])}];st.s="ans";return scReply(st);}
+    if(!st.again){st.again=true;var miss=r.words.filter(function(w,i){return r.wst[i]===0&&!r.wmin[i];}).slice(0,3).map(function(w){return w.replace(/[.,!?;:]/g,"");});
+      return callSay([{en:"Almost. One more time:"},{en:f.better,slow:true},{ko:miss.length?"놓친 단어: "+miss.join(", "):"천천히 한 번 더"}],hear);}
+    CALL.carry=[{en:"Good try. Let's keep going."}];st.s="ans";return scReply(st);}
+}
+function scReply(st){
+  var j=st.j,hear=function(){callListen(function(t){callSc(st,t);});};
+  CALL.scH.push({who:"p",en:j.reply_en});
+  var L=[{en:j.reply_en}];if(j.reply_ko)L.push({ko:j.reply_ko});
+  if(j.done||st.n>=SCMAX){CALL.scDone=!!j.done;return callSay(L.concat([{en:"That's the end of our role-play. Great job, Jun!"}]),callEnd);}
+  callSay(L,hear);
+}
+/* ===== AI 튜터(한 문장씩): 질문 → 답 → 한 줄 교정 → 따라 말하기 → 체크 → 다음 질문 =====
+   질문과 예문은 미리 정해 두어 바로 나오고, AI는 내 답을 고칠 때만 부른다(실패하면 예문으로 연습) */
+var TUT=[
+ {t:"거래처 첫 인사",cat:"m",q:[
+  ["Hi! What's your name?","이름이 뭐예요?","My name is Jun.","제 이름은 준입니다."],
+  ["Nice to meet you. What do you do?","무슨 일을 하세요?","I work for a trading company.","저는 무역회사에서 일합니다."],
+  ["What are you in charge of?","어떤 업무를 맡고 있나요?","I'm in charge of orders and shipping.","저는 주문과 출고를 맡고 있습니다."],
+  ["Why are you learning English?","왜 영어를 배워요?","I want to talk with our overseas customers.","해외 고객과 이야기하고 싶어요."],
+  ["How can I reach you?","어떻게 연락하면 될까요?","You can reach me by email.","이메일로 연락하시면 됩니다."]]},
+ {t:"전화 받기",cat:"p",q:[
+  ["Hello, may I speak to Mr. Park?","박 씨를 찾는 전화예요.","I'm sorry, he's not at his desk right now.","죄송하지만 지금 자리에 없습니다."],
+  ["Do you know when he'll be back?","언제 돌아오는지 물어요.","He should be back around three o'clock.","3시쯤 돌아올 거예요."],
+  ["Can I leave a message?","메모를 남겨도 되는지 물어요.","Sure, let me write that down.","네, 받아 적겠습니다."],
+  ["Please ask him to call me back.","전화해 달라고 해요.","Of course. Could I have your phone number?","물론이죠. 전화번호를 알려 주시겠어요?"],
+  ["It's about our last order.","지난 주문 건이라고 해요.","I'll tell him it's about your order.","주문 건이라고 전하겠습니다."]]},
+ {t:"납기·출고",cat:"p",q:[
+  ["Has our order been shipped?","주문품이 출고됐는지 물어요.","Not yet. It will be shipped on Friday.","아직이에요. 금요일에 출고됩니다."],
+  ["We expected it today. What happened?","왜 늦는지 물어요.","I'm sorry for the delay. Our factory needs two more days.","늦어서 죄송합니다. 공장에 이틀이 더 필요해요."],
+  ["When will it arrive?","언제 도착하는지 물어요.","It should arrive early next week.","다음 주 초에 도착할 거예요."],
+  ["Can you send part of it first?","일부만 먼저 보낼 수 있는지 물어요.","Let me check with the factory.","공장에 확인해 보겠습니다."],
+  ["Please keep me posted.","진행 상황을 알려 달라고 해요.","Sure, I'll email you an update tomorrow.","네, 내일 메일로 알려 드릴게요."]]},
+ {t:"견적·가격",cat:"t",q:[
+  ["Could you send us a quotation?","견적서를 요청해요.","Sure. How many units do you need?","네. 몇 개가 필요하세요?"],
+  ["We need about five hundred units.","500개쯤 필요하대요.","Got it. When do you need them?","알겠습니다. 언제 필요하세요?"],
+  ["By the end of next month.","다음 달 말까지래요.","That works. I'll send the quotation today.","가능합니다. 오늘 견적서를 보내 드릴게요."],
+  ["Is there any discount?","할인이 있는지 물어요.","We can offer a discount for larger orders.","대량 주문에는 할인해 드릴 수 있어요."],
+  ["What are your payment terms?","결제 조건을 물어요.","Let me confirm and get back to you.","확인하고 다시 연락드리겠습니다."]]},
+ {t:"회의",cat:"t",q:[
+  ["Shall we start the meeting?","회의를 시작할까요?","Yes, let's begin with the shipping schedule.","네, 출고 일정부터 시작하죠."],
+  ["Is everything on schedule?","모두 일정대로인가요?","Most of it is on schedule, but one item is late.","대부분은 일정대로인데 한 품목이 늦어요."],
+  ["What do you suggest?","어떻게 하면 좋을까요?","I suggest we change the delivery date.","납기일을 바꾸는 것을 제안합니다."],
+  ["Can you take care of it?","맡아 줄 수 있나요?","Yes, I'll handle it by Thursday.","네, 목요일까지 처리하겠습니다."],
+  ["Anything else?","더 있나요?","No, that's all from me. Thank you.","아니요, 제 쪽은 이상입니다. 감사합니다."]]}
+];
+function tuHear(st){return function(){callListen(function(t){callTu(st,t);});};}
+function tuAsk(st){
+  var x=TUT[CALL.tu].q[st.i];st.s="ans";CALL.tuSay="";CALL.tuTip="";CALL.tuKo=x[1];
+  callSay([{en:x[0]},{ko:x[1]}],tuHear(st));
+}
+function tuNext(st,ok){
+  CALL.tuCheck=ok;CALL.tuDone.push({en:CALL.tuTarget,ko:CALL.tuTargetKo,ok:ok});CALL.tuTarget="";
+  CALL.carry=[{en:ok?pick(["Great!","Perfect!","Nice!","Well done!"]):"Good try."}];
+  st.i++;if(st.i>=TUT[CALL.tu].q.length){CALL.tuSay="";CALL.tuKo="";return callSay([{en:"That's all for today. You did a great job, Jun!"}],callEnd);}
+  tuAsk(st);
+}
+function tuSayIt(st,en,tip){
+  st.s="say";st.again=false;CALL.tuCheck=false;CALL.tuSay=en;CALL.tuTip=tip||"";CALL.tuTarget=en;
+  callSay([{en:"Say:"},{en:en,slow:true},{ko:tip||"따라 말해 보세요"}],tuHear(st));
+}
+function tuPrompt(x,tx){
+  return "A Korean office worker (English A2) is practising business English by voice. Question asked: \""+x[0]+"\"\nModel answer: \""+x[2]+"\"\nLearner said (speech recognition; ignore punctuation, capitals and tiny recognition errors): \""+tx+"\"\n"+
+  "verdict \"good\" if it is a complete, correct and polite sentence that answers the question (it may differ from the model). Otherwise \"fix\". For fix: say_en = ONE natural sentence that keeps the learner's meaning (use the model answer if the meaning is unclear), max 14 easy words; tip_ko = the single most important reason in Korean, max 25 characters.\n"+
+  "Reply ONLY JSON: {\"verdict\":\"good|fix\",\"say_en\":\"\",\"tip_ko\":\"\"}";
+}
+function callTu(st,tx){
+  var x=TUT[CALL.tu].q[st.i];CALL.tuCheck=false;
+  if(st.s==="say"){var r=diff(CALL.tuSay,tx);
+    if(r.ratio>=0.7)return tuNext(st,true);
+    if(!st.again){st.again=true;var miss=r.words.filter(function(w,i){return r.wst[i]===0&&!r.wmin[i];}).slice(0,3).map(function(w){return w.replace(/[.,!?;:]/g,"");});
+      CALL.tuTip=miss.length?"놓친 단어: "+miss.join(", "):"천천히 한 번 더";
+      return callSay([{en:"One more time:"},{en:CALL.tuSay,slow:true},{ko:CALL.tuTip}],tuHear(st));}
+    return tuNext(st,false);}
+  CALL.tuTarget=x[2];CALL.tuTargetKo=x[3];
+  if(diff(x[2],tx).ratio>=0.85)return tuNext(st,true);
+  if(/i don'?t know|^help|what (should|do) i say|모르|뭐라고/i.test(tx))return tuSayIt(st,x[2],x[3]);
+  CALL.phase="think";render();var ctl=CALL.ctl=new AbortController();
+  SAMPLE.json(tuPrompt(x,tx),{modelTier:"quick",cache:false,signal:ctl.signal}).then(function(j){
+    if(CALL.ctl!==ctl||CALL.phase==="end")return;j=j||{};
+    var say=String(j.say_en||"").replace(/^\s*say\s*:\s*/i,"").replace(/^["“]|["”]$/g,"").trim();
+    if(j.verdict==="good"){CALL.tuTarget=tx;CALL.tuTargetKo=x[3];return tuNext(st,true);}
+    if(!say||diff(say,tx).ratio>=0.85){if(!say)return tuSayIt(st,x[2],x[3]);CALL.tuTarget=say;return tuNext(st,true);}
+    if(diff(say,x[2]).ratio<0.95)CALL.tuTargetKo="";
+    tuSayIt(st,say,String(j.tip_ko||""));
+  },function(e){if(CALL.ctl!==ctl||CALL.phase==="end")return;clog("AI 오류: "+(e&&e.code));tuSayIt(st,x[2],"AI 교정을 못 써서 예문으로 연습해요");});
+}
+/* ===== AI 프리토킹: 하루 이야기부터 자유 대화. 말하는 중에는 교정하지 않고, 끝에 고칠 점 3개·표현 1개·다음 질문 ===== */
+var FTMAX=40;
+function ftHear(){return function(){callListen(function(t){ftTurn(t);});};}
+function ftMin(){return S.ftMin===5?5:10;}
+function ftLog(n){return CALL.turns.filter(function(t){return t.who!=="coach"&&!t.filler;}).slice(-n).map(function(t){return (t.who==="ai"?"Alex: ":"Jun: ")+t.en;}).join("\n");}
+function ftOpen(){
+  var nx=S.ftNext,q=nx&&nx.q?"Hi Jun! Last time I left you a question. "+nx.q:"Hi Jun! So, how was your day today?";
+  CALL.ftKo=nx&&nx.q?"안녕 준! 지난번에 남긴 질문이에요. "+(nx.ko||""):"안녕 준! 오늘 하루 어땠어요? 편하게 말하면 돼요.";
+  callSay([{en:q},{ko:CALL.ftKo}],ftHear());
+}
+function ftTurn(tx){
+  CALL.ftN++;
+  var mins=(Date.now()-CALL.t0)/60000;
+  if(mins>=ftMin()||CALL.ftN>=FTMAX||/^(ok(ay)?[,. ]+)?(good ?bye|bye( bye)?|see you|let'?s stop|finish|feedback)\b/i.test(tx))return ftWrap();
+  var prompt="You are Alex, a warm English conversation partner (an AI) on a free-talking VOICE CALL with Jun, a Korean office worker in trade and logistics (English CEFR A2).\nConversation so far:\n"+ftLog(14)+"\n"+
+  "The last Jun line is what Jun just said (speech recognition, may contain errors).\nRules: at most 2 short sentences in easy spoken English. First react to what Jun meant (you may naturally restate it in correct English), then ask exactly ONE question. Never ask two questions. Do not point out mistakes now. "+
+  "If Jun did not understand (sorry, what, pardon, again, what do you mean), ask your last question again in simpler words with two example choices. If Jun's answer is very short, offer two easy choices. After about 3 exchanges on one topic, move to a new everyday or work topic. Do not invent facts about Jun. No emojis.\n"+
+  "reply_ko = natural Korean translation of reply_en.\nReply ONLY JSON: {\"reply_en\":\"\",\"reply_ko\":\"\"}";
+  callAI(prompt,function(j){
+    var en=String(j.reply_en||"").replace(/^\s*Alex\s*:\s*/i,"").trim()||"I see. Can you tell me more?";
+    CALL.ftKo=String(j.reply_ko||"");callSay([{en:en},{ko:CALL.ftKo}].filter(function(l){return l.en||l.ko;}),ftHear());
+  },"chat");
+}
+/* 말하기·듣기·AI 요청을 끊기(버튼으로 다음 단계로 넘어갈 때) */
+function ftCut(){
+  CALL.tok=(CALL.tok||0)+1;CALL.waitP=null;CALL.carry=[];CALL.sayNext=null;stopVoice();try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}
+  clearInterval(CALL.poll);if(!CALL.hfOn){if(OVR)OVR.done=null;stopDict();OVR=null;}
+  if(CALL.ctl){var c=CALL.ctl;CALL.ctl=null;try{c.abort();}catch(x){}}CALL.err="";CALL.retry=null;
+}
+function ftFbPrompt(){
+  var me=CALL.turns.filter(function(t){return t.who==="me"&&!t.sys;}).map(function(t){return "- "+t.en;}).join("\n");
+  return "Jun (Korean office worker, English CEFR A2) just finished a free-talking voice call. These are Jun's lines from speech recognition:\n"+me+"\n"+
+  "Give short feedback. fixes: at most 3 of Jun's sentences that are worth fixing. said = Jun's words quoted exactly, better = the natural sentence (easy words), why_ko = one short Korean reason. Ignore punctuation, capitals and likely speech-recognition errors. If nothing is worth fixing use an empty list. praise_ko = one concrete good point in Korean. phrase_en = one useful expression for this conversation, phrase_ko = its Korean meaning. next_q_en = one easy question for next time, next_q_ko = its Korean.\n"+
+  "Reply ONLY JSON: {\"praise_ko\":\"\",\"fixes\":[{\"said\":\"\",\"better\":\"\",\"why_ko\":\"\"}],\"phrase_en\":\"\",\"phrase_ko\":\"\",\"next_q_en\":\"\",\"next_q_ko\":\"\"}";
+}
+function ftGetFb(done){
+  CALL.ftBusy=true;CALL.ftFbErr="";var cid=CALL.cid;render();
+  SAMPLE.json(ftFbPrompt(),{modelTier:"default",cache:false}).then(function(r){if(CALL.cid!==cid)return;r=r||{};CALL.ftBusy=false;
+    r.fixes=(Array.isArray(r.fixes)?r.fixes:[]).filter(function(f){return f&&f.better;}).slice(0,3);CALL.ftFb=r;
+    if(r.next_q_en){S.ftNext={q:String(r.next_q_en),ko:String(r.next_q_ko||"")};save();}
+    render();if(done)done(r);},
+  function(e){if(CALL.cid!==cid)return;CALL.ftBusy=false;CALL.ftFbErr=aiErr(e);clog("피드백 오류: "+(e&&e.code));render();if(done)done(null);});
+}
+function ftWrap(){
+  ftCut();if(!CALL.turns.some(function(t){return t.who==="me";}))return callEnd();
+  CALL.phase="think";CALL.ftKo="피드백을 정리하고 있어요";var tok=CALL.tok;
+  ftGetFb(function(r){
+    if(CALL.tok!==tok||CALL.phase==="end"||view!=="aireview")return;
+    if(!r)return callEnd();
+    var L=[{en:"Great talk, Jun! Here's your feedback."}];
+    r.fixes.forEach(function(f){L.push({en:"Say: "+f.better,slow:true});});
+    if(r.phrase_en)L.push({en:"A useful phrase: "+r.phrase_en});
+    L.push({en:"Talk to you soon. Bye!"},{ko:"화면에 한국어 설명이 남아요"});CALL.ftKo="고칠 점을 읽어 드려요";
+    callSay(L,callEnd);
+  });
+}
 /* 스몰톡: 지난 통화를 기억해 인사 → 2번 주고받기 → 연결 말로 연습 시작. AI가 쓰는 대로 첫 문장부터 말함 */
 function callChat(st){
   var H=CALL.turns.filter(function(t){return t.who!=="coach"&&!t.filler;}).slice(-6).map(function(t){return (t.who==="ai"?"Alex: ":"Jun: ")+t.en;}).join("\n");
@@ -3121,7 +3351,7 @@ function callChat(st){
   },function(e){if(CALL.ctl!==ctl||CALL.phase==="end")return;clog("AI 오류: "+(e&&e.code));CALL.err=aiErr(e);CALL.phase="tap";CALL.retry=function(){callChat(st);};render();});
 }
 function callEnd(){
-  clearInterval(CALL.poll);clearInterval(CALL.tick);var wasOn=CALL.phase!=="start"&&CALL.phase!=="end";CALL.phase="end";if(OVR&&OVR.call){OVR.done=null;}stopDict();OVR=null;if(CALL.ctl){var c0=CALL.ctl;CALL.ctl=null;try{c0.abort();}catch(x){}}CALL.tok=(CALL.tok||0)+1;CALL.err="";CALL.hfOn=false;CALL.armed=false;stopVoice();clog("통화 종료");
+  clearInterval(CALL.poll);clearInterval(CALL.tick);CALL.t1=Date.now();var wasOn=CALL.phase!=="start"&&CALL.phase!=="end";CALL.phase="end";if(OVR&&OVR.call){OVR.done=null;}stopDict();OVR=null;if(CALL.ctl){var c0=CALL.ctl;CALL.ctl=null;try{c0.abort();}catch(x){}}CALL.tok=(CALL.tok||0)+1;CALL.err="";CALL.hfOn=false;CALL.armed=false;stopVoice();clog("통화 종료");
   CALL.phase="end";
   try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}
   CALL.targets.forEach(function(id){var st=CALL.stat[id];if(!st)return;if(!st.sent||st.rp==='retry'||!st.rp)grade(id,false);else if(st.rp==='ok')grade(id,'mid');});
@@ -3129,22 +3359,131 @@ function callEnd(){
   save();render();window.scrollTo(0,0);
 }
 function callScroll(){setTimeout(function(){var el=document.getElementById("callcc");if(el)el.scrollTop=el.scrollHeight;},30);}
+function voiceChips(){return '<p class="lbl">목소리 (누르면 들어 봄)</p><div class="chips">'+CALLVOICES.filter(function(v){return TTS||v[0]==="us";}).map(function(v){return '<button class="chip" data-act="callvoice" data-v="'+v[0]+'" aria-pressed="'+(callVoice()===v[0])+'">'+v[1]+"</button>";}).join("")+"</div>";}
+function ftHTML(){
+  var h=backBar("AI 영어 프리토킹"),ph=CALL.phase,M=ftMin();
+  if(ph==="start"){
+    var W=S.callWait||"long";
+    h+='<div class="notice"><b>Alex와 자유롭게 영어로 이야기하기</b><p>"오늘 하루 어땠어요?"부터 시작해 내 말에 맞춰 이어 묻습니다. 말하는 중에는 고치지 않고, 끝나면 <b>고칠 문장 3개·표현 1개·다음 질문</b>을 한국어 설명과 함께 알려 줍니다.</p></div>';
+    h+='<p class="lbl">시간</p><div class="chips">'+[5,10].map(function(m){return '<button class="chip" data-act="ftmin" data-v="'+m+'" aria-pressed="'+(M===m)+'">'+m+"분</button>";}).join("")+"</div>";
+    h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히"],["short","빠르게"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
+    h+='<div class="chips"><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능: 화면 안 만지기)</button></div>';
+    h+=voiceChips();
+    if(S.ftNext&&S.ftNext.q)h+='<p class="note">지난번 질문으로 시작해요: <span lang="en">'+esc(S.ftNext.q)+"</span></p>";
+    h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>📞 프리토킹 시작</button>';
+    h+='<p class="note">말 한 번마다 Claude 사용 한도를 조금씩 씁니다.</p>';
+    if(!SAMPLE)h+='<p class="note">AI를 불러오는 중입니다. Claude 사용 허용 창이 뜨면 허용해 주세요.</p>';
+    return h;
+  }
+  var mine=CALL.turns.filter(function(t){return t.who==="me"&&!t.sys;});
+  if(ph==="end"){
+    var F=CALL.ftFb,el=Math.max(1,Math.round(((CALL.t1||Date.now())-CALL.t0)/60000));
+    h+='<div class="card" style="text-align:center"><p class="big-num">'+mine.length+'<span style="font-size:18px">번 말함</span></p><p>약 '+el+"분 이야기했어요</p></div>";
+    if(CALL.ftBusy)h+='<p class="note">피드백을 정리하고 있어요…</p>';
+    else if(F){
+      if(F.praise_ko)h+='<p class="fb ok">'+esc(F.praise_ko)+"</p>";
+      if(F.fixes.length){h+='<div class="block"><h2>고칠 문장</h2>';F.fixes.forEach(function(f,i){h+='<div class="li"><div><b lang="en">'+esc(f.better)+"</b><span>내가 한 말: "+esc(f.said||"")+(f.why_ko?" · "+esc(f.why_ko):"")+"</span></div>"+(f.added?'<span class="badge">추가됨</span>':'<button class="ghost small" data-act="ftadd" data-i="'+i+'">복습에 추가</button>')+"</div>";});h+="</div>";}
+      if(F.phrase_en)h+='<div class="block"><h2>오늘의 표현</h2><div class="li"><div><b lang="en">'+esc(F.phrase_en)+"</b><span>"+esc(F.phrase_ko||"")+"</span></div>"+(F.phraseAdded?'<span class="badge">추가됨</span>':'<button class="ghost small" data-act="ftadd" data-i="-1">복습에 추가</button>')+"</div></div>";
+      if(F.next_q_en)h+='<div class="block"><h2>다음에 이야기할 질문</h2><p lang="en"><b>'+esc(F.next_q_en)+"</b></p><p>"+esc(F.next_q_ko||"")+"</p></div>";
+    }else if(mine.length){if(CALL.ftFbErr)h+='<p class="fb no">'+esc(CALL.ftFbErr)+"</p>";h+='<button class="cta alt" data-act="ftfb">피드백 받기</button>';}
+    h+='<button class="cta" data-act="callagain">다시 이야기하기</button>';
+    h+=callCaptions(true);
+    if(CALL.log&&CALL.log.length)h+='<details class="howto"><summary>진단 기록 (문제가 있으면 복사해서 보내 주세요)</summary><textarea class="code" rows="8" readonly>'+esc(APP_VER+"\n"+CALL.log.join("\n"))+"</textarea></details>";
+    return h;
+  }
+  var lab={ai:"Alex가 말하는 중",listen:"지금 말하세요",think:"Alex가 생각하는 중…",tap:dictOK()?"화면을 누르고 말하세요":"영어로 써서 보내세요"}[ph]||"";
+  if(ph==="listen"&&!CALL.hfOn&&!(OVR&&OVR.state==="listening"))lab="마이크 켜는 중…";
+  var t=CALL.t0?Math.floor((Date.now()-CALL.t0)/1000):0;
+  h+='<div class="call callarea tu" data-act="callarea"><div class="callhead"><span>📞 Alex · <span class="mono" id="calltime">'+Math.floor(t/60)+":"+String(t%60).padStart(2,"0")+'</span> / '+M+':00</span><button class="ghost small callend" data-act="callend">그냥 끝내기</button></div>';
+  h+='<div class="tustage"><div class="tucap" id="callnow" lang="en">'+((CALL.now||[]).map(function(l){return '<span data-l="'+l.id+'"'+(l.id===CALL.nowCur?' class="cur"':"")+">"+esc(l.en)+"</span>";}).join(" ")||"…")+"</div>";
+  if(CALL.ftKo)h+='<p class="tuko">'+esc(CALL.ftKo)+"</p>";
+  var last=mine.length?mine[mine.length-1].en:"";
+  if(ph==="listen")h+='<p class="tume" id="callheard" lang="en">'+esc(CALL.heard||"…")+"</p>";else if(last&&ph==="think")h+='<p class="tume" lang="en">'+esc(last)+"</p>";
+  h+='</div><p class="callstat" id="callstat">'+lab+"</p>";
+  if(CALL.err)h+='<p class="fb no">'+esc(CALL.err)+'</p><button class="cta alt" data-act="callretry">다시 시도</button>';
+  else if(ph==="tap"&&dictOK())h+='<button class="cta" data-act="callorb">🎤 말하기</button>';
+  else if(ph==="tap")h+='<p class="note">마이크를 쓸 수 없어 글자로 답합니다.</p><input id="calltxt" class="code" lang="en" autocomplete="off" placeholder="English…"><button class="cta" data-act="callsend">보내기</button>';
+  else if(ph==="listen")h+='<button class="cta alt" data-act="callorb">✓ 다 말했어요</button>';
+  if(!CALL.ftBusy&&CALL.ftKo!=="고칠 점을 읽어 드려요")h+='<div class="chips" style="justify-content:center"><button class="chip" data-act="ftagain">못 알아들었어요</button><button class="chip" data-act="ftwrap">마무리하고 피드백</button></div>';
+  return h+"</div>";
+}
+/* 튜터 화면: 가운데 큰 자막 한 줄 */
+function tuHTML(){
+  var h=backBar("AI 튜터 · 한 문장 대화"),ph=CALL.phase;
+  if(ph==="start"){
+    var ti=Math.max(0,Math.min(TUT.length-1,+S.callTu||0)),W=S.callWait||"long";
+    h+='<div class="notice"><b>한 문장씩 말로 주고받기</b><p>튜터가 영어로 묻고, 내가 말로 답합니다. 어색하면 <b>이유 한 줄</b>과 함께 "Say: …" 문장을 들려주고, 따라 말하면 <b>초록 체크</b>가 뜹니다. 뭐라고 할지 모르면 "I don\'t know"라고 하세요.</p></div>';
+    h+='<p class="lbl">주제 (질문 5개씩)</p><div class="chips">'+TUT.map(function(x,i){return '<button class="chip" data-act="tutopic" data-v="'+i+'" aria-pressed="'+(ti===i)+'">'+x.t+"</button>";}).join("")+"</div>";
+    h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히"],["short","빠르게"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
+    h+='<div class="chips"><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능: 화면 안 만지기)</button></div>';
+    h+=voiceChips();
+    h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>시작하기</button>';
+    if(!SAMPLE)h+='<p class="note">AI를 불러오는 중입니다. Claude 사용 허용 창이 뜨면 허용해 주세요.</p>';
+    return h;
+  }
+  var D=CALL.tuDone||[],N=TUT[CALL.tu].q.length;
+  if(ph==="end"){
+    var nok=D.filter(function(d){return d.ok;}).length;
+    h+='<div class="card" style="text-align:center"><p class="cat">'+esc(TUT[CALL.tu].t)+'</p><p class="big-num">'+nok+'<span style="font-size:18px"> / '+N+'</span></p><p>초록 체크를 받은 문장</p></div>';
+    if(D.length){h+='<div class="block"><h2>오늘 말한 문장</h2>';D.forEach(function(d,i){h+='<div class="li"><div><b lang="en">'+(d.ok?"✓ ":"")+esc(d.en)+"</b><span>"+esc(d.ko||"")+"</span></div>"+(d.added?'<span class="badge">추가됨</span>':'<button class="ghost small" data-act="tuadd" data-i="'+i+'">복습에 추가</button>')+"</div>";});h+="</div>";}
+    h+='<button class="cta" data-act="callagain">다시 하기</button>';
+    if(CALL.log&&CALL.log.length)h+='<details class="howto"><summary>진단 기록 (문제가 있으면 복사해서 보내 주세요)</summary><textarea class="code" rows="8" readonly>'+esc(APP_VER+"\n"+CALL.log.join("\n"))+"</textarea></details>";
+    return h;
+  }
+  var lab={ai:"듣고 계세요",listen:"지금 말하세요",think:"확인하는 중…",tap:dictOK()?"화면을 누르고 말하세요":"영어로 써서 보내세요"}[ph]||"";
+  if(ph==="listen"&&!CALL.hfOn&&!(OVR&&OVR.state==="listening"))lab="마이크 켜는 중…";
+  var say=CALL.tuSay;
+  h+='<div class="call callarea tu" data-act="callarea"><div class="callhead"><span>'+esc(TUT[CALL.tu].t)+" · "+Math.min(D.length+1,N)+"/"+N+'</span><button class="ghost small callend" data-act="callend">끝내기</button></div>';
+  h+='<div class="tustage"><div class="tucheck'+(CALL.tuCheck?" on":"")+'" aria-hidden="'+(!CALL.tuCheck)+'">✓</div>';
+  h+='<div class="tucap" id="callnow" lang="en">'+(say?'<small>Say</small>'+esc(say):((CALL.now||[]).map(function(l){return '<span data-l="'+l.id+'">'+esc(l.en)+"</span>";}).join(" ")||"…"))+"</div>";
+  var sub=say?CALL.tuTip:CALL.tuKo;if(sub)h+='<p class="tuko">'+esc(sub)+"</p>";
+  var mine="";if(ph!=="listen"){for(var k=CALL.turns.length-1;k>=0;k--){if(CALL.turns[k].who==="me"){mine=CALL.turns[k].en;break;}}}
+  if(ph==="listen")h+='<p class="tume" id="callheard" lang="en">'+esc(CALL.heard||"…")+"</p>";else if(mine&&ph==="think")h+='<p class="tume" lang="en">'+esc(mine)+"</p>";
+  h+='</div><p class="callstat" id="callstat">'+lab+"</p>";
+  if(CALL.err)h+='<p class="fb no">'+esc(CALL.err)+'</p><button class="cta alt" data-act="callretry">다시 시도</button>';
+  else if(ph==="tap"&&dictOK())h+='<button class="cta" data-act="callorb">🎤 말하기</button>';
+  else if(ph==="tap")h+='<p class="note">마이크를 쓸 수 없어 글자로 답합니다.</p><input id="calltxt" class="code" lang="en" autocomplete="off" placeholder="English…"><button class="cta" data-act="callsend">보내기</button>';
+  else if(ph==="listen")h+='<button class="cta alt" data-act="callorb">✓ 다 말했어요</button>';
+  return h+"</div>";
+}
 function callHTML(){
-  if(!C)return claudeOnly("AI 영어 통화");
+  if(!C)return claudeOnly(CALL.screen==="ft"?"AI 영어 프리토킹":CALL.screen==="tu"?"AI 튜터 · 한 문장 대화":"AI 영어 통화");
+  if(CALL.screen==="ft")return ftHTML();
+  if(CALL.screen==="tu")return tuHTML();
   var h=backBar("AI 영어 통화");
   if(CALL.phase==="start"){
-    var src=rvSource();
+    var src=rvSource(),SCM=S.callMode==="sc";
+    h+='<div class="chips" role="group" aria-label="통화 종류"><button class="chip" data-act="callmode" data-v="sc" aria-pressed="'+SCM+'">비즈니스 상황 대화</button><button class="chip" data-act="callmode" data-v="rv" aria-pressed="'+!SCM+'">오늘 표현 복습 통화</button></div>';
+    if(SCM){var si=Math.max(0,Math.min(RPS.length-1,+S.callSc||0));
+      h+='<div class="notice"><b>Alex와 실제 업무 상황으로 영어 대화</b><p>Alex가 상대역(바이어·공급사 등)이 되어 먼저 말을 겁니다. 내가 짧게 말하거나 어색하게 말하면 Alex가 바로 <b>완전한 비즈니스 문장</b>으로 바꿔 "Say this:"로 들려주고, 따라 말하면 대화를 이어 갑니다. 뭐라고 할지 모르면 "I don\'t know"라고 말하세요. 고친 문장은 끝에 복습에 넣을 수 있습니다.</p></div>';
+      h+='<p class="lbl">상황 고르기</p><div class="chips">'+RPS.map(function(r,i){return '<button class="chip" data-act="callsc" data-v="'+i+'" aria-pressed="'+(si===i)+'">'+esc(r.title)+"</button>";}).join("")+'</div><p class="note">목표: '+esc(RPS[si].goal_ko)+"</p>";}
+    else{
     h+='<div class="notice"><b>AI 친구 Alex와 영어로 통화합니다</b><p>"Hi Jun!" 가벼운 대화로 시작해서, 오늘 어려웠던 표현을 하나씩 말해 보고 바로 짧은 상황극으로 주고받습니다(어려우면 짧은 구절부터). Alex가 말을 마치면 내 차례입니다(짧은 진동). 화면 아무 곳이나 탭하고 "띵" 소리가 나면 말하세요. Alex가 말하는 중에 미리 탭해 두면 끝나자마자 마이크가 켜집니다(폰에 따라 다름). 말을 마치고 잠깐 쉬거나 "다 말했어요"를 누르면 넘어갑니다. Alex가 말할 때 공을 탭하면 끊고 바로 말할 수 있어요. 한국어 설명은 자막으로 나옵니다.</p></div>';
     h+='<label class="fld"><span>폰 앱에서 복사한 복습 코드 (없으면 이 링크의 기록으로 합니다)</span><textarea id="rvcode" class="code" rows="2" placeholder="3M:m1.m4…">'+esc(RV.code)+"</textarea></label>";
     if(src){h+='<div class="block"><h2>오늘 연습할 표현</h2>';callTargetsPreview(src).forEach(function(id){var it=BYID[id];h+='<div class="li"><div><b lang="en">'+esc(it.en)+"</b><span>"+esc(it.ko)+(src.wrong.indexOf(id)>=0?" · 오늘 틀림":"")+"</span></div></div>";});h+="</div>";}
-    h+='<p class="lbl">Alex 목소리 (누르면 들어 봄)</p><div class="chips">'+CALLVOICES.map(function(v){return '<button class="chip" data-act="callvoice" data-v="'+v[0]+'" aria-pressed="'+(callVoice()===v[0])+'">'+v[1]+"</button>";}).join("")+'</div>';
+    if(!src)h+='<p class="note">연습할 표현이 없습니다. 오늘 세 판을 하거나 폰 앱의 복습 코드를 붙여 넣으세요.</p>';
+    }
+    h+=voiceChips();
+    var W=S.callWait||"long";
+    h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히 (3.5초 조용하면)"],["short","빠르게 (1.5초)"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
     h+='<div class="chips"><button class="chip" data-act="callko" aria-pressed="'+(CALL.koVoice===true)+'">한국어 자막도 소리로 읽기</button><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능)</button></div>';
     if(S.callHF)h+='<p class="note">핸즈프리: 통화 시작 때 한 번만 마이크를 켜고, 그 뒤로는 버튼 없이 주고받습니다. Alex는 폰의 영어 목소리로 말합니다(Claude 목소리는 마이크가 켜져 있으면 말하지 않음). 스피커 소리가 다시 들어가지 않게 <b>이어폰</b>을 쓰세요. 마이크가 꺼지면 자동으로 탭 방식으로 바뀝니다.</p>';
-    if(!src)h+='<p class="note">연습할 표현이 없습니다. 오늘 세 판을 하거나 폰 앱의 복습 코드를 붙여 넣으세요.</p>';
     h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>📞 통화 시작</button>';
     h+='<details class="howto"><summary>버튼 없이 말로만: Claude 앱 음성 대화로 하기</summary><p>시작 글을 복사해 Claude 앱의 새 대화에 붙여 넣고, 입력창 옆 음성 대화 버튼을 누르세요. 목소리가 가장 자연스럽지만 채점·기록은 남지 않습니다.</p><button class="ghost" data-act="airlvoice">음성 대화용 시작 글 복사</button>'+(AIRL.msg?'<p class="bkmsg" role="status">'+esc(AIRL.msg)+"</p>":"")+"</details>";
     if(!SAMPLE)h+='<p class="note">AI를 불러오는 중입니다. Claude 사용 허용 창이 뜨면 허용해 주세요.</p>';
     if(!TTS)h+='<p class="note">이 화면에서는 AI 목소리를 쓸 수 없어 글자로만 보입니다. 폰 크롬에서 열면 목소리가 나옵니다(미확인).</p>';
+    return h;
+  }
+  if(CALL.phase==="end"&&CALL.mode==="sc"){
+    var F=CALL.fixes||[],nOk=F.filter(function(f){return f.ok;}).length,me=CALL.turns.filter(function(t){return t.who==="me";}).length;
+    h+='<div class="card" style="text-align:center"><p class="cat">'+esc(RPS[CALL.sc].title)+'</p><p class="big-num">'+me+'<span style="font-size:18px">번 말함</span></p><p>'+(CALL.scDone?"상황 목표를 마쳤어요":"대화를 끝냈어요")+" · 고친 문장 "+F.length+"개"+(F.length?" (따라 말하기 성공 "+nOk+"개)":"")+"</p></div>";
+    if(F.length){h+='<div class="block"><h2>고친 문장 — 복습에 넣기</h2>';
+      F.forEach(function(f,i){h+='<div class="li"><div><b lang="en">'+esc(f.better)+'</b><span>내가 한 말: '+esc(f.said)+(f.tip?" · "+esc(f.tip):"")+"</span></div>"+(f.added?'<span class="badge">추가됨</span>':'<button class="ghost small" data-act="scadd" data-i="'+i+'">복습에 추가</button>')+"</div>";});
+      h+='</div><p class="note">추가한 문장은 다음 날부터 세 판에 나옵니다.</p>';}
+    else h+='<p class="note">이번 대화에서는 고칠 문장이 없었어요.</p>';
+    h+='<button class="cta" data-act="callagain">다른 상황으로 다시 하기</button>';
+    h+=callCaptions(true);
+    if(CALL.log&&CALL.log.length)h+='<details class="howto"><summary>통화 진단 기록 (문제가 있으면 복사해서 보내 주세요)</summary><textarea class="code" rows="8" readonly>'+esc(APP_VER+"\n"+CALL.log.join("\n"))+"</textarea></details>";
     return h;
   }
   if(CALL.phase==="end"){
@@ -3160,11 +3499,12 @@ function callHTML(){
   if(ph==="listen"&&OVR&&OVR.state==="listening")lab="지금 말하세요";
   var ko="";for(var k=CALL.turns.length-1;k>=0;k--){var tt=CALL.turns[k];if(tt.who==="me")break;if(tt.who==="coach"&&!ko)ko=tt.ko;}
   var mine="";if(ph!=="listen"){for(var k2=CALL.turns.length-1;k2>=0;k2--){if(CALL.turns[k2].who==="me"){mine=CALL.turns[k2].en;break;}if(CALL.turns[k2].who==="ai"&&!CALL.turns[k2].filler&&k2<CALL.turns.length-3)break;}}
-  h+='<div class="call callarea" data-act="callarea"><div class="callhead"><span>📞 Alex</span><span class="mono" id="calltime">'+(function(){var t=CALL.t0?Math.floor((Date.now()-CALL.t0)/1000):0;return Math.floor(t/60)+":"+String(t%60).padStart(2,"0");})()+'</span><button class="ghost small callend" data-act="callend">통화 종료</button></div>';
-  h+='<div class="callprog">'+CALL.targets.map(function(id){var s=CALL.stat[id];return '<span class="'+(!s||s.rp===null?"":s.sent&&s.rp==="good"?"ok":"no")+'" title="'+esc(BYID[id].en)+'"></span>';}).join("")+"</div>";
+  h+='<div class="call callarea" data-act="callarea"><div class="callhead"><span>📞 Alex'+(CALL.mode==="sc"?" · "+esc(RPS[CALL.sc].title):"")+'</span><span class="mono" id="calltime">'+(function(){var t=CALL.t0?Math.floor((Date.now()-CALL.t0)/1000):0;return Math.floor(t/60)+":"+String(t%60).padStart(2,"0");})()+'</span><button class="ghost small callend" data-act="callend">통화 종료</button></div>';
+  if(CALL.mode==="sc"){var nme=CALL.turns.filter(function(t){return t.who==="me";}).length;h+='<p class="note" style="text-align:center;margin:4px 0">내가 말한 횟수 '+nme+" · 고친 문장 "+(CALL.fixes||[]).length+"</p>";}
+  else h+='<div class="callprog">'+CALL.targets.map(function(id){var s=CALL.stat[id];return '<span class="'+(!s||s.rp===null?"":s.sent&&s.rp==="good"?"ok":"no")+'" title="'+esc(BYID[id].en)+'"></span>';}).join("")+"</div>";
   h+='<button class="orb orb-'+ph+'" data-act="callorb" aria-label="'+(ph==="ai"?"끊고 말하기":ph==="listen"?"다 말했어요":ph==="tap"?"말하기":"통화 상태")+'"><i></i></button><p class="callstat" id="callstat">'+lab+"</p>";
   h+='<div class="callnow"><p class="cnow" id="callnow" lang="en">'+((CALL.now||[]).map(function(l){return '<span data-l="'+l.id+'"'+(l.id===CALL.nowCur?' class="cur"':"")+">"+esc(l.en)+"</span>";}).join(" ")||"…")+"</p>"+(ko?'<p class="cko">'+esc(ko)+"</p>":"")+"</div>";
-  if(ph==="listen")h+='<p class="callheard" id="callheard" lang="en">'+esc(CALL.heard||"…")+'</p><p class="note" style="text-align:center">다 말했으면 공을 탭하세요</p>';
+  if(ph==="listen")h+='<p class="callheard" id="callheard" lang="en">'+esc(CALL.heard||"…")+'</p><p class="note" style="text-align:center">바로 넘기려면 ✓ 다 말했어요를 누르세요</p>';
   else if(mine)h+='<p class="callmine" lang="en">나: '+esc(mine)+"</p>";
   if(ph==="ai"||ph==="think")h+='<p class="note" style="text-align:center">'+(CALL.hfOn?"🎧 핸즈프리: Alex 말이 끝나면 바로 말하세요":CALL.armed?"✓ Alex 말이 끝나면 바로 마이크를 켤게요":"화면을 탭해 두면 Alex 말이 끝나고 바로 마이크가 켜져요 · 공을 탭하면 끊고 말하기")+"</p>";
   if(CALL.err)h+='<p class="fb no">'+esc(CALL.err)+'</p><button class="cta alt" data-act="callretry">다시 시도</button>';
@@ -3277,12 +3617,22 @@ app.addEventListener("click",function(e){
   else if(a==="rpko"){RP.showKo[+b.getAttribute("data-k")]=true;render();}
   else if(a==="rpsend"){RP.input=(document.getElementById("rpin")||{}).value||RP.input;rpSend();}
   else if(a==="rpend"){rpFinish();}
-  else if(a==="xai"){if(C){if(CALL.phase!=="end")CALL.phase=CALL.phase==="start"?"start":CALL.phase;view="aireview";}else{AIRL.msg="";view="airl";}render();window.scrollTo(0,0);}
+  else if(a==="xfree"){if(CALL.screen!=="ft"||CALL.phase==="end"){CALL.phase="start";}CALL.screen="ft";view="aireview";render();window.scrollTo(0,0);}
+  else if(a==="ftmin"){S.ftMin=+b.getAttribute("data-v");save();render();}
+  else if(a==="ftagain"){ftCut();CALL.turns.push({who:"me",en:"Sorry? Please say it again, more simply.",sys:true});ftTurn("Sorry? Please say it again, more simply.");}
+  else if(a==="ftwrap"){ftWrap();}
+  else if(a==="ftfb"){if(!CALL.ftBusy)ftGetFb();}
+  else if(a==="ftadd"){var F2=CALL.ftFb,k=+b.getAttribute("data-i"),it2=F2&&(k<0?{better:F2.phrase_en,why:F2.phrase_ko,said:""}:{better:F2.fixes[k].better,why:F2.fixes[k].why_ko,said:F2.fixes[k].said});if(it2&&it2.better){S.custom=S.custom||[];if(!S.custom.some(function(c){return c.en===it2.better;}))S.custom.push({id:"u"+Date.now().toString(36)+"f",cat:"m",ko:String(it2.why||"AI 프리토킹 문장"),en:String(it2.better),tip:it2.said?"내가 한 말: "+it2.said:"",sit:"AI 프리토킹",aud:""});if(k<0)F2.phraseAdded=true;else F2.fixes[k].added=true;buildItems();save();}render();}
+  else if(a==="xtutor"){if(CALL.screen!=="tu"||CALL.phase==="end"){CALL.phase="start";}CALL.screen="tu";view="aireview";render();window.scrollTo(0,0);}
+  else if(a==="tutopic"){S.callTu=+b.getAttribute("data-v");save();render();}
+  else if(a==="tuadd"){var td=(CALL.tuDone||[])[+b.getAttribute("data-i")];if(td&&!td.added){S.custom=S.custom||[];if(!S.custom.some(function(c){return c.en===td.en;}))S.custom.push({id:"u"+Date.now().toString(36)+"t",cat:TUT[CALL.tu].cat,ko:td.ko||"AI 튜터 문장",en:td.en,tip:"",sit:"AI 튜터 대화",aud:""});td.added=true;buildItems();save();}render();}
+  else if(a==="xai"){if(CALL.screen){CALL.screen="";CALL.phase="start";}if(C){if(CALL.phase!=="end")CALL.phase=CALL.phase==="start"?"start":CALL.phase;view="aireview";}else{AIRL.msg="";view="airl";}render();window.scrollTo(0,0);}
   else if(a==="airlgo"){var code=rvCode();var go=function(){openExt(CLAUDE_URL);};copyText(code,function(){AIRL.msg="복습 코드를 복사했습니다: "+code;render();go();},function(){AIRL.msg="자동 복사가 안 됩니다. 이 코드를 직접 복사하세요: "+code;render();go();});}
   else if(a==="airlvoice"){var vt=rvVoiceText();copyText(vt,function(){AIRL.msg="시작 글을 복사했습니다. Claude 앱에서 새 대화에 붙여 넣어 보내고 음성 대화 버튼을 누르세요.";render();},function(){AIRL.msg="자동 복사가 안 됩니다.";render();});}
   else if(a==="callstart"){RV.code=(document.getElementById("rvcode")||{}).value||RV.code;callStart();}
-  else if(a==="callvoice"){S.callVoice=b.getAttribute("data-v");save();render();if(TTS){try{TTS.speak("Hi Jun! This is Alex. How are you today?",{voice:S.callVoice,language:"en"}).catch(function(){});}catch(x){}}}
+  else if(a==="callvoice"){S.voiceSel=b.getAttribute("data-v");save();CALL.ssBad=false;render();stopVoice();speakEn([{en:"Hi Jun! This is Alex. How are you today?"}]).catch(function(){});}
   else if(a==="callhf"){S.callHF=!S.callHF;save();render();}
+  else if(a==="callwait"){var wv=b.getAttribute("data-v");if(wv==="long")delete S.callWait;else S.callWait=wv;save();render();}
   else if(a==="callko"){CALL.koVoice=CALL.koVoice!==true;render();}
   else if(a==="callcc"){CALL.cc=!CALL.cc;render();callScroll();}
   else if(a==="calltalk"){CALL.err="";callListen(null,true);}
@@ -3290,12 +3640,14 @@ app.addEventListener("click",function(e){
   else if(a==="calldone"){clearInterval(CALL.poll);stopDict();}
   else if(a==="callorb"){if(CALL.phase==="ai"){CALL.tok++;CALL.waitP=null;stopVoice();clog("탭으로 끊기");var nx=CALL.sayNext;CALL.sayNext=null;CALL.tapNow=true;try{if(nx)nx();}finally{CALL.tapNow=false;}}else if(CALL.phase==="listen"){if(CALL.hfOn&&OVR&&OVR.hf)hfFinish();else{clearInterval(CALL.poll);stopDict();}}else if(CALL.phase==="tap"&&!CALL.err&&dictOK()){callListen(null,true);}}
   else if(a==="callarea"){if(CALL.phase==="ai"||CALL.phase==="think"){if(!CALL.hfOn&&!CALL.armed){CALL.armed=true;clog("미리 탭");var sl=document.getElementById("callstat");if(sl)sl.textContent="✓ Alex 말이 끝나면 바로 마이크를 켤게요";}}
-    else if(CALL.phase==="listen"){if(CALL.hfOn&&OVR&&OVR.hf)hfFinish();else{clearInterval(CALL.poll);stopDict();}}
     else if(CALL.phase==="tap"&&!CALL.err&&dictOK()){callListen(null,true);}}
   else if(a==="callskip"){CALL.tok++;stopVoice();try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}callListen();}
   else if(a==="callretry"){CALL.err="";if(CALL.retry){var rf=CALL.retry;CALL.retry=null;rf();}}
   else if(a==="callend"){callEnd();}
   else if(a==="callagain"){CALL.phase="start";render();}
+  else if(a==="callmode"){S.callMode=b.getAttribute("data-v");save();render();}
+  else if(a==="callsc"){S.callSc=+b.getAttribute("data-v");save();render();}
+  else if(a==="scadd"){var fx=(CALL.fixes||[])[+b.getAttribute("data-i")];if(fx&&!fx.added){S.custom=S.custom||[];if(!S.custom.some(function(c){return c.en===fx.better;}))S.custom.push({id:"u"+Date.now().toString(36)+"s",cat:fx.cat||"t",ko:fx.tip?fx.tip:"상황 대화에서 고친 문장",en:fx.better,tip:"내가 한 말: "+fx.said,sit:"AI 상황 대화",aud:""});fx.added=true;buildItems();save();}render();}
   else if(a==="rvstart"){rvStart();}
   else if(a==="rvagain"){RV.phase="start";render();}
   else if(a==="rvretryq"){rvAsk();}
