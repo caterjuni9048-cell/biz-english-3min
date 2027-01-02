@@ -669,7 +669,7 @@ var ROUNDS=[
 
 function pad(n){return n<10?"0"+n:""+n;}
 function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
-var APP_VER="v55",APP_DATE="2026-12-27";
+var APP_VER="v56",APP_DATE="2027-01-02";
 function today(){return dstr(new Date());}
 function addDays(s,n){var p=s.split("-");var d=new Date(+p[0],+p[1]-1,+p[2]+n);return dstr(d);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2871,7 +2871,7 @@ function rvAsk(){
     if(!r||!r.partner_en){RV.err="AI 질문을 만들지 못했습니다. 다시 눌러 주세요.";render();return;}RV.q=r;render();rvSpeak(r.partner_en);},
     function(e){if(RV.ctl!==ctl)return;RV.busy=false;RV.err=aiErr(e);render();});
 }
-function rvSpeak(t){if(TTS&&t){try{TTS.speak(String(t),{language:"en"}).catch(function(){});}catch(x){}}}
+function rvSpeak(t){if(!t)return;stopVoice();speakEn([{en:String(t)}]).catch(function(){});}
 function rvCheck(){
   RV.input=(document.getElementById("rvin")||{}).value||RV.input;var tx=RV.input.trim();if(!tx||RV.busy||!RV.q)return;
   var it=BYID[RV.items[RV.i]],q=RV.q;RV.busy=true;RV.err="";RV.tries++;render();
@@ -2940,7 +2940,7 @@ function rvHTML(){
 
 /* ---- AI 영어 통화 (Claude 링크): 음성 대화 앱처럼 AI 말하기 → 자동 듣기 → AI 대답 ----
    Alex(AI)가 "Hi Jun!" 스몰톡으로 시작 → 오늘 틀린/배운 표현을 대화 속 짧은 상황극으로 연습 → 틀리면 다시 말하게 → 마무리 요약 */
-var CALL={koVoice:false,phase:"start",turns:[],targets:[],stat:{},cc:true,err:"",ctl:null,t0:0,poll:0,last:"",lastT:0,heard:"",n:0,summary:null};
+var CALL={koVoice:false,ltext:{},phase:"start",turns:[],targets:[],stat:{},cc:true,err:"",ctl:null,t0:0,poll:0,last:"",lastT:0,heard:"",n:0,summary:null};
 function callTargets(){var src=rvSource();if(!src)return [];var w=src.wrong;return src.ids.slice().sort(function(a,b){return (w.indexOf(b)>=0)-(w.indexOf(a)>=0);}).slice(0,4);}
 /* ===== AI 영어 통화 엔진 (v28) =====
  - Alex의 한 번 말하기(여러 문장)를 음성 한 번으로 넘겨 끊김 없이 읽음. 말하는 중이면 뒤에 이어 붙임
@@ -2955,15 +2955,43 @@ function pick(a){return a[Math.floor(Math.random()*a.length)];}
 function clog(m){try{var t=CALL.t0?((Date.now()-CALL.t0)/1000).toFixed(1):"-";(CALL.log=CALL.log||[]).push(t+"s "+m);if(CALL.log.length>200)CALL.log.shift();}catch(x){}}
 window.addEventListener("error",function(e){if(view==="aireview")clog("JS오류: "+(e&&e.message));});
 window.addEventListener("unhandledrejection",function(e){if(view==="aireview"){var r=e&&e.reason;clog("거부: "+(r&&(r.code||r.message)||r));}});
-function stopVoice(){try{if(TTS)TTS.stop().catch(function(){});}catch(x){}try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}}
+function stopVoice(){VSEQ++;try{if(TTS)TTS.stop().catch(function(){});}catch(x){}try{if(window.speechSynthesis)speechSynthesis.cancel();}catch(x){}}
 function stopDictP(){if(CALL.hfOn)return Promise.resolve();try{if(DICT&&DICT.active())return DICT.stop().catch(function(){});}catch(x){}return Promise.resolve();}
-var CALLVOICES=[["buttery","부드러운"],["airy","가벼운"],["glassy","맑은"],["rounded","둥근"]];
-function callVoice(){return S.callVoice||"buttery";}
+var CALLVOICES=[["us","미국 여자 (폰 목소리)"],["buttery","Claude 부드러운"],["airy","Claude 가벼운"],["glassy","Claude 맑은"],["rounded","Claude 둥근"]];
+var VSEQ=0;
+function callVoice(){return S.voiceSel||"us";}
+/* 폰(브라우저) 목소리를 쓸 수 있는지: 목록이 아직 비어 있으면 en-US 지정으로 시도 */
+function ssOK(){try{if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return false;var vs=speechSynthesis.getVoices();return !vs.length||vs.some(function(v){return /^en/i.test(v.lang);});}catch(x){return false;}}
+/* 한 줄 읽기. 소리가 시작도 끝도 안 하면 reject → Claude 목소리로 대신 */
+function callCur(id){CALL.nowCur=id;var el=document.getElementById("callnow");if(el)Array.prototype.forEach.call(el.querySelectorAll("span"),function(sp){sp.className=sp.getAttribute("data-l")===id?"cur":"";});}
+function ssLine(l){return new Promise(function(res,rej){try{
+  var u=new SpeechSynthesisUtterance(l.en),ev=enVoice(),done=false,started=false,saw=false,n=0,iv,cap;
+  if(ev)u.voice=ev;u.lang=ev?ev.lang:"en-US";u.rate=l.slow?0.85:0.95;
+  function end(ok){if(done)return;done=true;clearInterval(iv);clearTimeout(cap);ok?res():rej({code:"ss"});}
+  u.onstart=function(){started=true;if(l.id)callCur(l.id);};
+  u.onend=function(){end(true);};
+  u.onerror=function(e){var c=e&&e.error;end(c==="interrupted"||c==="canceled");};
+  speechSynthesis.speak(u);
+  /* 4초 동안 소리가 전혀 없으면 실패. 앞 문장을 읽느라 기다리는 중이면 실패로 보지 않음 */
+  iv=setInterval(function(){if(started||done)return;var busy=speechSynthesis.speaking||speechSynthesis.pending;
+    if(busy&&++n<60){saw=saw||speechSynthesis.speaking;return;}
+    if(saw)return end(true);
+    if(busy||++n>=8){try{speechSynthesis.cancel();}catch(x){}end(false);}},500);
+  cap=setTimeout(function(){end(true);},30000+l.en.length*120);
+}catch(x){rej({code:"ss"});}});}
 /* 영어 여러 줄을 한 번에(줄 사이 끊김 최소). 말하는 중이면 뒤에 이어 붙임 */
 function speakEn(arr){
   if(!arr.length)return Promise.resolve();
-  if(!TTS||CALL.hfOn)return arr.reduce(function(p,l){return p.then(function(){return new Promise(function(res){try{var u=new SpeechSynthesisUtterance(l.en),ev=enVoice();if(ev)u.voice=ev;u.lang=ev?ev.lang:"en-US";u.rate=l.slow?0.85:0.95;u.onend=res;u.onerror=res;speechSynthesis.speak(u);setTimeout(res,1500+l.en.length*120);}catch(x){setTimeout(res,800+l.en.length*50);}});});},Promise.resolve());
-  var lines=arr.map(function(l){var id=l.id||callLid(l);CALL.ltext[id]=l.en;return {text:l.en,rate:l.slow?0.9:1,language:"en",voice:callVoice(),id:id};});
+  var useSS=CALL.hfOn||!TTS||(callVoice()==="us"&&!CALL.ssBad&&ssOK());
+  if(!useSS)return speakTTS(arr);
+  var seq=VSEQ;
+  return arr.reduce(function(p,l,i){return p.then(function(){if(VSEQ!==seq)return;
+    if(CALL.ssBad&&TTS&&!CALL.hfOn)return speakTTS([l]);
+    callLid(l);return ssLine(l).catch(function(){if(VSEQ!==seq)return;clog("폰 목소리가 안 나와 Claude 목소리로 바꿈");CALL.ssBad=true;if(TTS&&!CALL.hfOn)return speakTTS([l]);});});},Promise.resolve());
+}
+function speakTTS(arr){
+  var voice=callVoice()==="us"?"buttery":callVoice();
+  var lines=arr.map(function(l){var id=l.id||callLid(l);CALL.ltext[id]=l.en;return {text:l.en,rate:l.slow?0.9:1,language:"en",voice:voice,id:id};});
   var go=function(n){var pr;try{pr=TTS.add?TTS.add(lines):TTS.speak(lines);}catch(x){clog("목소리 오류: "+x.message);return Promise.resolve();}
     return pr.catch(function(e){if(e&&e.code==="busy"&&n<5)return new Promise(function(r){setTimeout(r,300);}).then(function(){return go(n+1);});clog("목소리 멈춤: "+(e&&(e.code+(e.reason?"/"+e.reason:""))));throw e;});};
   return go(0);
@@ -3054,7 +3082,11 @@ function hfListen(){
       else if(!cur&&quiet>15000)hfFinish();},150);},450);
 }
 function hfFinish(){clearInterval(CALL.poll);var t=hfCur();if(OVR&&OVR.hf){CALL.hfBase=OVR.text.length;CALL.hfSkipP=!!OVR.partial;}callGot(t);}
-function enVoice(){try{var vs=window.speechSynthesis?speechSynthesis.getVoices():[];return vs.filter(function(v){return /^en[-_]US/i.test(v.lang)&&/google/i.test(v.name);})[0]||vs.filter(function(v){return /^en[-_]US/i.test(v.lang);})[0]||vs.filter(function(v){return /^en/i.test(v.lang);})[0]||null;}catch(x){return null;}}
+function enVoice(){try{var vs=window.speechSynthesis?speechSynthesis.getVoices():[];
+  var us=vs.filter(function(v){return /^en[-_]US/i.test(v.lang);});
+  return us.filter(function(v){return /female|samantha|allison|\bava\b|susan|\baria\b|jenny|michelle|zira|google us english/i.test(v.name);})[0]
+    ||us.filter(function(v){return !/\b(male|david|mark|guy|fred|alex|tom|aaron|eric|christopher)\b/i.test(v.name);})[0]
+    ||us[0]||vs.filter(function(v){return /^en/i.test(v.lang);})[0]||null;}catch(x){return null;}}
 function callTargets(){var src=rvSource();if(!src)return [];return callTargetsPreview(src);}
 function callKey(it){var t=String(it.tip||""),m=/^\s*([A-Za-z][A-Za-z ,'~-]*?)\s*(?:\/[^=:]*)?[=:]/.exec(t);var k=m?m[1].replace(/~/g,"").trim().replace(/,$/,""):"";
   if(!k||k.split(" ").length>4){var hw=(it.en.match(/[A-Za-z]+/g)||[]).filter(function(w){return HARDIPA[w.toLowerCase()];})[0];k=hw||k||it.en.split(" ").slice(0,3).join(" ");}
@@ -3095,7 +3127,7 @@ function callStart(){
   else if(CALL.mode==="ft")CALL.steps=[{k:"ft"}];
   else{CALL.steps=[{k:"chat",n:0}];CALL.targets.forEach(function(id){CALL.steps.push({k:"t",id:id,s:"intro",n:0});});CALL.steps.push({k:"wrap"});}
   try{if(!CALL.ac){var AC=window.AudioContext||window.webkitAudioContext;if(AC)CALL.ac=new AC();}if(CALL.ac&&CALL.ac.resume)CALL.ac.resume();}catch(x){}
-  if(TTS&&TTS.onLine&&!CALL.hooked){CALL.hooked=true;try{TTS.onLine(function(e){var id=e&&e.id;if(!id||!CALL.ltext[id]||view!=="aireview")return;CALL.nowCur=id;var el=document.getElementById("callnow");if(el)Array.prototype.forEach.call(el.querySelectorAll("span"),function(sp){sp.className=sp.getAttribute("data-l")===id?"cur":"";});});}catch(x){}}
+  if(TTS&&TTS.onLine&&!CALL.hooked){CALL.hooked=true;try{TTS.onLine(function(e){var id=e&&e.id;if(!id||!CALL.ltext[id]||view!=="aireview")return;callCur(id);});}catch(x){}}
   CALL.hfOn=false;CALL.armed=false;
   CALL.phase="think";CALL.t0=Date.now();markExtra();hfStart();render();window.scrollTo(0,0);
   clearInterval(CALL.tick);CALL.tick=setInterval(function(){var el=document.getElementById("calltime");if(el&&CALL.phase!=="end"){var s2=Math.floor((Date.now()-CALL.t0)/1000);el.textContent=Math.floor(s2/60)+":"+String(s2%60).padStart(2,"0");}},1000);
@@ -3344,6 +3376,7 @@ function callEnd(){
   save();render();window.scrollTo(0,0);
 }
 function callScroll(){setTimeout(function(){var el=document.getElementById("callcc");if(el)el.scrollTop=el.scrollHeight;},30);}
+function voiceChips(){return '<p class="lbl">목소리 (누르면 들어 봄)</p><div class="chips">'+CALLVOICES.filter(function(v){return TTS||v[0]==="us";}).map(function(v){return '<button class="chip" data-act="callvoice" data-v="'+v[0]+'" aria-pressed="'+(callVoice()===v[0])+'">'+v[1]+"</button>";}).join("")+"</div>";}
 function ftHTML(){
   var h=backBar("AI 영어 프리토킹"),ph=CALL.phase,M=ftMin();
   if(ph==="start"){
@@ -3352,6 +3385,7 @@ function ftHTML(){
     h+='<p class="lbl">시간</p><div class="chips">'+[5,10].map(function(m){return '<button class="chip" data-act="ftmin" data-v="'+m+'" aria-pressed="'+(M===m)+'">'+m+"분</button>";}).join("")+"</div>";
     h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히"],["short","빠르게"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
     h+='<div class="chips"><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능: 화면 안 만지기)</button></div>';
+    h+=voiceChips();
     if(S.ftNext&&S.ftNext.q)h+='<p class="note">지난번 질문으로 시작해요: <span lang="en">'+esc(S.ftNext.q)+"</span></p>";
     h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>📞 프리토킹 시작</button>';
     h+='<p class="note">말 한 번마다 Claude 사용 한도를 조금씩 씁니다.</p>';
@@ -3399,6 +3433,7 @@ function tuHTML(){
     h+='<p class="lbl">주제 (질문 5개씩)</p><div class="chips">'+TUT.map(function(x,i){return '<button class="chip" data-act="tutopic" data-v="'+i+'" aria-pressed="'+(ti===i)+'">'+x.t+"</button>";}).join("")+"</div>";
     h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히"],["short","빠르게"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
     h+='<div class="chips"><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능: 화면 안 만지기)</button></div>';
+    h+=voiceChips();
     h+='<button class="cta" data-act="callstart"'+(SAMPLE?"":" disabled")+'>시작하기</button>';
     if(!SAMPLE)h+='<p class="note">AI를 불러오는 중입니다. Claude 사용 허용 창이 뜨면 허용해 주세요.</p>';
     return h;
@@ -3445,7 +3480,7 @@ function callHTML(){
     if(src){h+='<div class="block"><h2>오늘 연습할 표현</h2>';callTargetsPreview(src).forEach(function(id){var it=BYID[id];h+='<div class="li"><div><b lang="en">'+esc(it.en)+"</b><span>"+esc(it.ko)+(src.wrong.indexOf(id)>=0?" · 오늘 틀림":"")+"</span></div></div>";});h+="</div>";}
     if(!src)h+='<p class="note">연습할 표현이 없습니다. 오늘 세 판을 하거나 폰 앱의 복습 코드를 붙여 넣으세요.</p>';
     }
-    h+='<p class="lbl">Alex 목소리 (누르면 들어 봄)</p><div class="chips">'+CALLVOICES.map(function(v){return '<button class="chip" data-act="callvoice" data-v="'+v[0]+'" aria-pressed="'+(callVoice()===v[0])+'">'+v[1]+"</button>";}).join("")+'</div>';
+    h+=voiceChips();
     var W=S.callWait||"long";
     h+='<p class="lbl">내 말이 끝났다고 보는 때</p><div class="chips">'+[["long","천천히 (3.5초 조용하면)"],["short","빠르게 (1.5초)"],["tap","버튼 누를 때만"]].map(function(x){return '<button class="chip" data-act="callwait" data-v="'+x[0]+'" aria-pressed="'+(W===x[0])+'">'+x[1]+"</button>";}).join("")+"</div>";
     h+='<div class="chips"><button class="chip" data-act="callko" aria-pressed="'+(CALL.koVoice===true)+'">한국어 자막도 소리로 읽기</button><button class="chip" data-act="callhf" aria-pressed="'+(!!S.callHF)+'">🎧 핸즈프리 (시험 기능)</button></div>';
@@ -3612,7 +3647,7 @@ app.addEventListener("click",function(e){
   else if(a==="airlgo"){var code=rvCode();var go=function(){openExt(CLAUDE_URL);};copyText(code,function(){AIRL.msg="복습 코드를 복사했습니다: "+code;render();go();},function(){AIRL.msg="자동 복사가 안 됩니다. 이 코드를 직접 복사하세요: "+code;render();go();});}
   else if(a==="airlvoice"){var vt=rvVoiceText();copyText(vt,function(){AIRL.msg="시작 글을 복사했습니다. Claude 앱에서 새 대화에 붙여 넣어 보내고 음성 대화 버튼을 누르세요.";render();},function(){AIRL.msg="자동 복사가 안 됩니다.";render();});}
   else if(a==="callstart"){RV.code=(document.getElementById("rvcode")||{}).value||RV.code;callStart();}
-  else if(a==="callvoice"){S.callVoice=b.getAttribute("data-v");save();render();if(TTS){try{TTS.speak("Hi Jun! This is Alex. How are you today?",{voice:S.callVoice,language:"en"}).catch(function(){});}catch(x){}}}
+  else if(a==="callvoice"){S.voiceSel=b.getAttribute("data-v");save();CALL.ssBad=false;render();stopVoice();speakEn([{en:"Hi Jun! This is Alex. How are you today?"}]).catch(function(){});}
   else if(a==="callhf"){S.callHF=!S.callHF;save();render();}
   else if(a==="callwait"){var wv=b.getAttribute("data-v");if(wv==="long")delete S.callWait;else S.callWait=wv;save();render();}
   else if(a==="callko"){CALL.koVoice=CALL.koVoice!==true;render();}
